@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- CI: nightly journeys use the shared kit revision that runs tests and issue filing in separate jobs (nitsuah/.github#466).
+
 ### Fixed (site review, 2026-11)
 
 - Journeys follow the Quick Start and the named Save button; refreshed the difficulty screen baseline and README image (#465, #466).
