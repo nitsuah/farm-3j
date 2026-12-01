@@ -2325,6 +2325,7 @@ packages:
     resolution: {integrity: sha512-Kvp459HrV2FEJ1CAsi1Ku+MY3kasH19TFykTz2xWmMeq6bk2NU3XXvfJ+Q61m0xktWwt+1HSYf3JZsTms3aRJg==}
 
   cross-spawn@7.1.0:
+    resolution: {tarball: https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.1.0.tgz}
     engines: {node: '>= 8'}
 
   css.escape@1.5.1:
