@@ -1,6 +1,9 @@
 import { describe, expect, it } from 'vitest';
 
-import { FORMATION_OFFSETS_BY_MODE, type FormationMode } from '../useRTSHandlers';
+import {
+  FORMATION_OFFSETS_BY_MODE,
+  type FormationMode,
+} from '../useRTSHandlers';
 import { FORMATION_OFFSETS_BY_MODE as DirectOffsets } from '../formations';
 
 describe('FORMATION_OFFSETS_BY_MODE', () => {
