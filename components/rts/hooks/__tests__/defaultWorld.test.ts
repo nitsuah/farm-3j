@@ -1,3 +1,5 @@
+import { describe, expect, it } from 'vitest';
+
 import { DEFAULT_TREES, DEFAULT_GOLD_MINES } from '../useRTSGameState';
 
 describe('defaultWorld constants', () => {
