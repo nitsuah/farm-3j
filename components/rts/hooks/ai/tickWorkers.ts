@@ -68,6 +68,7 @@ import { INITIAL_TILES, tileDist } from '../../game/map';
 import { aStar } from '../../game/pathfinding';
 import { Snd } from '../../game/sound';
 import type { RTSGameContext } from '../context';
+import { autoRepairBurningBuilding, nextPatrolStep } from './workerIdleBehaviors';
 
 export function tickWorkers(
   ws: WorkerState[],
@@ -3009,52 +3010,10 @@ export function tickWorkers(
       delete repairTimeoutsRef.current[w.id];
     }
 
-    // Auto-repair burning buildings: idle farmers near a burning building automatically start repairing it
-    if (
-      w.state === 'idle' &&
-      w.unitType === 'farmer' &&
-      !w.gathering &&
-      !w.attacking
-    ) {
-      const burningBuilding = placedBuildingsRef.current.find(
-        b =>
-          b.hp > 0 && b.hp / b.maxHp < 0.25 && tileDist(w.x, w.y, b.x, b.y) <= 3
-      );
-      if (burningBuilding) {
-        const dest = { x: burningBuilding.x, y: burningBuilding.y };
-        const p = aStar(
-          INITIAL_TILES,
-          { x: Math.round(w.x), y: Math.round(w.y) },
-          dest
-        );
-        return {
-          ...w,
-          repairing: { buildingId: burningBuilding.id },
-          state: 'moving' as const,
-          movingTo: p[0] ?? dest,
-          path: p.slice(1),
-        };
-      }
-    }
-
-    // Patrol: when idle at endpoint, flip heading and march to other point
-    if (w.patrol && w.state === 'idle' && !w.movingTo) {
-      const nextTarget = w.patrol.heading === 'b' ? w.patrol.a : w.patrol.b;
-      const newHeading =
-        w.patrol.heading === 'b' ? ('a' as const) : ('b' as const);
-      const p = aStar(
-        INITIAL_TILES,
-        { x: Math.round(w.x), y: Math.round(w.y) },
-        nextTarget
-      );
-      return {
-        ...w,
-        patrol: { ...w.patrol, heading: newHeading },
-        movingTo: p[0] ?? nextTarget,
-        path: p.slice(1),
-        state: 'moving',
-      };
-    }
+    const burning = autoRepairBurningBuilding(w, placedBuildingsRef.current);
+    if (burning) return burning;
+    const patrolled = nextPatrolStep(w);
+    if (patrolled) return patrolled;
 
     return w;
   });
