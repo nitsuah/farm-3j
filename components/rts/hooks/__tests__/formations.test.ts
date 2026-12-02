@@ -1,9 +1,11 @@
+import { describe, expect, it } from 'vitest';
+
 import { FORMATION_OFFSETS_BY_MODE, type FormationMode } from '../useRTSHandlers';
 import { FORMATION_OFFSETS_BY_MODE as DirectOffsets } from '../formations';
 
 describe('FORMATION_OFFSETS_BY_MODE', () => {
   it('exports cluster formation with nine offsets', () => {
-    const cluster = FORMATION_OFFSETS_BY_MODE.cluster;
+    const cluster = FORMATION_OFFSETS_BY_MODE.cluster ?? [];
     expect(cluster).toHaveLength(9);
     expect(cluster[0]).toEqual({ dx: 0, dy: 0 });
     expect(cluster[1]).toEqual({ dx: 1, dy: 0 });
@@ -17,7 +19,7 @@ describe('FORMATION_OFFSETS_BY_MODE', () => {
   });
 
   it('exports line formation with nine offsets', () => {
-    const line = FORMATION_OFFSETS_BY_MODE.line;
+    const line = FORMATION_OFFSETS_BY_MODE.line ?? [];
     expect(line).toHaveLength(9);
     expect(line[0]).toEqual({ dx: 0, dy: 0 });
     expect(line[1]).toEqual({ dx: 1, dy: 0 });
@@ -31,7 +33,7 @@ describe('FORMATION_OFFSETS_BY_MODE', () => {
   });
 
   it('exports wedge formation with nine offsets', () => {
-    const wedge = FORMATION_OFFSETS_BY_MODE.wedge;
+    const wedge = FORMATION_OFFSETS_BY_MODE.wedge ?? [];
     expect(wedge).toHaveLength(9);
     expect(wedge[0]).toEqual({ dx: 0, dy: 0 });
     expect(wedge[1]).toEqual({ dx: -1, dy: 1 });
@@ -45,7 +47,7 @@ describe('FORMATION_OFFSETS_BY_MODE', () => {
   });
 
   it('exports box formation with nine offsets', () => {
-    const box = FORMATION_OFFSETS_BY_MODE.box;
+    const box = FORMATION_OFFSETS_BY_MODE.box ?? [];
     expect(box).toHaveLength(9);
     expect(box[0]).toEqual({ dx: 0, dy: 0 });
     expect(box[1]).toEqual({ dx: 1, dy: 0 });
