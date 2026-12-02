@@ -1,7 +1,7 @@
 export type FormationMode = 'cluster' | 'line' | 'wedge' | 'box';
 
 export const FORMATION_OFFSETS_BY_MODE: Record<
-  string,
+  FormationMode,
   { dx: number; dy: number }[]
 > = {
   cluster: [
