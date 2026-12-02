@@ -66,64 +66,12 @@ import { ACK_ATTACK, ACK_MOVE, pickAck, Snd } from '../game/sound';
 import { makeUnit } from '../game/units';
 
 // ---------------------------------------------------------------------------
-// Exported type
+// Formations — moved to ./formations.ts
 // ---------------------------------------------------------------------------
 
-export type FormationMode = 'cluster' | 'line' | 'wedge' | 'box';
-
-// ---------------------------------------------------------------------------
-// Module-level constants (no state deps)
-// ---------------------------------------------------------------------------
-
-export const FORMATION_OFFSETS_BY_MODE: Record<
-  string,
-  { dx: number; dy: number }[]
-> = {
-  cluster: [
-    { dx: 0, dy: 0 },
-    { dx: 1, dy: 0 },
-    { dx: -1, dy: 0 },
-    { dx: 0, dy: 1 },
-    { dx: 0, dy: -1 },
-    { dx: 1, dy: 1 },
-    { dx: -1, dy: 1 },
-    { dx: 1, dy: -1 },
-    { dx: -1, dy: -1 },
-  ],
-  line: [
-    { dx: 0, dy: 0 },
-    { dx: 1, dy: 0 },
-    { dx: -1, dy: 0 },
-    { dx: 2, dy: 0 },
-    { dx: -2, dy: 0 },
-    { dx: 3, dy: 0 },
-    { dx: -3, dy: 0 },
-    { dx: 4, dy: 0 },
-    { dx: -4, dy: 0 },
-  ],
-  wedge: [
-    { dx: 0, dy: 0 },
-    { dx: -1, dy: 1 },
-    { dx: 1, dy: 1 },
-    { dx: -2, dy: 2 },
-    { dx: 0, dy: 2 },
-    { dx: 2, dy: 2 },
-    { dx: -3, dy: 3 },
-    { dx: -1, dy: 3 },
-    { dx: 1, dy: 3 },
-  ],
-  box: [
-    { dx: 0, dy: 0 },
-    { dx: 1, dy: 0 },
-    { dx: -1, dy: 0 },
-    { dx: 0, dy: 1 },
-    { dx: 1, dy: 1 },
-    { dx: -1, dy: 1 },
-    { dx: 0, dy: 2 },
-    { dx: 1, dy: 2 },
-    { dx: -1, dy: 2 },
-  ],
-};
+import { FORMATION_OFFSETS_BY_MODE, type FormationMode } from './formations';
+export { FORMATION_OFFSETS_BY_MODE };
+export type { FormationMode };
 
 export const SHOP_ITEMS: { itemId: HeroItemId; cost: number }[] = [
   { itemId: 'boots_speed', cost: 75 },
