@@ -121,7 +121,7 @@ export function useRTSGameState(
   // localStorage for the next session (does not affect current game state).
   useEffect(() => {
     loadSave(slot).catch(() => {}); // intentional: only sync from cloud once on mount
-  }, []); // eslint-disable-line
+  }, []);  
 
   // ---- Tiles ----
   const tiles = useMemo<TileType[][]>(() => INITIAL_TILES, []);
