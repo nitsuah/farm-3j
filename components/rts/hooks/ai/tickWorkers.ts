@@ -68,7 +68,10 @@ import { INITIAL_TILES, tileDist } from '../../game/map';
 import { aStar } from '../../game/pathfinding';
 import { Snd } from '../../game/sound';
 import type { RTSGameContext } from '../context';
-import { autoRepairBurningBuilding, nextPatrolStep } from './workerIdleBehaviors';
+import {
+  autoRepairBurningBuilding,
+  nextPatrolStep,
+} from './workerIdleBehaviors';
 
 export function tickWorkers(
   ws: WorkerState[],

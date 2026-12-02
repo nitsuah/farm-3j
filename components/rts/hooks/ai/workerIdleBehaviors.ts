@@ -13,10 +13,8 @@ export function autoRepairBurningBuilding(
     !w.attacking
   ) {
     const burningBuilding = placedBuildings.find(
-      (b) =>
-        b.hp > 0 &&
-        b.hp / b.maxHp < 0.25 &&
-        tileDist(w.x, w.y, b.x, b.y) <= 3
+      b =>
+        b.hp > 0 && b.hp / b.maxHp < 0.25 && tileDist(w.x, w.y, b.x, b.y) <= 3
     );
     if (burningBuilding) {
       const dest = { x: burningBuilding.x, y: burningBuilding.y };
