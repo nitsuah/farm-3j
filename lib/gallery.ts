@@ -58,7 +58,10 @@ export function loadGalleryItems(galleryDir: string): GalleryItem[] {
   });
 }
 
-export function getGalleryItemBySlug(items: GalleryItem[], slug: string): GalleryItem | undefined {
+export function getGalleryItemBySlug(
+  items: GalleryItem[],
+  slug: string
+): GalleryItem | undefined {
   return items.find(p => p.slug === slug);
 }
 

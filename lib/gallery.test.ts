@@ -1,7 +1,12 @@
 import { describe, it, expect, beforeAll, afterAll } from 'vitest';
 import fs from 'fs';
 import path from 'path';
-import { loadGalleryItems, getGalleryItemBySlug, getAllGallerySlugs, type GalleryItem } from './gallery';
+import {
+  loadGalleryItems,
+  getGalleryItemBySlug,
+  getAllGallerySlugs,
+  type GalleryItem,
+} from './gallery';
 
 const TEST_DIR = path.join(__dirname, 'test-gallery');
 
@@ -72,7 +77,9 @@ describe('loadGalleryItems', () => {
       JSON.stringify({ not: 'array' })
     );
     try {
-      expect(() => loadGalleryItems(badDir)).toThrow('gallery.json must be an array');
+      expect(() => loadGalleryItems(badDir)).toThrow(
+        'gallery.json must be an array'
+      );
     } finally {
       fs.rmSync(badDir, { recursive: true, force: true });
     }
