@@ -56,7 +56,9 @@ export function getTotalDropWeight(): number {
   return ELITE_DROP_TABLE.reduce((sum, e) => sum + e.weight, 0);
 }
 
-export function rollEliteDrop(rng: () => number = Math.random): HeroItemKind | null {
+export function rollEliteDrop(
+  rng: () => number = Math.random
+): HeroItemKind | null {
   if (rng() >= ELITE_DROP_CHANCE) return null;
   const total = getTotalDropWeight();
   let roll = rng() * total;
@@ -69,4 +71,4 @@ export function rollEliteDrop(rng: () => number = Math.random): HeroItemKind | n
 
 export function getItemDef(itemId: HeroItemKind): HeroItemDef {
   return HERO_ITEMS[itemId]!;
-} 
+}
