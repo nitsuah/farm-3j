@@ -71,8 +71,129 @@ describe('loadPosts', () => {
       path.join(badDir, 'posts.json'),
       JSON.stringify({ not: 'array' })
     );
-    expect(() => loadPosts(badDir)).toThrow('posts.json must be an array');
-    fs.rmSync(badDir, { recursive: true, force: true });
+    try {
+      expect(() => loadPosts(badDir)).toThrow('posts.json must be an array');
+    } finally {
+      fs.rmSync(badDir, { recursive: true, force: true });
+    }
+  });
+
+  it('throws for empty slug', () => {
+    const badDir = path.join(__dirname, 'test-posts-empty-slug');
+    fs.mkdirSync(badDir, { recursive: true });
+    fs.writeFileSync(
+      path.join(badDir, 'posts.json'),
+      JSON.stringify([{ slug: '', title: 'T', date: '2024-01-01', excerpt: 'e', content: 'c' }])
+    );
+    try {
+      expect(() => loadPosts(badDir)).toThrow('missing or invalid required field: slug');
+    } finally {
+      fs.rmSync(badDir, { recursive: true, force: true });
+    }
+  });
+
+  it('throws for non-string slug', () => {
+    const badDir = path.join(__dirname, 'test-posts-nonstring-slug');
+    fs.mkdirSync(badDir, { recursive: true });
+    fs.writeFileSync(
+      path.join(badDir, 'posts.json'),
+      JSON.stringify([{ slug: 123, title: 'T', date: '2024-01-01', excerpt: 'e', content: 'c' }])
+    );
+    try {
+      expect(() => loadPosts(badDir)).toThrow('missing or invalid required field: slug');
+    } finally {
+      fs.rmSync(badDir, { recursive: true, force: true });
+    }
+  });
+
+  it('throws for empty title', () => {
+    const badDir = path.join(__dirname, 'test-posts-empty-title');
+    fs.mkdirSync(badDir, { recursive: true });
+    fs.writeFileSync(
+      path.join(badDir, 'posts.json'),
+      JSON.stringify([{ slug: 's', title: '', date: '2024-01-01', excerpt: 'e', content: 'c' }])
+    );
+    try {
+      expect(() => loadPosts(badDir)).toThrow('missing or invalid required field: title');
+    } finally {
+      fs.rmSync(badDir, { recursive: true, force: true });
+    }
+  });
+
+  it('throws for empty date', () => {
+    const badDir = path.join(__dirname, 'test-posts-empty-date');
+    fs.mkdirSync(badDir, { recursive: true });
+    fs.writeFileSync(
+      path.join(badDir, 'posts.json'),
+      JSON.stringify([{ slug: 's', title: 'T', date: '', excerpt: 'e', content: 'c' }])
+    );
+    try {
+      expect(() => loadPosts(badDir)).toThrow('missing or invalid required field: date');
+    } finally {
+      fs.rmSync(badDir, { recursive: true, force: true });
+    }
+  });
+
+  it('throws for empty excerpt', () => {
+    const badDir = path.join(__dirname, 'test-posts-empty-excerpt');
+    fs.mkdirSync(badDir, { recursive: true });
+    fs.writeFileSync(
+      path.join(badDir, 'posts.json'),
+      JSON.stringify([{ slug: 's', title: 'T', date: '2024-01-01', excerpt: '', content: 'c' }])
+    );
+    try {
+      expect(() => loadPosts(badDir)).toThrow('missing or invalid required field: excerpt');
+    } finally {
+      fs.rmSync(badDir, { recursive: true, force: true });
+    }
+  });
+
+  it('throws for empty content', () => {
+    const badDir = path.join(__dirname, 'test-posts-empty-content');
+    fs.mkdirSync(badDir, { recursive: true });
+    fs.writeFileSync(
+      path.join(badDir, 'posts.json'),
+      JSON.stringify([{ slug: 's', title: 'T', date: '2024-01-01', excerpt: 'e', content: '' }])
+    );
+    try {
+      expect(() => loadPosts(badDir)).toThrow('missing or invalid required field: content');
+    } finally {
+      fs.rmSync(badDir, { recursive: true, force: true });
+    }
+  });
+
+  it('returns first post for duplicate slugs', () => {
+    const badDir = path.join(__dirname, 'test-posts-duplicate-slug');
+    fs.mkdirSync(badDir, { recursive: true });
+    fs.writeFileSync(
+      path.join(badDir, 'posts.json'),
+      JSON.stringify([
+        { slug: 'same', title: 'First', date: '2024-01-01', excerpt: 'e1', content: 'c1' },
+        { slug: 'same', title: 'Second', date: '2024-01-02', excerpt: 'e2', content: 'c2' },
+      ])
+    );
+    try {
+      const posts = loadPosts(badDir);
+      const post = getPostBySlug(posts, 'same');
+      expect(post?.title).toBe('First');
+    } finally {
+      fs.rmSync(badDir, { recursive: true, force: true });
+    }
+  });
+
+  it('handles tags as non-array', () => {
+    const badDir = path.join(__dirname, 'test-posts-tags-not-array');
+    fs.mkdirSync(badDir, { recursive: true });
+    fs.writeFileSync(
+      path.join(badDir, 'posts.json'),
+      JSON.stringify([{ slug: 's', title: 'T', date: '2024-01-01', excerpt: 'e', content: 'c', tags: 'not-array' }])
+    );
+    try {
+      const posts = loadPosts(badDir);
+      expect(posts[0]?.tags).toEqual([]);
+    } finally {
+      fs.rmSync(badDir, { recursive: true, force: true });
+    }
   });
 });
 
