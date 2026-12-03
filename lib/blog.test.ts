@@ -83,10 +83,20 @@ describe('loadPosts', () => {
     fs.mkdirSync(badDir, { recursive: true });
     fs.writeFileSync(
       path.join(badDir, 'posts.json'),
-      JSON.stringify([{ slug: '', title: 'T', date: '2024-01-01', excerpt: 'e', content: 'c' }])
+      JSON.stringify([
+        {
+          slug: '',
+          title: 'T',
+          date: '2024-01-01',
+          excerpt: 'e',
+          content: 'c',
+        },
+      ])
     );
     try {
-      expect(() => loadPosts(badDir)).toThrow('missing or invalid required field: slug');
+      expect(() => loadPosts(badDir)).toThrow(
+        'missing or invalid required field: slug'
+      );
     } finally {
       fs.rmSync(badDir, { recursive: true, force: true });
     }
@@ -97,10 +107,20 @@ describe('loadPosts', () => {
     fs.mkdirSync(badDir, { recursive: true });
     fs.writeFileSync(
       path.join(badDir, 'posts.json'),
-      JSON.stringify([{ slug: 123, title: 'T', date: '2024-01-01', excerpt: 'e', content: 'c' }])
+      JSON.stringify([
+        {
+          slug: 123,
+          title: 'T',
+          date: '2024-01-01',
+          excerpt: 'e',
+          content: 'c',
+        },
+      ])
     );
     try {
-      expect(() => loadPosts(badDir)).toThrow('missing or invalid required field: slug');
+      expect(() => loadPosts(badDir)).toThrow(
+        'missing or invalid required field: slug'
+      );
     } finally {
       fs.rmSync(badDir, { recursive: true, force: true });
     }
@@ -111,10 +131,20 @@ describe('loadPosts', () => {
     fs.mkdirSync(badDir, { recursive: true });
     fs.writeFileSync(
       path.join(badDir, 'posts.json'),
-      JSON.stringify([{ slug: 's', title: '', date: '2024-01-01', excerpt: 'e', content: 'c' }])
+      JSON.stringify([
+        {
+          slug: 's',
+          title: '',
+          date: '2024-01-01',
+          excerpt: 'e',
+          content: 'c',
+        },
+      ])
     );
     try {
-      expect(() => loadPosts(badDir)).toThrow('missing or invalid required field: title');
+      expect(() => loadPosts(badDir)).toThrow(
+        'missing or invalid required field: title'
+      );
     } finally {
       fs.rmSync(badDir, { recursive: true, force: true });
     }
@@ -125,10 +155,14 @@ describe('loadPosts', () => {
     fs.mkdirSync(badDir, { recursive: true });
     fs.writeFileSync(
       path.join(badDir, 'posts.json'),
-      JSON.stringify([{ slug: 's', title: 'T', date: '', excerpt: 'e', content: 'c' }])
+      JSON.stringify([
+        { slug: 's', title: 'T', date: '', excerpt: 'e', content: 'c' },
+      ])
     );
     try {
-      expect(() => loadPosts(badDir)).toThrow('missing or invalid required field: date');
+      expect(() => loadPosts(badDir)).toThrow(
+        'missing or invalid required field: date'
+      );
     } finally {
       fs.rmSync(badDir, { recursive: true, force: true });
     }
@@ -139,10 +173,20 @@ describe('loadPosts', () => {
     fs.mkdirSync(badDir, { recursive: true });
     fs.writeFileSync(
       path.join(badDir, 'posts.json'),
-      JSON.stringify([{ slug: 's', title: 'T', date: '2024-01-01', excerpt: '', content: 'c' }])
+      JSON.stringify([
+        {
+          slug: 's',
+          title: 'T',
+          date: '2024-01-01',
+          excerpt: '',
+          content: 'c',
+        },
+      ])
     );
     try {
-      expect(() => loadPosts(badDir)).toThrow('missing or invalid required field: excerpt');
+      expect(() => loadPosts(badDir)).toThrow(
+        'missing or invalid required field: excerpt'
+      );
     } finally {
       fs.rmSync(badDir, { recursive: true, force: true });
     }
@@ -153,10 +197,20 @@ describe('loadPosts', () => {
     fs.mkdirSync(badDir, { recursive: true });
     fs.writeFileSync(
       path.join(badDir, 'posts.json'),
-      JSON.stringify([{ slug: 's', title: 'T', date: '2024-01-01', excerpt: 'e', content: '' }])
+      JSON.stringify([
+        {
+          slug: 's',
+          title: 'T',
+          date: '2024-01-01',
+          excerpt: 'e',
+          content: '',
+        },
+      ])
     );
     try {
-      expect(() => loadPosts(badDir)).toThrow('missing or invalid required field: content');
+      expect(() => loadPosts(badDir)).toThrow(
+        'missing or invalid required field: content'
+      );
     } finally {
       fs.rmSync(badDir, { recursive: true, force: true });
     }
@@ -168,8 +222,20 @@ describe('loadPosts', () => {
     fs.writeFileSync(
       path.join(badDir, 'posts.json'),
       JSON.stringify([
-        { slug: 'same', title: 'First', date: '2024-01-01', excerpt: 'e1', content: 'c1' },
-        { slug: 'same', title: 'Second', date: '2024-01-02', excerpt: 'e2', content: 'c2' },
+        {
+          slug: 'same',
+          title: 'First',
+          date: '2024-01-01',
+          excerpt: 'e1',
+          content: 'c1',
+        },
+        {
+          slug: 'same',
+          title: 'Second',
+          date: '2024-01-02',
+          excerpt: 'e2',
+          content: 'c2',
+        },
       ])
     );
     try {
@@ -186,7 +252,16 @@ describe('loadPosts', () => {
     fs.mkdirSync(badDir, { recursive: true });
     fs.writeFileSync(
       path.join(badDir, 'posts.json'),
-      JSON.stringify([{ slug: 's', title: 'T', date: '2024-01-01', excerpt: 'e', content: 'c', tags: 'not-array' }])
+      JSON.stringify([
+        {
+          slug: 's',
+          title: 'T',
+          date: '2024-01-01',
+          excerpt: 'e',
+          content: 'c',
+          tags: 'not-array',
+        },
+      ])
     );
     try {
       const posts = loadPosts(badDir);

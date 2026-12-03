@@ -35,7 +35,12 @@ export function loadPosts(postsDir: string): Post[] {
     ] as const;
     for (const field of requiredFields) {
       const value = p[field];
-      if (value === undefined || value === null || typeof value !== 'string' || value.length === 0) {
+      if (
+        value === undefined ||
+        value === null ||
+        typeof value !== 'string' ||
+        value.length === 0
+      ) {
         throw new Error(
           `posts.json[${index}] missing or invalid required field: ${field}`
         );
