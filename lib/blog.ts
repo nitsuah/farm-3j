@@ -1,0 +1,47 @@
+import fs from 'fs';
+import path from 'path';
+
+export interface PostMetadata {
+  slug: string;
+  title: string;
+  date: string;
+  excerpt: string;
+  tags: string[];
+  coverImage?: string;
+}
+
+export interface Post extends PostMetadata {
+  content: string;
+}
+
+export function loadPosts(postsDir: string): Post[] {
+  const filePath = path.join(postsDir, 'posts.json');
+  if (!fs.existsSync(filePath)) {
+    return [];
+  }
+  const raw = fs.readFileSync(filePath, 'utf-8');
+  const data = JSON.parse(raw);
+  if (!Array.isArray(data)) {
+    throw new Error('posts.json must be an array');
+  }
+  return data.map((post: unknown) => {
+    const p = post as Record<string, unknown>;
+    return {
+      slug: String(p.slug),
+      title: String(p.title),
+      date: String(p.date),
+      excerpt: String(p.excerpt),
+      tags: Array.isArray(p.tags) ? p.tags.map(String) : [],
+      coverImage: p.coverImage ? String(p.coverImage) : undefined,
+      content: String(p.content),
+    };
+  });
+}
+
+export function getPostBySlug(posts: Post[], slug: string): Post | undefined {
+  return posts.find((p) => p.slug === slug);
+}
+
+export function getAllSlugs(posts: Post[]): string[] {
+  return posts.map((p) => p.slug);
+}
