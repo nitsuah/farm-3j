@@ -28,7 +28,10 @@ beforeAll(() => {
       content: 'Full content of second post.',
     },
   ];
-  fs.writeFileSync(path.join(TEST_DIR, 'posts.json'), JSON.stringify(posts, null, 2));
+  fs.writeFileSync(
+    path.join(TEST_DIR, 'posts.json'),
+    JSON.stringify(posts, null, 2)
+  );
 });
 
 afterAll(() => {
@@ -64,7 +67,10 @@ describe('loadPosts', () => {
   it('throws "posts.json must be an array" for non-array JSON', () => {
     const badDir = path.join(__dirname, 'test-posts-bad');
     fs.mkdirSync(badDir, { recursive: true });
-    fs.writeFileSync(path.join(badDir, 'posts.json'), JSON.stringify({ not: 'array' }));
+    fs.writeFileSync(
+      path.join(badDir, 'posts.json'),
+      JSON.stringify({ not: 'array' })
+    );
     expect(() => loadPosts(badDir)).toThrow('posts.json must be an array');
     fs.rmSync(badDir, { recursive: true, force: true });
   });

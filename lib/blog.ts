@@ -39,9 +39,9 @@ export function loadPosts(postsDir: string): Post[] {
 }
 
 export function getPostBySlug(posts: Post[], slug: string): Post | undefined {
-  return posts.find((p) => p.slug === slug);
+  return posts.find(p => p.slug === slug);
 }
 
 export function getAllSlugs(posts: Post[]): string[] {
-  return posts.map((p) => p.slug);
+  return posts.map(p => p.slug);
 }
