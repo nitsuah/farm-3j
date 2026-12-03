@@ -26,10 +26,18 @@ export function loadPosts(postsDir: string): Post[] {
   }
   return data.map((post: unknown, index: number) => {
     const p = post as Record<string, unknown>;
-    const requiredFields = ['slug', 'title', 'date', 'excerpt', 'content'] as const;
+    const requiredFields = [
+      'slug',
+      'title',
+      'date',
+      'excerpt',
+      'content',
+    ] as const;
     for (const field of requiredFields) {
       if (p[field] === undefined || p[field] === null) {
-        throw new Error(`posts.json[${index}] missing required field: ${field}`);
+        throw new Error(
+          `posts.json[${index}] missing required field: ${field}`
+        );
       }
     }
     return {
