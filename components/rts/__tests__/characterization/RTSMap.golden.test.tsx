@@ -400,7 +400,7 @@ const SAVE: SaveData = {
       gathering: null,
       state: 'idle',
     },
-  ] as unknown as SaveData['workers'],
+  ],
   trees: [
     { x: 4, y: 2, amount: 10 },
     { x: 5, y: 2, amount: 0 },
@@ -865,7 +865,9 @@ describe('RTSMap golden master', { timeout: 30_000 }, () => {
       act(() => state().setGameOver('defeat'));
       advance(3000);
       rerender({ ...props, onNewGame: () => restarts.push('replaced') });
-      advance(5000);
+      advance(4999);
+      expect(restarts).toEqual(['new game']);
+      advance(1);
       expect(restarts).toEqual(['new game', 'replaced']);
     });
     withMap({ onNewGame: props.onNewGame }, ({ advance }) => {

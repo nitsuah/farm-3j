@@ -351,47 +351,51 @@ describe('BuildingsLayer golden master', () => {
 
   it('selects through the setters of the latest rerender', () => {
     withEnv(() => {
-      const world = createWorld();
-      const base = world.props({ placedBuildings: [building('farmhouse')] });
-      const view = render(tree(base, world));
-      const replaced = world.props({
-        placedBuildings: [building('market', { id: 8 })],
+      const before = createWorld();
+      const after = createWorld();
+      const base = before.props({ placedBuildings: [building('farmhouse')] });
+      const view = render(tree(base, before));
+      const replaced = after.props({
+        placedBuildings: [building('market')],
         workers: [worker(5, { selected: true }), worker(6, { selected: true })],
       });
-      view.rerender(tree(replaced, world));
-      world.log.length = 0;
+      view.rerender(tree(replaced, after));
+      before.log.length = 0;
+      after.log.length = 0;
       const targets = view.container.querySelectorAll(
         'polygon[fill="transparent"]'
       );
       expect(targets).toHaveLength(1);
       fireEvent.click(targets[0]!);
-      expect(world.log).toMatchSnapshot();
-      expect(encode(world.workers.map(w => w.selected))).toBe('"00"');
+      expect(before.log).toEqual([]);
+      expect(after.log).toMatchSnapshot();
+      expect(encode(after.workers.map(w => w.selected))).toBe('"00"');
     });
   });
 
   it('reads the clock once per effect', () => {
-    withEnv(() => {
-      const spy = vi.spyOn(Date, 'now');
-      try {
-        const world = createWorld();
-        render(
-          tree(
-            world.props({
-              placedBuildings: [
-                building('barracks', { id: 1, constructing: true }),
-                building('spikeTrap', { id: 2, hp: 10 }),
-                building('wall', { id: 3, hp: 10 }),
-              ],
-              trapTriggeredRef: { current: { 2: NOW - 5 } },
-            }),
-            world
-          )
-        );
-        expect(spy.mock.calls.length).toMatchSnapshot();
-      } finally {
-        spy.mockRestore();
-      }
-    });
+    const reads = (extra: Partial<Props>) =>
+      withEnv(() => {
+        const spy = vi.spyOn(Date, 'now');
+        try {
+          const world = createWorld();
+          render(tree(world.props(extra), world)).unmount();
+          return spy.mock.calls.length;
+        } finally {
+          spy.mockRestore();
+        }
+      });
+    const wall = (id: number) => building('wall', { id, hp: 10 });
+    expect({
+      construction: reads({
+        placedBuildings: [building('barracks', { id: 1, constructing: true })],
+      }),
+      trap: reads({
+        placedBuildings: [building('spikeTrap', { id: 2 })],
+        trapTriggeredRef: { current: { 2: NOW - 5 } },
+      }),
+      oneFire: reads({ placedBuildings: [wall(3)] }),
+      twoFires: reads({ placedBuildings: [wall(3), wall(4)] }),
+    }).toMatchSnapshot();
   });
 });

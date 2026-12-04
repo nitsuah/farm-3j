@@ -42,12 +42,20 @@ export function installEnv(): TestEnv {
   });
   vi.stubGlobal('requestAnimationFrame', () => 1);
   vi.stubGlobal('cancelAnimationFrame', () => undefined);
+  // The game-end screen saves a locale date; pin it for any host.
+  const format = Date.prototype.toLocaleDateString;
+  const localeDate = vi
+    .spyOn(Date.prototype, 'toLocaleDateString')
+    .mockImplementation(function (this: Date) {
+      return format.call(this, 'en-US', { timeZone: 'UTC' });
+    });
   localStorage.clear();
   return {
     fetches,
     restore: () => {
       localStorage.clear();
       random.mockRestore();
+      localeDate.mockRestore();
       vi.unstubAllGlobals();
       vi.useRealTimers();
     },
@@ -73,6 +81,8 @@ export function encode(value: unknown): string {
       if (v instanceof Set) return { set: [...v] };
       if (v instanceof Map) return { map: [...v] };
       if (v === undefined) return 'undefined';
+      // JSON would turn NaN and Infinity into null
+      if (typeof v === 'number' && !Number.isFinite(v)) return `number:${v}`;
       if (
         Array.isArray(v) &&
         v.length > 0 &&

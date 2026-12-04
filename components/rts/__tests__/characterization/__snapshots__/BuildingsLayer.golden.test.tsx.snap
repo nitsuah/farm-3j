@@ -4898,7 +4898,14 @@ exports[`BuildingsLayer golden master > keeps the same DOM nodes across equal an
 
 exports[`BuildingsLayer golden master > keeps the same DOM nodes across equal and changed rerenders > types swapped under the same ids 1`] = `"svg<-0:svg g<-97:g polygon<-98:polygon polygon<-99:polygon polygon<-100:polygon text<-101:text text<-new g<-92:g polygon<-93:polygon polygon<-94:polygon polygon<-95:polygon text<-96:text text<-new g<-87:g rect<-new rect<-new rect<-new rect<-new rect<-new text<-new g<-80:g polygon<-new polygon<-new polygon<-new g<-new g<-new polygon<-new polygon<-new polygon<-new polygon<-new animateTransform<-new circle<-new text<-new text<-86:text text<-new g<-66:g polygon<-67:polygon polygon<-68:polygon polygon<-69:polygon text<-new text<-78:text text<-79:text g<-60:g polygon<-61:polygon polygon<-62:polygon polygon<-63:polygon text<-64:text text<-65:text text<-new g<-54:g polygon<-55:polygon polygon<-56:polygon polygon<-57:polygon text<-58:text text<-59:text text<-new g<-48:g rect<-new rect<-new circle<-new circle<-new text<-new text<-new g<-41:g ellipse<-new ellipse<-new ellipse<-new ellipse<-new ellipse<-new text<-47:text text<-new g<-33:g polygon<-new polygon<-new polygon<-new text<-new text<-new text<-new g<-27:g ellipse<-new polygon<-new polygon<-new polygon<-new polygon<-new polygon<-new text<-new g<-19:g polygon<-new polygon<-new polygon<-new polygon<-new polygon<-new polygon<-new ellipse<-new text<-new text<-new g<-10:g rect<-new rect<-new path<-new path<-new line<-new polygon<-new text<-new text<-new g<-1:g rect<-2:rect ellipse<-new circle<-new circle<-new circle<-new line<-new circle<-new circle<-new text<-new g<-new polygon<-new polygon<-new polygon<-new text<-new text<-new g<-new polygon<-new polygon<-new polygon<-new text<-new text<-new g<-new polygon<-new polygon<-new polygon<-new text<-new text<-new g<-new rect<-new rect<-new g<-new rect<-new rect<-new g<-new rect<-new rect<-new g<-new rect<-new rect<-new g<-new rect<-new rect<-new g<-new rect<-new rect<-new g<-new rect<-new rect<-new g<-new rect<-new rect<-new g<-new rect<-new rect<-new g<-new rect<-new rect<-new g<-new rect<-new rect<-new g<-new rect<-new rect<-new g<-new rect<-new rect<-new g<-new rect<-new rect<-new g<-new rect<-new rect<-new g<-new rect<-new rect<-new g<-new rect<-new rect<-new g<-126:g polygon<-127:polygon g<-124:g polygon<-125:polygon g<-new polygon<-new g<-120:g polygon<-121:polygon g<-118:g polygon<-119:polygon g<-116:g polygon<-117:polygon g<-114:g polygon<-115:polygon g<-112:g polygon<-113:polygon g<-110:g polygon<-111:polygon g<-108:g polygon<-109:polygon g<-106:g polygon<-107:polygon g<-104:g polygon<-105:polygon g<-102:g polygon<-103:polygon g<-new polygon<-new g<-new polygon<-new g<-new polygon<-new"`;
 
-exports[`BuildingsLayer golden master > reads the clock once per effect 1`] = `4`;
+exports[`BuildingsLayer golden master > reads the clock once per effect 1`] = `
+{
+  "construction": 1,
+  "oneFire": 1,
+  "trap": 1,
+  "twoFires": 2,
+}
+`;
 
 exports[`BuildingsLayer golden master > renders a whole town in order > events 1`] = `
 [
@@ -5392,7 +5399,7 @@ exports[`BuildingsLayer golden master > renders nothing without buildings > mark
 
 exports[`BuildingsLayer golden master > selects through the setters of the latest rerender 1`] = `
 [
-  "selectedBuildingId=8",
+  "selectedBuildingId=1",
   "selectedType=building",
   "workers=5:false,6:false",
 ]
