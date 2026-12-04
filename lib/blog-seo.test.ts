@@ -73,7 +73,10 @@ describe('generateBlogPostJsonLd', () => {
   });
 
   it('generates JSON-LD without image property and with keywords=gaming for post without cover', () => {
-    const result = generateBlogPostJsonLd(samplePostNoCover, 'https://example.com');
+    const result = generateBlogPostJsonLd(
+      samplePostNoCover,
+      'https://example.com'
+    );
     expect(result).not.toHaveProperty('image');
     expect(result).toEqual(
       expect.objectContaining({
@@ -127,7 +130,10 @@ describe('generateBlogPostJsonLd', () => {
   });
 
   it('uses absolute image URL as-is', () => {
-    const result = generateBlogPostJsonLd(postWithAbsoluteImage, 'https://example.com');
+    const result = generateBlogPostJsonLd(
+      postWithAbsoluteImage,
+      'https://example.com'
+    );
     expect(result).toEqual(
       expect.objectContaining({
         image: 'https://cdn.example.com/image.png',
