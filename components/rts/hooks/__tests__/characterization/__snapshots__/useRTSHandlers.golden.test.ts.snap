@@ -1,0 +1,3366 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`useRTSHandlers golden master > assist construction 1 in the rich world 1`] = `
+"preventDefault
+stopPropagation
+setWorkers@0(fn)
+addFloatingText@0 [4,12,"🔨 Assist!","#fbbf24"]
+  apply setWorkers: len 8->8 1:new{movingTo:{"x":6,"y":7},path:[{"x":5,"y":8},{"x":4,"y":9},{"x":4,"y":10},{"x":4,"y":11},{"x":4,"y":12}],state:"moving",assistBuildId:1} 6:new{movingTo:{"x":14,"y":14},path:[{"x":13,"y":13},{"x":12,"y":13},{"x":11,"y":13},{"x":10,"y":13},{"x":9,"y":12},{"x":8,"y":12},{"x":7,"y":12},{"x":6,"y":12},{"x":5,"y":12},{"x":4,"y":12}],assistBuildId:1}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > assist construction 3 in the rich world 1`] = `
+"preventDefault
+stopPropagation
+setWorkers@0(fn)
+addFloatingText@0 [4,12,"🔨 Assist!","#fbbf24"]
+  apply setWorkers: len 8->8 1:new{movingTo:{"x":6,"y":7},path:[{"x":5,"y":8},{"x":4,"y":9},{"x":4,"y":10},{"x":4,"y":11},{"x":4,"y":12}],state:"moving",assistBuildId:3} 6:new{movingTo:{"x":14,"y":14},path:[{"x":13,"y":13},{"x":12,"y":13},{"x":11,"y":13},{"x":10,"y":13},{"x":9,"y":12},{"x":8,"y":12},{"x":7,"y":12},{"x":6,"y":12},{"x":5,"y":12},{"x":4,"y":12}]}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > assist construction 99 in the rich world 1`] = `
+"preventDefault
+stopPropagation
+setWorkers@0(fn)
+addFloatingText@0 [4,12,"🔨 Assist!","#fbbf24"]
+  apply setWorkers: len 8->8 1:new{movingTo:{"x":6,"y":7},path:[{"x":5,"y":8},{"x":4,"y":9},{"x":4,"y":10},{"x":4,"y":11},{"x":4,"y":12}],state:"moving",assistBuildId:99} 6:new{movingTo:{"x":14,"y":14},path:[{"x":13,"y":13},{"x":12,"y":13},{"x":11,"y":13},{"x":10,"y":13},{"x":9,"y":12},{"x":8,"y":12},{"x":7,"y":12},{"x":6,"y":12},{"x":5,"y":12},{"x":4,"y":12}],assistBuildId:99}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > attack enemy barn in the rich world 1`] = `
+"preventDefault
+setWorkers@0(fn)
+Math.random
+Math.random
+addFloatingText@0 [8,8,"Crush them!","#fde68a"]
+  apply setWorkers: len 8->8 0:new{movingTo:{"x":7,"y":7},path:[{"x":8,"y":8},{"x":9,"y":9},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":13},{"x":17,"y":14},{"x":18,"y":15},{"x":19,"y":16},{"x":20,"y":17},{"x":21,"y":18},{"x":21,"y":19},{"x":21,"y":20},{"x":21,"y":21},{"x":21,"y":22}],attacking:{"targetType":"enemyBarn"},state:"moving"} 1:new{movingTo:{"x":8,"y":7},path:[{"x":9,"y":8},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":13},{"x":17,"y":14},{"x":18,"y":15},{"x":19,"y":16},{"x":20,"y":17},{"x":21,"y":18},{"x":21,"y":19},{"x":21,"y":20},{"x":21,"y":21},{"x":21,"y":22}],attacking:{"targetType":"enemyBarn"},state:"moving"} 2:new{movingTo:{"x":7,"y":8},path:[{"x":8,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":14},{"x":12,"y":15},{"x":13,"y":16},{"x":14,"y":17},{"x":15,"y":18},{"x":16,"y":19},{"x":17,"y":20},{"x":18,"y":21},{"x":19,"y":22},{"x":20,"y":22},{"x":21,"y":22}],attacking:{"targetType":"enemyBarn"},state:"moving"} 3:new{movingTo:{"x":9,"y":9},path:[{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":13},{"x":17,"y":14},{"x":18,"y":15},{"x":19,"y":16},{"x":20,"y":17},{"x":21,"y":18},{"x":21,"y":19},{"x":21,"y":20},{"x":21,"y":21},{"x":21,"y":22}],attacking:{"targetType":"enemyBarn"},state:"moving"} 4:new{movingTo:{"x":5,"y":5},path:[{"x":6,"y":6},{"x":7,"y":7},{"x":8,"y":8},{"x":9,"y":9},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":13},{"x":17,"y":14},{"x":18,"y":15},{"x":19,"y":16},{"x":20,"y":17},{"x":21,"y":18},{"x":21,"y":19},{"x":21,"y":20},{"x":21,"y":21},{"x":21,"y":22}],attacking:{"targetType":"enemyBarn"},state:"moving"} 5:new{movingTo:{"x":5,"y":6},path:[{"x":6,"y":7},{"x":7,"y":8},{"x":8,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":14},{"x":12,"y":15},{"x":13,"y":16},{"x":14,"y":17},{"x":15,"y":18},{"x":16,"y":19},{"x":17,"y":20},{"x":18,"y":21},{"x":19,"y":22},{"x":20,"y":22},{"x":21,"y":22}],attacking:{"targetType":"enemyBarn"},state:"moving"} 6:new{path:[{"x":17,"y":17},{"x":18,"y":18},{"x":19,"y":19},{"x":20,"y":20},{"x":21,"y":21},{"x":21,"y":22}],attacking:{"targetType":"enemyBarn"}}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > attack enemy tower in the rich world 1`] = `
+"preventDefault
+setWorkers@0(fn)
+preventDefault
+setWorkers@0(fn)
+Math.random
+Math.random
+addFloatingText@0 [8,8,"Crush them!","#fde68a"]
+  apply setWorkers: len 8->8 0:new{movingTo:{"x":7,"y":7},path:[{"x":8,"y":8},{"x":9,"y":9},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":13},{"x":17,"y":14},{"x":17,"y":15},{"x":17,"y":16},{"x":17,"y":17},{"x":17,"y":18}],attacking:{"targetType":"enemyTower","towerId":3},state:"moving"} 1:new{movingTo:{"x":8,"y":7},path:[{"x":9,"y":8},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":13},{"x":17,"y":14},{"x":17,"y":15},{"x":17,"y":16},{"x":17,"y":17},{"x":17,"y":18}],attacking:{"targetType":"enemyTower","towerId":3},state:"moving"} 2:new{movingTo:{"x":7,"y":8},path:[{"x":8,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":14},{"x":12,"y":15},{"x":13,"y":16},{"x":14,"y":17},{"x":15,"y":18},{"x":16,"y":18},{"x":17,"y":18}],attacking:{"targetType":"enemyTower","towerId":3},state:"moving"} 3:new{movingTo:{"x":9,"y":9},path:[{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":13},{"x":17,"y":14},{"x":17,"y":15},{"x":17,"y":16},{"x":17,"y":17},{"x":17,"y":18}],attacking:{"targetType":"enemyTower","towerId":3},state:"moving"} 4:new{movingTo:{"x":5,"y":5},path:[{"x":6,"y":6},{"x":7,"y":7},{"x":8,"y":8},{"x":9,"y":9},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":13},{"x":17,"y":14},{"x":17,"y":15},{"x":17,"y":16},{"x":17,"y":17},{"x":17,"y":18}],attacking:{"targetType":"enemyTower","towerId":3},state:"moving"} 5:new{movingTo:{"x":5,"y":6},path:[{"x":6,"y":7},{"x":7,"y":8},{"x":8,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":14},{"x":12,"y":15},{"x":13,"y":16},{"x":14,"y":17},{"x":15,"y":18},{"x":16,"y":18},{"x":17,"y":18}],attacking:{"targetType":"enemyTower","towerId":3},state:"moving"} 6:new{path:[{"x":17,"y":17},{"x":17,"y":18}],attacking:{"targetType":"enemyTower","towerId":3}}
+Math.random
+Math.random
+addFloatingText@0 [4,4,"Boulders away!","#fde68a"]
+  apply setWorkers: len 8->8 0:new{movingTo:{"x":5,"y":5},path:[{"x":4,"y":5},{"x":3,"y":5},{"x":2,"y":5},{"x":1,"y":5},{"x":0,"y":5}],attacking:{"targetType":"enemyTower","towerId":4}} 1:new{movingTo:{"x":6,"y":5},path:[{"x":5,"y":5},{"x":4,"y":5},{"x":3,"y":5},{"x":2,"y":5},{"x":1,"y":5},{"x":0,"y":5}],attacking:{"targetType":"enemyTower","towerId":4}} 2:new{movingTo:{"x":5,"y":6},path:[{"x":4,"y":5},{"x":3,"y":5},{"x":2,"y":5},{"x":1,"y":5},{"x":0,"y":5}],attacking:{"targetType":"enemyTower","towerId":4}} 3:new{movingTo:{"x":7,"y":7},path:[{"x":6,"y":6},{"x":5,"y":5},{"x":4,"y":5},{"x":3,"y":5},{"x":2,"y":5},{"x":1,"y":5},{"x":0,"y":5}],attacking:{"targetType":"enemyTower","towerId":4}} 4:new{movingTo:{"x":3,"y":5},path:[{"x":2,"y":5},{"x":1,"y":5},{"x":0,"y":5}],attacking:{"targetType":"enemyTower","towerId":4}} 5:new{movingTo:{"x":3,"y":5},path:[{"x":2,"y":5},{"x":1,"y":5},{"x":0,"y":5}],attacking:{"targetType":"enemyTower","towerId":4}} 6:new{movingTo:{"x":14,"y":14},path:[{"x":13,"y":13},{"x":12,"y":13},{"x":11,"y":13},{"x":10,"y":13},{"x":9,"y":12},{"x":8,"y":11},{"x":7,"y":10},{"x":6,"y":9},{"x":5,"y":8},{"x":4,"y":7},{"x":3,"y":6},{"x":2,"y":5},{"x":1,"y":5},{"x":0,"y":5}],attacking:{"targetType":"enemyTower","towerId":4}}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > attack enemy wall in the rich world 1`] = `
+"preventDefault
+setWorkers@0(fn)
+  apply setWorkers: len 8->8 0:new{movingTo:{"x":7,"y":7},path:[{"x":8,"y":8},{"x":9,"y":9},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":12},{"x":17,"y":12}],attacking:{"targetType":"enemyWall","wallId":5},state:"moving"} 1:new{movingTo:{"x":8,"y":7},path:[{"x":9,"y":8},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":12},{"x":17,"y":12}],attacking:{"targetType":"enemyWall","wallId":5},state:"moving"} 2:new{movingTo:{"x":7,"y":8},path:[{"x":8,"y":9},{"x":9,"y":9},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":12},{"x":17,"y":12}],attacking:{"targetType":"enemyWall","wallId":5},state:"moving"} 3:new{movingTo:{"x":9,"y":9},path:[{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":12},{"x":17,"y":12}],attacking:{"targetType":"enemyWall","wallId":5},state:"moving"} 4:new{movingTo:{"x":5,"y":5},path:[{"x":6,"y":6},{"x":7,"y":7},{"x":8,"y":8},{"x":9,"y":9},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":12},{"x":17,"y":12}],attacking:{"targetType":"enemyWall","wallId":5},state:"moving"} 5:new{movingTo:{"x":5,"y":6},path:[{"x":6,"y":7},{"x":7,"y":8},{"x":8,"y":9},{"x":9,"y":9},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":12},{"x":17,"y":12}],attacking:{"targetType":"enemyWall","wallId":5},state:"moving"} 6:new{movingTo:{"x":16,"y":14},path:[{"x":17,"y":13},{"x":17,"y":12}],attacking:{"targetType":"enemyWall","wallId":5}}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > battle shout in the rich world 1`] = `
+"Date.now
+setBattleShoutUntil@0(5008001)
+addFloatingText@0 [6,6,"📯 Battle Shout!","#fb923c"]
+Snd.ability
+addFloatingText@0 [7,6,"⚡ HASTED!","#fbbf24"]
+addFloatingText@0 [6,7,"⚡ HASTED!","#fbbf24"]
+addFloatingText@0 [8,8,"⚡ HASTED!","#fbbf24"]
+addFloatingText@0 [4,4,"⚡ HASTED!","#fbbf24"]
+addFloatingText@0 [4,5,"⚡ HASTED!","#fbbf24"]
+setHeroShoutCooldown@0(30)
+  apply setBattleShoutUntil: null->5008001
+  apply setHeroShoutCooldown: 0->30
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > buy battle_sword in the rich world 1`] = `
+"setHeroItems@0(fn)
+setResources@0(fn)
+addFloatingText@0 [6,6,"🗡️ Purchased!","#c084fc"]
+Snd.ability
+  apply setHeroItems: len 1->2 1:{"id":70,"itemId":"battle_sword"}
+  apply setResources: new{gold:4925}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=71
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > buy battle_sword unaffordable in the rich world 1`] = `
+"ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > buy boots_speed in the rich world 1`] = `
+"setHeroItems@0(fn)
+setResources@0(fn)
+addFloatingText@0 [6,6,"👟 Purchased!","#c084fc"]
+Snd.ability
+  apply setHeroItems: len 1->2 1:{"id":70,"itemId":"boots_speed"}
+  apply setResources: new{gold:4925}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=71
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > buy boots_speed unaffordable in the rich world 1`] = `
+"ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > buy healing_potion in the rich world 1`] = `
+"setHeroItems@0(fn)
+setResources@0(fn)
+addFloatingText@0 [6,6,"🧪 Purchased!","#c084fc"]
+Snd.ability
+  apply setHeroItems: len 1->2 1:{"id":70,"itemId":"healing_potion"}
+  apply setResources: new{gold:4925}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=71
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > buy healing_potion unaffordable in the rich world 1`] = `
+"ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > buy shield_pendant in the rich world 1`] = `
+"setHeroItems@0(fn)
+setResources@0(fn)
+addFloatingText@0 [6,6,"🛡️ Purchased!","#c084fc"]
+Snd.ability
+  apply setHeroItems: len 1->2 1:{"id":70,"itemId":"shield_pendant"}
+  apply setResources: new{gold:4925}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=71
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > buy shield_pendant unaffordable in the rich world 1`] = `
+"ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > buy tome_xp in the rich world 1`] = `
+"setWorkers@0(fn)
+setResources@0(fn)
+addFloatingText@0 [6,6,"📖 Purchased!","#c084fc"]
+Snd.ability
+  apply setWorkers: len 8->8 0:new{xp:180}
+  apply setResources: new{gold:4925}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > buy tome_xp unaffordable in the rich world 1`] = `
+"ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > cavalry sprint in the rich world 1`] = `
+"Snd.charge
+setWorkers@0(fn)
+addFloatingText@0 [8,8,"🐴 Sprint!","#f59e0b"]
+setTimeout #1 5000
+  apply setWorkers: len 8->8 3:new{sprintCooldown:20,sprinting:true}
+fire #1
+setWorkers@0(fn)
+  apply setWorkers: len 8->8 3:new{sprinting:false}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > clientToSvg in the rich world 1`] = `
+"{"x":103,"y":48}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering addFloatingText from rich 1`] = `"rich cb236c105016 dragging 7f9fbac0cc97"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering barracksTech from cooldowns 1`] = `"rich 12ee55708bf2 dragging ba5fe5b61bd0"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering blacksmithUpgrades from cooldowns 1`] = `"rich 1b1c099353f8 dragging dba1bc04cb02"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering blacksmithUpgrades from rallyAndBuild 1`] = `"rich 181c886648e3 dragging e57f9f4be132"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering buildMode from rallyAndBuild 1`] = `"rich acd66fc67c93 dragging d4f3d2804296"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering earthquakeCooldown from cooldowns 1`] = `"rich fc5db5442620 dragging 6071fb190a7e"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering enemyBarnHp from poor 1`] = `"rich 65f3f7ef6946 dragging 060f72b1627e"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering farmhouse from cooldowns 1`] = `"rich 9db1153c43c8 dragging 3d9225188f3f"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering farmhouse from poor 1`] = `"rich 40ec4ab3f8ca dragging b94fca7af99d"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering farmhouse from rallyAndBuild 1`] = `"rich aae6121c0b40 dragging 86104d12497c"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering guardTowerResearched from cooldowns 1`] = `"rich 6d2e0c3f9956 dragging 9ab50795d78c"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering harvestBoonActive from boonActive 1`] = `"rich 14dc05efadd3 dragging c3fd5d654553"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering harvestBoonCooldown from cooldowns 1`] = `"rich 14dc05efadd3 dragging c3fd5d654553"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering heroAbilityCooldown from cooldowns 1`] = `"rich bfea16551b30 dragging f08fbd519572"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering heroItems from cooldowns 1`] = `"rich f4e9192cfea9 dragging 53b108294fd1"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering heroRecruited from cooldowns 1`] = `"rich e19f77e69735 dragging 4d7d2afc854d"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering heroShoutCooldown from cooldowns 1`] = `"rich 0c7466d4db47 dragging cc85f3f89f66"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering placedBuildings from poor 1`] = `"rich bb31bc30e664 dragging f4272138566f"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering rallyPoint from rallyAndBuild 1`] = `"rich b54b451a19b6 dragging 3fbd9da55da4"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering resources from poor 1`] = `"rich 54887f345a84 dragging 3ccc108c08e0"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setBarracksTech from rich 1`] = `"rich d23b46fc765a dragging 926cd349389d"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setBattleShoutUntil from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setBlacksmithUpgrades from rich 1`] = `"rich 58f30cde7197 dragging ef241b53e993"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setBuildMode from rich 1`] = `"rich 12b31f3c3568 dragging c6bc1cc5024d"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setDragBox from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setDroppedItems from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setEarthquakeCooldown from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setEarthquakeEffect from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setEnemyGrunts from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setEnemyNecromancers from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setEnemySappers from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setEnemyShamans from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setEnemySiege from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setEnemyTrolls from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setEnemyWarchiefs from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setEnemyWarlords from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setEnemyWitchDoctors from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setFarmhouse from rich 1`] = `"rich bc8b0bcc6cb1 dragging 5adf13ad5dc9"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setGarrisoned from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setGhostTile from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setGuardTowerResearched from rich 1`] = `"rich 4d60f20121e7 dragging 5656968088b8"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setHarvestBoonActive from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setHarvestBoonCooldown from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setHeroAbilityCooldown from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setHeroItems from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setHeroRecruited from rich 1`] = `"rich c28c0672c719 dragging 36b3aa3a5769"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setHeroShoutCooldown from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setMoveRing from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setPatrolMode from rich 1`] = `"rich bfc65c3e0101 dragging 7da126f71084"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setPlacedBuildings from rich 1`] = `"rich ec50032e972d dragging c04872400d5d"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setRallyPoint from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setResources from rich 1`] = `"rich 1d58ec323864 dragging d20aa5bd9761"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setSelectedType from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setTowerGarrison from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setTrainingQueue from rich 1`] = `"rich 563a92c65666 dragging 2f601ecd2c8d"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setUpgrades from rich 1`] = `"rich fd753106d825 dragging 69e0e0877c35"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering setWorkers from rich 1`] = `"rich 5894851e1ae1 dragging 25eb8f400a28"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering trainingQueue from cooldowns 1`] = `"rich f7dd8fb476d7 dragging 1e978c5fbc39"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering upgrades from cooldowns 1`] = `"rich 5ae72fbb6416 dragging 05e928600b22"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering upgrades from rallyAndBuild 1`] = `"rich ef4a8987b61c dragging ac6c969b92b1"`;
+
+exports[`useRTSHandlers golden master > closures after re-rendering workers from nothingSelected 1`] = `"rich 47242b30ed17 dragging b25f81b5d8c5"`;
+
+exports[`useRTSHandlers golden master > commandMove at edge in the rich world 1`] = `
+"Date.now
+setMoveRing@0({"svgX":2432,"svgY":816,"born":5000001})
+Snd.move
+setWorkers@0(fn)
+  apply setMoveRing: null->{"svgX":2432,"svgY":816,"born":5000001}
+Math.random
+Math.random
+addFloatingText@0 [8,8,"Charging!","#fde68a"]
+  apply setWorkers: len 8->8 0:new{movingTo:{"x":7,"y":5},path:[{"x":8,"y":4},{"x":9,"y":3},{"x":10,"y":2},{"x":11,"y":1},{"x":12,"y":0},{"x":13,"y":0},{"x":14,"y":0},{"x":15,"y":0},{"x":16,"y":0},{"x":17,"y":0},{"x":18,"y":0},{"x":19,"y":0},{"x":20,"y":0},{"x":21,"y":0},{"x":22,"y":0},{"x":23,"y":0},{"x":24,"y":0}],state:"moving"} 1:new{movingTo:{"x":8,"y":5},path:[{"x":9,"y":4},{"x":10,"y":3},{"x":11,"y":2},{"x":12,"y":1},{"x":13,"y":0},{"x":14,"y":0},{"x":15,"y":0},{"x":16,"y":0},{"x":17,"y":0},{"x":18,"y":0},{"x":19,"y":0},{"x":20,"y":0},{"x":21,"y":0},{"x":22,"y":0},{"x":23,"y":0},{"x":24,"y":0}],state:"moving"} 2:new{movingTo:{"x":7,"y":6},path:[{"x":8,"y":5},{"x":9,"y":4},{"x":10,"y":3},{"x":11,"y":2},{"x":12,"y":1},{"x":13,"y":0},{"x":14,"y":0},{"x":15,"y":0},{"x":16,"y":0},{"x":17,"y":0},{"x":18,"y":0},{"x":19,"y":0},{"x":20,"y":0},{"x":21,"y":0},{"x":22,"y":0},{"x":23,"y":0}],state:"moving"} 3:new{movingTo:{"x":9,"y":7},path:[{"x":10,"y":6},{"x":11,"y":5},{"x":12,"y":4},{"x":13,"y":3},{"x":14,"y":2},{"x":15,"y":1},{"x":16,"y":1},{"x":17,"y":1},{"x":18,"y":1},{"x":19,"y":1},{"x":20,"y":1},{"x":21,"y":1},{"x":22,"y":1},{"x":23,"y":1},{"x":24,"y":1}],state:"moving"} 4:new{movingTo:{"x":5,"y":3},path:[{"x":6,"y":3},{"x":7,"y":3},{"x":8,"y":3},{"x":9,"y":3},{"x":10,"y":2},{"x":11,"y":1},{"x":12,"y":0},{"x":13,"y":0},{"x":14,"y":0},{"x":15,"y":0},{"x":16,"y":0},{"x":17,"y":0},{"x":18,"y":0},{"x":19,"y":0},{"x":20,"y":0},{"x":21,"y":0},{"x":22,"y":0},{"x":23,"y":0},{"x":24,"y":0}],state:"moving"} 5:new{movingTo:{"x":5,"y":4},path:[{"x":6,"y":3},{"x":7,"y":3},{"x":8,"y":3},{"x":9,"y":3},{"x":10,"y":2},{"x":11,"y":1},{"x":12,"y":1},{"x":13,"y":1},{"x":14,"y":1},{"x":15,"y":1},{"x":16,"y":1},{"x":17,"y":1},{"x":18,"y":1},{"x":19,"y":1},{"x":20,"y":1},{"x":21,"y":1},{"x":22,"y":1},{"x":23,"y":1},{"x":24,"y":1}],state:"moving"} 6:new{movingTo:{"x":16,"y":14},path:[{"x":17,"y":13},{"x":18,"y":12},{"x":19,"y":11},{"x":20,"y":10},{"x":21,"y":9},{"x":22,"y":8},{"x":23,"y":7},{"x":23,"y":6},{"x":23,"y":5},{"x":23,"y":4},{"x":23,"y":3},{"x":23,"y":2},{"x":23,"y":1}]}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > commandMove attack in the rich world 1`] = `
+"setWorkers@0(fn)
+Math.random
+Math.random
+addFloatingText@0 [8,8,"Crush them!","#fde68a"]
+  apply setWorkers: len 8->8 0:new{movingTo:{"x":7,"y":7},path:[{"x":8,"y":8},{"x":9,"y":9}],attacking:{"targetType":"grunt","gruntId":1},state:"moving"} 1:new{movingTo:{"x":8,"y":7},path:[{"x":9,"y":8},{"x":9,"y":9}],attacking:{"targetType":"grunt","gruntId":1},state:"moving"} 2:new{movingTo:{"x":7,"y":8},path:[{"x":8,"y":9},{"x":9,"y":9}],attacking:{"targetType":"grunt","gruntId":1},state:"moving"} 3:new{movingTo:{"x":9,"y":9},attacking:{"targetType":"grunt","gruntId":1},state:"moving"} 4:new{movingTo:{"x":5,"y":5},path:[{"x":6,"y":6},{"x":7,"y":7},{"x":8,"y":8},{"x":9,"y":9}],attacking:{"targetType":"grunt","gruntId":1},state:"moving"} 5:new{movingTo:{"x":5,"y":6},path:[{"x":6,"y":7},{"x":7,"y":8},{"x":8,"y":9},{"x":9,"y":9}],attacking:{"targetType":"grunt","gruntId":1},state:"moving"} 6:new{movingTo:{"x":14,"y":14},path:[{"x":13,"y":13},{"x":12,"y":13},{"x":11,"y":13},{"x":10,"y":13},{"x":9,"y":12},{"x":9,"y":11},{"x":9,"y":10},{"x":9,"y":9}],attacking:{"targetType":"grunt","gruntId":1}}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > commandMove gather in the rich world 1`] = `
+"setWorkers@0(fn)
+Math.random
+Math.random
+addFloatingText@0 [8,8,"Charging!","#fde68a"]
+  apply setWorkers: len 8->8 1:new{movingTo:{"x":6,"y":7},path:[{"x":5,"y":8},{"x":4,"y":8},{"x":3,"y":8}],gathering:{"type":"tree","idx":0},state:"moving"} 6:new{movingTo:{"x":14,"y":14},path:[{"x":13,"y":13},{"x":12,"y":13},{"x":11,"y":13},{"x":10,"y":13},{"x":9,"y":12},{"x":8,"y":11},{"x":7,"y":10},{"x":6,"y":9},{"x":5,"y":8},{"x":4,"y":8},{"x":3,"y":8}],gathering:{"type":"tree","idx":0}}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > commandMove into water in the rich world 1`] = `
+"Date.now
+setMoveRing@0({"svgX":512,"svgY":304,"born":5000001})
+Snd.move
+setWorkers@0(fn)
+  apply setMoveRing: null->{"svgX":512,"svgY":304,"born":5000001}
+Math.random
+Math.random
+addFloatingText@0 [8,8,"Charging!","#fde68a"]
+  apply setWorkers: len 8->8 0:new{movingTo:{"x":1,"y":7},state:"moving"} 1:new{movingTo:{"x":1,"y":7},state:"moving"} 2:new{movingTo:{"x":1,"y":7},state:"moving"} 3:new{movingTo:{"x":1,"y":7},state:"moving"} 4:new{movingTo:{"x":1,"y":7},state:"moving"} 5:new{movingTo:{"x":1,"y":7},state:"moving"} 6:new{movingTo:{"x":1,"y":7}}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > commandMove pure in the rich world 1`] = `
+"Date.now
+setMoveRing@0({"svgX":640,"svgY":816,"born":5000001})
+Snd.move
+setWorkers@0(fn)
+  apply setMoveRing: null->{"svgX":640,"svgY":816,"born":5000001}
+Math.random
+Math.random
+addFloatingText@0 [8,8,"Charging!","#fde68a"]
+  apply setWorkers: len 8->8 0:new{movingTo:{"x":7,"y":7},path:[{"x":8,"y":8},{"x":9,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":10,"y":14}],state:"moving"} 1:new{movingTo:{"x":8,"y":7},path:[{"x":9,"y":8},{"x":9,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":14}],state:"moving"} 2:new{movingTo:{"x":7,"y":8},path:[{"x":8,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":9,"y":13},{"x":9,"y":14}],state:"moving"} 3:new{movingTo:{"x":9,"y":9},path:[{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":10,"y":14},{"x":10,"y":15}],state:"moving"} 4:new{movingTo:{"x":5,"y":5},path:[{"x":6,"y":6},{"x":7,"y":7},{"x":8,"y":8},{"x":9,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13}],state:"moving"} 5:new{movingTo:{"x":5,"y":6},path:[{"x":6,"y":7},{"x":7,"y":8},{"x":8,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":14},{"x":11,"y":15}],state:"moving"} 6:new{movingTo:{"x":14,"y":15},path:[{"x":13,"y":15},{"x":12,"y":15},{"x":11,"y":15},{"x":10,"y":15},{"x":9,"y":15}]}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > commandQueueMove in the rich world 1`] = `
+"setWorkers@0(fn)
+setWorkers@0(fn)
+  apply setWorkers: len 8->8 0:new{movingTo:{"x":7,"y":7},path:[{"x":8,"y":8},{"x":9,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":10,"y":14}],state:"moving"} 1:new{movingTo:{"x":8,"y":7},path:[{"x":9,"y":8},{"x":9,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":14}],state:"moving"} 2:new{movingTo:{"x":7,"y":8},path:[{"x":8,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":9,"y":13},{"x":9,"y":14}],state:"moving"} 3:new{movingTo:{"x":9,"y":9},path:[{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":10,"y":14},{"x":10,"y":15}],state:"moving"} 4:new{movingTo:{"x":5,"y":5},path:[{"x":6,"y":6},{"x":7,"y":7},{"x":8,"y":8},{"x":9,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13}],state:"moving"} 5:new{movingTo:{"x":5,"y":6},path:[{"x":6,"y":7},{"x":7,"y":8},{"x":8,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":14},{"x":11,"y":15}],state:"moving"} 6:new{waypoints:[{"x":9,"y":15}]}
+  apply setWorkers: len 8->8 0:new{waypoints:[{"x":1,"y":7}]} 1:new{waypoints:[{"x":1,"y":7}]} 2:new{waypoints:[{"x":1,"y":7}]} 3:new{waypoints:[{"x":1,"y":7}]} 4:new{waypoints:[{"x":1,"y":7}]} 5:new{waypoints:[{"x":1,"y":7}]} 6:new{waypoints:[{"x":9,"y":15},{"x":1,"y":7}]}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > drop item 1 in the rich world 1`] = `
+"setDroppedItems@0(fn)
+setHeroItems@0(fn)
+  apply setDroppedItems: len 0->1 0:{"id":70,"itemId":"battle_sword","x":6,"y":7}
+  apply setHeroItems: len 1->0 
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=71
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > drop item 2 in the rich world 1`] = `
+"setDroppedItems@0(fn)
+setHeroItems@0(fn)
+  apply setDroppedItems: len 0->1 0:{"id":70,"itemId":"healing_potion","x":6,"y":7}
+  apply setHeroItems: len 1->1 
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=71
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > drop item 9 in the rich world 1`] = `
+"ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > earthquake in the rich world 1`] = `
+"Date.now
+setEnemyGrunts@0(fn)
+setEnemyShamans@0(fn)
+setEnemyTrolls@0(fn)
+setEnemySiege@0(fn)
+setEnemyWarchiefs@0(fn)
+addFloatingText@0 [6,6,"🌋 EARTHQUAKE!","#f59e0b"]
+setEarthquakeEffect@0({"x":6,"y":6,"at":5000001})
+Snd.ability
+setEarthquakeCooldown@0(45)
+  apply setEnemyGrunts: len 3->3 0:new{hp:55,frozenUntil:5002501} 2:new{frozenUntil:5002501}
+  apply setEnemyShamans: len 3->3 0:new{hp:55} 2:new{}
+  apply setEnemyTrolls: len 3->3 0:new{hp:55} 2:new{}
+  apply setEnemySiege: len 3->3 0:new{hp:55} 2:new{}
+  apply setEnemyWarchiefs: len 3->3 0:new{hp:55} 2:new{}
+  apply setEarthquakeEffect: null->{"x":6,"y":6,"at":5000001}
+  apply setEarthquakeCooldown: 0->45
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > every handler in world boonActive 1`] = `
+"clientToSvg 79e9524b60ff
+isTileOccupied grid 30b73bbf692e
+commandMove pure a4f985504a7c
+commandMove into water 13651974931b
+commandMove at edge 2f475a48deff
+commandMove gather 93d08a347555
+commandMove attack ea5606f90ba4
+commandQueueMove 3ce8af9b7417
+mouse down button 0 4610bf6f2a3d
+mouse down button 2 5545759cb844
+mouse move 5545759cb844
+mouse down then move then up 064365b6604d
+mouse up 800,400 b0 5545759cb844
+mouse up 700,250 b0 5545759cb844
+mouse up 820,330 b2 5545759cb844
+mouse up -5000,-5000 b0 5545759cb844
+mouse up 2000,1500 b0 5545759cb844
+mouse up 3,-1 b0 5545759cb844
+tower garrison 1 d936a2c79506
+tower deploy 1 5545759cb844
+tower garrison 2 69cca3b30673
+tower deploy 2 5545759cb844
+tower garrison 9 813ba7ba9c36
+tower deploy 9 5545759cb844
+garrison 6085b39a4528
+ungarrison 5545759cb844
+hero ability ba071745be97
+battle shout 7c3f362a0f98
+harvest boon 5545759cb844
+earthquake fc3a39963ec3
+swordsman charge f9b8f17a000d
+cavalry sprint 3d36b1cca1d1
+buy boots_speed 93e0a7dee649
+buy boots_speed unaffordable 5545759cb844
+buy battle_sword e3f01acbb493
+buy battle_sword unaffordable 5545759cb844
+buy shield_pendant b1813e4887bf
+buy shield_pendant unaffordable 5545759cb844
+buy healing_potion d6b6dd09025f
+buy healing_potion unaffordable 5545759cb844
+buy tome_xp f0ee1c7c7e3a
+buy tome_xp unaffordable 5545759cb844
+drop item 1 072d4623f0db
+drop item 2 9d96768b48a3
+drop item 9 5545759cb844
+use potion 08ca4e7cb0d9
+farmhouse build 554fdf6e1e53
+farmhouse upgrade 554fdf6e1e53
+farmhouse train dadc0f2a954d
+farmhouse recruitHero 904aee4c53bd
+farmhouse trainSwordsman 8926c1c5505c
+farmhouse trainCavalry 243b3a505a1d
+farmhouse trainCatapult 55a2acab004a
+farmhouse trainTrebuchet b4449e63f7b2
+farmhouse trade:lumberToGold 4d91e2178be1
+farmhouse trade:stoneToGold 5a968b71b48c
+farmhouse trade:stoneToLumber 198222b2cc26
+farmhouse blacksmith:steelEdge e2cb3e94eab4
+farmhouse blacksmith:ironHide 37a7a66ef87d
+farmhouse guardTower 49e4263e5e13
+farmhouse barracks:veteranTraining e1427bcc4df9
+farmhouse barracks:warDrums 53302b74b43f
+farmhouse upgradeWall:1 86970c9fbacd
+farmhouse upgradeWall:2 5545759cb844
+farmhouse upgradeWall:99 5545759cb844
+farmhouse build:farmhouse 7c1edecb17af
+farmhouse build:lumberShed b8d81bf6472d
+farmhouse build:miningCamp 15a9cac5adbb
+farmhouse build:watchtower f9597cd7a208
+farmhouse build:wall d720da672133
+farmhouse build:windmill 3b201c3b55d3
+farmhouse build:barracks ccc4cf5e9d93
+farmhouse build:siegeWorkshop 5545759cb844
+farmhouse build:market b8abf8ed6fd2
+farmhouse build:blacksmith e035fc9182ac
+farmhouse build:granary baba804d7551
+farmhouse build:stable 31822a54daeb
+farmhouse build:spikeTrap c4f9e7e1a41e
+farmhouse build:frostTower e77251b5b91f
+farmhouse build:ballista 5545759cb844
+farmhouse build:poisonTower d293a36603c1
+farmhouse build:supplyStore 5545759cb844
+farmhouse build:nonsense 5545759cb844
+worker command stop b17621b18f6e
+worker command gather 5545759cb844
+research sharperTools b1b77c38e945
+research swiftHarvest 65353e777def
+research ironWill 5545759cb844
+assist construction 1 210dd788ac1f
+assist construction 3 5dd8156b9e5d
+assist construction 99 4dbbf258ba83
+repair building 09d172119609
+attack enemy barn 68dc297f0923
+attack enemy tower e4eea5905bb4
+attack enemy wall ad2d39e73457
+handleAttackGrunt 64d07005f6bf
+handleAttackGrunt second target 3cd72e24da36
+handleAttackGrunt missing target 4f9c2fccdba3
+handleAttackSiege e805c7b2bed3
+handleAttackSiege second target c4983b23c6e1
+handleAttackSiege missing target 4f9c2fccdba3
+handleAttackShaman 86538570f1e6
+handleAttackShaman second target f3a7846d60fa
+handleAttackShaman missing target 4f9c2fccdba3
+handleAttackNecromancer cb1654dc2dfd
+handleAttackNecromancer second target 8b3f558a8867
+handleAttackNecromancer missing target 4f9c2fccdba3
+handleAttackWitchDoctor 79875afb046f
+handleAttackWitchDoctor second target 35144e76b380
+handleAttackWitchDoctor missing target 4f9c2fccdba3
+handleAttackWarchief bc724f39f712
+handleAttackWarchief second target 01a4be0cf691
+handleAttackWarchief missing target 4f9c2fccdba3
+handleAttackWarlord 436926e59df6
+handleAttackWarlord second target 138bf16bbbdd
+handleAttackWarlord missing target 4f9c2fccdba3
+handleAttackLurker 30b5648e1a4a
+handleAttackLurker second target 2630175bea61
+handleAttackLurker missing target 4f9c2fccdba3
+handleAttackTroll 992f04b62e90
+handleAttackTroll second target f1a07d8f5883
+handleAttackTroll missing target 4f9c2fccdba3
+handleAttackSapper e117d4a449b7
+handleAttackSapper second target 27fe75c4d9a7
+handleAttackSapper missing target 4f9c2fccdba3
+handleAttackCreep 6ea4cc28d499
+handleAttackCreep second target b4df28297ac3
+handleAttackCreep missing target 4f9c2fccdba3"
+`;
+
+exports[`useRTSHandlers golden master > every handler in world cooldowns 1`] = `
+"clientToSvg 79e9524b60ff
+isTileOccupied grid 30b73bbf692e
+commandMove pure a4f985504a7c
+commandMove into water 13651974931b
+commandMove at edge 2f475a48deff
+commandMove gather 93d08a347555
+commandMove attack ea5606f90ba4
+commandQueueMove 3ce8af9b7417
+mouse down button 0 4610bf6f2a3d
+mouse down button 2 5545759cb844
+mouse move 5545759cb844
+mouse down then move then up 064365b6604d
+mouse up 800,400 b0 5545759cb844
+mouse up 700,250 b0 5545759cb844
+mouse up 820,330 b2 5545759cb844
+mouse up -5000,-5000 b0 5545759cb844
+mouse up 2000,1500 b0 5545759cb844
+mouse up 3,-1 b0 5545759cb844
+tower garrison 1 d936a2c79506
+tower deploy 1 5545759cb844
+tower garrison 2 69cca3b30673
+tower deploy 2 5545759cb844
+tower garrison 9 813ba7ba9c36
+tower deploy 9 5545759cb844
+garrison 6085b39a4528
+ungarrison 5545759cb844
+hero ability 5545759cb844
+battle shout 5545759cb844
+harvest boon 5545759cb844
+earthquake 5545759cb844
+swordsman charge f9b8f17a000d
+cavalry sprint 3d36b1cca1d1
+buy boots_speed 93e0a7dee649
+buy boots_speed unaffordable 5545759cb844
+buy battle_sword e3f01acbb493
+buy battle_sword unaffordable 5545759cb844
+buy shield_pendant b1813e4887bf
+buy shield_pendant unaffordable 5545759cb844
+buy healing_potion d6b6dd09025f
+buy healing_potion unaffordable 5545759cb844
+buy tome_xp f0ee1c7c7e3a
+buy tome_xp unaffordable 5545759cb844
+drop item 1 5545759cb844
+drop item 2 5545759cb844
+drop item 9 5545759cb844
+use potion 5545759cb844
+farmhouse build 5545759cb844
+farmhouse upgrade 5545759cb844
+farmhouse train dadc0f2a954d
+farmhouse recruitHero 5545759cb844
+farmhouse trainSwordsman 5545759cb844
+farmhouse trainCavalry 5545759cb844
+farmhouse trainCatapult 55a2acab004a
+farmhouse trainTrebuchet b4449e63f7b2
+farmhouse trade:lumberToGold 4d91e2178be1
+farmhouse trade:stoneToGold 5a968b71b48c
+farmhouse trade:stoneToLumber 198222b2cc26
+farmhouse blacksmith:steelEdge 5545759cb844
+farmhouse blacksmith:ironHide 5545759cb844
+farmhouse guardTower 5545759cb844
+farmhouse barracks:veteranTraining 5545759cb844
+farmhouse barracks:warDrums 5545759cb844
+farmhouse upgradeWall:1 86970c9fbacd
+farmhouse upgradeWall:2 5545759cb844
+farmhouse upgradeWall:99 5545759cb844
+farmhouse build:farmhouse 7c1edecb17af
+farmhouse build:lumberShed b8d81bf6472d
+farmhouse build:miningCamp 15a9cac5adbb
+farmhouse build:watchtower f9597cd7a208
+farmhouse build:wall d720da672133
+farmhouse build:windmill 3b201c3b55d3
+farmhouse build:barracks ccc4cf5e9d93
+farmhouse build:siegeWorkshop 5545759cb844
+farmhouse build:market b8abf8ed6fd2
+farmhouse build:blacksmith e035fc9182ac
+farmhouse build:granary baba804d7551
+farmhouse build:stable 31822a54daeb
+farmhouse build:spikeTrap c4f9e7e1a41e
+farmhouse build:frostTower e77251b5b91f
+farmhouse build:ballista 5545759cb844
+farmhouse build:poisonTower d293a36603c1
+farmhouse build:supplyStore 5545759cb844
+farmhouse build:nonsense 5545759cb844
+worker command stop b17621b18f6e
+worker command gather 5545759cb844
+research sharperTools 5545759cb844
+research swiftHarvest 5545759cb844
+research ironWill 5545759cb844
+assist construction 1 210dd788ac1f
+assist construction 3 5dd8156b9e5d
+assist construction 99 4dbbf258ba83
+repair building 09d172119609
+attack enemy barn 68dc297f0923
+attack enemy tower e4eea5905bb4
+attack enemy wall ad2d39e73457
+handleAttackGrunt 64d07005f6bf
+handleAttackGrunt second target 3cd72e24da36
+handleAttackGrunt missing target 4f9c2fccdba3
+handleAttackSiege e805c7b2bed3
+handleAttackSiege second target c4983b23c6e1
+handleAttackSiege missing target 4f9c2fccdba3
+handleAttackShaman 86538570f1e6
+handleAttackShaman second target f3a7846d60fa
+handleAttackShaman missing target 4f9c2fccdba3
+handleAttackNecromancer cb1654dc2dfd
+handleAttackNecromancer second target 8b3f558a8867
+handleAttackNecromancer missing target 4f9c2fccdba3
+handleAttackWitchDoctor 79875afb046f
+handleAttackWitchDoctor second target 35144e76b380
+handleAttackWitchDoctor missing target 4f9c2fccdba3
+handleAttackWarchief bc724f39f712
+handleAttackWarchief second target 01a4be0cf691
+handleAttackWarchief missing target 4f9c2fccdba3
+handleAttackWarlord 436926e59df6
+handleAttackWarlord second target 138bf16bbbdd
+handleAttackWarlord missing target 4f9c2fccdba3
+handleAttackLurker 30b5648e1a4a
+handleAttackLurker second target 2630175bea61
+handleAttackLurker missing target 4f9c2fccdba3
+handleAttackTroll 992f04b62e90
+handleAttackTroll second target f1a07d8f5883
+handleAttackTroll missing target 4f9c2fccdba3
+handleAttackSapper e117d4a449b7
+handleAttackSapper second target 27fe75c4d9a7
+handleAttackSapper missing target 4f9c2fccdba3
+handleAttackCreep 6ea4cc28d499
+handleAttackCreep second target b4df28297ac3
+handleAttackCreep missing target 4f9c2fccdba3"
+`;
+
+exports[`useRTSHandlers golden master > every handler in world dragging 1`] = `
+"clientToSvg 9d8418207680
+isTileOccupied grid acec84f8ed5e
+commandMove pure 1e355385f05c
+commandMove into water 20ff1b97e3ec
+commandMove at edge b067d325196e
+commandMove gather d9f5a59e690c
+commandMove attack e84662da76a3
+commandQueueMove a0b81beb7be5
+mouse down button 0 4610bf6f2a3d
+mouse down button 2 cd376b40cea5
+mouse move 80d38857916a
+mouse down then move then up 064365b6604d
+mouse up 800,400 b0 5fcef80212f4
+mouse up 700,250 b0 5fcef80212f4
+mouse up 820,330 b2 5fcef80212f4
+mouse up -5000,-5000 b0 5fcef80212f4
+mouse up 2000,1500 b0 5fcef80212f4
+mouse up 3,-1 b0 5fcef80212f4
+tower garrison 1 bad3164d6ad2
+tower deploy 1 e34272607434
+tower garrison 2 bad3164d6ad2
+tower deploy 2 58ebbfeb7dfb
+tower garrison 9 741be0924a6b
+tower deploy 9 cd376b40cea5
+garrison 986f9cc34e83
+ungarrison 800af76f954d
+hero ability 866f7c01ca5b
+battle shout 605f62801dd7
+harvest boon f5b47c2abda2
+earthquake 8916e9c1a3f0
+swordsman charge 487caca69496
+cavalry sprint 1ef0cd56151b
+buy boots_speed cd376b40cea5
+buy boots_speed unaffordable cd376b40cea5
+buy battle_sword cd376b40cea5
+buy battle_sword unaffordable cd376b40cea5
+buy shield_pendant cd376b40cea5
+buy shield_pendant unaffordable cd376b40cea5
+buy healing_potion cd376b40cea5
+buy healing_potion unaffordable cd376b40cea5
+buy tome_xp cd376b40cea5
+buy tome_xp unaffordable cd376b40cea5
+drop item 1 c4b5e178b2d5
+drop item 2 ce3dbd31ccab
+drop item 9 cd376b40cea5
+use potion 34e89533bc2e
+farmhouse build e54262cdf055
+farmhouse upgrade e54262cdf055
+farmhouse train 33a457a3df7a
+farmhouse recruitHero cb4b840be20c
+farmhouse trainSwordsman c32591997cb4
+farmhouse trainCavalry 303c820642d2
+farmhouse trainCatapult ce762ea82f0a
+farmhouse trainTrebuchet 15f2ca9c37fc
+farmhouse trade:lumberToGold 63c880fed38d
+farmhouse trade:stoneToGold 39d2ecaea57b
+farmhouse trade:stoneToLumber e803678bb8c6
+farmhouse blacksmith:steelEdge 1949e66d74b2
+farmhouse blacksmith:ironHide 98d4302c52e2
+farmhouse guardTower 1f0818b05e02
+farmhouse barracks:veteranTraining 1944a68e3466
+farmhouse barracks:warDrums 21966b8679ba
+farmhouse upgradeWall:1 e5a9a4419fd0
+farmhouse upgradeWall:2 cd376b40cea5
+farmhouse upgradeWall:99 cd376b40cea5
+farmhouse build:farmhouse 0f0226122c17
+farmhouse build:lumberShed 3739709c51f9
+farmhouse build:miningCamp 2391a7b15618
+farmhouse build:watchtower a44445f55fb2
+farmhouse build:wall e9aa3b53d334
+farmhouse build:windmill 9ede9f0553cc
+farmhouse build:barracks 703e1eab6671
+farmhouse build:siegeWorkshop cd376b40cea5
+farmhouse build:market e72c15bc50d9
+farmhouse build:blacksmith e3cbbfae65b0
+farmhouse build:granary 91c1c6b3666d
+farmhouse build:stable 5753bfc54a4d
+farmhouse build:spikeTrap 066f2e50bcd4
+farmhouse build:frostTower 170e1280ad92
+farmhouse build:ballista cd376b40cea5
+farmhouse build:poisonTower 9e143a3c1bf7
+farmhouse build:supplyStore cd376b40cea5
+farmhouse build:nonsense cd376b40cea5
+worker command stop 0d7a15b32e77
+worker command gather cd376b40cea5
+research sharperTools e9fd61dfd130
+research swiftHarvest ae67f523856f
+research ironWill cd376b40cea5
+assist construction 1 3dd70eedcf23
+assist construction 3 1de6b224d9b2
+assist construction 99 49d36d3d1900
+repair building 0638d867534c
+attack enemy barn fd6c37916d0e
+attack enemy tower ae6aaa153e9a
+attack enemy wall 87ebb0628d16
+handleAttackGrunt e9feb7e95fd1
+handleAttackGrunt second target 8bbeb1c079e2
+handleAttackGrunt missing target 69c2dce8d950
+handleAttackSiege 9c455832cb00
+handleAttackSiege second target 74f139bfa30a
+handleAttackSiege missing target 69c2dce8d950
+handleAttackShaman d7e7d5a7919d
+handleAttackShaman second target 3adf53128a44
+handleAttackShaman missing target 69c2dce8d950
+handleAttackNecromancer 0e8058d2b26f
+handleAttackNecromancer second target ad2e3df26bba
+handleAttackNecromancer missing target 69c2dce8d950
+handleAttackWitchDoctor 1c5f0e8254b4
+handleAttackWitchDoctor second target 5b35b1dd7d6d
+handleAttackWitchDoctor missing target 69c2dce8d950
+handleAttackWarchief d808978f600d
+handleAttackWarchief second target 3170e98a1cd5
+handleAttackWarchief missing target 69c2dce8d950
+handleAttackWarlord 06426434a086
+handleAttackWarlord second target 9beaa33684e9
+handleAttackWarlord missing target 69c2dce8d950
+handleAttackLurker 552e57e7e51c
+handleAttackLurker second target c26dd92bac22
+handleAttackLurker missing target 69c2dce8d950
+handleAttackTroll 2b4e9329c948
+handleAttackTroll second target 108d747f7bb9
+handleAttackTroll missing target 69c2dce8d950
+handleAttackSapper 879ac9fd33eb
+handleAttackSapper second target 8af2b8b15014
+handleAttackSapper missing target 69c2dce8d950
+handleAttackCreep 6b1a1b96239b
+handleAttackCreep second target e2e97547ad35
+handleAttackCreep missing target 69c2dce8d950"
+`;
+
+exports[`useRTSHandlers golden master > every handler in world greenHero 1`] = `
+"clientToSvg 79e9524b60ff
+isTileOccupied grid 30b73bbf692e
+commandMove pure a4f985504a7c
+commandMove into water 13651974931b
+commandMove at edge 2f475a48deff
+commandMove gather 93d08a347555
+commandMove attack ea5606f90ba4
+commandQueueMove 3ce8af9b7417
+mouse down button 0 4610bf6f2a3d
+mouse down button 2 5545759cb844
+mouse move 5545759cb844
+mouse down then move then up 064365b6604d
+mouse up 800,400 b0 5545759cb844
+mouse up 700,250 b0 5545759cb844
+mouse up 820,330 b2 5545759cb844
+mouse up -5000,-5000 b0 5545759cb844
+mouse up 2000,1500 b0 5545759cb844
+mouse up 3,-1 b0 5545759cb844
+tower garrison 1 5f9c8d5cf1cd
+tower deploy 1 5545759cb844
+tower garrison 2 e47bd4165144
+tower deploy 2 5545759cb844
+tower garrison 9 698fad16731e
+tower deploy 9 5545759cb844
+garrison 3b2c686d7562
+ungarrison 5545759cb844
+hero ability ba071745be97
+battle shout 5545759cb844
+harvest boon 3a6d8fcba49a
+earthquake 5545759cb844
+swordsman charge f9b8f17a000d
+cavalry sprint 3d36b1cca1d1
+buy boots_speed 93e0a7dee649
+buy boots_speed unaffordable 5545759cb844
+buy battle_sword e3f01acbb493
+buy battle_sword unaffordable 5545759cb844
+buy shield_pendant b1813e4887bf
+buy shield_pendant unaffordable 5545759cb844
+buy healing_potion d6b6dd09025f
+buy healing_potion unaffordable 5545759cb844
+buy tome_xp 61d8025c16dc
+buy tome_xp unaffordable 5545759cb844
+drop item 1 072d4623f0db
+drop item 2 9d96768b48a3
+drop item 9 5545759cb844
+use potion 77199da5caed
+farmhouse build 554fdf6e1e53
+farmhouse upgrade 554fdf6e1e53
+farmhouse train dadc0f2a954d
+farmhouse recruitHero 904aee4c53bd
+farmhouse trainSwordsman 8926c1c5505c
+farmhouse trainCavalry 243b3a505a1d
+farmhouse trainCatapult 55a2acab004a
+farmhouse trainTrebuchet b4449e63f7b2
+farmhouse trade:lumberToGold 4d91e2178be1
+farmhouse trade:stoneToGold 5a968b71b48c
+farmhouse trade:stoneToLumber 198222b2cc26
+farmhouse blacksmith:steelEdge e2cb3e94eab4
+farmhouse blacksmith:ironHide 37a7a66ef87d
+farmhouse guardTower 49e4263e5e13
+farmhouse barracks:veteranTraining b8e9f6770e03
+farmhouse barracks:warDrums 53302b74b43f
+farmhouse upgradeWall:1 86970c9fbacd
+farmhouse upgradeWall:2 5545759cb844
+farmhouse upgradeWall:99 5545759cb844
+farmhouse build:farmhouse 7c1edecb17af
+farmhouse build:lumberShed b8d81bf6472d
+farmhouse build:miningCamp 15a9cac5adbb
+farmhouse build:watchtower f9597cd7a208
+farmhouse build:wall d720da672133
+farmhouse build:windmill 3b201c3b55d3
+farmhouse build:barracks ccc4cf5e9d93
+farmhouse build:siegeWorkshop 5545759cb844
+farmhouse build:market b8abf8ed6fd2
+farmhouse build:blacksmith e035fc9182ac
+farmhouse build:granary baba804d7551
+farmhouse build:stable 31822a54daeb
+farmhouse build:spikeTrap c4f9e7e1a41e
+farmhouse build:frostTower e77251b5b91f
+farmhouse build:ballista 5545759cb844
+farmhouse build:poisonTower d293a36603c1
+farmhouse build:supplyStore 5545759cb844
+farmhouse build:nonsense 5545759cb844
+worker command stop b17621b18f6e
+worker command gather 5545759cb844
+research sharperTools b1b77c38e945
+research swiftHarvest 65353e777def
+research ironWill 5545759cb844
+assist construction 1 210dd788ac1f
+assist construction 3 5dd8156b9e5d
+assist construction 99 4dbbf258ba83
+repair building 09d172119609
+attack enemy barn 68dc297f0923
+attack enemy tower e4eea5905bb4
+attack enemy wall ad2d39e73457
+handleAttackGrunt 64d07005f6bf
+handleAttackGrunt second target 3cd72e24da36
+handleAttackGrunt missing target 4f9c2fccdba3
+handleAttackSiege e805c7b2bed3
+handleAttackSiege second target c4983b23c6e1
+handleAttackSiege missing target 4f9c2fccdba3
+handleAttackShaman 86538570f1e6
+handleAttackShaman second target f3a7846d60fa
+handleAttackShaman missing target 4f9c2fccdba3
+handleAttackNecromancer cb1654dc2dfd
+handleAttackNecromancer second target 8b3f558a8867
+handleAttackNecromancer missing target 4f9c2fccdba3
+handleAttackWitchDoctor 79875afb046f
+handleAttackWitchDoctor second target 35144e76b380
+handleAttackWitchDoctor missing target 4f9c2fccdba3
+handleAttackWarchief bc724f39f712
+handleAttackWarchief second target 01a4be0cf691
+handleAttackWarchief missing target 4f9c2fccdba3
+handleAttackWarlord 436926e59df6
+handleAttackWarlord second target 138bf16bbbdd
+handleAttackWarlord missing target 4f9c2fccdba3
+handleAttackLurker 30b5648e1a4a
+handleAttackLurker second target 2630175bea61
+handleAttackLurker missing target 4f9c2fccdba3
+handleAttackTroll 992f04b62e90
+handleAttackTroll second target f1a07d8f5883
+handleAttackTroll missing target 4f9c2fccdba3
+handleAttackSapper e117d4a449b7
+handleAttackSapper second target 27fe75c4d9a7
+handleAttackSapper missing target 4f9c2fccdba3
+handleAttackCreep 6ea4cc28d499
+handleAttackCreep second target b4df28297ac3
+handleAttackCreep missing target 4f9c2fccdba3"
+`;
+
+exports[`useRTSHandlers golden master > every handler in world noHeroNoEnemies 1`] = `
+"clientToSvg ec09cc596304
+isTileOccupied grid c4a047646bbc
+commandMove pure cbc5c03f5c7b
+commandMove into water 5b577b9da2a1
+commandMove at edge df2ad8d6a531
+commandMove gather 86ec157d54e3
+commandMove attack 7bb235f198d4
+commandQueueMove b5ef75684df7
+mouse down button 0 ac56c4a10a61
+mouse down button 2 1b27f6732eca
+mouse move 1b27f6732eca
+mouse down then move then up 6f1fc3aebd8f
+mouse up 800,400 b0 1b27f6732eca
+mouse up 700,250 b0 1b27f6732eca
+mouse up 820,330 b2 1b27f6732eca
+mouse up -5000,-5000 b0 1b27f6732eca
+mouse up 2000,1500 b0 1b27f6732eca
+mouse up 3,-1 b0 1b27f6732eca
+tower garrison 1 04a27f91a25a
+tower deploy 1 1b27f6732eca
+tower garrison 2 90cc326ddd44
+tower deploy 2 1b27f6732eca
+tower garrison 9 087cfa9a53b5
+tower deploy 9 1b27f6732eca
+garrison ff4857572ada
+ungarrison 1b27f6732eca
+hero ability 1b27f6732eca
+battle shout 1b27f6732eca
+harvest boon 1b27f6732eca
+earthquake 1b27f6732eca
+swordsman charge 1b27f6732eca
+cavalry sprint a7215cc15713
+buy boots_speed ce140dd2cea0
+buy boots_speed unaffordable 1b27f6732eca
+buy battle_sword d87b1302e74e
+buy battle_sword unaffordable 1b27f6732eca
+buy shield_pendant 3d53a67f4236
+buy shield_pendant unaffordable 1b27f6732eca
+buy healing_potion 39f25a9e6dc6
+buy healing_potion unaffordable 1b27f6732eca
+buy tome_xp b5a0827c9ac9
+buy tome_xp unaffordable 1b27f6732eca
+drop item 1 1b27f6732eca
+drop item 2 1b27f6732eca
+drop item 9 1b27f6732eca
+use potion 1b27f6732eca
+farmhouse build 36fe6fe7be83
+farmhouse upgrade 36fe6fe7be83
+farmhouse train 6196da5da324
+farmhouse recruitHero 16f66887c8d3
+farmhouse trainSwordsman 79369c02736d
+farmhouse trainCavalry a74cba8bc7aa
+farmhouse trainCatapult befb7c983c85
+farmhouse trainTrebuchet 99a871076b7c
+farmhouse trade:lumberToGold c91154cec59d
+farmhouse trade:stoneToGold f296d9b98cc6
+farmhouse trade:stoneToLumber 6defcfbf3700
+farmhouse blacksmith:steelEdge 265d4f4647ff
+farmhouse blacksmith:ironHide f56a533ac0e8
+farmhouse guardTower 27c4d19b272a
+farmhouse barracks:veteranTraining 8114ea29b05b
+farmhouse barracks:warDrums 6c0ae7bb151d
+farmhouse upgradeWall:1 4c85cc5b456d
+farmhouse upgradeWall:2 1b27f6732eca
+farmhouse upgradeWall:99 1b27f6732eca
+farmhouse build:farmhouse 1ba7abc997aa
+farmhouse build:lumberShed e204130c4524
+farmhouse build:miningCamp 5a6fe89c2a14
+farmhouse build:watchtower 743f5d24cda8
+farmhouse build:wall dc1d536323ff
+farmhouse build:windmill 43e5ef4bfaaf
+farmhouse build:barracks 6f38997c4896
+farmhouse build:siegeWorkshop 1b27f6732eca
+farmhouse build:market f63797b5e3ba
+farmhouse build:blacksmith 37603af7a249
+farmhouse build:granary 21018c317e79
+farmhouse build:stable 50f169161815
+farmhouse build:spikeTrap cd3f93320851
+farmhouse build:frostTower a02d9b851bb3
+farmhouse build:ballista 1b27f6732eca
+farmhouse build:poisonTower dd3b72e0b2e4
+farmhouse build:supplyStore 1b27f6732eca
+farmhouse build:nonsense 1b27f6732eca
+worker command stop 7a112f0c26f4
+worker command gather 1b27f6732eca
+research sharperTools 7cfc6ff4f334
+research swiftHarvest 25b3b48aa201
+research ironWill 1b27f6732eca
+assist construction 1 9db3723325fc
+assist construction 3 64bf8c6ba939
+assist construction 99 b31f2ad77285
+repair building 5486891efb76
+attack enemy barn 55e999f855f0
+attack enemy tower d87e02ac6abd
+attack enemy wall 74b75e890bb2
+handleAttackGrunt 6da5f1aa8824
+handleAttackGrunt second target 6da5f1aa8824
+handleAttackGrunt missing target 6da5f1aa8824
+handleAttackSiege 6da5f1aa8824
+handleAttackSiege second target 6da5f1aa8824
+handleAttackSiege missing target 6da5f1aa8824
+handleAttackShaman 6da5f1aa8824
+handleAttackShaman second target 6da5f1aa8824
+handleAttackShaman missing target 6da5f1aa8824
+handleAttackNecromancer 6da5f1aa8824
+handleAttackNecromancer second target 6da5f1aa8824
+handleAttackNecromancer missing target 6da5f1aa8824
+handleAttackWitchDoctor 6da5f1aa8824
+handleAttackWitchDoctor second target 6da5f1aa8824
+handleAttackWitchDoctor missing target 6da5f1aa8824
+handleAttackWarchief 6da5f1aa8824
+handleAttackWarchief second target 6da5f1aa8824
+handleAttackWarchief missing target 6da5f1aa8824
+handleAttackWarlord 6da5f1aa8824
+handleAttackWarlord second target 6da5f1aa8824
+handleAttackWarlord missing target 6da5f1aa8824
+handleAttackLurker 6da5f1aa8824
+handleAttackLurker second target 6da5f1aa8824
+handleAttackLurker missing target 6da5f1aa8824
+handleAttackTroll 6da5f1aa8824
+handleAttackTroll second target 6da5f1aa8824
+handleAttackTroll missing target 6da5f1aa8824
+handleAttackSapper 6da5f1aa8824
+handleAttackSapper second target 6da5f1aa8824
+handleAttackSapper missing target 6da5f1aa8824
+handleAttackCreep 6da5f1aa8824
+handleAttackCreep second target 6da5f1aa8824
+handleAttackCreep missing target 6da5f1aa8824"
+`;
+
+exports[`useRTSHandlers golden master > every handler in world nothingSelected 1`] = `
+"clientToSvg 79e9524b60ff
+isTileOccupied grid 30b73bbf692e
+commandMove pure 205d48965b93
+commandMove into water 22383319dbcc
+commandMove at edge 00e3e7b0c27b
+commandMove gather d7d8eccb75d3
+commandMove attack d7d8eccb75d3
+commandQueueMove c9e92a4316ae
+mouse down button 0 4610bf6f2a3d
+mouse down button 2 5545759cb844
+mouse move 5545759cb844
+mouse down then move then up 638ef79bc505
+mouse up 800,400 b0 5545759cb844
+mouse up 700,250 b0 5545759cb844
+mouse up 820,330 b2 5545759cb844
+mouse up -5000,-5000 b0 5545759cb844
+mouse up 2000,1500 b0 5545759cb844
+mouse up 3,-1 b0 5545759cb844
+tower garrison 1 b0236f76e458
+tower deploy 1 5545759cb844
+tower garrison 2 b0236f76e458
+tower deploy 2 5545759cb844
+tower garrison 9 b0236f76e458
+tower deploy 9 5545759cb844
+garrison b0236f76e458
+ungarrison 5545759cb844
+hero ability ba071745be97
+battle shout 7c3f362a0f98
+harvest boon 3a6d8fcba49a
+earthquake fc3a39963ec3
+swordsman charge 5545759cb844
+cavalry sprint 5545759cb844
+buy boots_speed 93e0a7dee649
+buy boots_speed unaffordable 5545759cb844
+buy battle_sword e3f01acbb493
+buy battle_sword unaffordable 5545759cb844
+buy shield_pendant b1813e4887bf
+buy shield_pendant unaffordable 5545759cb844
+buy healing_potion d6b6dd09025f
+buy healing_potion unaffordable 5545759cb844
+buy tome_xp f0ee1c7c7e3a
+buy tome_xp unaffordable 5545759cb844
+drop item 1 072d4623f0db
+drop item 2 9d96768b48a3
+drop item 9 5545759cb844
+use potion 08ca4e7cb0d9
+farmhouse build 554fdf6e1e53
+farmhouse upgrade 554fdf6e1e53
+farmhouse train dadc0f2a954d
+farmhouse recruitHero 904aee4c53bd
+farmhouse trainSwordsman 8926c1c5505c
+farmhouse trainCavalry 243b3a505a1d
+farmhouse trainCatapult 55a2acab004a
+farmhouse trainTrebuchet b4449e63f7b2
+farmhouse trade:lumberToGold 4d91e2178be1
+farmhouse trade:stoneToGold 5a968b71b48c
+farmhouse trade:stoneToLumber 198222b2cc26
+farmhouse blacksmith:steelEdge e2cb3e94eab4
+farmhouse blacksmith:ironHide 37a7a66ef87d
+farmhouse guardTower 49e4263e5e13
+farmhouse barracks:veteranTraining e1427bcc4df9
+farmhouse barracks:warDrums 53302b74b43f
+farmhouse upgradeWall:1 86970c9fbacd
+farmhouse upgradeWall:2 5545759cb844
+farmhouse upgradeWall:99 5545759cb844
+farmhouse build:farmhouse 7c1edecb17af
+farmhouse build:lumberShed b8d81bf6472d
+farmhouse build:miningCamp 15a9cac5adbb
+farmhouse build:watchtower f9597cd7a208
+farmhouse build:wall d720da672133
+farmhouse build:windmill 3b201c3b55d3
+farmhouse build:barracks ccc4cf5e9d93
+farmhouse build:siegeWorkshop 5545759cb844
+farmhouse build:market b8abf8ed6fd2
+farmhouse build:blacksmith e035fc9182ac
+farmhouse build:granary baba804d7551
+farmhouse build:stable 31822a54daeb
+farmhouse build:spikeTrap c4f9e7e1a41e
+farmhouse build:frostTower e77251b5b91f
+farmhouse build:ballista 5545759cb844
+farmhouse build:poisonTower d293a36603c1
+farmhouse build:supplyStore 5545759cb844
+farmhouse build:nonsense 5545759cb844
+worker command stop ad17666618c6
+worker command gather 5545759cb844
+research sharperTools b1b77c38e945
+research swiftHarvest 65353e777def
+research ironWill 5545759cb844
+assist construction 1 a515d9cec163
+assist construction 3 7b70e122e6b6
+assist construction 99 4b5f254e9e0e
+repair building 4f9c2fccdba3
+attack enemy barn 4538e9db5de2
+attack enemy tower c3d8a789acb4
+attack enemy wall 4538e9db5de2
+handleAttackGrunt 4f9c2fccdba3
+handleAttackGrunt second target 4f9c2fccdba3
+handleAttackGrunt missing target 4f9c2fccdba3
+handleAttackSiege 4f9c2fccdba3
+handleAttackSiege second target 4f9c2fccdba3
+handleAttackSiege missing target 4f9c2fccdba3
+handleAttackShaman 4f9c2fccdba3
+handleAttackShaman second target 4f9c2fccdba3
+handleAttackShaman missing target 4f9c2fccdba3
+handleAttackNecromancer 4f9c2fccdba3
+handleAttackNecromancer second target 4f9c2fccdba3
+handleAttackNecromancer missing target 4f9c2fccdba3
+handleAttackWitchDoctor 4f9c2fccdba3
+handleAttackWitchDoctor second target 4f9c2fccdba3
+handleAttackWitchDoctor missing target 4f9c2fccdba3
+handleAttackWarchief 4f9c2fccdba3
+handleAttackWarchief second target 4f9c2fccdba3
+handleAttackWarchief missing target 4f9c2fccdba3
+handleAttackWarlord 4f9c2fccdba3
+handleAttackWarlord second target 4f9c2fccdba3
+handleAttackWarlord missing target 4f9c2fccdba3
+handleAttackLurker 4f9c2fccdba3
+handleAttackLurker second target 4f9c2fccdba3
+handleAttackLurker missing target 4f9c2fccdba3
+handleAttackTroll 4f9c2fccdba3
+handleAttackTroll second target 4f9c2fccdba3
+handleAttackTroll missing target 4f9c2fccdba3
+handleAttackSapper 4f9c2fccdba3
+handleAttackSapper second target 4f9c2fccdba3
+handleAttackSapper missing target 4f9c2fccdba3
+handleAttackCreep 4f9c2fccdba3
+handleAttackCreep second target 4f9c2fccdba3
+handleAttackCreep missing target 4f9c2fccdba3"
+`;
+
+exports[`useRTSHandlers golden master > every handler in world partialGarrison 1`] = `
+"clientToSvg 79e9524b60ff
+isTileOccupied grid 30b73bbf692e
+commandMove pure a4f985504a7c
+commandMove into water 13651974931b
+commandMove at edge 2f475a48deff
+commandMove gather 93d08a347555
+commandMove attack ea5606f90ba4
+commandQueueMove 3ce8af9b7417
+mouse down button 0 4610bf6f2a3d
+mouse down button 2 5545759cb844
+mouse move 5545759cb844
+mouse down then move then up 064365b6604d
+mouse up 800,400 b0 5545759cb844
+mouse up 700,250 b0 5545759cb844
+mouse up 820,330 b2 5545759cb844
+mouse up -5000,-5000 b0 5545759cb844
+mouse up 2000,1500 b0 5545759cb844
+mouse up 3,-1 b0 5545759cb844
+tower garrison 1 cd49d51f01d8
+tower deploy 1 082f983b935d
+tower garrison 2 69cca3b30673
+tower deploy 2 5545759cb844
+tower garrison 9 813ba7ba9c36
+tower deploy 9 5545759cb844
+garrison 2a1232896e75
+ungarrison deeedb2c1c92
+hero ability ba071745be97
+battle shout 7c3f362a0f98
+harvest boon 3a6d8fcba49a
+earthquake fc3a39963ec3
+swordsman charge f9b8f17a000d
+cavalry sprint 3d36b1cca1d1
+buy boots_speed 93e0a7dee649
+buy boots_speed unaffordable 5545759cb844
+buy battle_sword e3f01acbb493
+buy battle_sword unaffordable 5545759cb844
+buy shield_pendant b1813e4887bf
+buy shield_pendant unaffordable 5545759cb844
+buy healing_potion d6b6dd09025f
+buy healing_potion unaffordable 5545759cb844
+buy tome_xp f0ee1c7c7e3a
+buy tome_xp unaffordable 5545759cb844
+drop item 1 072d4623f0db
+drop item 2 9d96768b48a3
+drop item 9 5545759cb844
+use potion 08ca4e7cb0d9
+farmhouse build 554fdf6e1e53
+farmhouse upgrade 554fdf6e1e53
+farmhouse train dadc0f2a954d
+farmhouse recruitHero 904aee4c53bd
+farmhouse trainSwordsman 8926c1c5505c
+farmhouse trainCavalry 243b3a505a1d
+farmhouse trainCatapult 55a2acab004a
+farmhouse trainTrebuchet b4449e63f7b2
+farmhouse trade:lumberToGold 4d91e2178be1
+farmhouse trade:stoneToGold 5a968b71b48c
+farmhouse trade:stoneToLumber 198222b2cc26
+farmhouse blacksmith:steelEdge e2cb3e94eab4
+farmhouse blacksmith:ironHide 37a7a66ef87d
+farmhouse guardTower 49e4263e5e13
+farmhouse barracks:veteranTraining e1427bcc4df9
+farmhouse barracks:warDrums 53302b74b43f
+farmhouse upgradeWall:1 86970c9fbacd
+farmhouse upgradeWall:2 5545759cb844
+farmhouse upgradeWall:99 5545759cb844
+farmhouse build:farmhouse 7c1edecb17af
+farmhouse build:lumberShed b8d81bf6472d
+farmhouse build:miningCamp 15a9cac5adbb
+farmhouse build:watchtower f9597cd7a208
+farmhouse build:wall d720da672133
+farmhouse build:windmill 3b201c3b55d3
+farmhouse build:barracks ccc4cf5e9d93
+farmhouse build:siegeWorkshop 5545759cb844
+farmhouse build:market b8abf8ed6fd2
+farmhouse build:blacksmith e035fc9182ac
+farmhouse build:granary baba804d7551
+farmhouse build:stable 31822a54daeb
+farmhouse build:spikeTrap c4f9e7e1a41e
+farmhouse build:frostTower e77251b5b91f
+farmhouse build:ballista 5545759cb844
+farmhouse build:poisonTower d293a36603c1
+farmhouse build:supplyStore 5545759cb844
+farmhouse build:nonsense 5545759cb844
+worker command stop b17621b18f6e
+worker command gather 5545759cb844
+research sharperTools b1b77c38e945
+research swiftHarvest 65353e777def
+research ironWill 5545759cb844
+assist construction 1 210dd788ac1f
+assist construction 3 5dd8156b9e5d
+assist construction 99 4dbbf258ba83
+repair building 09d172119609
+attack enemy barn 68dc297f0923
+attack enemy tower e4eea5905bb4
+attack enemy wall ad2d39e73457
+handleAttackGrunt 64d07005f6bf
+handleAttackGrunt second target 3cd72e24da36
+handleAttackGrunt missing target 4f9c2fccdba3
+handleAttackSiege e805c7b2bed3
+handleAttackSiege second target c4983b23c6e1
+handleAttackSiege missing target 4f9c2fccdba3
+handleAttackShaman 86538570f1e6
+handleAttackShaman second target f3a7846d60fa
+handleAttackShaman missing target 4f9c2fccdba3
+handleAttackNecromancer cb1654dc2dfd
+handleAttackNecromancer second target 8b3f558a8867
+handleAttackNecromancer missing target 4f9c2fccdba3
+handleAttackWitchDoctor 79875afb046f
+handleAttackWitchDoctor second target 35144e76b380
+handleAttackWitchDoctor missing target 4f9c2fccdba3
+handleAttackWarchief bc724f39f712
+handleAttackWarchief second target 01a4be0cf691
+handleAttackWarchief missing target 4f9c2fccdba3
+handleAttackWarlord 436926e59df6
+handleAttackWarlord second target 138bf16bbbdd
+handleAttackWarlord missing target 4f9c2fccdba3
+handleAttackLurker 30b5648e1a4a
+handleAttackLurker second target 2630175bea61
+handleAttackLurker missing target 4f9c2fccdba3
+handleAttackTroll 992f04b62e90
+handleAttackTroll second target f1a07d8f5883
+handleAttackTroll missing target 4f9c2fccdba3
+handleAttackSapper e117d4a449b7
+handleAttackSapper second target 27fe75c4d9a7
+handleAttackSapper missing target 4f9c2fccdba3
+handleAttackCreep 6ea4cc28d499
+handleAttackCreep second target b4df28297ac3
+handleAttackCreep missing target 4f9c2fccdba3"
+`;
+
+exports[`useRTSHandlers golden master > every handler in world poor 1`] = `
+"clientToSvg 79e9524b60ff
+isTileOccupied grid 4ed351b35f77
+commandMove pure a4f985504a7c
+commandMove into water 13651974931b
+commandMove at edge 2f475a48deff
+commandMove gather 93d08a347555
+commandMove attack ea5606f90ba4
+commandQueueMove 3ce8af9b7417
+mouse down button 0 4610bf6f2a3d
+mouse down button 2 5545759cb844
+mouse move 5545759cb844
+mouse down then move then up 064365b6604d
+mouse up 800,400 b0 5545759cb844
+mouse up 700,250 b0 5545759cb844
+mouse up 820,330 b2 5545759cb844
+mouse up -5000,-5000 b0 5545759cb844
+mouse up 2000,1500 b0 5545759cb844
+mouse up 3,-1 b0 5545759cb844
+tower garrison 1 5dde8190e246
+tower deploy 1 5545759cb844
+tower garrison 2 c9db834a08ee
+tower deploy 2 5545759cb844
+tower garrison 9 47e1888f0760
+tower deploy 9 5545759cb844
+garrison bda4b09acb59
+ungarrison 5545759cb844
+hero ability ba071745be97
+battle shout 7c3f362a0f98
+harvest boon 3a6d8fcba49a
+earthquake fc3a39963ec3
+swordsman charge f9b8f17a000d
+cavalry sprint 3d36b1cca1d1
+buy boots_speed 5545759cb844
+buy boots_speed unaffordable 5545759cb844
+buy battle_sword 5545759cb844
+buy battle_sword unaffordable 5545759cb844
+buy shield_pendant 5545759cb844
+buy shield_pendant unaffordable 5545759cb844
+buy healing_potion 5545759cb844
+buy healing_potion unaffordable 5545759cb844
+buy tome_xp 5545759cb844
+buy tome_xp unaffordable 5545759cb844
+drop item 1 072d4623f0db
+drop item 2 9d96768b48a3
+drop item 9 5545759cb844
+use potion 08ca4e7cb0d9
+farmhouse build 5545759cb844
+farmhouse upgrade 5545759cb844
+farmhouse train 5545759cb844
+farmhouse recruitHero 5545759cb844
+farmhouse trainSwordsman 5545759cb844
+farmhouse trainCavalry 5545759cb844
+farmhouse trainCatapult 5545759cb844
+farmhouse trainTrebuchet 5545759cb844
+farmhouse trade:lumberToGold 5545759cb844
+farmhouse trade:stoneToGold 5545759cb844
+farmhouse trade:stoneToLumber 5545759cb844
+farmhouse blacksmith:steelEdge 5545759cb844
+farmhouse blacksmith:ironHide 5545759cb844
+farmhouse guardTower 5545759cb844
+farmhouse barracks:veteranTraining 5545759cb844
+farmhouse barracks:warDrums 5545759cb844
+farmhouse upgradeWall:1 5545759cb844
+farmhouse upgradeWall:2 5545759cb844
+farmhouse upgradeWall:99 5545759cb844
+farmhouse build:farmhouse 7c1edecb17af
+farmhouse build:lumberShed b8d81bf6472d
+farmhouse build:miningCamp 15a9cac5adbb
+farmhouse build:watchtower f9597cd7a208
+farmhouse build:wall d720da672133
+farmhouse build:windmill 3b201c3b55d3
+farmhouse build:barracks 5545759cb844
+farmhouse build:siegeWorkshop 5545759cb844
+farmhouse build:market b8abf8ed6fd2
+farmhouse build:blacksmith 5545759cb844
+farmhouse build:granary baba804d7551
+farmhouse build:stable 5545759cb844
+farmhouse build:spikeTrap c4f9e7e1a41e
+farmhouse build:frostTower e77251b5b91f
+farmhouse build:ballista 5545759cb844
+farmhouse build:poisonTower d293a36603c1
+farmhouse build:supplyStore 5545759cb844
+farmhouse build:nonsense 5545759cb844
+worker command stop b17621b18f6e
+worker command gather 5545759cb844
+research sharperTools 5545759cb844
+research swiftHarvest 5545759cb844
+research ironWill 5545759cb844
+assist construction 1 210dd788ac1f
+assist construction 3 5dd8156b9e5d
+assist construction 99 4dbbf258ba83
+repair building 09d172119609
+attack enemy barn 4538e9db5de2
+attack enemy tower e4eea5905bb4
+attack enemy wall ad2d39e73457
+handleAttackGrunt 64d07005f6bf
+handleAttackGrunt second target 3cd72e24da36
+handleAttackGrunt missing target 4f9c2fccdba3
+handleAttackSiege e805c7b2bed3
+handleAttackSiege second target c4983b23c6e1
+handleAttackSiege missing target 4f9c2fccdba3
+handleAttackShaman 86538570f1e6
+handleAttackShaman second target f3a7846d60fa
+handleAttackShaman missing target 4f9c2fccdba3
+handleAttackNecromancer cb1654dc2dfd
+handleAttackNecromancer second target 8b3f558a8867
+handleAttackNecromancer missing target 4f9c2fccdba3
+handleAttackWitchDoctor 79875afb046f
+handleAttackWitchDoctor second target 35144e76b380
+handleAttackWitchDoctor missing target 4f9c2fccdba3
+handleAttackWarchief bc724f39f712
+handleAttackWarchief second target 01a4be0cf691
+handleAttackWarchief missing target 4f9c2fccdba3
+handleAttackWarlord 436926e59df6
+handleAttackWarlord second target 138bf16bbbdd
+handleAttackWarlord missing target 4f9c2fccdba3
+handleAttackLurker 30b5648e1a4a
+handleAttackLurker second target 2630175bea61
+handleAttackLurker missing target 4f9c2fccdba3
+handleAttackTroll 992f04b62e90
+handleAttackTroll second target f1a07d8f5883
+handleAttackTroll missing target 4f9c2fccdba3
+handleAttackSapper e117d4a449b7
+handleAttackSapper second target 27fe75c4d9a7
+handleAttackSapper missing target 4f9c2fccdba3
+handleAttackCreep 6ea4cc28d499
+handleAttackCreep second target b4df28297ac3
+handleAttackCreep missing target 4f9c2fccdba3"
+`;
+
+exports[`useRTSHandlers golden master > every handler in world rallyAndBuild 1`] = `
+"clientToSvg 9d8418207680
+isTileOccupied grid acec84f8ed5e
+commandMove pure 952c227e6296
+commandMove into water a227209d9c81
+commandMove at edge 6a2924aab371
+commandMove gather d9f5a59e690c
+commandMove attack e84662da76a3
+commandQueueMove 4cf07f5aa255
+mouse down button 0 cd376b40cea5
+mouse down button 2 cd376b40cea5
+mouse move 57df99de7c83
+mouse down then move then up f934350e45ba
+mouse up 800,400 b0 d9c6464234e3
+mouse up 700,250 b0 fc07bd2f3898
+mouse up 820,330 b2 5fcef80212f4
+mouse up -5000,-5000 b0 cd376b40cea5
+mouse up 2000,1500 b0 cd376b40cea5
+mouse up 3,-1 b0 cd376b40cea5
+tower garrison 1 e58fa141da59
+tower deploy 1 cd376b40cea5
+tower garrison 2 95493b932ac8
+tower deploy 2 cd376b40cea5
+tower garrison 9 741be0924a6b
+tower deploy 9 cd376b40cea5
+garrison f20b84984f46
+ungarrison cd376b40cea5
+hero ability 866f7c01ca5b
+battle shout 605f62801dd7
+harvest boon f5b47c2abda2
+earthquake 8916e9c1a3f0
+swordsman charge 993e0f042f0a
+cavalry sprint 1ef0cd56151b
+buy boots_speed 07f810417436
+buy boots_speed unaffordable cd376b40cea5
+buy battle_sword ccad32047b4f
+buy battle_sword unaffordable cd376b40cea5
+buy shield_pendant 3717bf1a8d8c
+buy shield_pendant unaffordable cd376b40cea5
+buy healing_potion e7e07e91fb64
+buy healing_potion unaffordable cd376b40cea5
+buy tome_xp 691c90a3232a
+buy tome_xp unaffordable cd376b40cea5
+drop item 1 bde82de6b599
+drop item 2 2f483373cc34
+drop item 9 cd376b40cea5
+use potion 02212675c9e6
+farmhouse build d34ea567f41f
+farmhouse upgrade d34ea567f41f
+farmhouse train 8445169599fc
+farmhouse recruitHero 58c7123d061c
+farmhouse trainSwordsman c32591997cb4
+farmhouse trainCavalry 303c820642d2
+farmhouse trainCatapult 2e3b30f10b39
+farmhouse trainTrebuchet 5569f0419bb5
+farmhouse trade:lumberToGold 63c880fed38d
+farmhouse trade:stoneToGold 39d2ecaea57b
+farmhouse trade:stoneToLumber e803678bb8c6
+farmhouse blacksmith:steelEdge 9b21398e9ca2
+farmhouse blacksmith:ironHide 0686374e7946
+farmhouse guardTower 1f0818b05e02
+farmhouse barracks:veteranTraining 1944a68e3466
+farmhouse barracks:warDrums 21966b8679ba
+farmhouse upgradeWall:1 e5a9a4419fd0
+farmhouse upgradeWall:2 cd376b40cea5
+farmhouse upgradeWall:99 cd376b40cea5
+farmhouse build:farmhouse c2f9759bcc9f
+farmhouse build:lumberShed 5bb95fbc7a79
+farmhouse build:miningCamp 7d0c70869934
+farmhouse build:watchtower 143577da9186
+farmhouse build:wall 8e303982e0b3
+farmhouse build:windmill 361a68057846
+farmhouse build:barracks 0f0a0b36ca3e
+farmhouse build:siegeWorkshop cd376b40cea5
+farmhouse build:market 766c992133eb
+farmhouse build:blacksmith 79ea2d93541e
+farmhouse build:granary d3dcd2f081ab
+farmhouse build:stable 95b555961479
+farmhouse build:spikeTrap 3f731e396f68
+farmhouse build:frostTower ad60d0a0b1e6
+farmhouse build:ballista cd376b40cea5
+farmhouse build:poisonTower 2cd0662cda40
+farmhouse build:supplyStore cd376b40cea5
+farmhouse build:nonsense cd376b40cea5
+worker command stop 0d7a15b32e77
+worker command gather cd376b40cea5
+research sharperTools 966b43bf5e34
+research swiftHarvest 1049a3f98ab9
+research ironWill 856cbdd541f0
+assist construction 1 3dd70eedcf23
+assist construction 3 1de6b224d9b2
+assist construction 99 49d36d3d1900
+repair building 0638d867534c
+attack enemy barn fd6c37916d0e
+attack enemy tower ae6aaa153e9a
+attack enemy wall 87ebb0628d16
+handleAttackGrunt e9feb7e95fd1
+handleAttackGrunt second target 8bbeb1c079e2
+handleAttackGrunt missing target 69c2dce8d950
+handleAttackSiege 9c455832cb00
+handleAttackSiege second target 74f139bfa30a
+handleAttackSiege missing target 69c2dce8d950
+handleAttackShaman d7e7d5a7919d
+handleAttackShaman second target 3adf53128a44
+handleAttackShaman missing target 69c2dce8d950
+handleAttackNecromancer 0e8058d2b26f
+handleAttackNecromancer second target ad2e3df26bba
+handleAttackNecromancer missing target 69c2dce8d950
+handleAttackWitchDoctor 1c5f0e8254b4
+handleAttackWitchDoctor second target 5b35b1dd7d6d
+handleAttackWitchDoctor missing target 69c2dce8d950
+handleAttackWarchief d808978f600d
+handleAttackWarchief second target 3170e98a1cd5
+handleAttackWarchief missing target 69c2dce8d950
+handleAttackWarlord 06426434a086
+handleAttackWarlord second target 9beaa33684e9
+handleAttackWarlord missing target 69c2dce8d950
+handleAttackLurker 552e57e7e51c
+handleAttackLurker second target c26dd92bac22
+handleAttackLurker missing target 69c2dce8d950
+handleAttackTroll 2b4e9329c948
+handleAttackTroll second target 108d747f7bb9
+handleAttackTroll missing target 69c2dce8d950
+handleAttackSapper 879ac9fd33eb
+handleAttackSapper second target 8af2b8b15014
+handleAttackSapper missing target 69c2dce8d950
+handleAttackCreep 6b1a1b96239b
+handleAttackCreep second target e2e97547ad35
+handleAttackCreep missing target 69c2dce8d950"
+`;
+
+exports[`useRTSHandlers golden master > every handler in world rich 1`] = `
+"clientToSvg 79e9524b60ff
+isTileOccupied grid 30b73bbf692e
+commandMove pure a4f985504a7c
+commandMove into water 13651974931b
+commandMove at edge 2f475a48deff
+commandMove gather 93d08a347555
+commandMove attack ea5606f90ba4
+commandQueueMove 3ce8af9b7417
+mouse down button 0 4610bf6f2a3d
+mouse down button 2 5545759cb844
+mouse move 5545759cb844
+mouse down then move then up 064365b6604d
+mouse up 800,400 b0 5545759cb844
+mouse up 700,250 b0 5545759cb844
+mouse up 820,330 b2 5545759cb844
+mouse up -5000,-5000 b0 5545759cb844
+mouse up 2000,1500 b0 5545759cb844
+mouse up 3,-1 b0 5545759cb844
+tower garrison 1 d936a2c79506
+tower deploy 1 5545759cb844
+tower garrison 2 69cca3b30673
+tower deploy 2 5545759cb844
+tower garrison 9 813ba7ba9c36
+tower deploy 9 5545759cb844
+garrison 6085b39a4528
+ungarrison 5545759cb844
+hero ability ba071745be97
+battle shout 7c3f362a0f98
+harvest boon 3a6d8fcba49a
+earthquake fc3a39963ec3
+swordsman charge f9b8f17a000d
+cavalry sprint 3d36b1cca1d1
+buy boots_speed 93e0a7dee649
+buy boots_speed unaffordable 5545759cb844
+buy battle_sword e3f01acbb493
+buy battle_sword unaffordable 5545759cb844
+buy shield_pendant b1813e4887bf
+buy shield_pendant unaffordable 5545759cb844
+buy healing_potion d6b6dd09025f
+buy healing_potion unaffordable 5545759cb844
+buy tome_xp f0ee1c7c7e3a
+buy tome_xp unaffordable 5545759cb844
+drop item 1 072d4623f0db
+drop item 2 9d96768b48a3
+drop item 9 5545759cb844
+use potion 08ca4e7cb0d9
+farmhouse build 554fdf6e1e53
+farmhouse upgrade 554fdf6e1e53
+farmhouse train dadc0f2a954d
+farmhouse recruitHero 904aee4c53bd
+farmhouse trainSwordsman 8926c1c5505c
+farmhouse trainCavalry 243b3a505a1d
+farmhouse trainCatapult 55a2acab004a
+farmhouse trainTrebuchet b4449e63f7b2
+farmhouse trade:lumberToGold 4d91e2178be1
+farmhouse trade:stoneToGold 5a968b71b48c
+farmhouse trade:stoneToLumber 198222b2cc26
+farmhouse blacksmith:steelEdge e2cb3e94eab4
+farmhouse blacksmith:ironHide 37a7a66ef87d
+farmhouse guardTower 49e4263e5e13
+farmhouse barracks:veteranTraining e1427bcc4df9
+farmhouse barracks:warDrums 53302b74b43f
+farmhouse upgradeWall:1 86970c9fbacd
+farmhouse upgradeWall:2 5545759cb844
+farmhouse upgradeWall:99 5545759cb844
+farmhouse build:farmhouse 7c1edecb17af
+farmhouse build:lumberShed b8d81bf6472d
+farmhouse build:miningCamp 15a9cac5adbb
+farmhouse build:watchtower f9597cd7a208
+farmhouse build:wall d720da672133
+farmhouse build:windmill 3b201c3b55d3
+farmhouse build:barracks ccc4cf5e9d93
+farmhouse build:siegeWorkshop 5545759cb844
+farmhouse build:market b8abf8ed6fd2
+farmhouse build:blacksmith e035fc9182ac
+farmhouse build:granary baba804d7551
+farmhouse build:stable 31822a54daeb
+farmhouse build:spikeTrap c4f9e7e1a41e
+farmhouse build:frostTower e77251b5b91f
+farmhouse build:ballista 5545759cb844
+farmhouse build:poisonTower d293a36603c1
+farmhouse build:supplyStore 5545759cb844
+farmhouse build:nonsense 5545759cb844
+worker command stop b17621b18f6e
+worker command gather 5545759cb844
+research sharperTools b1b77c38e945
+research swiftHarvest 65353e777def
+research ironWill 5545759cb844
+assist construction 1 210dd788ac1f
+assist construction 3 5dd8156b9e5d
+assist construction 99 4dbbf258ba83
+repair building 09d172119609
+attack enemy barn 68dc297f0923
+attack enemy tower e4eea5905bb4
+attack enemy wall ad2d39e73457
+handleAttackGrunt 64d07005f6bf
+handleAttackGrunt second target 3cd72e24da36
+handleAttackGrunt missing target 4f9c2fccdba3
+handleAttackSiege e805c7b2bed3
+handleAttackSiege second target c4983b23c6e1
+handleAttackSiege missing target 4f9c2fccdba3
+handleAttackShaman 86538570f1e6
+handleAttackShaman second target f3a7846d60fa
+handleAttackShaman missing target 4f9c2fccdba3
+handleAttackNecromancer cb1654dc2dfd
+handleAttackNecromancer second target 8b3f558a8867
+handleAttackNecromancer missing target 4f9c2fccdba3
+handleAttackWitchDoctor 79875afb046f
+handleAttackWitchDoctor second target 35144e76b380
+handleAttackWitchDoctor missing target 4f9c2fccdba3
+handleAttackWarchief bc724f39f712
+handleAttackWarchief second target 01a4be0cf691
+handleAttackWarchief missing target 4f9c2fccdba3
+handleAttackWarlord 436926e59df6
+handleAttackWarlord second target 138bf16bbbdd
+handleAttackWarlord missing target 4f9c2fccdba3
+handleAttackLurker 30b5648e1a4a
+handleAttackLurker second target 2630175bea61
+handleAttackLurker missing target 4f9c2fccdba3
+handleAttackTroll 992f04b62e90
+handleAttackTroll second target f1a07d8f5883
+handleAttackTroll missing target 4f9c2fccdba3
+handleAttackSapper e117d4a449b7
+handleAttackSapper second target 27fe75c4d9a7
+handleAttackSapper missing target 4f9c2fccdba3
+handleAttackCreep 6ea4cc28d499
+handleAttackCreep second target b4df28297ac3
+handleAttackCreep missing target 4f9c2fccdba3"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse barracks:veteranTraining in the rich world 1`] = `
+"setResources@0(fn)
+setBarracksTech@0(fn)
+setWorkers@0(fn)
+addFloatingText@0 [2,2,"🛡️ Veteran Training!","#f87171"]
+  apply setResources: new{gold:4900,lumber:4940}
+  apply setBarracksTech: new{veteranTraining:true}
+  apply setWorkers: len 8->8 0:new{hp:80,maxHp:170} 2:new{hp:120,maxHp:120} 3:new{hp:120,maxHp:120} 7:new{hp:120,maxHp:120}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse barracks:warDrums in the rich world 1`] = `
+"setResources@0(fn)
+setBarracksTech@0(fn)
+addFloatingText@0 [2,2,"🥁 War Drums!","#fb923c"]
+  apply setResources: new{gold:4880,lumber:4960}
+  apply setBarracksTech: new{warDrums:true}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse blacksmith:ironHide in the rich world 1`] = `
+"setResources@0(fn)
+setBlacksmithUpgrades@0(fn)
+addFloatingText@0 [2,2,"🛡️ Iron Hide 2!","#38bdf8"]
+  apply setResources: new{gold:4840,lumber:4900}
+  apply setBlacksmithUpgrades: new{ironHide:2}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse blacksmith:steelEdge in the rich world 1`] = `
+"setResources@0(fn)
+setBlacksmithUpgrades@0(fn)
+addFloatingText@0 [2,2,"⚔️ Steel Edge 1!","#f59e0b"]
+  apply setResources: new{gold:4920,stone:4940}
+  apply setBlacksmithUpgrades: new{steelEdge:1}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse build in the rich world 1`] = `
+"setResources@0(fn)
+setFarmhouse@0(fn)
+setResources@0(fn)
+  apply setResources: new{gold:4900,lumber:4900}
+  apply setFarmhouse: new{level:2}
+  apply setResources: new{foodCap:20}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse build:ballista in the rich world 1`] = `
+"ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse build:barracks in the rich world 1`] = `
+"setBuildMode@0("barracks")
+  apply setBuildMode: null->"barracks"
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse build:blacksmith in the rich world 1`] = `
+"setBuildMode@0("blacksmith")
+  apply setBuildMode: null->"blacksmith"
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse build:farmhouse in the rich world 1`] = `
+"setBuildMode@0("farmhouse")
+  apply setBuildMode: null->"farmhouse"
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse build:frostTower in the rich world 1`] = `
+"setBuildMode@0("frostTower")
+  apply setBuildMode: null->"frostTower"
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse build:granary in the rich world 1`] = `
+"setBuildMode@0("granary")
+  apply setBuildMode: null->"granary"
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse build:lumberShed in the rich world 1`] = `
+"setBuildMode@0("lumberShed")
+  apply setBuildMode: null->"lumberShed"
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse build:market in the rich world 1`] = `
+"setBuildMode@0("market")
+  apply setBuildMode: null->"market"
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse build:miningCamp in the rich world 1`] = `
+"setBuildMode@0("miningCamp")
+  apply setBuildMode: null->"miningCamp"
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse build:nonsense in the rich world 1`] = `
+"ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse build:poisonTower in the rich world 1`] = `
+"setBuildMode@0("poisonTower")
+  apply setBuildMode: null->"poisonTower"
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse build:siegeWorkshop in the rich world 1`] = `
+"ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse build:spikeTrap in the rich world 1`] = `
+"setBuildMode@0("spikeTrap")
+  apply setBuildMode: null->"spikeTrap"
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse build:stable in the rich world 1`] = `
+"setBuildMode@0("stable")
+  apply setBuildMode: null->"stable"
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse build:supplyStore in the rich world 1`] = `
+"ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse build:wall in the rich world 1`] = `
+"setBuildMode@0("wall")
+  apply setBuildMode: null->"wall"
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse build:watchtower in the rich world 1`] = `
+"setBuildMode@0("watchtower")
+  apply setBuildMode: null->"watchtower"
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse build:windmill in the rich world 1`] = `
+"setBuildMode@0("windmill")
+  apply setBuildMode: null->"windmill"
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse guardTower in the rich world 1`] = `
+"setResources@0(fn)
+setGuardTowerResearched@0(true)
+addFloatingText@0 [2,2,"🏰 Guard Tower!","#22d3ee"]
+  apply setResources: new{gold:4880,stone:4920}
+  apply setGuardTowerResearched: false->true
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse recruitHero in the rich world 1`] = `
+"setHeroRecruited@0(true)
+setResources@0(fn)
+setWorkers@0(fn)
+  apply setHeroRecruited: false->true
+  apply setResources: new{gold:4850,food:4}
+  apply setWorkers: len 8->9 8:{"id":9,"x":2,"y":2,"selected":false,"movingTo":null,"path":[],"gathering":null,"attacking":null,"repairing":null,"chargeCooldown":0,"sprintCooldown":0,"sprinting":false,"waypoints":[],"attackMove":false,"attackMoveTarget":null,"carrying":{"gold":0,"lumber":0,"stone":0},"state":"idle","group":null,"hp":150,"maxHp":150,"patrol":null,"holdPosition":false,"unitType":"hero","xp":0,"level":0}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse trade:lumberToGold in the rich world 1`] = `
+"setResources@0(fn)
+addFloatingText@0 [2,2,"+30🪙","#fbbf24"]
+  apply setResources: new{gold:5030,lumber:4950}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse trade:stoneToGold in the rich world 1`] = `
+"setResources@0(fn)
+addFloatingText@0 [2,2,"+20🪙","#fbbf24"]
+  apply setResources: new{gold:5020,stone:4970}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse trade:stoneToLumber in the rich world 1`] = `
+"setResources@0(fn)
+addFloatingText@0 [2,2,"+25🌲","#4ade80"]
+  apply setResources: new{lumber:5025,stone:4960}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse train in the rich world 1`] = `
+"setResources@0(fn)
+setWorkers@0(fn)
+  apply setResources: new{gold:4970,food:4}
+  apply setWorkers: len 8->9 8:{"id":9,"x":2,"y":2,"selected":false,"movingTo":null,"path":[],"gathering":null,"attacking":null,"repairing":null,"chargeCooldown":0,"sprintCooldown":0,"sprinting":false,"waypoints":[],"attackMove":false,"attackMoveTarget":null,"carrying":{"gold":0,"lumber":0,"stone":0},"state":"idle","group":null,"hp":50,"maxHp":50,"patrol":null,"holdPosition":false,"unitType":"farmer","xp":0,"level":0}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse trainCatapult in the rich world 1`] = `
+"setResources@0(fn)
+setWorkers@0(fn)
+  apply setResources: new{gold:4850,lumber:4920,food:4}
+  apply setWorkers: len 8->9 8:{"id":9,"x":2,"y":2,"selected":false,"movingTo":null,"path":[],"gathering":null,"attacking":null,"repairing":null,"chargeCooldown":0,"sprintCooldown":0,"sprinting":false,"waypoints":[],"attackMove":false,"attackMoveTarget":null,"carrying":{"gold":0,"lumber":0,"stone":0},"state":"idle","group":null,"hp":60,"maxHp":60,"patrol":null,"holdPosition":false,"unitType":"catapult","xp":0,"level":0}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse trainCavalry in the rich world 1`] = `
+"setResources@0(fn)
+setTrainingQueue@0(fn)
+  apply setResources: new{gold:4940,food:4}
+  apply setTrainingQueue: len 0->1 0:{"type":"cavalry"}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse trainSwordsman in the rich world 1`] = `
+"setResources@0(fn)
+setTrainingQueue@0(fn)
+  apply setResources: new{gold:4950,food:4}
+  apply setTrainingQueue: len 0->1 0:{"type":"swordsman"}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse trainTrebuchet in the rich world 1`] = `
+"setResources@0(fn)
+setWorkers@0(fn)
+  apply setResources: new{gold:4800,lumber:4920,stone:4940,food:4}
+  apply setWorkers: len 8->9 8:{"id":9,"x":2,"y":2,"selected":false,"movingTo":null,"path":[],"gathering":null,"attacking":null,"repairing":null,"chargeCooldown":0,"sprintCooldown":0,"sprinting":false,"waypoints":[],"attackMove":false,"attackMoveTarget":null,"carrying":{"gold":0,"lumber":0,"stone":0},"state":"idle","group":null,"hp":45,"maxHp":45,"patrol":null,"holdPosition":false,"unitType":"trebuchet","xp":0,"level":0}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse upgrade in the rich world 1`] = `
+"setResources@0(fn)
+setFarmhouse@0(fn)
+setResources@0(fn)
+  apply setResources: new{gold:4900,lumber:4900}
+  apply setFarmhouse: new{level:2}
+  apply setResources: new{foodCap:20}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse upgradeWall:1 in the rich world 1`] = `
+"setResources@0(fn)
+setPlacedBuildings@0(fn)
+addFloatingText@0 [10,9,"🪨 Stone Wall!","#94a3b8"]
+  apply setResources: new{gold:4950,stone:4980}
+  apply setPlacedBuildings: len 3->3 0:new{hp:310,maxHp:350,upgraded:true}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse upgradeWall:2 in the rich world 1`] = `
+"ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > farmhouse upgradeWall:99 in the rich world 1`] = `
+"ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > garrison in the rich world 1`] = `
+"setWorkers@0(fn)
+Snd.garrison
+setGarrisoned@0(fn)
+setResources@0(fn)
+  apply setWorkers: len 8->3 0:new{id:6,x:4,y:5,hp:100,maxHp:100,unitType:"trebuchet",xp:0,level:0} 1:new{id:7,x:15,y:15,movingTo:{"x":16,"y":16},state:"moving",assistBuildId:3} 2:new{id:8,x:2,y:20,selected:false}
+  apply setGarrisoned: len 0->5 0:{"id":1,"x":6,"y":6,"selected":false,"movingTo":null,"path":[],"gathering":null,"attacking":null,"repairing":null,"chargeCooldown":0,"sprintCooldown":0,"sprinting":false,"waypoints":[],"attackMove":false,"attackMoveTarget":null,"carrying":{"gold":0,"lumber":0,"stone":0},"state":"idle","group":null,"hp":60,"maxHp":150,"patrol":null,"holdPosition":false,"unitType":"hero","xp":100,"level":3} 1:{"id":2,"x":7,"y":6,"selected":false,"movingTo":null,"path":[],"gathering":null,"attacking":null,"repairing":null,"chargeCooldown":0,"sprintCooldown":0,"sprinting":false,"waypoints":[],"attackMove":false,"attackMoveTarget":null,"carrying":{"gold":0,"lumber":0,"stone":0},"state":"idle","group":null,"hp":100,"maxHp":100,"patrol":null,"holdPosition":false,"unitType":"farmer","xp":0,"level":0} 2:{"id":3,"x":6,"y":7,"selected":false,"movingTo":null,"path":[],"gathering":null,"attacking":null,"repairing":null,"chargeCooldown":0,"sprintCooldown":0,"sprinting":false,"waypoints":[],"attackMove":false,"attackMoveTarget":null,"carrying":{"gold":0,"lumber":0,"stone":0},"state":"idle","group":null,"hp":100,"maxHp":100,"patrol":null,"holdPosition":false,"unitType":"swordsman","xp":0,"level":0} 3:{"id":4,"x":8,"y":8,"selected":false,"movingTo":null,"path":[],"gathering":null,"attacking":null,"repairing":null,"chargeCooldown":0,"sprintCooldown":0,"sprinting":false,"waypoints":[],"attackMove":false,"attackMoveTarget":null,"carrying":{"gold":0,"lumber":0,"stone":0},"state":"idle","group":null,"hp":100,"maxHp":100,"patrol":null,"holdPosition":false,"unitType":"cavalry","xp":0,"level":0} 4:{"id":5,"x":4,"y":4,"selected":false,"movingTo":null,"path":[],"gathering":null,"attacking":null,"repairing":null,"chargeCooldown":0,"sprintCooldown":0,"sprinting":false,"waypoints":[],"attackMove":false,"attackMoveTarget":null,"carrying":{"gold":0,"lumber":0,"stone":0},"state":"idle","group":null,"hp":100,"maxHp":100,"patrol":null,"holdPosition":false,"unitType":"catapult","xp":0,"level":0}
+  apply setResources: new{food:-2}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > handleAttackCreep in the rich world 1`] = `
+"preventDefault
+stopPropagation
+setWorkers@0(fn)
+  apply setWorkers: len 8->8 0:new{movingTo:{"x":5,"y":7},path:[{"x":4,"y":8},{"x":3,"y":9},{"x":2,"y":10},{"x":1,"y":11},{"x":1,"y":12},{"x":1,"y":13},{"x":1,"y":14}],attacking:{"targetType":"creep","creepId":1},state:"moving"} 1:new{movingTo:{"x":6,"y":7},path:[{"x":5,"y":8},{"x":4,"y":9},{"x":3,"y":10},{"x":2,"y":11},{"x":1,"y":12},{"x":1,"y":13},{"x":1,"y":14}],attacking:{"targetType":"creep","creepId":1},state:"moving"} 2:new{movingTo:{"x":5,"y":8},path:[{"x":4,"y":9},{"x":3,"y":10},{"x":2,"y":11},{"x":1,"y":12},{"x":1,"y":13},{"x":1,"y":14}],attacking:{"targetType":"creep","creepId":1},state:"moving"} 3:new{movingTo:{"x":7,"y":9},path:[{"x":6,"y":10},{"x":5,"y":11},{"x":4,"y":12},{"x":3,"y":13},{"x":2,"y":14},{"x":1,"y":14}],attacking:{"targetType":"creep","creepId":1},state:"moving"} 4:new{movingTo:{"x":3,"y":5},path:[{"x":3,"y":6},{"x":3,"y":7},{"x":3,"y":8},{"x":3,"y":9},{"x":2,"y":10},{"x":1,"y":11},{"x":1,"y":12},{"x":1,"y":13},{"x":1,"y":14}],attacking:{"targetType":"creep","creepId":1},state:"moving"} 5:new{movingTo:{"x":3,"y":6},path:[{"x":3,"y":7},{"x":3,"y":8},{"x":3,"y":9},{"x":2,"y":10},{"x":1,"y":11},{"x":1,"y":12},{"x":1,"y":13},{"x":1,"y":14}],attacking:{"targetType":"creep","creepId":1},state:"moving"} 6:new{movingTo:{"x":14,"y":14},path:[{"x":13,"y":14},{"x":12,"y":14},{"x":11,"y":14},{"x":10,"y":14},{"x":9,"y":14},{"x":8,"y":14},{"x":7,"y":14},{"x":6,"y":14},{"x":5,"y":14},{"x":4,"y":14},{"x":3,"y":14},{"x":2,"y":14},{"x":1,"y":14}],attacking:{"targetType":"creep","creepId":1}}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > handleAttackCreep missing target in the rich world 1`] = `
+"preventDefault
+stopPropagation
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > handleAttackCreep second target in the rich world 1`] = `
+"preventDefault
+stopPropagation
+setWorkers@0(fn)
+  apply setWorkers: len 8->8 0:new{movingTo:{"x":7,"y":7},path:[{"x":8,"y":8},{"x":9,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":10,"y":14},{"x":10,"y":15},{"x":10,"y":16},{"x":10,"y":17},{"x":10,"y":18},{"x":10,"y":19},{"x":10,"y":20},{"x":10,"y":21},{"x":10,"y":22},{"x":10,"y":23}],attacking:{"targetType":"creep","creepId":2},state:"moving"} 1:new{movingTo:{"x":8,"y":7},path:[{"x":9,"y":8},{"x":9,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":10,"y":14},{"x":10,"y":15},{"x":10,"y":16},{"x":10,"y":17},{"x":10,"y":18},{"x":10,"y":19},{"x":10,"y":20},{"x":10,"y":21},{"x":10,"y":22},{"x":10,"y":23}],attacking:{"targetType":"creep","creepId":2},state:"moving"} 2:new{movingTo:{"x":7,"y":8},path:[{"x":8,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":10,"y":14},{"x":10,"y":15},{"x":10,"y":16},{"x":10,"y":17},{"x":10,"y":18},{"x":10,"y":19},{"x":10,"y":20},{"x":10,"y":21},{"x":10,"y":22},{"x":10,"y":23}],attacking:{"targetType":"creep","creepId":2},state:"moving"} 3:new{movingTo:{"x":9,"y":9},path:[{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":10,"y":14},{"x":10,"y":15},{"x":10,"y":16},{"x":10,"y":17},{"x":10,"y":18},{"x":10,"y":19},{"x":10,"y":20},{"x":10,"y":21},{"x":10,"y":22},{"x":10,"y":23}],attacking:{"targetType":"creep","creepId":2},state:"moving"} 4:new{movingTo:{"x":5,"y":5},path:[{"x":6,"y":6},{"x":7,"y":7},{"x":8,"y":8},{"x":9,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":10,"y":14},{"x":10,"y":15},{"x":10,"y":16},{"x":10,"y":17},{"x":10,"y":18},{"x":10,"y":19},{"x":10,"y":20},{"x":10,"y":21},{"x":10,"y":22},{"x":10,"y":23}],attacking:{"targetType":"creep","creepId":2},state:"moving"} 5:new{movingTo:{"x":5,"y":6},path:[{"x":6,"y":7},{"x":7,"y":8},{"x":8,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":10,"y":14},{"x":10,"y":15},{"x":10,"y":16},{"x":10,"y":17},{"x":10,"y":18},{"x":10,"y":19},{"x":10,"y":20},{"x":10,"y":21},{"x":10,"y":22},{"x":10,"y":23}],attacking:{"targetType":"creep","creepId":2},state:"moving"} 6:new{movingTo:{"x":14,"y":16},path:[{"x":13,"y":17},{"x":12,"y":18},{"x":11,"y":19},{"x":10,"y":20},{"x":10,"y":21},{"x":10,"y":22},{"x":10,"y":23}],attacking:{"targetType":"creep","creepId":2}}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > handleAttackGrunt in the rich world 1`] = `
+"preventDefault
+stopPropagation
+setWorkers@0(fn)
+  apply setWorkers: len 8->8 0:new{movingTo:{"x":7,"y":7},attacking:{"targetType":"grunt","gruntId":1},state:"moving"} 1:new{movingTo:{"x":7,"y":7},attacking:{"targetType":"grunt","gruntId":1},state:"moving"} 2:new{movingTo:{"x":7,"y":7},attacking:{"targetType":"grunt","gruntId":1},state:"moving"} 3:new{movingTo:{"x":7,"y":7},attacking:{"targetType":"grunt","gruntId":1},state:"moving"} 4:new{movingTo:{"x":5,"y":5},path:[{"x":6,"y":6},{"x":7,"y":7}],attacking:{"targetType":"grunt","gruntId":1},state:"moving"} 5:new{movingTo:{"x":5,"y":6},path:[{"x":6,"y":7},{"x":7,"y":7}],attacking:{"targetType":"grunt","gruntId":1},state:"moving"} 6:new{movingTo:{"x":14,"y":14},path:[{"x":13,"y":13},{"x":12,"y":13},{"x":11,"y":13},{"x":10,"y":13},{"x":9,"y":12},{"x":8,"y":11},{"x":7,"y":10},{"x":7,"y":9},{"x":7,"y":8},{"x":7,"y":7}],attacking:{"targetType":"grunt","gruntId":1}}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > handleAttackGrunt missing target in the rich world 1`] = `
+"preventDefault
+stopPropagation
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > handleAttackGrunt second target in the rich world 1`] = `
+"preventDefault
+stopPropagation
+setWorkers@0(fn)
+  apply setWorkers: len 8->8 0:new{movingTo:{"x":7,"y":7},path:[{"x":8,"y":8},{"x":9,"y":9},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":13},{"x":16,"y":14},{"x":16,"y":15},{"x":16,"y":16}],attacking:{"targetType":"grunt","gruntId":2},state:"moving"} 1:new{movingTo:{"x":8,"y":7},path:[{"x":9,"y":8},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":13},{"x":16,"y":14},{"x":16,"y":15},{"x":16,"y":16}],attacking:{"targetType":"grunt","gruntId":2},state:"moving"} 2:new{movingTo:{"x":7,"y":8},path:[{"x":8,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":14},{"x":12,"y":15},{"x":13,"y":16},{"x":14,"y":16},{"x":15,"y":16},{"x":16,"y":16}],attacking:{"targetType":"grunt","gruntId":2},state:"moving"} 3:new{movingTo:{"x":9,"y":9},path:[{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":13},{"x":16,"y":14},{"x":16,"y":15},{"x":16,"y":16}],attacking:{"targetType":"grunt","gruntId":2},state:"moving"} 4:new{movingTo:{"x":5,"y":5},path:[{"x":6,"y":6},{"x":7,"y":7},{"x":8,"y":8},{"x":9,"y":9},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":13},{"x":16,"y":14},{"x":16,"y":15},{"x":16,"y":16}],attacking:{"targetType":"grunt","gruntId":2},state:"moving"} 5:new{movingTo:{"x":5,"y":6},path:[{"x":6,"y":7},{"x":7,"y":8},{"x":8,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":14},{"x":12,"y":15},{"x":13,"y":16},{"x":14,"y":16},{"x":15,"y":16},{"x":16,"y":16}],attacking:{"targetType":"grunt","gruntId":2},state:"moving"} 6:new{attacking:{"targetType":"grunt","gruntId":2}}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > handleAttackLurker in the rich world 1`] = `
+"preventDefault
+stopPropagation
+setWorkers@0(fn)
+  apply setWorkers: len 8->8 0:new{movingTo:{"x":7,"y":7},path:[{"x":8,"y":8},{"x":9,"y":9},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":14,"y":12},{"x":14,"y":13},{"x":14,"y":14}],attacking:{"targetType":"lurker","lurkerId":1},state:"moving"} 1:new{movingTo:{"x":8,"y":7},path:[{"x":9,"y":8},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":14,"y":12},{"x":14,"y":13},{"x":14,"y":14}],attacking:{"targetType":"lurker","lurkerId":1},state:"moving"} 2:new{movingTo:{"x":7,"y":8},path:[{"x":8,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":14},{"x":12,"y":14},{"x":13,"y":14},{"x":14,"y":14}],attacking:{"targetType":"lurker","lurkerId":1},state:"moving"} 3:new{movingTo:{"x":9,"y":9},path:[{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":14,"y":12},{"x":14,"y":13},{"x":14,"y":14}],attacking:{"targetType":"lurker","lurkerId":1},state:"moving"} 4:new{movingTo:{"x":5,"y":5},path:[{"x":6,"y":6},{"x":7,"y":7},{"x":8,"y":8},{"x":9,"y":9},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":14,"y":12},{"x":14,"y":13},{"x":14,"y":14}],attacking:{"targetType":"lurker","lurkerId":1},state:"moving"} 5:new{movingTo:{"x":5,"y":6},path:[{"x":6,"y":7},{"x":7,"y":8},{"x":8,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":14},{"x":12,"y":14},{"x":13,"y":14},{"x":14,"y":14}],attacking:{"targetType":"lurker","lurkerId":1},state:"moving"} 6:new{movingTo:{"x":14,"y":14},attacking:{"targetType":"lurker","lurkerId":1}}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > handleAttackLurker missing target in the rich world 1`] = `
+"preventDefault
+stopPropagation
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > handleAttackLurker second target in the rich world 1`] = `
+"preventDefault
+stopPropagation
+setWorkers@0(fn)
+  apply setWorkers: len 8->8 0:new{movingTo:{"x":7,"y":7},path:[{"x":8,"y":8},{"x":9,"y":9},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":13},{"x":17,"y":14},{"x":18,"y":15},{"x":19,"y":16},{"x":20,"y":17},{"x":21,"y":18},{"x":22,"y":19},{"x":23,"y":20},{"x":23,"y":21},{"x":23,"y":22},{"x":23,"y":23}],attacking:{"targetType":"lurker","lurkerId":2},state:"moving"} 1:new{movingTo:{"x":8,"y":7},path:[{"x":9,"y":8},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":13},{"x":17,"y":14},{"x":18,"y":15},{"x":19,"y":16},{"x":20,"y":17},{"x":21,"y":18},{"x":22,"y":19},{"x":23,"y":20},{"x":23,"y":21},{"x":23,"y":22},{"x":23,"y":23}],attacking:{"targetType":"lurker","lurkerId":2},state:"moving"} 2:new{movingTo:{"x":7,"y":8},path:[{"x":8,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":14},{"x":12,"y":15},{"x":13,"y":16},{"x":14,"y":17},{"x":15,"y":18},{"x":16,"y":19},{"x":17,"y":20},{"x":18,"y":21},{"x":19,"y":22},{"x":20,"y":23},{"x":21,"y":23},{"x":22,"y":23},{"x":23,"y":23}],attacking:{"targetType":"lurker","lurkerId":2},state:"moving"} 3:new{movingTo:{"x":9,"y":9},path:[{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":13},{"x":17,"y":14},{"x":18,"y":15},{"x":19,"y":16},{"x":20,"y":17},{"x":21,"y":18},{"x":22,"y":19},{"x":23,"y":20},{"x":23,"y":21},{"x":23,"y":22},{"x":23,"y":23}],attacking:{"targetType":"lurker","lurkerId":2},state:"moving"} 4:new{movingTo:{"x":5,"y":5},path:[{"x":6,"y":6},{"x":7,"y":7},{"x":8,"y":8},{"x":9,"y":9},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":13},{"x":17,"y":14},{"x":18,"y":15},{"x":19,"y":16},{"x":20,"y":17},{"x":21,"y":18},{"x":22,"y":19},{"x":23,"y":20},{"x":23,"y":21},{"x":23,"y":22},{"x":23,"y":23}],attacking:{"targetType":"lurker","lurkerId":2},state:"moving"} 5:new{movingTo:{"x":5,"y":6},path:[{"x":6,"y":7},{"x":7,"y":8},{"x":8,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":14},{"x":12,"y":15},{"x":13,"y":16},{"x":14,"y":17},{"x":15,"y":18},{"x":16,"y":19},{"x":17,"y":20},{"x":18,"y":21},{"x":19,"y":22},{"x":20,"y":23},{"x":21,"y":23},{"x":22,"y":23},{"x":23,"y":23}],attacking:{"targetType":"lurker","lurkerId":2},state:"moving"} 6:new{path:[{"x":17,"y":17},{"x":18,"y":18},{"x":19,"y":19},{"x":20,"y":20},{"x":21,"y":21},{"x":22,"y":22},{"x":23,"y":23}],attacking:{"targetType":"lurker","lurkerId":2}}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > handleAttackNecromancer in the rich world 1`] = `
+"preventDefault
+stopPropagation
+setWorkers@0(fn)
+  apply setWorkers: len 8->8 0:new{movingTo:{"x":7,"y":7},path:[{"x":8,"y":8},{"x":9,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":13}],attacking:{"targetType":"necromancer","necromancerId":1},state:"moving"} 1:new{movingTo:{"x":8,"y":7},path:[{"x":9,"y":8},{"x":9,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":13}],attacking:{"targetType":"necromancer","necromancerId":1},state:"moving"} 2:new{movingTo:{"x":7,"y":8},path:[{"x":8,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":13}],attacking:{"targetType":"necromancer","necromancerId":1},state:"moving"} 3:new{movingTo:{"x":9,"y":9},path:[{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":13}],attacking:{"targetType":"necromancer","necromancerId":1},state:"moving"} 4:new{movingTo:{"x":5,"y":5},path:[{"x":6,"y":6},{"x":7,"y":7},{"x":8,"y":8},{"x":9,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":13}],attacking:{"targetType":"necromancer","necromancerId":1},state:"moving"} 5:new{movingTo:{"x":5,"y":6},path:[{"x":6,"y":7},{"x":7,"y":8},{"x":8,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":13}],attacking:{"targetType":"necromancer","necromancerId":1},state:"moving"} 6:new{movingTo:{"x":14,"y":14},path:[{"x":13,"y":13},{"x":12,"y":13},{"x":11,"y":13}],attacking:{"targetType":"necromancer","necromancerId":1}}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > handleAttackNecromancer missing target in the rich world 1`] = `
+"preventDefault
+stopPropagation
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > handleAttackNecromancer second target in the rich world 1`] = `
+"preventDefault
+stopPropagation
+setWorkers@0(fn)
+  apply setWorkers: len 8->8 0:new{movingTo:{"x":7,"y":7},path:[{"x":8,"y":8},{"x":9,"y":9},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":13},{"x":17,"y":14},{"x":18,"y":15},{"x":19,"y":16},{"x":20,"y":17},{"x":20,"y":18},{"x":20,"y":19},{"x":20,"y":20},{"x":20,"y":21},{"x":20,"y":22}],attacking:{"targetType":"necromancer","necromancerId":2},state:"moving"} 1:new{movingTo:{"x":8,"y":7},path:[{"x":9,"y":8},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":13},{"x":17,"y":14},{"x":18,"y":15},{"x":19,"y":16},{"x":20,"y":17},{"x":20,"y":18},{"x":20,"y":19},{"x":20,"y":20},{"x":20,"y":21},{"x":20,"y":22}],attacking:{"targetType":"necromancer","necromancerId":2},state:"moving"} 2:new{movingTo:{"x":7,"y":8},path:[{"x":8,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":14},{"x":12,"y":15},{"x":13,"y":16},{"x":14,"y":17},{"x":15,"y":18},{"x":16,"y":19},{"x":17,"y":20},{"x":18,"y":21},{"x":19,"y":22},{"x":20,"y":22}],attacking:{"targetType":"necromancer","necromancerId":2},state:"moving"} 3:new{movingTo:{"x":9,"y":9},path:[{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":13},{"x":17,"y":14},{"x":18,"y":15},{"x":19,"y":16},{"x":20,"y":17},{"x":20,"y":18},{"x":20,"y":19},{"x":20,"y":20},{"x":20,"y":21},{"x":20,"y":22}],attacking:{"targetType":"necromancer","necromancerId":2},state:"moving"} 4:new{movingTo:{"x":5,"y":5},path:[{"x":6,"y":6},{"x":7,"y":7},{"x":8,"y":8},{"x":9,"y":9},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":13},{"x":17,"y":14},{"x":18,"y":15},{"x":19,"y":16},{"x":20,"y":17},{"x":20,"y":18},{"x":20,"y":19},{"x":20,"y":20},{"x":20,"y":21},{"x":20,"y":22}],attacking:{"targetType":"necromancer","necromancerId":2},state:"moving"} 5:new{movingTo:{"x":5,"y":6},path:[{"x":6,"y":7},{"x":7,"y":8},{"x":8,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":14},{"x":12,"y":15},{"x":13,"y":16},{"x":14,"y":17},{"x":15,"y":18},{"x":16,"y":19},{"x":17,"y":20},{"x":18,"y":21},{"x":19,"y":22},{"x":20,"y":22}],attacking:{"targetType":"necromancer","necromancerId":2},state:"moving"} 6:new{path:[{"x":17,"y":17},{"x":18,"y":18},{"x":19,"y":19},{"x":20,"y":20},{"x":20,"y":21},{"x":20,"y":22}],attacking:{"targetType":"necromancer","necromancerId":2}}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > handleAttackSapper in the rich world 1`] = `
+"preventDefault
+stopPropagation
+setWorkers@0(fn)
+  apply setWorkers: len 8->8 0:new{movingTo:{"x":5,"y":5},path:[{"x":4,"y":4},{"x":3,"y":3}],attacking:{"targetType":"sapper","sapperId":1},state:"moving"} 1:new{movingTo:{"x":6,"y":5},path:[{"x":5,"y":4},{"x":4,"y":3},{"x":3,"y":3}],attacking:{"targetType":"sapper","sapperId":1},state:"moving"} 2:new{movingTo:{"x":5,"y":6},path:[{"x":4,"y":5},{"x":3,"y":4},{"x":3,"y":3}],attacking:{"targetType":"sapper","sapperId":1},state:"moving"} 3:new{movingTo:{"x":7,"y":7},path:[{"x":6,"y":6},{"x":5,"y":5},{"x":4,"y":4},{"x":3,"y":3}],attacking:{"targetType":"sapper","sapperId":1},state:"moving"} 4:new{movingTo:{"x":3,"y":3},attacking:{"targetType":"sapper","sapperId":1},state:"moving"} 5:new{movingTo:{"x":3,"y":4},path:[{"x":3,"y":3}],attacking:{"targetType":"sapper","sapperId":1},state:"moving"} 6:new{movingTo:{"x":14,"y":14},path:[{"x":13,"y":13},{"x":12,"y":13},{"x":11,"y":13},{"x":10,"y":13},{"x":9,"y":12},{"x":8,"y":11},{"x":7,"y":10},{"x":6,"y":9},{"x":5,"y":8},{"x":4,"y":7},{"x":3,"y":6},{"x":3,"y":5},{"x":3,"y":4},{"x":3,"y":3}],attacking:{"targetType":"sapper","sapperId":1}}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > handleAttackSapper missing target in the rich world 1`] = `
+"preventDefault
+stopPropagation
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > handleAttackSapper second target in the rich world 1`] = `
+"preventDefault
+stopPropagation
+setWorkers@0(fn)
+  apply setWorkers: len 8->8 0:new{movingTo:{"x":7,"y":7},path:[{"x":8,"y":8},{"x":9,"y":9},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":13,"y":11},{"x":12,"y":12}],attacking:{"targetType":"sapper","sapperId":2},state:"moving"} 1:new{movingTo:{"x":8,"y":7},path:[{"x":9,"y":8},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":13,"y":11},{"x":12,"y":12}],attacking:{"targetType":"sapper","sapperId":2},state:"moving"} 2:new{movingTo:{"x":7,"y":8},path:[{"x":8,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":13},{"x":12,"y":12}],attacking:{"targetType":"sapper","sapperId":2},state:"moving"} 3:new{movingTo:{"x":9,"y":9},path:[{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":13,"y":11},{"x":12,"y":12}],attacking:{"targetType":"sapper","sapperId":2},state:"moving"} 4:new{movingTo:{"x":5,"y":5},path:[{"x":6,"y":6},{"x":7,"y":7},{"x":8,"y":8},{"x":9,"y":9},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":13,"y":11},{"x":12,"y":12}],attacking:{"targetType":"sapper","sapperId":2},state:"moving"} 5:new{movingTo:{"x":5,"y":6},path:[{"x":6,"y":7},{"x":7,"y":8},{"x":8,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":13},{"x":12,"y":12}],attacking:{"targetType":"sapper","sapperId":2},state:"moving"} 6:new{movingTo:{"x":14,"y":14},path:[{"x":13,"y":13},{"x":12,"y":12}],attacking:{"targetType":"sapper","sapperId":2}}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > handleAttackShaman in the rich world 1`] = `
+"preventDefault
+stopPropagation
+setWorkers@0(fn)
+  apply setWorkers: len 8->8 0:new{movingTo:{"x":5,"y":6},attacking:{"targetType":"shaman","shamanId":1},state:"moving"} 1:new{movingTo:{"x":6,"y":6},path:[{"x":5,"y":6}],attacking:{"targetType":"shaman","shamanId":1},state:"moving"} 2:new{movingTo:{"x":5,"y":6},attacking:{"targetType":"shaman","shamanId":1},state:"moving"} 3:new{movingTo:{"x":7,"y":7},path:[{"x":6,"y":6},{"x":5,"y":6}],attacking:{"targetType":"shaman","shamanId":1},state:"moving"} 4:new{movingTo:{"x":5,"y":5},path:[{"x":5,"y":6}],attacking:{"targetType":"shaman","shamanId":1},state:"moving"} 5:new{movingTo:{"x":5,"y":6},attacking:{"targetType":"shaman","shamanId":1},state:"moving"} 6:new{movingTo:{"x":14,"y":14},path:[{"x":13,"y":13},{"x":12,"y":13},{"x":11,"y":13},{"x":10,"y":13},{"x":9,"y":12},{"x":8,"y":11},{"x":7,"y":10},{"x":6,"y":9},{"x":5,"y":8},{"x":5,"y":7},{"x":5,"y":6}],attacking:{"targetType":"shaman","shamanId":1}}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > handleAttackShaman missing target in the rich world 1`] = `
+"preventDefault
+stopPropagation
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > handleAttackShaman second target in the rich world 1`] = `
+"preventDefault
+stopPropagation
+setWorkers@0(fn)
+  apply setWorkers: len 8->8 0:new{movingTo:{"x":7,"y":7},path:[{"x":8,"y":8},{"x":9,"y":9},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":14,"y":12},{"x":14,"y":13},{"x":14,"y":14},{"x":14,"y":15}],attacking:{"targetType":"shaman","shamanId":2},state:"moving"} 1:new{movingTo:{"x":8,"y":7},path:[{"x":9,"y":8},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":14,"y":12},{"x":14,"y":13},{"x":14,"y":14},{"x":14,"y":15}],attacking:{"targetType":"shaman","shamanId":2},state:"moving"} 2:new{movingTo:{"x":7,"y":8},path:[{"x":8,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":14},{"x":12,"y":15},{"x":13,"y":15},{"x":14,"y":15}],attacking:{"targetType":"shaman","shamanId":2},state:"moving"} 3:new{movingTo:{"x":9,"y":9},path:[{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":14,"y":12},{"x":14,"y":13},{"x":14,"y":14},{"x":14,"y":15}],attacking:{"targetType":"shaman","shamanId":2},state:"moving"} 4:new{movingTo:{"x":5,"y":5},path:[{"x":6,"y":6},{"x":7,"y":7},{"x":8,"y":8},{"x":9,"y":9},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":14,"y":12},{"x":14,"y":13},{"x":14,"y":14},{"x":14,"y":15}],attacking:{"targetType":"shaman","shamanId":2},state:"moving"} 5:new{movingTo:{"x":5,"y":6},path:[{"x":6,"y":7},{"x":7,"y":8},{"x":8,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":14},{"x":12,"y":15},{"x":13,"y":15},{"x":14,"y":15}],attacking:{"targetType":"shaman","shamanId":2},state:"moving"} 6:new{movingTo:{"x":14,"y":15},attacking:{"targetType":"shaman","shamanId":2}}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > handleAttackSiege in the rich world 1`] = `
+"preventDefault
+stopPropagation
+setWorkers@0(fn)
+  apply setWorkers: len 8->8 0:new{movingTo:{"x":7,"y":6},path:[{"x":8,"y":6}],attacking:{"targetType":"siege","siegeId":1},state:"moving"} 1:new{movingTo:{"x":8,"y":6},attacking:{"targetType":"siege","siegeId":1},state:"moving"} 2:new{movingTo:{"x":7,"y":6},path:[{"x":8,"y":6}],attacking:{"targetType":"siege","siegeId":1},state:"moving"} 3:new{movingTo:{"x":8,"y":7},path:[{"x":8,"y":6}],attacking:{"targetType":"siege","siegeId":1},state:"moving"} 4:new{movingTo:{"x":5,"y":5},path:[{"x":6,"y":6},{"x":7,"y":6},{"x":8,"y":6}],attacking:{"targetType":"siege","siegeId":1},state:"moving"} 5:new{movingTo:{"x":5,"y":6},path:[{"x":6,"y":6},{"x":7,"y":6},{"x":8,"y":6}],attacking:{"targetType":"siege","siegeId":1},state:"moving"} 6:new{movingTo:{"x":14,"y":14},path:[{"x":13,"y":13},{"x":12,"y":13},{"x":11,"y":13},{"x":10,"y":13},{"x":9,"y":12},{"x":8,"y":11},{"x":8,"y":10},{"x":8,"y":9},{"x":8,"y":8},{"x":8,"y":7},{"x":8,"y":6}],attacking:{"targetType":"siege","siegeId":1}}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > handleAttackSiege missing target in the rich world 1`] = `
+"preventDefault
+stopPropagation
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > handleAttackSiege second target in the rich world 1`] = `
+"preventDefault
+stopPropagation
+setWorkers@0(fn)
+  apply setWorkers: len 8->8 0:new{movingTo:{"x":7,"y":7},path:[{"x":8,"y":8},{"x":9,"y":9},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":13},{"x":17,"y":14},{"x":17,"y":15}],attacking:{"targetType":"siege","siegeId":2},state:"moving"} 1:new{movingTo:{"x":8,"y":7},path:[{"x":9,"y":8},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":13},{"x":17,"y":14},{"x":17,"y":15}],attacking:{"targetType":"siege","siegeId":2},state:"moving"} 2:new{movingTo:{"x":7,"y":8},path:[{"x":8,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":14},{"x":12,"y":15},{"x":13,"y":15},{"x":14,"y":15},{"x":15,"y":15},{"x":16,"y":15},{"x":17,"y":15}],attacking:{"targetType":"siege","siegeId":2},state:"moving"} 3:new{movingTo:{"x":9,"y":9},path:[{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":13},{"x":17,"y":14},{"x":17,"y":15}],attacking:{"targetType":"siege","siegeId":2},state:"moving"} 4:new{movingTo:{"x":5,"y":5},path:[{"x":6,"y":6},{"x":7,"y":7},{"x":8,"y":8},{"x":9,"y":9},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":13},{"x":17,"y":14},{"x":17,"y":15}],attacking:{"targetType":"siege","siegeId":2},state:"moving"} 5:new{movingTo:{"x":5,"y":6},path:[{"x":6,"y":7},{"x":7,"y":8},{"x":8,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":14},{"x":12,"y":15},{"x":13,"y":15},{"x":14,"y":15},{"x":15,"y":15},{"x":16,"y":15},{"x":17,"y":15}],attacking:{"targetType":"siege","siegeId":2},state:"moving"} 6:new{movingTo:{"x":16,"y":15},path:[{"x":17,"y":15}],attacking:{"targetType":"siege","siegeId":2}}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > handleAttackTroll in the rich world 1`] = `
+"preventDefault
+stopPropagation
+setWorkers@0(fn)
+  apply setWorkers: len 8->8 0:new{movingTo:{"x":6,"y":5},attacking:{"targetType":"troll","trollId":1},state:"moving"} 1:new{movingTo:{"x":6,"y":5},attacking:{"targetType":"troll","trollId":1},state:"moving"} 2:new{movingTo:{"x":6,"y":6},path:[{"x":6,"y":5}],attacking:{"targetType":"troll","trollId":1},state:"moving"} 3:new{movingTo:{"x":7,"y":7},path:[{"x":6,"y":6},{"x":6,"y":5}],attacking:{"targetType":"troll","trollId":1},state:"moving"} 4:new{movingTo:{"x":5,"y":5},path:[{"x":6,"y":5}],attacking:{"targetType":"troll","trollId":1},state:"moving"} 5:new{movingTo:{"x":5,"y":5},path:[{"x":6,"y":5}],attacking:{"targetType":"troll","trollId":1},state:"moving"} 6:new{movingTo:{"x":14,"y":14},path:[{"x":13,"y":13},{"x":12,"y":13},{"x":11,"y":13},{"x":10,"y":13},{"x":9,"y":12},{"x":8,"y":11},{"x":7,"y":10},{"x":6,"y":9},{"x":6,"y":8},{"x":6,"y":7},{"x":6,"y":6},{"x":6,"y":5}],attacking:{"targetType":"troll","trollId":1}}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > handleAttackTroll missing target in the rich world 1`] = `
+"preventDefault
+stopPropagation
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > handleAttackTroll second target in the rich world 1`] = `
+"preventDefault
+stopPropagation
+setWorkers@0(fn)
+  apply setWorkers: len 8->8 0:new{movingTo:{"x":7,"y":7},path:[{"x":8,"y":8},{"x":9,"y":9},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":15,"y":13},{"x":15,"y":14}],attacking:{"targetType":"troll","trollId":2},state:"moving"} 1:new{movingTo:{"x":8,"y":7},path:[{"x":9,"y":8},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":15,"y":13},{"x":15,"y":14}],attacking:{"targetType":"troll","trollId":2},state:"moving"} 2:new{movingTo:{"x":7,"y":8},path:[{"x":8,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":14},{"x":12,"y":14},{"x":13,"y":14},{"x":14,"y":14},{"x":15,"y":14}],attacking:{"targetType":"troll","trollId":2},state:"moving"} 3:new{movingTo:{"x":9,"y":9},path:[{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":15,"y":13},{"x":15,"y":14}],attacking:{"targetType":"troll","trollId":2},state:"moving"} 4:new{movingTo:{"x":5,"y":5},path:[{"x":6,"y":6},{"x":7,"y":7},{"x":8,"y":8},{"x":9,"y":9},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":15,"y":13},{"x":15,"y":14}],attacking:{"targetType":"troll","trollId":2},state:"moving"} 5:new{movingTo:{"x":5,"y":6},path:[{"x":6,"y":7},{"x":7,"y":8},{"x":8,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":14},{"x":12,"y":14},{"x":13,"y":14},{"x":14,"y":14},{"x":15,"y":14}],attacking:{"targetType":"troll","trollId":2},state:"moving"} 6:new{movingTo:{"x":15,"y":14},attacking:{"targetType":"troll","trollId":2}}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > handleAttackWarchief in the rich world 1`] = `
+"preventDefault
+stopPropagation
+setWorkers@0(fn)
+  apply setWorkers: len 8->8 0:new{movingTo:{"x":5,"y":5},attacking:{"targetType":"warchief","warchiefId":1},state:"moving"} 1:new{movingTo:{"x":6,"y":5},path:[{"x":5,"y":5}],attacking:{"targetType":"warchief","warchiefId":1},state:"moving"} 2:new{movingTo:{"x":5,"y":6},path:[{"x":5,"y":5}],attacking:{"targetType":"warchief","warchiefId":1},state:"moving"} 3:new{movingTo:{"x":7,"y":7},path:[{"x":6,"y":6},{"x":5,"y":5}],attacking:{"targetType":"warchief","warchiefId":1},state:"moving"} 4:new{movingTo:{"x":5,"y":5},attacking:{"targetType":"warchief","warchiefId":1},state:"moving"} 5:new{movingTo:{"x":5,"y":5},attacking:{"targetType":"warchief","warchiefId":1},state:"moving"} 6:new{movingTo:{"x":14,"y":14},path:[{"x":13,"y":13},{"x":12,"y":13},{"x":11,"y":13},{"x":10,"y":13},{"x":9,"y":12},{"x":8,"y":11},{"x":7,"y":10},{"x":6,"y":9},{"x":5,"y":8},{"x":5,"y":7},{"x":5,"y":6},{"x":5,"y":5}],attacking:{"targetType":"warchief","warchiefId":1}}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > handleAttackWarchief missing target in the rich world 1`] = `
+"preventDefault
+stopPropagation
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > handleAttackWarchief second target in the rich world 1`] = `
+"preventDefault
+stopPropagation
+setWorkers@0(fn)
+  apply setWorkers: len 8->8 0:new{movingTo:{"x":7,"y":7},path:[{"x":8,"y":8},{"x":9,"y":9},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":14,"y":12},{"x":14,"y":13},{"x":14,"y":14}],attacking:{"targetType":"warchief","warchiefId":2},state:"moving"} 1:new{movingTo:{"x":8,"y":7},path:[{"x":9,"y":8},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":14,"y":12},{"x":14,"y":13},{"x":14,"y":14}],attacking:{"targetType":"warchief","warchiefId":2},state:"moving"} 2:new{movingTo:{"x":7,"y":8},path:[{"x":8,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":14},{"x":12,"y":14},{"x":13,"y":14},{"x":14,"y":14}],attacking:{"targetType":"warchief","warchiefId":2},state:"moving"} 3:new{movingTo:{"x":9,"y":9},path:[{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":14,"y":12},{"x":14,"y":13},{"x":14,"y":14}],attacking:{"targetType":"warchief","warchiefId":2},state:"moving"} 4:new{movingTo:{"x":5,"y":5},path:[{"x":6,"y":6},{"x":7,"y":7},{"x":8,"y":8},{"x":9,"y":9},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":14,"y":12},{"x":14,"y":13},{"x":14,"y":14}],attacking:{"targetType":"warchief","warchiefId":2},state:"moving"} 5:new{movingTo:{"x":5,"y":6},path:[{"x":6,"y":7},{"x":7,"y":8},{"x":8,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":14},{"x":12,"y":14},{"x":13,"y":14},{"x":14,"y":14}],attacking:{"targetType":"warchief","warchiefId":2},state:"moving"} 6:new{movingTo:{"x":14,"y":14},attacking:{"targetType":"warchief","warchiefId":2}}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > handleAttackWarlord in the rich world 1`] = `
+"preventDefault
+stopPropagation
+setWorkers@0(fn)
+  apply setWorkers: len 8->8 0:new{movingTo:{"x":7,"y":7},path:[{"x":8,"y":8},{"x":9,"y":9}],attacking:{"targetType":"warlord","warlordId":1},state:"moving"} 1:new{movingTo:{"x":8,"y":7},path:[{"x":9,"y":8},{"x":9,"y":9}],attacking:{"targetType":"warlord","warlordId":1},state:"moving"} 2:new{movingTo:{"x":7,"y":8},path:[{"x":8,"y":9},{"x":9,"y":9}],attacking:{"targetType":"warlord","warlordId":1},state:"moving"} 3:new{movingTo:{"x":9,"y":9},attacking:{"targetType":"warlord","warlordId":1},state:"moving"} 4:new{movingTo:{"x":5,"y":5},path:[{"x":6,"y":6},{"x":7,"y":7},{"x":8,"y":8},{"x":9,"y":9}],attacking:{"targetType":"warlord","warlordId":1},state:"moving"} 5:new{movingTo:{"x":5,"y":6},path:[{"x":6,"y":7},{"x":7,"y":8},{"x":8,"y":9},{"x":9,"y":9}],attacking:{"targetType":"warlord","warlordId":1},state:"moving"} 6:new{movingTo:{"x":14,"y":14},path:[{"x":13,"y":13},{"x":12,"y":13},{"x":11,"y":13},{"x":10,"y":13},{"x":9,"y":12},{"x":9,"y":11},{"x":9,"y":10},{"x":9,"y":9}],attacking:{"targetType":"warlord","warlordId":1}}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > handleAttackWarlord missing target in the rich world 1`] = `
+"preventDefault
+stopPropagation
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > handleAttackWarlord second target in the rich world 1`] = `
+"preventDefault
+stopPropagation
+setWorkers@0(fn)
+  apply setWorkers: len 8->8 0:new{movingTo:{"x":7,"y":7},path:[{"x":8,"y":8},{"x":9,"y":9},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":13},{"x":17,"y":14},{"x":18,"y":15},{"x":18,"y":16},{"x":18,"y":17},{"x":18,"y":18}],attacking:{"targetType":"warlord","warlordId":2},state:"moving"} 1:new{movingTo:{"x":8,"y":7},path:[{"x":9,"y":8},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":13},{"x":17,"y":14},{"x":18,"y":15},{"x":18,"y":16},{"x":18,"y":17},{"x":18,"y":18}],attacking:{"targetType":"warlord","warlordId":2},state:"moving"} 2:new{movingTo:{"x":7,"y":8},path:[{"x":8,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":14},{"x":12,"y":15},{"x":13,"y":16},{"x":14,"y":17},{"x":15,"y":18},{"x":16,"y":18},{"x":17,"y":18},{"x":18,"y":18}],attacking:{"targetType":"warlord","warlordId":2},state:"moving"} 3:new{movingTo:{"x":9,"y":9},path:[{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":13},{"x":17,"y":14},{"x":18,"y":15},{"x":18,"y":16},{"x":18,"y":17},{"x":18,"y":18}],attacking:{"targetType":"warlord","warlordId":2},state:"moving"} 4:new{movingTo:{"x":5,"y":5},path:[{"x":6,"y":6},{"x":7,"y":7},{"x":8,"y":8},{"x":9,"y":9},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":13},{"x":17,"y":14},{"x":18,"y":15},{"x":18,"y":16},{"x":18,"y":17},{"x":18,"y":18}],attacking:{"targetType":"warlord","warlordId":2},state:"moving"} 5:new{movingTo:{"x":5,"y":6},path:[{"x":6,"y":7},{"x":7,"y":8},{"x":8,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":14},{"x":12,"y":15},{"x":13,"y":16},{"x":14,"y":17},{"x":15,"y":18},{"x":16,"y":18},{"x":17,"y":18},{"x":18,"y":18}],attacking:{"targetType":"warlord","warlordId":2},state:"moving"} 6:new{path:[{"x":17,"y":17},{"x":18,"y":18}],attacking:{"targetType":"warlord","warlordId":2}}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > handleAttackWitchDoctor in the rich world 1`] = `
+"preventDefault
+stopPropagation
+setWorkers@0(fn)
+  apply setWorkers: len 8->8 0:new{movingTo:{"x":7,"y":7},path:[{"x":8,"y":8},{"x":9,"y":9},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":13,"y":11}],attacking:{"targetType":"witchDoctor","witchDoctorId":1},state:"moving"} 1:new{movingTo:{"x":8,"y":7},path:[{"x":9,"y":8},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":13,"y":11}],attacking:{"targetType":"witchDoctor","witchDoctorId":1},state:"moving"} 2:new{movingTo:{"x":7,"y":8},path:[{"x":8,"y":9},{"x":9,"y":9},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":13,"y":11}],attacking:{"targetType":"witchDoctor","witchDoctorId":1},state:"moving"} 3:new{movingTo:{"x":9,"y":9},path:[{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":13,"y":11}],attacking:{"targetType":"witchDoctor","witchDoctorId":1},state:"moving"} 4:new{movingTo:{"x":5,"y":5},path:[{"x":6,"y":6},{"x":7,"y":7},{"x":8,"y":8},{"x":9,"y":9},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":13,"y":11}],attacking:{"targetType":"witchDoctor","witchDoctorId":1},state:"moving"} 5:new{movingTo:{"x":5,"y":6},path:[{"x":6,"y":7},{"x":7,"y":8},{"x":8,"y":9},{"x":9,"y":9},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":13,"y":11}],attacking:{"targetType":"witchDoctor","witchDoctorId":1},state:"moving"} 6:new{movingTo:{"x":14,"y":14},path:[{"x":13,"y":13},{"x":13,"y":12},{"x":13,"y":11}],attacking:{"targetType":"witchDoctor","witchDoctorId":1}}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > handleAttackWitchDoctor missing target in the rich world 1`] = `
+"preventDefault
+stopPropagation
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > handleAttackWitchDoctor second target in the rich world 1`] = `
+"preventDefault
+stopPropagation
+setWorkers@0(fn)
+  apply setWorkers: len 8->8 0:new{movingTo:{"x":7,"y":7},path:[{"x":8,"y":8},{"x":9,"y":9},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":13},{"x":17,"y":14},{"x":18,"y":15},{"x":19,"y":16},{"x":20,"y":17},{"x":21,"y":18},{"x":22,"y":19},{"x":22,"y":20}],attacking:{"targetType":"witchDoctor","witchDoctorId":2},state:"moving"} 1:new{movingTo:{"x":8,"y":7},path:[{"x":9,"y":8},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":13},{"x":17,"y":14},{"x":18,"y":15},{"x":19,"y":16},{"x":20,"y":17},{"x":21,"y":18},{"x":22,"y":19},{"x":22,"y":20}],attacking:{"targetType":"witchDoctor","witchDoctorId":2},state:"moving"} 2:new{movingTo:{"x":7,"y":8},path:[{"x":8,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":14},{"x":12,"y":15},{"x":13,"y":16},{"x":14,"y":17},{"x":15,"y":18},{"x":16,"y":19},{"x":17,"y":20},{"x":18,"y":20},{"x":19,"y":20},{"x":20,"y":20},{"x":21,"y":20},{"x":22,"y":20}],attacking:{"targetType":"witchDoctor","witchDoctorId":2},state:"moving"} 3:new{movingTo:{"x":9,"y":9},path:[{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":13},{"x":17,"y":14},{"x":18,"y":15},{"x":19,"y":16},{"x":20,"y":17},{"x":21,"y":18},{"x":22,"y":19},{"x":22,"y":20}],attacking:{"targetType":"witchDoctor","witchDoctorId":2},state:"moving"} 4:new{movingTo:{"x":5,"y":5},path:[{"x":6,"y":6},{"x":7,"y":7},{"x":8,"y":8},{"x":9,"y":9},{"x":10,"y":9},{"x":11,"y":9},{"x":12,"y":9},{"x":13,"y":10},{"x":14,"y":11},{"x":15,"y":12},{"x":16,"y":13},{"x":17,"y":14},{"x":18,"y":15},{"x":19,"y":16},{"x":20,"y":17},{"x":21,"y":18},{"x":22,"y":19},{"x":22,"y":20}],attacking:{"targetType":"witchDoctor","witchDoctorId":2},state:"moving"} 5:new{movingTo:{"x":5,"y":6},path:[{"x":6,"y":7},{"x":7,"y":8},{"x":8,"y":9},{"x":9,"y":10},{"x":9,"y":11},{"x":9,"y":12},{"x":10,"y":13},{"x":11,"y":14},{"x":12,"y":15},{"x":13,"y":16},{"x":14,"y":17},{"x":15,"y":18},{"x":16,"y":19},{"x":17,"y":20},{"x":18,"y":20},{"x":19,"y":20},{"x":20,"y":20},{"x":21,"y":20},{"x":22,"y":20}],attacking:{"targetType":"witchDoctor","witchDoctorId":2},state:"moving"} 6:new{path:[{"x":17,"y":17},{"x":18,"y":18},{"x":19,"y":19},{"x":20,"y":20},{"x":21,"y":20},{"x":22,"y":20}],attacking:{"targetType":"witchDoctor","witchDoctorId":2}}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > harvest boon in the rich world 1`] = `
+"setHarvestBoonActive@0(true)
+addFloatingText@0 [6,6,"🌾 Harvest Boon!","#86efac"]
+addFloatingText@0 [7,6,"⚡","#86efac"]
+addFloatingText@0 [15,15,"⚡","#86efac"]
+setHarvestBoonCooldown@0(40)
+setTimeout #1 10000
+  apply setHarvestBoonActive: false->true
+  apply setHarvestBoonCooldown: 0->40
+fire #1
+setHarvestBoonActive@0(false)
+  apply setHarvestBoonActive: true->false
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > hero ability in the rich world 1`] = `
+"setEnemyGrunts@0(fn)
+addFloatingText@0 [6,6,"⚡ Rallying Cry!","#fbbf24"]
+Snd.ability
+setHeroAbilityCooldown@0(25)
+addFloatingText@0 [7,7,"-30🗡️","#f59e0b"]
+addFloatingText@0 [8,7,"-30🗡️","#f59e0b"]
+  apply setEnemyGrunts: len 3->3 0:new{hp:70} 2:new{}
+  apply setHeroAbilityCooldown: 0->25
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > isTileOccupied grid in the rich world 1`] = `
+"111111111111111111111111111,100000011110000000000000001,100000011110000000000000001,100100011110000000000000001,100000000100000000000000001,100000000000010000000000001,100000000000000000011100001,111100000000000000011100001,111100000000000000011100001,111100000000000000000000001,111101000000000000000000001,100000000011110000000000001,100000000001110000000000001,100010000001110000000000001,100000000000000000000000001,100000000000000000000001111,100000000000000000000001111,100000000010000000000001111,100000000000000000000001111,100000111000000000000000001,100000111000000000000000001,100000111000000000000000001,100000000000000000000000001,100000000000000111100001001,100000000000000111100000001,100000000000000111100000001,111111111111111111111111111,
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > keeps the module exports and returned keys > identities that change on an equal re-render 1`] = `
+[
+  "commandMove",
+  "isTileOccupied",
+  "handleSvgMouseUp",
+  "handleTowerGarrison",
+  "handleHeroAbility",
+  "handleBattleShout",
+  "handleHarvestBoon",
+  "handleBuyItem",
+  "handleDropItem",
+  "handleUsePotion",
+  "handleEarthquake",
+  "handleSwordsmanCharge",
+  "handleCavalrySprint",
+  "handleFarmhouseAction",
+  "handleWorkerCommand",
+  "handleResearch",
+  "handleAssistConstruction",
+  "handleAttackEnemyBarn",
+  "handleAttackEnemyTower",
+  "handleAttackEnemyWall",
+]
+`;
+
+exports[`useRTSHandlers golden master > keeps the module exports and returned keys 1`] = `
+[
+  "FORMATION_OFFSETS_BY_MODE",
+  "SHOP_ITEMS",
+  "useRTSHandlers",
+]
+`;
+
+exports[`useRTSHandlers golden master > keeps the module exports and returned keys 2`] = `
+[
+  {
+    "cost": 75,
+    "itemId": "boots_speed",
+  },
+  {
+    "cost": 100,
+    "itemId": "battle_sword",
+  },
+  {
+    "cost": 80,
+    "itemId": "shield_pendant",
+  },
+  {
+    "cost": 50,
+    "itemId": "healing_potion",
+  },
+]
+`;
+
+exports[`useRTSHandlers golden master > keeps the module exports and returned keys 3`] = `
+{
+  "box": [
+    {
+      "dx": 0,
+      "dy": 0,
+    },
+    {
+      "dx": 1,
+      "dy": 0,
+    },
+    {
+      "dx": -1,
+      "dy": 0,
+    },
+    {
+      "dx": 0,
+      "dy": 1,
+    },
+    {
+      "dx": 1,
+      "dy": 1,
+    },
+    {
+      "dx": -1,
+      "dy": 1,
+    },
+    {
+      "dx": 0,
+      "dy": 2,
+    },
+    {
+      "dx": 1,
+      "dy": 2,
+    },
+    {
+      "dx": -1,
+      "dy": 2,
+    },
+  ],
+  "cluster": [
+    {
+      "dx": 0,
+      "dy": 0,
+    },
+    {
+      "dx": 1,
+      "dy": 0,
+    },
+    {
+      "dx": -1,
+      "dy": 0,
+    },
+    {
+      "dx": 0,
+      "dy": 1,
+    },
+    {
+      "dx": 0,
+      "dy": -1,
+    },
+    {
+      "dx": 1,
+      "dy": 1,
+    },
+    {
+      "dx": -1,
+      "dy": 1,
+    },
+    {
+      "dx": 1,
+      "dy": -1,
+    },
+    {
+      "dx": -1,
+      "dy": -1,
+    },
+  ],
+  "line": [
+    {
+      "dx": 0,
+      "dy": 0,
+    },
+    {
+      "dx": 1,
+      "dy": 0,
+    },
+    {
+      "dx": -1,
+      "dy": 0,
+    },
+    {
+      "dx": 2,
+      "dy": 0,
+    },
+    {
+      "dx": -2,
+      "dy": 0,
+    },
+    {
+      "dx": 3,
+      "dy": 0,
+    },
+    {
+      "dx": -3,
+      "dy": 0,
+    },
+    {
+      "dx": 4,
+      "dy": 0,
+    },
+    {
+      "dx": -4,
+      "dy": 0,
+    },
+  ],
+  "wedge": [
+    {
+      "dx": 0,
+      "dy": 0,
+    },
+    {
+      "dx": -1,
+      "dy": 1,
+    },
+    {
+      "dx": 1,
+      "dy": 1,
+    },
+    {
+      "dx": -2,
+      "dy": 2,
+    },
+    {
+      "dx": 0,
+      "dy": 2,
+    },
+    {
+      "dx": 2,
+      "dy": 2,
+    },
+    {
+      "dx": -3,
+      "dy": 3,
+    },
+    {
+      "dx": -1,
+      "dy": 3,
+    },
+    {
+      "dx": 1,
+      "dy": 3,
+    },
+  ],
+}
+`;
+
+exports[`useRTSHandlers golden master > keeps the module exports and returned keys 4`] = `
+[
+  "clientToSvg",
+  "commandMove",
+  "commandQueueMove",
+  "isTileOccupied",
+  "handleSvgMouseDown",
+  "handleSvgMouseMove",
+  "handleSvgMouseUp",
+  "handleTowerGarrison",
+  "handleTowerDeploy",
+  "handleGarrison",
+  "handleUngarrison",
+  "handleHeroAbility",
+  "handleBattleShout",
+  "handleHarvestBoon",
+  "handleBuyItem",
+  "handleDropItem",
+  "handleUsePotion",
+  "handleEarthquake",
+  "handleSwordsmanCharge",
+  "handleCavalrySprint",
+  "handleFarmhouseAction",
+  "handleWorkerCommand",
+  "handleResearch",
+  "handleAssistConstruction",
+  "handleRepairBuilding",
+  "handleAttackEnemyBarn",
+  "handleAttackEnemyTower",
+  "handleAttackEnemyWall",
+  "handleAttackGrunt",
+  "handleAttackSiege",
+  "handleAttackShaman",
+  "handleAttackNecromancer",
+  "handleAttackWitchDoctor",
+  "handleAttackWarchief",
+  "handleAttackWarlord",
+  "handleAttackLurker",
+  "handleAttackTroll",
+  "handleAttackSapper",
+  "handleAttackCreep",
+]
+`;
+
+exports[`useRTSHandlers golden master > memoized identities follow their dependencies 1`] = `
+"setDroppedItems <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setEnemyGrunts <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setEnemyNecromancers <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setEnemySappers <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setEnemyShamans <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setEnemySiege <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setEnemyTrolls <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setEnemyWarchiefs <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setEnemyWarlords <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setEnemyWitchDoctors <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setGarrisoned <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setHeroItems <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setPlacedBuildings <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setResources <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setWorkers <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setTrainingQueue <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setBuildMode <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setGhostTile <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setDragBox <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setMoveRing <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setTowerGarrison <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setHeroAbilityCooldown <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setHeroShoutCooldown <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setBattleShoutUntil <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setHarvestBoonCooldown <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setHarvestBoonActive <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setEarthquakeCooldown <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setEarthquakeEffect <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setFarmhouse <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setHeroRecruited <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setGuardTowerResearched <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setBarracksTech <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setBlacksmithUpgrades <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setRallyPoint <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setUpgrades <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setPatrolMode <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+setSelectedType <- rich: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+addFloatingText <- rich: commandMove handleTowerGarrison handleHeroAbility handleBattleShout handleHarvestBoon handleBuyItem handleUsePotion handleEarthquake handleSwordsmanCharge handleCavalrySprint handleFarmhouseAction handleWorkerCommand handleResearch handleAssistConstruction handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+farmhouse <- poor: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+farmhouse <- cooldowns: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+farmhouse <- rallyAndBuild: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+workers <- nothingSelected: handleHarvestBoon handleFarmhouseAction handleWorkerCommand handleResearch handleAssistConstruction handleRepairBuilding handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall handleAttackGrunt handleAttackSiege handleAttackShaman handleAttackNecromancer handleAttackWitchDoctor handleAttackWarchief handleAttackWarlord handleAttackLurker handleAttackTroll handleAttackSapper handleAttackCreep
+placedBuildings <- poor: isTileOccupied handleSvgMouseUp handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+buildMode <- rallyAndBuild: handleSvgMouseDown handleSvgMouseMove handleSvgMouseUp handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+resources <- poor: handleBuyItem handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+heroAbilityCooldown <- cooldowns: handleHeroAbility handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+heroShoutCooldown <- cooldowns: handleBattleShout handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+harvestBoonCooldown <- cooldowns: handleHarvestBoon handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+harvestBoonActive <- boonActive: handleHarvestBoon handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+earthquakeCooldown <- cooldowns: handleEarthquake handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+heroItems <- cooldowns: handleDropItem handleUsePotion handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+enemyBarnHp <- poor: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+heroRecruited <- cooldowns: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+guardTowerResearched <- cooldowns: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+barracksTech <- cooldowns: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+blacksmithUpgrades <- cooldowns: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+blacksmithUpgrades <- rallyAndBuild: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+trainingQueue <- cooldowns: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+rallyPoint <- rallyAndBuild: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+upgrades <- cooldowns: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall
+upgrades <- rallyAndBuild: handleFarmhouseAction handleWorkerCommand handleResearch handleAttackEnemyBarn handleAttackEnemyTower handleAttackEnemyWall"
+`;
+
+exports[`useRTSHandlers golden master > mouse down button 0 in the rich world 1`] = `
+"setDragBox@0({"start":{"x":43,"y":58},"end":{"x":43,"y":58}})
+  apply setDragBox: null->{"start":{"x":43,"y":58},"end":{"x":43,"y":58}}
+ref isDraggingRef=true
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > mouse down button 2 in the rich world 1`] = `
+"ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > mouse down then move then up in the rich world 1`] = `
+"setDragBox@0({"start":{"x":3,"y":-2},"end":{"x":3,"y":-2}})
+setDragBox@0(fn)
+setDragBox@0(fn)
+  apply setDragBox: null->{"start":{"x":3,"y":-2},"end":{"x":3,"y":-2}}
+  apply setDragBox: new{end:{"x":903,"y":598}}
+setWorkers@0(fn)
+  apply setDragBox: {"start":{"x":3,"y":-2},"end":{"x":903,"y":598}}->null
+setSelectedType@0("worker")
+  apply setWorkers: len 8->8 0:new{} 1:new{selected:false} 2:new{} 3:new{} 4:new{} 5:new{} 6:new{selected:false} 7:new{}
+  apply setSelectedType: null->"worker"
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > mouse move in the rich world 1`] = `
+"ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > mouse up -5000,-5000 b0 in the rich world 1`] = `
+"ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > mouse up 3,-1 b0 in the rich world 1`] = `
+"ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > mouse up 700,250 b0 in the rich world 1`] = `
+"ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > mouse up 800,400 b0 in the rich world 1`] = `
+"ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > mouse up 820,330 b2 in the rich world 1`] = `
+"ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > mouse up 2000,1500 b0 in the rich world 1`] = `
+"ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > repair building in the rich world 1`] = `
+"preventDefault
+stopPropagation
+setWorkers@0(fn)
+  apply setWorkers: len 8->8 0:new{movingTo:{"x":7,"y":5},path:[{"x":8,"y":4},{"x":9,"y":4}],repairing:{"buildingId":2},state:"moving"} 1:new{movingTo:{"x":8,"y":5},path:[{"x":9,"y":4}],repairing:{"buildingId":2},state:"moving"} 2:new{movingTo:{"x":7,"y":6},path:[{"x":8,"y":5},{"x":9,"y":4}],repairing:{"buildingId":2},state:"moving"} 3:new{movingTo:{"x":9,"y":7},path:[{"x":9,"y":6},{"x":9,"y":5},{"x":9,"y":4}],repairing:{"buildingId":2},state:"moving"} 6:new{movingTo:{"x":14,"y":14},path:[{"x":13,"y":13},{"x":12,"y":13},{"x":11,"y":13},{"x":10,"y":13},{"x":9,"y":12},{"x":9,"y":11},{"x":9,"y":10},{"x":9,"y":9},{"x":9,"y":8},{"x":9,"y":7},{"x":9,"y":6},{"x":9,"y":5},{"x":9,"y":4}],repairing:{"buildingId":2}}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > research ironWill in the rich world 1`] = `
+"ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > research sharperTools in the rich world 1`] = `
+"setResources@0(fn)
+setUpgrades@0(fn)
+  apply setResources: new{gold:4850,stone:4950}
+  apply setUpgrades: new{sharperTools:2}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > research swiftHarvest in the rich world 1`] = `
+"setResources@0(fn)
+setUpgrades@0(fn)
+  apply setResources: new{gold:4950,lumber:4925}
+  apply setUpgrades: new{swiftHarvest:1}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > swordsman charge in the rich world 1`] = `
+"Snd.charge
+addFloatingText@0 [7,7,"⚔️-80","#ef4444"]
+addFloatingText@0 [6,7,"⚡ Charge!","#fbbf24"]
+setEnemyGrunts@0(fn)
+setWorkers@0(fn)
+  apply setEnemyGrunts: len 3->3 0:new{hp:20}
+  apply setWorkers: len 8->8 2:new{chargeCooldown:12}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > tower deploy 1 in the rich world 1`] = `
+"ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > tower deploy 2 in the rich world 1`] = `
+"ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > tower deploy 9 in the rich world 1`] = `
+"ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > tower garrison 1 in the rich world 1`] = `
+"setWorkers@0(fn)
+setTowerGarrison@0(fn)
+setResources@0(fn)
+addFloatingText@0 [4,12,"+3 🏰","#22d3ee"]
+  apply setWorkers: len 8->5 0:new{id:4,x:8,y:8,hp:100,maxHp:100,unitType:"cavalry",xp:0,level:0} 1:new{id:5,x:4,y:4,unitType:"catapult"} 2:new{id:6,x:4,y:5,unitType:"trebuchet"} 3:new{id:7,x:15,y:15,movingTo:{"x":16,"y":16},state:"moving",unitType:"farmer",assistBuildId:3} 4:new{id:8,x:2,y:20,selected:false,unitType:"swordsman"}
+  apply setTowerGarrison: new{1:[{"id":1,"x":6,"y":6,"selected":false,"movingTo":null,"path":[],"gathering":null,"attacking":null,"repairing":null,"chargeCooldown":0,"sprintCooldown":0,"sprinting":false,"waypoints":[],"attackMove":false,"attackMoveTarget":null,"carrying":{"gold":0,"lumber":0,"stone":0},"state":"idle","group":null,"hp":60,"maxHp":150,"patrol":null,"holdPosition":false,"unitType":"hero","xp":100,"level":3},{"id":2,"x":7,"y":6,"selected":false,"movingTo":null,"path":[],"gathering":null,"attacking":null,"repairing":null,"chargeCooldown":0,"sprintCooldown":0,"sprinting":false,"waypoints":[],"attackMove":false,"attackMoveTarget":null,"carrying":{"gold":0,"lumber":0,"stone":0},"state":"idle","group":null,"hp":100,"maxHp":100,"patrol":null,"holdPosition":false,"unitType":"farmer","xp":0,"level":0},{"id":3,"x":6,"y":7,"selected":false,"movingTo":null,"path":[],"gathering":null,"attacking":null,"repairing":null,"chargeCooldown":0,"sprintCooldown":0,"sprinting":false,"waypoints":[],"attackMove":false,"attackMoveTarget":null,"carrying":{"gold":0,"lumber":0,"stone":0},"state":"idle","group":null,"hp":100,"maxHp":100,"patrol":null,"holdPosition":false,"unitType":"swordsman","xp":0,"level":0}]}
+  apply setResources: new{food:0}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > tower garrison 2 in the rich world 1`] = `
+"setWorkers@0(fn)
+setTowerGarrison@0(fn)
+setResources@0(fn)
+addFloatingText@0 [4,12,"+3 🏰","#22d3ee"]
+  apply setWorkers: len 8->5 0:new{id:4,x:8,y:8,hp:100,maxHp:100,unitType:"cavalry",xp:0,level:0} 1:new{id:5,x:4,y:4,unitType:"catapult"} 2:new{id:6,x:4,y:5,unitType:"trebuchet"} 3:new{id:7,x:15,y:15,movingTo:{"x":16,"y":16},state:"moving",unitType:"farmer",assistBuildId:3} 4:new{id:8,x:2,y:20,selected:false,unitType:"swordsman"}
+  apply setTowerGarrison: new{2:[{"id":1,"x":6,"y":6,"selected":false,"movingTo":null,"path":[],"gathering":null,"attacking":null,"repairing":null,"chargeCooldown":0,"sprintCooldown":0,"sprinting":false,"waypoints":[],"attackMove":false,"attackMoveTarget":null,"carrying":{"gold":0,"lumber":0,"stone":0},"state":"idle","group":null,"hp":60,"maxHp":150,"patrol":null,"holdPosition":false,"unitType":"hero","xp":100,"level":3},{"id":2,"x":7,"y":6,"selected":false,"movingTo":null,"path":[],"gathering":null,"attacking":null,"repairing":null,"chargeCooldown":0,"sprintCooldown":0,"sprinting":false,"waypoints":[],"attackMove":false,"attackMoveTarget":null,"carrying":{"gold":0,"lumber":0,"stone":0},"state":"idle","group":null,"hp":100,"maxHp":100,"patrol":null,"holdPosition":false,"unitType":"farmer","xp":0,"level":0},{"id":3,"x":6,"y":7,"selected":false,"movingTo":null,"path":[],"gathering":null,"attacking":null,"repairing":null,"chargeCooldown":0,"sprintCooldown":0,"sprinting":false,"waypoints":[],"attackMove":false,"attackMoveTarget":null,"carrying":{"gold":0,"lumber":0,"stone":0},"state":"idle","group":null,"hp":100,"maxHp":100,"patrol":null,"holdPosition":false,"unitType":"swordsman","xp":0,"level":0}]}
+  apply setResources: new{food:0}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > tower garrison 9 in the rich world 1`] = `
+"setWorkers@0(fn)
+setTowerGarrison@0(fn)
+setResources@0(fn)
+addFloatingText@0 [4,12,"+3 🏰","#22d3ee"]
+  apply setWorkers: len 8->5 0:new{id:4,x:8,y:8,hp:100,maxHp:100,unitType:"cavalry",xp:0,level:0} 1:new{id:5,x:4,y:4,unitType:"catapult"} 2:new{id:6,x:4,y:5,unitType:"trebuchet"} 3:new{id:7,x:15,y:15,movingTo:{"x":16,"y":16},state:"moving",unitType:"farmer",assistBuildId:3} 4:new{id:8,x:2,y:20,selected:false,unitType:"swordsman"}
+  apply setTowerGarrison: new{9:[{"id":1,"x":6,"y":6,"selected":false,"movingTo":null,"path":[],"gathering":null,"attacking":null,"repairing":null,"chargeCooldown":0,"sprintCooldown":0,"sprinting":false,"waypoints":[],"attackMove":false,"attackMoveTarget":null,"carrying":{"gold":0,"lumber":0,"stone":0},"state":"idle","group":null,"hp":60,"maxHp":150,"patrol":null,"holdPosition":false,"unitType":"hero","xp":100,"level":3},{"id":2,"x":7,"y":6,"selected":false,"movingTo":null,"path":[],"gathering":null,"attacking":null,"repairing":null,"chargeCooldown":0,"sprintCooldown":0,"sprinting":false,"waypoints":[],"attackMove":false,"attackMoveTarget":null,"carrying":{"gold":0,"lumber":0,"stone":0},"state":"idle","group":null,"hp":100,"maxHp":100,"patrol":null,"holdPosition":false,"unitType":"farmer","xp":0,"level":0},{"id":3,"x":6,"y":7,"selected":false,"movingTo":null,"path":[],"gathering":null,"attacking":null,"repairing":null,"chargeCooldown":0,"sprintCooldown":0,"sprinting":false,"waypoints":[],"attackMove":false,"attackMoveTarget":null,"carrying":{"gold":0,"lumber":0,"stone":0},"state":"idle","group":null,"hp":100,"maxHp":100,"patrol":null,"holdPosition":false,"unitType":"swordsman","xp":0,"level":0}]}
+  apply setResources: new{food:0}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > ungarrison in the rich world 1`] = `
+"ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > use potion in the rich world 1`] = `
+"setWorkers@0(fn)
+setHeroItems@0(fn)
+addFloatingText@0 [6,6,"🧪 +75 HP","#4ade80"]
+Snd.ability
+  apply setWorkers: len 8->8 0:new{hp:135}
+  apply setHeroItems: len 1->1 
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > worker command gather in the rich world 1`] = `
+"ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={"2":801,"7":802}
+ref attackTimeoutsRef={"3":803}"
+`;
+
+exports[`useRTSHandlers golden master > worker command stop in the rich world 1`] = `
+"clearTimeout 801
+clearTimeout 802
+clearTimeout 803
+setPatrolMode@0(false)
+setWorkers@0(fn)
+  apply setPatrolMode: null->false
+  apply setWorkers: len 8->8 0:new{} 1:new{} 2:new{} 3:new{} 4:new{} 5:new{} 6:new{movingTo:null,state:"idle"}
+ref isDraggingRef=false
+ref buildingIdRef=40
+ref dropItemIdRef=70
+ref harvestBoonRef=false
+ref gatherTimeoutsRef={}
+ref attackTimeoutsRef={}"
+`;

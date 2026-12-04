@@ -107,7 +107,7 @@ function diffRecord(a: unknown, b: unknown): string {
   return `new{${keys.map(k => `${k}:${show(rb[k])}`).join(',')}}`;
 }
 
-function diffValue(prev: unknown, next: unknown): string {
+export function diffValue(prev: unknown, next: unknown): string {
   if (prev === next) return 'same-ref';
   if (Array.isArray(prev) && Array.isArray(next)) {
     const parts = next
