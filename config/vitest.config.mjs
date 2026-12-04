@@ -19,6 +19,9 @@ export default defineConfig({
     globals: true,
     // Use jsdom for React component testing
     environment: 'jsdom',
+    // The golden-master suites share the workers; under coverage on a loaded
+    // machine the seeded tickWorkers case runs close to the 5 s default.
+    testTimeout: 20_000,
     // Setup files to run before tests
     setupFiles: ['./config/vitest.setup.ts'],
     // Include test files in app, components, lib, and hooks directories

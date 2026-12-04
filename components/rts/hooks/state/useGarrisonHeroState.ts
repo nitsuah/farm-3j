@@ -1,0 +1,92 @@
+import { useState, useEffect, useRef } from 'react';
+
+import type { WorkerState } from '../../RTSUI';
+import { useSecondCountdown } from './useSecondCountdown';
+
+// Barn and tower garrisons, the hero and hero abilities.
+export function useGarrisonHeroState() {
+  // ---- Garrison ----
+  const [garrisoned, setGarrisoned] = useState<WorkerState[]>([]);
+  const garrisonedRef = useRef(garrisoned);
+  useEffect(() => {
+    garrisonedRef.current = garrisoned;
+  }, [garrisoned]);
+
+  // Tower garrison: maps tower building id → garrisoned units (max 3)
+  const [towerGarrison, setTowerGarrison] = useState<
+    Record<number, WorkerState[]>
+  >({});
+  const towerGarrisonRef = useRef(towerGarrison);
+  useEffect(() => {
+    towerGarrisonRef.current = towerGarrison;
+  }, [towerGarrison]);
+
+  // ---- Hero state ----
+  const [heroRecruited, setHeroRecruited] = useState(false);
+  const [heroReviveAt, setHeroReviveAt] = useState<number | null>(null);
+  const [heroReviveCountdown, setHeroReviveCountdown] = useState(0);
+  const heroXpRef = useRef<{ xp: number; level: number } | null>(null);
+  const [heroAbilityCooldown, setHeroAbilityCooldown] = useState(0);
+  useSecondCountdown(heroAbilityCooldown > 0, setHeroAbilityCooldown);
+  const [heroShoutCooldown, setHeroShoutCooldown] = useState(0);
+  useSecondCountdown(heroShoutCooldown > 0, setHeroShoutCooldown);
+
+  // ---- Battle shout ----
+  const [battleShoutUntil, setBattleShoutUntil] = useState(0);
+  const battleShoutUntilRef = useRef(0);
+  useEffect(() => {
+    battleShoutUntilRef.current = battleShoutUntil;
+  }, [battleShoutUntil]);
+
+  // ---- Harvest boon / earthquake ----
+  const [harvestBoonCooldown, setHarvestBoonCooldown] = useState(0);
+  const [harvestBoonActive, setHarvestBoonActive] = useState(false);
+  const [earthquakeCooldown, setEarthquakeCooldown] = useState(0);
+  const [earthquakeEffect, setEarthquakeEffect] = useState<{
+    x: number;
+    y: number;
+    at: number;
+  } | null>(null);
+  const harvestBoonRef = useRef(false);
+  useEffect(() => {
+    harvestBoonRef.current = harvestBoonActive;
+  }, [harvestBoonActive]);
+  useSecondCountdown(harvestBoonCooldown > 0, setHarvestBoonCooldown);
+  useSecondCountdown(earthquakeCooldown > 0, setEarthquakeCooldown);
+
+  return {
+    // Garrison
+    garrisoned,
+    setGarrisoned,
+    garrisonedRef,
+    towerGarrison,
+    setTowerGarrison,
+    towerGarrisonRef,
+    // Hero
+    heroRecruited,
+    setHeroRecruited,
+    heroReviveAt,
+    setHeroReviveAt,
+    heroReviveCountdown,
+    setHeroReviveCountdown,
+    heroXpRef,
+    heroAbilityCooldown,
+    setHeroAbilityCooldown,
+    heroShoutCooldown,
+    setHeroShoutCooldown,
+    // Battle shout
+    battleShoutUntil,
+    setBattleShoutUntil,
+    battleShoutUntilRef,
+    // Harvest boon / earthquake
+    harvestBoonCooldown,
+    setHarvestBoonCooldown,
+    harvestBoonActive,
+    setHarvestBoonActive,
+    harvestBoonRef,
+    earthquakeCooldown,
+    setEarthquakeCooldown,
+    earthquakeEffect,
+    setEarthquakeEffect,
+  };
+}

@@ -1,0 +1,3087 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`RTSMap golden master > builds minimap data from living entities only 1`] = `
+[
+  "workers [{"x":3,"y":3,"selected":true},{"x":4,"y":3,"selected":false},{"x":3,"y":4,"selected":false},{"x":4,"y":4,"selected":false},{"x":5,"y":3,"selected":false}]",
+  "grunts [{"x":1,"y":2},{"x":3,"y":4}]",
+  "enemyBarnAlive false",
+  "buildings []",
+  "creepCamps [{"x":2,"y":14,"cleared":true},{"x":14,"y":2,"cleared":false},{"x":6,"y":6,"cleared":false},{"x":17,"y":8,"cleared":false},{"x":8,"y":17,"cleared":false},{"x":20,"y":14,"cleared":false},{"x":14,"y":20,"cleared":false}]",
+  "enemyTowers [{"x":1,"y":2}]",
+  "goldNodes [{"x":1,"y":2}]",
+  "stoneNodes [{"x":1,"y":2}]",
+  "treeNodes [{"x":1,"y":2}]",
+  "warRams [{"x":1,"y":2}]",
+  "shamans [{"x":1,"y":2}]",
+  "trolls [{"x":1,"y":2}]",
+  "sappers [{"x":1,"y":2}]",
+  "witchDoctors [{"x":1,"y":2}]",
+  "warchiefs [{"x":1,"y":2}]",
+  "fogExplored #89013830c107de63 (701 chars)",
+  "attackPings []",
+  "enemyWalls [{"x":1,"y":2}]",
+  "lootCrates [{"x":1,"y":2},{"x":3,"y":4}]",
+  "droppedItems [{"x":1,"y":2},{"x":3,"y":4}]",
+  "warlords [{"x":1,"y":2}]",
+  "lurkers [{"x":1,"y":2}]",
+]
+`;
+
+exports[`RTSMap golden master > cancels placement and drags from the page and the map > dragging 1`] = `"{"start":{"x":1,"y":1},"end":{"x":9,"y":9}}"`;
+
+exports[`RTSMap golden master > cancels placement and drags from the page and the map > modes 1`] = `
+[
+  "page#85120ce1f0f44c20",
+  "- <span style="color: rgb(71, 85, 105); font-size: 10px; font-weight: 400;">WASD pan · scroll zoom · Ctrl+click sel · P patrol · A atk-move · H hold · C charge · S sprint · F farmer · Q sword · R cav · G garrison · E quake</span>",
+  "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">svg#c9172a3a56c153a5 200282</div>",
+  "+ <span style="color: rgb(248, 113, 113); background: rgba(239, 68, 68, 0.2); padding: 0px 8px; border-radius: 4px;">⚔️ Atk-Move · RClick dest · Esc</span>",
+  "+ <div style="position: absolute; top: 56px; left: 8px; z-index: 15; display: flex; gap: 6px;">",
+  "+ <button type="button" style="background: rgba(15, 23, 42, 0.9); border: 1px solid rgb(217, 119, 6); color: rgb(253, 230, 138); padding: 2px 10px; border-radius: 4px; font-size: 13px; cursor: pointer;">[1] ×2</button>",
+  "+ <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">svg#b43734122f86c008 199205</div>",
+  "+ <div style="position: absolute; top: 44px; left: 50%; transform: translateX(-50%); display: flex; gap: 4px; z-index: 30; pointer-events: none;">",
+  "+ <div style="background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(99, 102, 241, 0.5); border-radius: 5px; padding: 2px 6px; display: flex; flex-direction: column; align-items: center; min-width: 32px;">",
+  "+ <span style="color: rgb(165, 180, 252); font-size: 11px; font-weight: 700;">1</span>",
+  "+ <span style="color: rgb(226, 232, 240); font-size: 10px;">2u</span>",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+]
+`;
+
+exports[`RTSMap golden master > cancels placement and drags from the page and the map > placing 1`] = `
+[
+  "page#671799126fb24504",
+  "- <span style="color: rgb(71, 85, 105); font-size: 10px; font-weight: 400;">WASD pan · scroll zoom · Ctrl+click sel · P patrol · A atk-move · H hold · C charge · S sprint · F farmer · Q sword · R cav · G garrison · E quake</span>",
+  "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">svg#c9172a3a56c153a5 200282</div>",
+  "+ <span style="color: rgb(252, 211, 77); background: rgba(217, 119, 6, 0.3); padding: 0px 8px; border-radius: 4px;">Placing Palisade Wall · Click · Esc cancel</span>",
+  "+ <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">svg#8bf1586336cb218b 201791</div>",
+  "+ <div class="flex items-center gap-3">",
+  "+ <span class="text-sm text-amber-300">Placing Palisade Wall — click map to place, Esc to cancel</span>",
+  "+ </div>",
+]
+`;
+
+exports[`RTSMap golden master > ends the game once: defeat > calls 1`] = `
+[
+  "sound stopAmbient",
+  "saveHighScore {"wave":6,"kills":0,"result":"defeat","gold":88,"time":65,"date":"1/15/2026"}",
+  "sound defeat",
+  "sound stopAmbient",
+]
+`;
+
+exports[`RTSMap golden master > ends the game once: defeat > mounts 1`] = `
+[
+  "-MinimapPanel",
+]
+`;
+
+exports[`RTSMap golden master > ends the game once: defeat > nodes 1`] = `"41c3d5f1ea0f0d00"`;
+
+exports[`RTSMap golden master > ends the game once: defeat > overlay 1`] = `
+[
+  "gameEndTime: 1768478465400",
+  "gameOver: "defeat"",
+  "isDemo: false",
+  "killCount: 3",
+  "onNewGame: "undefined"",
+  "placedBuildings: state.placedBuildings",
+  "slot: 0",
+  "startTimeRef: { current: 1768478400000 }",
+  "totalGold: 88",
+  "totalLumber: 0",
+  "totalStone: 0",
+  "wave: 6",
+  "workers: state.workers",
+]
+`;
+
+exports[`RTSMap golden master > ends the game once: defeat > page 1`] = `
+[
+  "page#e1ff0b1c7b348c0a",
+  "- <div style="position: absolute; top: 38%; left: 50%; transform: translateX(-50%); background: rgba(0, 0, 0, 0.75); color: rgb(253, 230, 138); font-size: 20px; font-weight: 800; padding: 12px 36px; border-radius: 14px; z-index: 35; pointer-events: none; border: 2px solid rgba(251, 191, 36, 0.5); letter-spacing: 1px; text-align: center;">⏸ PAUSED<br>",
+  "- <span style="font-size: 12px; font-weight: 400; color: rgb(148, 163, 184);">Click ▶ Start to begin</span>",
+  "- <div style="position: absolute; top: 0px; left: 0px; width: 100%; background: rgba(15, 23, 42, 0.97); color: rgb(255, 255, 255); z-index: 20; border-bottom: 2px solid rgb(217, 119, 6); font-weight: 700; padding: 4px 8px; display: flex; flex-direction: column; gap: 3px;">",
+  "- <span style="color: rgb(253, 230, 138); background: none; padding: 0px 6px; border-radius: 5px; font-size: 13px; display: flex; align-items: center; gap: 3px;">☀️<span style="display: inline-block; width: 28px; height: 3px; background: rgb(30, 41, 59); border-radius: 2px; vertical-align: middle;">",
+  "- <span style="display: block; width: 100%; height: 100%; background: rgb(251, 191, 36); border-radius: 2px;">",
+  "- <span style="color: rgb(71, 85, 105);">🕐0:00</span>",
+  "- <div style="position: absolute; top: 52px; right: 8px; z-index: 30; background: rgba(10, 12, 24, 0.92); border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 6px; padding: 3px; box-shadow: rgba(0, 0, 0, 0.7) 0px 2px 12px; pointer-events: none;">svg#3f5a7186aec99dca 102375<div style="text-align: center; font-size: 9px; color: rgb(71, 85, 105); margin-top: 1px; letter-spacing: 1px;">MINIMAP</div>",
+  "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">svg#c9172a3a56c153a5 200282</div>",
+  "- </div>svg#284ef6fbdbbfb8bd 54896<div class="mt-0.5 flex flex-wrap gap-x-2 text-[10px] text-slate-500">",
+  "+ <div class="absolute inset-0 z-50 flex flex-col items-center justify-center" style="background: rgba(0, 0, 0, 0.88);">",
+  "+ <div class="mb-3 text-7xl">💀</div>",
+  "+ <div class="mb-1 text-4xl font-bold" style="color: rgb(239, 68, 68);">Defeat!</div>",
+  "+ <div class="mb-6 text-base text-slate-400">Your barn was destroyed by enemy forces.</div>",
+  "+ <div style="background: rgba(15, 23, 42, 0.9); border: 2px solid rgba(239, 68, 68, 0.19); border-radius: 16px; padding: 20px 40px; margin-bottom: 16px; min-width: 320px;">",
+  "+ <div style="color: rgb(239, 68, 68); font-weight: 800; font-size: 13px; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 14px; text-align: center;">Battle Report</div>",
+  "+ <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px 32px;">",
+  "+ <div>",
+  "+ <div style="color: rgb(100, 116, 139); font-size: 11px; text-transform: uppercase; letter-spacing: 1px;">Waves Survived</div>",
+  "+ <div style="color: rgb(249, 115, 22); font-size: 22px; font-weight: 700;">6</div>",
+  "+ <div>",
+  "+ <div style="color: rgb(100, 116, 139); font-size: 11px; text-transform: uppercase; letter-spacing: 1px;">Grunts Killed</div>",
+  "+ <div style="color: rgb(74, 222, 128); font-size: 22px; font-weight: 700;">0</div>",
+  "+ <div>",
+  "+ <div style="color: rgb(100, 116, 139); font-size: 11px; text-transform: uppercase; letter-spacing: 1px;">Gold Mined</div>",
+  "+ <div style="color: rgb(253, 230, 138); font-size: 22px; font-weight: 700;">88🪙</div>",
+  "+ <div>",
+  "+ <div style="color: rgb(100, 116, 139); font-size: 11px; text-transform: uppercase; letter-spacing: 1px;">Lumber Cut</div>",
+  "+ <div style="color: rgb(187, 247, 208); font-size: 22px; font-weight: 700;">0🌲</div>",
+  "+ <div>",
+  "+ <div style="color: rgb(100, 116, 139); font-size: 11px; text-transform: uppercase; letter-spacing: 1px;">Stone Mined</div>",
+  "+ <div style="color: rgb(203, 213, 225); font-size: 22px; font-weight: 700;">0🪨</div>",
+  "+ <div>",
+  "+ <div style="color: rgb(100, 116, 139); font-size: 11px; text-transform: uppercase; letter-spacing: 1px;">Buildings</div>",
+  "+ <div style="color: rgb(167, 139, 250); font-size: 22px; font-weight: 700;">0</div>",
+  "+ <div>",
+  "+ <div style="color: rgb(100, 116, 139); font-size: 11px; text-transform: uppercase; letter-spacing: 1px;">Survivors</div>",
+  "+ <div style="color: rgb(56, 189, 248); font-size: 22px; font-weight: 700;">5</div>",
+  "+ <div>",
+  "+ <div style="color: rgb(100, 116, 139); font-size: 11px; text-transform: uppercase; letter-spacing: 1px;">Time</div>",
+  "+ <div style="color: rgb(148, 163, 184); font-size: 22px; font-weight: 700;">1:05</div>",
+  "+ <button type="button" class="rounded-lg border-2 border-amber-500 bg-amber-500/20 px-8 py-3 text-lg text-amber-200 hover:bg-amber-500/40">Play Again</button>",
+  "+ <div style="position: absolute; top: 0px; left: 0px; width: 100%; background: rgba(10, 8, 30, 0.97); color: rgb(255, 255, 255); z-index: 20; border-bottom: 2px solid rgb(99, 102, 241); font-weight: 700; padding: 4px 8px; display: flex; flex-direction: column; gap: 3px;">",
+  "+ <span style="color: rgb(165, 180, 252); background: rgba(30, 20, 80, 0.7); padding: 0px 6px; border-radius: 5px; font-size: 13px; display: flex; align-items: center; gap: 3px;">🌙<span style="display: inline-block; width: 28px; height: 3px; background: rgb(30, 41, 59); border-radius: 2px; vertical-align: middle;">",
+  "+ <span style="display: block; width: 88.3333%; height: 100%; background: rgb(99, 102, 241); border-radius: 2px;">",
+  "+ <span style="color: rgb(249, 115, 22); background: rgba(249, 115, 22, 0.15); padding: 0px 6px; border-radius: 4px;">Wave 6</span>",
+  "+ <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">svg#4a8c7f80677c09f2 201134</div>",
+  "+ </div>",
+  "+ </div>svg#0a6dae4fb27d56f5 54990<div class="mt-0.5 flex flex-wrap gap-x-2 text-[10px] text-slate-500">",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+]
+`;
+
+exports[`RTSMap golden master > ends the game once: victory > calls 1`] = `
+[
+  "sound stopAmbient",
+  "saveHighScore {"wave":6,"kills":0,"result":"victory","gold":88,"time":65,"date":"1/15/2026"}",
+  "sound victory",
+  "sound stopAmbient",
+]
+`;
+
+exports[`RTSMap golden master > ends the game once: victory > mounts 1`] = `
+[
+  "-MinimapPanel",
+]
+`;
+
+exports[`RTSMap golden master > ends the game once: victory > nodes 1`] = `"41c3d5f1ea0f0d00"`;
+
+exports[`RTSMap golden master > ends the game once: victory > overlay 1`] = `
+[
+  "gameEndTime: 1768478465400",
+  "gameOver: "victory"",
+  "isDemo: false",
+  "killCount: 3",
+  "onNewGame: "undefined"",
+  "placedBuildings: state.placedBuildings",
+  "slot: 0",
+  "startTimeRef: { current: 1768478400000 }",
+  "totalGold: 88",
+  "totalLumber: 0",
+  "totalStone: 0",
+  "wave: 6",
+  "workers: state.workers",
+]
+`;
+
+exports[`RTSMap golden master > ends the game once: victory > page 1`] = `
+[
+  "page#4132a4a7c58510b4",
+  "- <div style="position: absolute; top: 38%; left: 50%; transform: translateX(-50%); background: rgba(0, 0, 0, 0.75); color: rgb(253, 230, 138); font-size: 20px; font-weight: 800; padding: 12px 36px; border-radius: 14px; z-index: 35; pointer-events: none; border: 2px solid rgba(251, 191, 36, 0.5); letter-spacing: 1px; text-align: center;">⏸ PAUSED<br>",
+  "- <span style="font-size: 12px; font-weight: 400; color: rgb(148, 163, 184);">Click ▶ Start to begin</span>",
+  "- <div style="position: absolute; top: 0px; left: 0px; width: 100%; background: rgba(15, 23, 42, 0.97); color: rgb(255, 255, 255); z-index: 20; border-bottom: 2px solid rgb(217, 119, 6); font-weight: 700; padding: 4px 8px; display: flex; flex-direction: column; gap: 3px;">",
+  "- <span style="color: rgb(253, 230, 138); background: none; padding: 0px 6px; border-radius: 5px; font-size: 13px; display: flex; align-items: center; gap: 3px;">☀️<span style="display: inline-block; width: 28px; height: 3px; background: rgb(30, 41, 59); border-radius: 2px; vertical-align: middle;">",
+  "- <span style="display: block; width: 100%; height: 100%; background: rgb(251, 191, 36); border-radius: 2px;">",
+  "- <span style="color: rgb(71, 85, 105);">🕐0:00</span>",
+  "- <div style="position: absolute; top: 52px; right: 8px; z-index: 30; background: rgba(10, 12, 24, 0.92); border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 6px; padding: 3px; box-shadow: rgba(0, 0, 0, 0.7) 0px 2px 12px; pointer-events: none;">svg#3f5a7186aec99dca 102375<div style="text-align: center; font-size: 9px; color: rgb(71, 85, 105); margin-top: 1px; letter-spacing: 1px;">MINIMAP</div>",
+  "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">svg#c9172a3a56c153a5 200282</div>",
+  "- </div>svg#284ef6fbdbbfb8bd 54896<div class="mt-0.5 flex flex-wrap gap-x-2 text-[10px] text-slate-500">",
+  "+ <div class="absolute inset-0 z-50 flex flex-col items-center justify-center" style="background: rgba(0, 0, 0, 0.88);">",
+  "+ <div class="mb-3 text-7xl">🏆</div>",
+  "+ <div class="mb-1 text-4xl font-bold" style="color: rgb(251, 191, 36);">Victory!</div>",
+  "+ <div class="mb-6 text-base text-slate-400">The enemy farm has fallen.</div>",
+  "+ <div style="background: rgba(15, 23, 42, 0.9); border: 2px solid rgba(251, 191, 36, 0.19); border-radius: 16px; padding: 20px 40px; margin-bottom: 16px; min-width: 320px;">",
+  "+ <div style="color: rgb(251, 191, 36); font-weight: 800; font-size: 13px; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 14px; text-align: center;">Battle Report</div>",
+  "+ <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px 32px;">",
+  "+ <div>",
+  "+ <div style="color: rgb(100, 116, 139); font-size: 11px; text-transform: uppercase; letter-spacing: 1px;">Waves Survived</div>",
+  "+ <div style="color: rgb(249, 115, 22); font-size: 22px; font-weight: 700;">6</div>",
+  "+ <div>",
+  "+ <div style="color: rgb(100, 116, 139); font-size: 11px; text-transform: uppercase; letter-spacing: 1px;">Grunts Killed</div>",
+  "+ <div style="color: rgb(74, 222, 128); font-size: 22px; font-weight: 700;">0</div>",
+  "+ <div>",
+  "+ <div style="color: rgb(100, 116, 139); font-size: 11px; text-transform: uppercase; letter-spacing: 1px;">Gold Mined</div>",
+  "+ <div style="color: rgb(253, 230, 138); font-size: 22px; font-weight: 700;">88🪙</div>",
+  "+ <div>",
+  "+ <div style="color: rgb(100, 116, 139); font-size: 11px; text-transform: uppercase; letter-spacing: 1px;">Lumber Cut</div>",
+  "+ <div style="color: rgb(187, 247, 208); font-size: 22px; font-weight: 700;">0🌲</div>",
+  "+ <div>",
+  "+ <div style="color: rgb(100, 116, 139); font-size: 11px; text-transform: uppercase; letter-spacing: 1px;">Stone Mined</div>",
+  "+ <div style="color: rgb(203, 213, 225); font-size: 22px; font-weight: 700;">0🪨</div>",
+  "+ <div>",
+  "+ <div style="color: rgb(100, 116, 139); font-size: 11px; text-transform: uppercase; letter-spacing: 1px;">Buildings</div>",
+  "+ <div style="color: rgb(167, 139, 250); font-size: 22px; font-weight: 700;">0</div>",
+  "+ <div>",
+  "+ <div style="color: rgb(100, 116, 139); font-size: 11px; text-transform: uppercase; letter-spacing: 1px;">Survivors</div>",
+  "+ <div style="color: rgb(56, 189, 248); font-size: 22px; font-weight: 700;">5</div>",
+  "+ <div>",
+  "+ <div style="color: rgb(100, 116, 139); font-size: 11px; text-transform: uppercase; letter-spacing: 1px;">Time</div>",
+  "+ <div style="color: rgb(148, 163, 184); font-size: 22px; font-weight: 700;">1:05</div>",
+  "+ <button type="button" class="rounded-lg border-2 border-amber-500 bg-amber-500/20 px-8 py-3 text-lg text-amber-200 hover:bg-amber-500/40">Play Again</button>",
+  "+ <div style="position: absolute; top: 0px; left: 0px; width: 100%; background: rgba(10, 8, 30, 0.97); color: rgb(255, 255, 255); z-index: 20; border-bottom: 2px solid rgb(99, 102, 241); font-weight: 700; padding: 4px 8px; display: flex; flex-direction: column; gap: 3px;">",
+  "+ <span style="color: rgb(165, 180, 252); background: rgba(30, 20, 80, 0.7); padding: 0px 6px; border-radius: 5px; font-size: 13px; display: flex; align-items: center; gap: 3px;">🌙<span style="display: inline-block; width: 28px; height: 3px; background: rgb(30, 41, 59); border-radius: 2px; vertical-align: middle;">",
+  "+ <span style="display: block; width: 88.3333%; height: 100%; background: rgb(99, 102, 241); border-radius: 2px;">",
+  "+ <span style="color: rgb(249, 115, 22); background: rgba(249, 115, 22, 0.15); padding: 0px 6px; border-radius: 4px;">Wave 6</span>",
+  "+ <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">svg#4a8c7f80677c09f2 201134</div>",
+  "+ </div>",
+  "+ </div>svg#0a6dae4fb27d56f5 54990<div class="mt-0.5 flex flex-wrap gap-x-2 text-[10px] text-slate-500">",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+]
+`;
+
+exports[`RTSMap golden master > exports the same names 1`] = `
+[
+  "BUILDING_REQUIRES:object",
+  "default:function",
+]
+`;
+
+exports[`RTSMap golden master > exports the same names 2`] = `"{"barracks":"farmhouse","stable":"barracks","blacksmith":"barracks","siegeWorkshop":"blacksmith","ballista":"watchtower","supplyStore":"market"}"`;
+
+exports[`RTSMap golden master > first render: demo > AlertsOverlay 1`] = `
+[
+  "gameOver: null",
+  "gameSpeed: 0",
+  "playerBarnHp: 300",
+  "underAttack: false",
+  "waveAnnouncement: null",
+  "wavePreview: null",
+]
+`;
+
+exports[`RTSMap golden master > first render: demo > BuffIndicators 1`] = `
+[
+  "dayPhase: "day"",
+  "phaseAnnouncement: null",
+  "shrinePlentyBuff: false",
+  "shrineWarBuff: false",
+]
+`;
+
+exports[`RTSMap golden master > first render: demo > ControlGroupBar 1`] = `
+[
+  "controlGroups: {}",
+  "workers: state.workers",
+]
+`;
+
+exports[`RTSMap golden master > first render: demo > ControlGroupChips 1`] = `
+[
+  "controlGroups: {}",
+  "setSelectedType: local fn",
+  "setWorkers: state.setWorkers",
+]
+`;
+
+exports[`RTSMap golden master > first render: demo > DamageLogPanel 1`] = `
+[
+  "damageLog: []",
+  "damageLogOpen: false",
+  "idleWorkerIndexRef: { current: 0 }",
+  "setCamera: local fn",
+  "setDamageLog: local fn",
+  "setDamageLogOpen: local fn",
+  "setSelectedType: local fn",
+  "setWorkers: state.setWorkers",
+  "svgRef: { current: "<svg>" }",
+  "underAttack: false",
+  "workers: state.workers",
+]
+`;
+
+exports[`RTSMap golden master > first render: demo > GameOverOverlay 1`] = `
+[
+  "gameEndTime: null",
+  "gameOver: null",
+  "isDemo: true",
+  "killCount: 0",
+  "onNewGame: "undefined"",
+  "placedBuildings: state.placedBuildings",
+  "slot: -1",
+  "startTimeRef: { current: 1768478400000 }",
+  "totalGold: 0",
+  "totalLumber: 0",
+  "totalStone: 0",
+  "wave: 0",
+  "workers: state.workers",
+]
+`;
+
+exports[`RTSMap golden master > first render: demo > MapRenderer 1`] = `
+[
+  "buildMode: null",
+  "buildingsLayer: { anySelected: true, handleAssistConstruction: handlers.handleAssistConstruction, handleFarmhouseAction: handlers.handleFarmhouseAction, handleRepairBuilding: handlers.handleRepairBuilding, handleTowerGarrison: handlers.handleTowerGarrison, placedBuildings: state.placedBuildings, resources: state.resources, selectedBuildingId: null, setSelectedBuildingId: local fn, setSelectedType: local fn, setWorkers: state.setWorkers, towerGarrison: state.towerGarrison, trapTriggeredRef: state.trapTriggeredRef, workers: state.workers }",
+  "camera: { x: 0, y: 0 }",
+  "effectsLayer: { chickens: #3c78a272f035749b (161 chars), dayPhase: "day", dragBox: null, earthquakeEffect: null, floatingTexts: [], fogExplored: state.fogExplored, fogVisible: state.fogVisible, moveRing: null, projectiles: [], viewBoxH: 1800, viewBoxW: 3400, workers: state.workers }",
+  "enemyBaseLayer: { anySelected: true, enemyBarnHp: 200, enemyTowers: state.enemyTowers, enemyWalls: state.enemyWalls, fogVisible: state.fogVisible, handleAttackEnemyBarn: handlers.handleAttackEnemyBarn, handleAttackEnemyTower: handlers.handleAttackEnemyTower, handleAttackEnemyWall: handlers.handleAttackEnemyWall }",
+  "enemyEliteLayer: { anySelected: true, enemyTrolls: state.enemyTrolls, enemyWarchiefs: state.enemyWarchiefs, enemyWarlords: state.enemyWarlords, fogVisible: state.fogVisible, handleAttackTroll: handlers.handleAttackTroll, handleAttackWarchief: handlers.handleAttackWarchief, handleAttackWarlord: handlers.handleAttackWarlord }",
+  "enemyGruntsLayer: { anySelected: true, commandMove: handlers.commandMove, droppedItems: state.droppedItems, enemyGrunts: state.enemyGrunts, enemyLurkers: state.enemyLurkers, fogVisible: state.fogVisible, gruntHitRef: state.gruntHitRef, handleAttackGrunt: handlers.handleAttackGrunt, handleAttackLurker: handlers.handleAttackLurker, lootCrates: state.lootCrates }",
+  "enemySiegeCastersLayer: { anySelected: true, enemyNecromancers: state.enemyNecromancers, enemySappers: state.enemySappers, enemyShamans: state.enemyShamans, enemySiege: state.enemySiege, enemyWitchDoctors: state.enemyWitchDoctors, fogVisible: state.fogVisible, handleAttackNecromancer: handlers.handleAttackNecromancer, handleAttackSapper: handlers.handleAttackSapper, handleAttackShaman: handlers.handleAttackShaman, handleAttackSiege: handlers.handleAttackSiege, handleAttackWitchDoctor: handlers.handleAttackWitchDoctor }",
+  "neutralLayer: { anySelected: true, capturedShrines: state.capturedShrines, clearedCamps: state.clearedCamps, deadGruntPositions: state.deadGruntPositions, fogVisible: state.fogVisible, handleAttackCreep: handlers.handleAttackCreep, neutralCreeps: state.neutralCreeps, shrineCapturing: null }",
+  "onSvgMouseDown: handlers.handleSvgMouseDown",
+  "onSvgMouseLeave: local fn",
+  "onSvgMouseMove: handlers.handleSvgMouseMove",
+  "onSvgMouseUp: handlers.handleSvgMouseUp",
+  "overlayRingsLayer: { buildMode: null, enemySiege: state.enemySiege, enemyTowers: state.enemyTowers, enemyTrolls: state.enemyTrolls, enemyWarchiefs: state.enemyWarchiefs, fogVisible: state.fogVisible, ghostTile: null, guardTowerResearched: false, isTileOccupied: handlers.isTileOccupied, placedBuildings: state.placedBuildings }",
+  "playerBarnLayer: { anySelected: true, buildMode: null, clientToSvg: handlers.clientToSvg, enemyGrunts: state.enemyGrunts, fogVisible: state.fogVisible, garrisoned: state.garrisoned, handleGarrison: handlers.handleGarrison, playerBarnHp: 300, rallyPoint: null, selectedType: "worker", setRallyPoint: state.setRallyPoint, setSelectedBuildingId: local fn, setSelectedType: local fn, setWorkers: state.setWorkers }",
+  "resourceNodesLayer: { buildMode: null, commandMove: handlers.commandMove, goldMines: state.goldMines, stoneNodes: state.stoneNodes, trees: state.trees }",
+  "svgRef: { current: "<svg>" }",
+  "terrainLayer: { addFloatingText: ctx.addFloatingText, anySelected: true, attackMoveMode: false, attackMoveModeRef: {"current":false}, buildMode: null, capturedShrines: state.capturedShrines, commandMove: handlers.commandMove, commandQueueMove: handlers.commandQueueMove, lootCrates: state.lootCrates, patrolMode: false, patrolModeRef: {"current":false}, selectedType: "worker", setAttackMoveMode: local fn, setPatrolMode: local fn, setRallyPoint: state.setRallyPoint, setShrineCapturing: state.setShrineCapturing, setWorkers: state.setWorkers, tiles: state.tiles, workers: state.workers }",
+  "viewBoxH: 1800",
+  "viewBoxW: 3400",
+  "workersLayer: { battleShoutUntil: 0, buildMode: null, deadWorkerPositions: state.deadWorkerPositions, fogVisible: state.fogVisible, isDraggingRef: {"current":false}, setSelectedBuildingId: local fn, setSelectedType: local fn, setWorkers: state.setWorkers, workerHitRef: state.workerHitRef, workers: state.workers }",
+  "zoom: 1",
+]
+`;
+
+exports[`RTSMap golden master > first render: demo > MinimapPanel 1`] = `
+[
+  "enemyGrunts: state.enemyGrunts",
+  "enemyLurkers: state.enemyLurkers",
+  "enemySappers: state.enemySappers",
+  "enemyShamans: state.enemyShamans",
+  "enemySiege: state.enemySiege",
+  "enemyTrolls: state.enemyTrolls",
+  "enemyWarchiefs: state.enemyWarchiefs",
+  "enemyWarlords: state.enemyWarlords",
+  "fogExplored: state.fogExplored",
+  "fogVisible: state.fogVisible",
+  "placedBuildings: state.placedBuildings",
+  "tiles: state.tiles",
+  "workers: state.workers",
+]
+`;
+
+exports[`RTSMap golden master > first render: demo > QuickStartPanel 1`] = `"not rendered"`;
+
+exports[`RTSMap golden master > first render: demo > RTSUI 1`] = `
+[
+  "barracksTech: state.barracksTech",
+  "battleShoutActive: false",
+  "blacksmithUpgrades: state.blacksmithUpgrades",
+  "buildMode: null",
+  "buildingCosts: { ballista: {"gold":100,"lumber":60,"stone":80,"label":"Ballista Tower","foodCapBonus":0}, barracks: {"gold":80,"lumber":60,"stone":40,"label":"Barracks","foodCapBonus":0}, blacksmith: {"gold":100,"lumber":60,"stone":80,"label":"Blacksmith","foodCapBonus":0}, farmhouse: {"gold":60,"lumber":30,"stone":0,"label":"Farmhouse","foodCapBonus":5}, frostTower: {"gold":80,"lumber":40,"stone":60,"label":"Frost Tower","foodCapBonus":0}, granary: {"gold":50,"lumber":80,"stone":20,"label":"Granary","foodCapBonus":8}, lumberShed: {"gold":40,"lumber":60,"stone":0,"label":"Lumber Shed","foodCapBonus":0}, market: {"gold":80,"lumber":60,"stone":20,"label":"Market","foodCapBonus":0}, miningCamp: {"gold":50,"lumber":30,"stone":20,"label":"Mining Camp","foodCapBonus":0}, poisonTower: {"gold":70,"lumber":40,"stone":50,"label":"Poison Tower","foodCapBonus":0}, siegeWorkshop: {"gold":100,"lumber":80,"stone":60,"label":"Siege Workshop","foodCapBonus":0}, spikeTrap: {"gold":30,"lumber":20,"stone":10,"label":"Spike Trap","foodCapBonus":0}, stable: {"gold":80,"lumber":60,"stone":30,"label":"Stable","foodCapBonus":0}, supplyStore: {"gold":80,"lumber":40,"stone":20,"label":"Farm Supply Store","foodCapBonus":0}, wall: {"gold":15,"lumber":25,"stone":0,"label":"Palisade Wall","foodCapBonus":0}, watchtower: {"gold":80,"lumber":0,"stone":60,"label":"Watchtower","foodCapBonus":0}, windmill: {"gold":60,"lumber":40,"stone":0,"label":"Windmill","foodCapBonus":0} }",
+  "earthquakeCooldown: 0",
+  "enemyBarnHp: 200",
+  "enemyBarnMaxHp: 200",
+  "farmhouse: state.farmhouse",
+  "farmhouseStorage: [{"gold":100,"lumber":100},{"gold":200,"lumber":200},{"gold":400,"lumber":400}]",
+  "farmhouseUpgradeCosts: [{"gold":50,"lumber":50},{"gold":100,"lumber":100},{"gold":200,"lumber":200}]",
+  "formationMode: "cluster"",
+  "garrisonCap: 5",
+  "garrisonedCount: 0",
+  "guardTowerResearched: false",
+  "harvestBoonActive: false",
+  "harvestBoonCooldown: 0",
+  "hasBarracks: false",
+  "hasBlacksmith: false",
+  "hasMarket: false",
+  "hasSiegeWorkshop: false",
+  "hasStable: false",
+  "hasWatchtower: false",
+  "heroAbilityCooldown: 0",
+  "heroItems: state.heroItems",
+  "heroRecruited: false",
+  "heroReviveCost: 80",
+  "heroReviveCountdown: 0",
+  "heroShoutCooldown: 0",
+  "incomeRate: { gold: 0, lumber: 0, stone: 0 }",
+  "minimapData: { attackPings: [], buildings: [], creepCamps: #08a8844b6990b3be (219 chars), droppedItems: [], enemyBarnAlive: true, enemyTowers: [{"x":12,"y":13}], enemyWalls: [], fogExplored: state.fogExplored, goldNodes: #f5df3a83b42885b5 (153 chars), grunts: [], lootCrates: [], lurkers: [], sappers: [], shamans: [], stoneNodes: #03d6e81257bf0882 (259 chars), treeNodes: #74b3c9a97613685c (686 chars), trolls: [], warRams: [], warchiefs: [], warlords: [], witchDoctors: [], workers: #f01a9de8bb816313 (155 chars) }",
+  "onBarracksTech: local fn",
+  "onBattleShout: handlers.handleBattleShout",
+  "onBlacksmithUpgrade: local fn",
+  "onBuyItem: handlers.handleBuyItem",
+  "onCavalrySprint: handlers.handleCavalrySprint",
+  "onCycleFormation: local fn",
+  "onDropItem: handlers.handleDropItem",
+  "onEarthquake: handlers.handleEarthquake",
+  "onFarmhouseAction: handlers.handleFarmhouseAction",
+  "onGarrison: handlers.handleGarrison",
+  "onGuardTower: local fn",
+  "onHarvestBoon: handlers.handleHarvestBoon",
+  "onHeroAbility: handlers.handleHeroAbility",
+  "onHoldPosition: local fn",
+  "onInstantRevive: local fn",
+  "onMinimapClick: local fn",
+  "onPatrolCommand: local fn",
+  "onRecruitHero: local fn",
+  "onResearch: handlers.handleResearch",
+  "onSwordsmanCharge: handlers.handleSwordsmanCharge",
+  "onToggleStance: local fn",
+  "onTowerDeploy: handlers.handleTowerDeploy",
+  "onTowerGarrison: handlers.handleTowerGarrison",
+  "onUngarrison: handlers.handleUngarrison",
+  "onUsePotion: handlers.handleUsePotion",
+  "onWorkerCommand: handlers.handleWorkerCommand",
+  "patrolMode: false",
+  "placedBuildings: state.placedBuildings",
+  "playerBarnHp: 300",
+  "playerBarnMaxHp: 300",
+  "resources: state.resources",
+  "selectedBuilding: null",
+  "selectedType: "worker"",
+  "selectedWorkers: #9d13b6398e7df4dd (391 chars)",
+  "shopItems: #3386b59376dd38d9 (149 chars)",
+  "stance: "aggressive"",
+  "towerGarrison: state.towerGarrison",
+  "trainingProgress: 0",
+  "trainingQueue: state.trainingQueue",
+  "underAttack: false",
+  "upgrades: state.upgrades",
+]
+`;
+
+exports[`RTSMap golden master > first render: demo > ResourceBar 1`] = `
+[
+  "attackMoveMode: false",
+  "buildMode: null",
+  "dayPhase: "day"",
+  "dayProgress: 0",
+  "difficulty: ctx.difficulty",
+  "doSave: local fn",
+  "enemyGrunts: state.enemyGrunts",
+  "enemySappers: state.enemySappers",
+  "enemyShamans: state.enemyShamans",
+  "enemySiege: state.enemySiege",
+  "enemyTrolls: state.enemyTrolls",
+  "enemyWarchiefs: state.enemyWarchiefs",
+  "gameOver: null",
+  "gameSpeed: 0",
+  "incomeRate: { gold: 0, lumber: 0, stone: 0 }",
+  "killCount: 0",
+  "nextWaveAt: null",
+  "onNewGame: "undefined"",
+  "patrolMode: false",
+  "resources: state.resources",
+  "saveStatus: "idle"",
+  "setGameSpeed: state.setGameSpeed",
+  "setZoom: local fn",
+  "slot: -1",
+  "soundMuted: false",
+  "startTimeRef: { current: 1768478400000 }",
+  "toggleMute: local fn",
+  "upkeepMult: 1",
+  "wave: 0",
+  "waveTimerRemainingRef: state.waveTimerRemainingRef",
+  "zoom: 1",
+]
+`;
+
+exports[`RTSMap golden master > first render: demo > achievement params 1`] = `
+[
+  "blacksmithUpgrades: state.blacksmithUpgrades",
+  "heroItems: state.heroItems",
+  "killCount: 0",
+  "onAchievement: ctx.onAchievement",
+  "placedBuildings: state.placedBuildings",
+  "totalGold: 0",
+  "wave: 0",
+  "workers: state.workers",
+]
+`;
+
+exports[`RTSMap golden master > first render: demo > bot snapshot 1`] = `"#ab7f0a0552e56bf2 (7206 chars)"`;
+
+exports[`RTSMap golden master > first render: demo > calls 1`] = `
+[
+  "sound startAmbient false",
+  "sound startAmbient false",
+]
+`;
+
+exports[`RTSMap golden master > first render: demo > fetches 1`] = `[]`;
+
+exports[`RTSMap golden master > first render: demo > full markup 1`] = `"7a4069eec6b80bf1"`;
+
+exports[`RTSMap golden master > first render: demo > game context 1`] = `
+[
+  "INITIAL_SAVE: null",
+  "addDmgLog: ctx.addDmgLog",
+  "addFloatingText: ctx.addFloatingText",
+  "addProjectile: ctx.addProjectile",
+  "animationRef: state.animationRef",
+  "attackTimeoutsRef: state.attackTimeoutsRef",
+  "barnDmgThisWaveRef: state.barnDmgThisWaveRef",
+  "barracksTech: state.barracksTech",
+  "barracksTechRef: state.barracksTechRef",
+  "battleShoutUntil: 0",
+  "battleShoutUntilRef: state.battleShoutUntilRef",
+  "blacksmithUpgrades: state.blacksmithUpgrades",
+  "blacksmithUpgradesRef: state.blacksmithUpgradesRef",
+  "buildingAttackTimeoutsRef: state.buildingAttackTimeoutsRef",
+  "buildingIdRef: state.buildingIdRef",
+  "buildingRepairTimeoutsRef: state.buildingRepairTimeoutsRef",
+  "campClearedAtRef: state.campClearedAtRef",
+  "capturedShrines: state.capturedShrines",
+  "capturedShrinesRef: state.capturedShrinesRef",
+  "clearedCamps: state.clearedCamps",
+  "creepAttackTimeoutsRef: state.creepAttackTimeoutsRef",
+  "creepIdCounterRef: state.creepIdCounterRef",
+  "deadGruntPositions: state.deadGruntPositions",
+  "deadGruntPositionsRef: state.deadGruntPositionsRef",
+  "deadWorkerIdsRef: state.deadWorkerIdsRef",
+  "deadWorkerPositions: state.deadWorkerPositions",
+  "difficulty: ctx.difficulty",
+  "dropItemIdRef: state.dropItemIdRef",
+  "droppedItems: state.droppedItems",
+  "droppedItemsRef: state.droppedItemsRef",
+  "earthquakeCooldown: 0",
+  "earthquakeEffect: null",
+  "enemyBarnHp: 200",
+  "enemyBarnHpRef: state.enemyBarnHpRef",
+  "enemyGrunts: state.enemyGrunts",
+  "enemyGruntsRef: state.enemyGruntsRef",
+  "enemyLurkers: state.enemyLurkers",
+  "enemyLurkersRef: state.enemyLurkersRef",
+  "enemyNecromancers: state.enemyNecromancers",
+  "enemyNecromancersRef: state.enemyNecromancersRef",
+  "enemySappers: state.enemySappers",
+  "enemySappersRef: state.enemySappersRef",
+  "enemyShamans: state.enemyShamans",
+  "enemyShamansRef: state.enemyShamansRef",
+  "enemySiege: state.enemySiege",
+  "enemySiegeRef: state.enemySiegeRef",
+  "enemyTowerTimersRef: state.enemyTowerTimersRef",
+  "enemyTowers: state.enemyTowers",
+  "enemyTowersRef: state.enemyTowersRef",
+  "enemyTrolls: state.enemyTrolls",
+  "enemyTrollsRef: state.enemyTrollsRef",
+  "enemyWallIdRef: state.enemyWallIdRef",
+  "enemyWalls: state.enemyWalls",
+  "enemyWallsRef: state.enemyWallsRef",
+  "enemyWarchiefs: state.enemyWarchiefs",
+  "enemyWarchiefsRef: state.enemyWarchiefsRef",
+  "enemyWarlords: state.enemyWarlords",
+  "enemyWarlordsRef: state.enemyWarlordsRef",
+  "enemyWitchDoctors: state.enemyWitchDoctors",
+  "enemyWitchDoctorsRef: state.enemyWitchDoctorsRef",
+  "farmhouse: state.farmhouse",
+  "fogExplored: state.fogExplored",
+  "fogExploredRef: state.fogExploredRef",
+  "fogVisible: state.fogVisible",
+  "fogVisibleRef: state.fogVisibleRef",
+  "gameOver: null",
+  "gameOverRef: state.gameOverRef",
+  "gameSpeed: 0",
+  "gameSpeedRef: state.gameSpeedRef",
+  "garrisoned: state.garrisoned",
+  "garrisonedRef: state.garrisonedRef",
+  "gatherTimeoutsRef: state.gatherTimeoutsRef",
+  "goldMines: state.goldMines",
+  "goldMinesRef: state.goldMinesRef",
+  "gruntAttackTimeoutsRef: state.gruntAttackTimeoutsRef",
+  "gruntHitRef: state.gruntHitRef",
+  "gruntIdRef: state.gruntIdRef",
+  "guardTowerRef: state.guardTowerRef",
+  "guardTowerResearched: false",
+  "harvestBoonActive: false",
+  "harvestBoonCooldown: 0",
+  "harvestBoonRef: state.harvestBoonRef",
+  "heroAbilityCooldown: 0",
+  "heroItems: state.heroItems",
+  "heroItemsRef: state.heroItemsRef",
+  "heroRecruited: false",
+  "heroReviveAt: null",
+  "heroReviveCountdown: 0",
+  "heroShoutCooldown: 0",
+  "heroXpRef: state.heroXpRef",
+  "incomeAccRef: state.incomeAccRef",
+  "isNightRef: state.isNightRef",
+  "killCount: 0",
+  "lastFogUpdateRef: state.lastFogUpdateRef",
+  "lastStandEnrageRef: state.lastStandEnrageRef",
+  "lootCrateIdRef: state.lootCrateIdRef",
+  "lootCrates: state.lootCrates",
+  "lootCratesRef: state.lootCratesRef",
+  "lurkerAttackTimeoutsRef: state.lurkerAttackTimeoutsRef",
+  "lurkerIdRef: state.lurkerIdRef",
+  "necromancerIdRef: state.necromancerIdRef",
+  "necromancerRaiseTimersRef: state.necromancerRaiseTimersRef",
+  "neutralCreeps: state.neutralCreeps",
+  "neutralCreepsRef: state.neutralCreepsRef",
+  "nextWaveAt: null",
+  "nextWaveAtRef: state.nextWaveAtRef",
+  "onAchievement: ctx.onAchievement",
+  "pendingPickupRef: state.pendingPickupRef",
+  "placedBuildings: state.placedBuildings",
+  "placedBuildingsRef: state.placedBuildingsRef",
+  "playerBarnHp: 300",
+  "playerBarnHpRef: state.playerBarnHpRef",
+  "prevTimeRef: state.prevTimeRef",
+  "previewTimerRef: state.previewTimerRef",
+  "rallyPoint: null",
+  "rallyPointRef: state.rallyPointRef",
+  "repairTimeoutsRef: state.repairTimeoutsRef",
+  "resources: state.resources",
+  "sallyForthThresholdsRef: state.sallyForthThresholdsRef",
+  "sapperIdRef: state.sapperIdRef",
+  "sapperKillCountRef: state.sapperKillCountRef",
+  "setBarracksTech: state.setBarracksTech",
+  "setBattleShoutUntil: state.setBattleShoutUntil",
+  "setBlacksmithUpgrades: state.setBlacksmithUpgrades",
+  "setCapturedShrines: state.setCapturedShrines",
+  "setClearedCamps: state.setClearedCamps",
+  "setDeadGruntPositions: state.setDeadGruntPositions",
+  "setDeadWorkerPositions: state.setDeadWorkerPositions",
+  "setDroppedItems: state.setDroppedItems",
+  "setEarthquakeCooldown: state.setEarthquakeCooldown",
+  "setEarthquakeEffect: state.setEarthquakeEffect",
+  "setEnemyBarnHp: state.setEnemyBarnHp",
+  "setEnemyGrunts: state.setEnemyGrunts",
+  "setEnemyLurkers: state.setEnemyLurkers",
+  "setEnemyNecromancers: state.setEnemyNecromancers",
+  "setEnemySappers: state.setEnemySappers",
+  "setEnemyShamans: state.setEnemyShamans",
+  "setEnemySiege: state.setEnemySiege",
+  "setEnemyTowers: state.setEnemyTowers",
+  "setEnemyTrolls: state.setEnemyTrolls",
+  "setEnemyWalls: state.setEnemyWalls",
+  "setEnemyWarchiefs: state.setEnemyWarchiefs",
+  "setEnemyWarlords: state.setEnemyWarlords",
+  "setEnemyWitchDoctors: state.setEnemyWitchDoctors",
+  "setFarmhouse: state.setFarmhouse",
+  "setFogExplored: state.setFogExplored",
+  "setFogVisible: state.setFogVisible",
+  "setGameOver: state.setGameOver",
+  "setGameSpeed: state.setGameSpeed",
+  "setGarrisoned: state.setGarrisoned",
+  "setGoldMines: state.setGoldMines",
+  "setGuardTowerResearched: state.setGuardTowerResearched",
+  "setHarvestBoonActive: state.setHarvestBoonActive",
+  "setHarvestBoonCooldown: state.setHarvestBoonCooldown",
+  "setHeroAbilityCooldown: state.setHeroAbilityCooldown",
+  "setHeroItems: state.setHeroItems",
+  "setHeroRecruited: state.setHeroRecruited",
+  "setHeroReviveAt: state.setHeroReviveAt",
+  "setHeroReviveCountdown: state.setHeroReviveCountdown",
+  "setHeroShoutCooldown: state.setHeroShoutCooldown",
+  "setKillCount: state.setKillCount",
+  "setLootCrates: state.setLootCrates",
+  "setNeutralCreeps: state.setNeutralCreeps",
+  "setNextWaveAt: state.setNextWaveAt",
+  "setPlacedBuildings: state.setPlacedBuildings",
+  "setPlayerBarnHp: state.setPlayerBarnHp",
+  "setRallyPoint: state.setRallyPoint",
+  "setResources: state.setResources",
+  "setShrineCapturing: state.setShrineCapturing",
+  "setShrinePlentyBuff: state.setShrinePlentyBuff",
+  "setShrineWarBuff: state.setShrineWarBuff",
+  "setStance: state.setStance",
+  "setStoneNodes: state.setStoneNodes",
+  "setTotalGold: state.setTotalGold",
+  "setTotalLumber: state.setTotalLumber",
+  "setTotalStone: state.setTotalStone",
+  "setTowerGarrison: state.setTowerGarrison",
+  "setTrainingProgress: state.setTrainingProgress",
+  "setTrainingQueue: state.setTrainingQueue",
+  "setTrees: state.setTrees",
+  "setUpgrades: state.setUpgrades",
+  "setWave: state.setWave",
+  "setWaveAnnouncement: state.setWaveAnnouncement",
+  "setWavePreview: state.setWavePreview",
+  "setWorkers: state.setWorkers",
+  "shamanHealTimersRef: state.shamanHealTimersRef",
+  "shamanIdRef: state.shamanIdRef",
+  "shrineCapturing: null",
+  "shrineCapturingRef: state.shrineCapturingRef",
+  "shrinePlentyBuff: false",
+  "shrinePlentyBuffRef: state.shrinePlentyBuffRef",
+  "shrineWarBuff: false",
+  "shrineWarBuffRef: state.shrineWarBuffRef",
+  "siegeAttackTimeoutsRef: state.siegeAttackTimeoutsRef",
+  "siegeIdRef: state.siegeIdRef",
+  "spawnTimerRef: state.spawnTimerRef",
+  "stance: "aggressive"",
+  "stanceRef: state.stanceRef",
+  "stoneNodes: state.stoneNodes",
+  "stoneNodesRef: state.stoneNodesRef",
+  "tiles: state.tiles",
+  "totalGold: 0",
+  "totalLumber: 0",
+  "totalStone: 0",
+  "towerGarrison: state.towerGarrison",
+  "towerGarrisonRef: state.towerGarrisonRef",
+  "trainingElapsedRef: state.trainingElapsedRef",
+  "trainingProgress: 0",
+  "trainingQueue: state.trainingQueue",
+  "trainingQueueRef: state.trainingQueueRef",
+  "trapTriggeredRef: state.trapTriggeredRef",
+  "trees: state.trees",
+  "treesRef: state.treesRef",
+  "triggerShakeRef: ctx.triggerShakeRef",
+  "triggerUnderAttackRef: ctx.triggerUnderAttackRef",
+  "trollAttackTimersRef: state.trollAttackTimersRef",
+  "trollIdRef: state.trollIdRef",
+  "upgrades: state.upgrades",
+  "upgradesRef: state.upgradesRef",
+  "upkeepMult: 1",
+  "upkeepMultRef: state.upkeepMultRef",
+  "upkeepPct: 0.5",
+  "warchiefIdRef: state.warchiefIdRef",
+  "warlordIdRef: state.warlordIdRef",
+  "watchtowerTimersRef: state.watchtowerTimersRef",
+  "wave: 0",
+  "waveAnnouncement: null",
+  "wavePreview: null",
+  "waveRef: state.waveRef",
+  "waveTimerRemainingRef: state.waveTimerRemainingRef",
+  "witchDoctorBuffTimersRef: state.witchDoctorBuffTimersRef",
+  "witchDoctorIdRef: state.witchDoctorIdRef",
+  "workerHitRef: state.workerHitRef",
+  "workers: state.workers",
+  "workersRef: state.workersRef",
+]
+`;
+
+exports[`RTSMap golden master > first render: demo > handler context 1`] = `
+[
+  "barracksTech: state.barracksTech",
+  "blacksmithUpgrades: state.blacksmithUpgrades",
+  "buildMode: null",
+  "buildingIdRef: state.buildingIdRef",
+  "earthquakeCooldown: 0",
+  "enemyBarnHp: 200",
+  "formationModeRef: { current: "cluster" }",
+  "goldMines: state.goldMines",
+  "guardTowerResearched: false",
+  "harvestBoonActive: false",
+  "harvestBoonCooldown: 0",
+  "harvestBoonRef: state.harvestBoonRef",
+  "heroAbilityCooldown: 0",
+  "heroItems: state.heroItems",
+  "heroRecruited: false",
+  "heroShoutCooldown: 0",
+  "isDraggingRef: { current: false }",
+  "rallyPoint: null",
+  "resources: state.resources",
+  "setBarracksTech: state.setBarracksTech",
+  "setBattleShoutUntil: state.setBattleShoutUntil",
+  "setBlacksmithUpgrades: state.setBlacksmithUpgrades",
+  "setBuildMode: local fn",
+  "setDragBox: local fn",
+  "setEarthquakeCooldown: state.setEarthquakeCooldown",
+  "setEarthquakeEffect: state.setEarthquakeEffect",
+  "setFarmhouse: state.setFarmhouse",
+  "setGhostTile: local fn",
+  "setGuardTowerResearched: state.setGuardTowerResearched",
+  "setHarvestBoonActive: state.setHarvestBoonActive",
+  "setHarvestBoonCooldown: state.setHarvestBoonCooldown",
+  "setHeroAbilityCooldown: state.setHeroAbilityCooldown",
+  "setHeroRecruited: state.setHeroRecruited",
+  "setHeroShoutCooldown: state.setHeroShoutCooldown",
+  "setMoveRing: local fn",
+  "setPatrolMode: local fn",
+  "setRallyPoint: state.setRallyPoint",
+  "setSelectedType: local fn",
+  "setTowerGarrison: state.setTowerGarrison",
+  "setUpgrades: state.setUpgrades",
+  "stoneNodes: state.stoneNodes",
+  "svgRef: { current: "<svg>" }",
+  "towerGarrison: state.towerGarrison",
+  "trainingQueue: state.trainingQueue",
+  "trees: state.trees",
+  "upgrades: state.upgrades",
+]
+`;
+
+exports[`RTSMap golden master > first render: demo > is demo 1`] = `true`;
+
+exports[`RTSMap golden master > first render: demo > keyboard params 1`] = `
+[
+  "idleWorkerIndexRef: { current: 0 }",
+  "lastGroupKeyRef: { current: null }",
+  "setAttackMoveMode: local fn",
+  "setBuildMode: local fn",
+  "setCamera: local fn",
+  "setChickens: local fn",
+  "setControlGroups: local fn",
+  "setGameSpeed: state.setGameSpeed",
+  "setGhostTile: local fn",
+  "setPatrolMode: local fn",
+  "setSelectedType: local fn",
+  "svgRef: { current: "<svg>" }",
+]
+`;
+
+exports[`RTSMap golden master > first render: demo > mount effects 1`] = `
+[
+  "+GameOverOverlay",
+  "+AlertsOverlay",
+  "+DamageLogPanel",
+  "+BuffIndicators",
+  "+ResourceBar",
+  "+ControlGroupChips",
+  "+MinimapPanel",
+  "+MapRenderer",
+  "+ControlGroupBar",
+  "+RTSUI",
+]
+`;
+
+exports[`RTSMap golden master > first render: demo > page 1`] = `
+"<div class="absolute inset-0 overflow-clip bg-black">
+<div style="position: absolute; top: 38%; left: 50%; transform: translateX(-50%); background: rgba(0, 0, 0, 0.75); color: rgb(253, 230, 138); font-size: 20px; font-weight: 800; padding: 12px 36px; border-radius: 14px; z-index: 35; pointer-events: none; border: 2px solid rgba(251, 191, 36, 0.5); letter-spacing: 1px; text-align: center;">⏸ PAUSED<br>
+<span style="font-size: 12px; font-weight: 400; color: rgb(148, 163, 184);">Click ▶ Start to begin</span>
+</div>
+<button type="button" style="position: fixed; bottom: 180px; right: 8px; background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(239, 68, 68, 0.5); color: rgb(252, 165, 165); font-size: 11px; padding: 3px 8px; border-radius: 6px; z-index: 30; cursor: pointer;">📋 Combat Log </button>
+<button type="button" style="position: absolute; top: 56px; left: 50%; transform: translateX(-50%); background: rgba(124, 45, 18, 0.92); color: rgb(254, 215, 170); font-size: 13px; font-weight: 700; padding: 5px 18px; border-radius: 8px; z-index: 24; border: 1.5px solid rgb(249, 115, 22); cursor: pointer; letter-spacing: 0.5px;">🧑‍🌾 1 idle worker — click to select</button>
+<div style="position: absolute; top: 0px; left: 0px; width: 100%; background: rgba(15, 23, 42, 0.97); color: rgb(255, 255, 255); z-index: 20; border-bottom: 2px solid rgb(217, 119, 6); font-weight: 700; padding: 4px 8px; display: flex; flex-direction: column; gap: 3px;">
+<div style="display: flex; align-items: center; flex-wrap: wrap; gap: 8px; width: 100%;">
+<span style="color: rgb(253, 230, 138); background: none; padding: 0px 6px; border-radius: 5px; font-size: 13px; display: flex; align-items: center; gap: 3px;">☀️<span style="display: inline-block; width: 28px; height: 3px; background: rgb(30, 41, 59); border-radius: 2px; vertical-align: middle;">
+<span style="display: block; width: 100%; height: 100%; background: rgb(251, 191, 36); border-radius: 2px;">
+</span>
+</span>
+</span>
+<span style="color: rgb(253, 230, 138); font-weight: 400; font-size: 13px; animation: none; white-space: nowrap;">🪙200</span>
+<span style="color: rgb(187, 247, 208); font-weight: 400; font-size: 13px; animation: none; white-space: nowrap;">🌲120</span>
+<span style="color: rgb(203, 213, 225); font-weight: 400; font-size: 13px; animation: none; white-space: nowrap;">🪨40</span>
+<span style="color: rgb(252, 165, 165); font-weight: 400; font-size: 13px; animation: none; white-space: nowrap;">👥5/10</span>
+<span style="flex: 1 1 0%;">
+</span>
+<button type="button" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 2px 8px; font-size: 12px; white-space: nowrap; background: rgba(239, 68, 68, 0.3); color: rgb(253, 230, 138);" title="Cycle: Pause / 1× / 2× / 3×">▶</button>
+<span style="display: flex; align-items: center; gap: 2px;">
+<button type="button" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 0px 5px; font-size: 12px; white-space: nowrap; background: none; color: rgb(148, 163, 184); width: 18px; height: 18px;">−</button>
+<span style="font-size: 10px; color: rgb(100, 116, 139); min-width: 28px; text-align: center;">100%</span>
+<button type="button" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 0px 5px; font-size: 12px; white-space: nowrap; background: none; color: rgb(148, 163, 184); width: 18px; height: 18px;">+</button>
+</span>
+<button type="button" title="Mute" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 2px 8px; font-size: 12px; white-space: nowrap; background: rgba(255, 255, 255, 0.08); color: rgb(148, 163, 184);">🔊</button>
+<button type="button" aria-label="Save game" title="Save game" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 2px 8px; font-size: 12px; white-space: nowrap; background: rgba(255, 255, 255, 0.08); color: rgb(148, 163, 184);">💾</button>
+<button type="button" aria-label="Delete this save and start over" title="Delete this save and start over" style="border: 1px solid rgba(239, 68, 68, 0.3); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 2px 8px; font-size: 12px; white-space: nowrap; background: rgba(239, 68, 68, 0.1); color: rgb(252, 165, 165);">🗑</button>
+</div>
+<div style="display: flex; align-items: center; flex-wrap: wrap; gap: 6px; width: 100%; font-size: 11px;">
+<span style="font-size: 11px; padding: 0px 5px; border-radius: 4px; background: rgba(96, 165, 250, 0.12); color: rgb(96, 165, 250);">🤖 Demo</span>
+<span style="color: rgb(71, 85, 105);">🕐0:00</span>
+<span style="color: rgb(71, 85, 105); font-size: 10px; font-weight: 400;">WASD pan · scroll zoom · Ctrl+click sel · P patrol · A atk-move · H hold · C charge · S sprint · F farmer · Q sword · R cav · G garrison · E quake</span>
+</div>
+</div>
+<div style="position: absolute; top: 52px; right: 8px; z-index: 30; background: rgba(10, 12, 24, 0.92); border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 6px; padding: 3px; box-shadow: rgba(0, 0, 0, 0.7) 0px 2px 12px; pointer-events: none;">svg#3f5a7186aec99dca 102375<div style="text-align: center; font-size: 9px; color: rgb(71, 85, 105); margin-top: 1px; letter-spacing: 1px;">MINIMAP</div>
+</div>
+<div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">svg#c9172a3a56c153a5 200282</div>
+<div class="absolute bottom-0 left-0 z-30 w-full border-t-4 border-amber-600 bg-slate-950/95 px-2 py-2 md:px-4 md:py-3" style="max-height: 40vh; overflow-y: auto;">
+<div class="grid h-full grid-cols-1 items-stretch gap-2 md:grid-cols-[200px_1fr_200px] md:gap-3 landscape:grid-cols-[140px_1fr_140px]">
+<div class="rounded border border-amber-700/60 bg-slate-900/80 p-3 text-amber-100">
+<div class="text-xs tracking-wide text-amber-300/90 uppercase">Selection</div>
+<div class="mt-1 text-sm font-semibold">Farmer</div>
+<div class="mt-1 flex items-center gap-2">
+<div class="h-2 flex-1 rounded bg-slate-700">
+<div class="h-2 rounded transition-all" style="width: 100%; background: rgb(74, 222, 128);">
+</div>
+</div>
+<span class="text-xs text-slate-300">50/50</span>
+</div>
+<div class="mt-0.5 text-xs text-slate-300">Idle</div>
+<div class="mt-0.5 text-xs text-amber-200">Empty</div>
+<div class="mt-0.5 flex items-center gap-1.5">
+<span class="text-xs text-yellow-300">☆☆☆</span>
+<div class="h-1.5 flex-1 rounded bg-slate-700">
+<div class="h-1.5 rounded bg-yellow-400 transition-all" style="width: 0%;">
+</div>
+</div>
+<span class="text-xs text-yellow-400/70">0/40xp</span>
+</div>
+</div>
+<div class="rounded border border-amber-700/60 bg-slate-900/80 p-2 md:p-3">
+<div class="mb-1 text-xs tracking-wide text-amber-300/90 uppercase md:mb-2">Commands</div>
+<div class="grid grid-cols-3 gap-1.5">
+<button type="button" class="rounded border border-amber-500/70 bg-amber-500/15 py-2.5 text-xs text-amber-100 hover:bg-amber-500/30" title="Right-click tile to move">Move</button>
+<button type="button" class="rounded border border-green-500/70 bg-green-500/15 py-2.5 text-xs text-green-100 hover:bg-green-500/30" title="Right-click resource node">Harvest</button>
+<button type="button" class="rounded border border-red-500/70 bg-red-500/15 py-2.5 text-xs text-red-100 hover:bg-red-500/30">Stop</button>
+<button type="button" class="rounded border border-orange-500/70 bg-orange-500/15 py-2.5 text-xs text-orange-100 hover:bg-orange-500/30" title="Right-click enemy to attack">⚔️ Attack</button>
+<button type="button" class="rounded border py-2.5 text-xs hover:opacity-90 border-cyan-500/70 bg-cyan-500/15 text-cyan-100 hover:bg-cyan-500/30" title="Patrol [P]">🔄 Patrol</button>
+<button type="button" class="rounded border border-yellow-500/70 bg-yellow-500/15 py-2.5 text-xs text-yellow-100 hover:bg-yellow-500/30" title="Hold [H]">🛡️ Hold</button>
+<button type="button" class="rounded border py-2.5 text-xs hover:opacity-90 border-red-400/70 bg-red-500/20 text-red-100">⚔️ Aggro</button>
+<button type="button" class="col-span-2 rounded border border-sky-500/70 bg-sky-500/15 py-2.5 text-xs text-sky-100 hover:bg-sky-500/30 disabled:opacity-40" title="Garrison — 0/5">🏰 Garrison (0/5)</button>
+</div>
+</div>
+<div class="rounded border border-amber-700/60 bg-slate-900/80 p-3 text-amber-100">
+<div class="text-xs tracking-wide text-amber-300/90 uppercase">Status</div>
+<div class="mt-1 text-xs text-slate-400">Enemy Barn</div>
+<div class="flex items-center gap-2">
+<div class="h-2 flex-1 rounded bg-slate-700">
+<div class="h-2 rounded transition-all" style="width: 100%; background: rgb(239, 68, 68);">
+</div>
+</div>
+<span class="text-xs text-red-300">200/200</span>
+</div>svg#284ef6fbdbbfb8bd 54896<div class="mt-0.5 flex flex-wrap gap-x-2 text-[10px] text-slate-500">
+<span>
+<span class="inline-block h-1.5 w-1.5 rounded-full bg-green-600 align-middle">
+</span> trees</span>
+<span>
+<span class="inline-block h-1.5 w-1.5 rounded-full bg-yellow-600 align-middle">
+</span> gold</span>
+<span>
+<span class="inline-block h-1.5 w-1.5 rounded-full bg-gray-500 align-middle">
+</span> stone</span>
+<span>
+<span class="inline-block h-1.5 w-1.5 rounded-full bg-amber-400 align-middle">
+</span> buildings</span>
+<span class="text-purple-400">✕ creeps</span>
+</div>
+<div class="mt-1 flex justify-between text-xs text-slate-400">
+<span>Pop 5/10</span>
+<span class="text-green-400">✓ No upkeep</span>
+</div>
+</div>
+</div>
+</div>
+<div style="position: fixed; top: 0.4rem; left: 50%; transform: translateX(-50%); z-index: 200; background: rgba(109, 40, 217, 0.85); border: 1.5px solid rgb(167, 139, 250); border-radius: 1rem; color: rgb(221, 214, 254); font-size: 0.75rem; font-weight: 700; padding: 0.2rem 0.75rem; letter-spacing: 1px; pointer-events: none;">🤖 DEMO MODE — AI is playing</div>
+<button style="position: fixed; top: 3.5rem; right: 0.5rem; z-index: 150; background: rgba(30, 27, 75, 0.85); border: 1.5px solid rgb(124, 58, 237); border-radius: 0.5rem; color: rgb(196, 181, 253); font-size: 1.1rem; padding: 0.3rem 0.5rem; cursor: pointer; line-height: 1;" title="Achievements" aria-label="Achievements">🏆</button>
+</div>"
+`;
+
+exports[`RTSMap golden master > first render: fresh > AlertsOverlay 1`] = `
+[
+  "gameOver: null",
+  "gameSpeed: 0",
+  "playerBarnHp: 300",
+  "underAttack: false",
+  "waveAnnouncement: null",
+  "wavePreview: null",
+]
+`;
+
+exports[`RTSMap golden master > first render: fresh > BuffIndicators 1`] = `
+[
+  "dayPhase: "day"",
+  "phaseAnnouncement: null",
+  "shrinePlentyBuff: false",
+  "shrineWarBuff: false",
+]
+`;
+
+exports[`RTSMap golden master > first render: fresh > ControlGroupBar 1`] = `
+[
+  "controlGroups: {}",
+  "workers: state.workers",
+]
+`;
+
+exports[`RTSMap golden master > first render: fresh > ControlGroupChips 1`] = `
+[
+  "controlGroups: {}",
+  "setSelectedType: local fn",
+  "setWorkers: state.setWorkers",
+]
+`;
+
+exports[`RTSMap golden master > first render: fresh > DamageLogPanel 1`] = `
+[
+  "damageLog: []",
+  "damageLogOpen: false",
+  "idleWorkerIndexRef: { current: 0 }",
+  "setCamera: local fn",
+  "setDamageLog: local fn",
+  "setDamageLogOpen: local fn",
+  "setSelectedType: local fn",
+  "setWorkers: state.setWorkers",
+  "svgRef: { current: "<svg>" }",
+  "underAttack: false",
+  "workers: state.workers",
+]
+`;
+
+exports[`RTSMap golden master > first render: fresh > GameOverOverlay 1`] = `
+[
+  "gameEndTime: null",
+  "gameOver: null",
+  "isDemo: false",
+  "killCount: 0",
+  "onNewGame: "undefined"",
+  "placedBuildings: state.placedBuildings",
+  "slot: 0",
+  "startTimeRef: { current: 1768478400000 }",
+  "totalGold: 0",
+  "totalLumber: 0",
+  "totalStone: 0",
+  "wave: 0",
+  "workers: state.workers",
+]
+`;
+
+exports[`RTSMap golden master > first render: fresh > MapRenderer 1`] = `
+[
+  "buildMode: null",
+  "buildingsLayer: { anySelected: true, handleAssistConstruction: handlers.handleAssistConstruction, handleFarmhouseAction: handlers.handleFarmhouseAction, handleRepairBuilding: handlers.handleRepairBuilding, handleTowerGarrison: handlers.handleTowerGarrison, placedBuildings: state.placedBuildings, resources: state.resources, selectedBuildingId: null, setSelectedBuildingId: local fn, setSelectedType: local fn, setWorkers: state.setWorkers, towerGarrison: state.towerGarrison, trapTriggeredRef: state.trapTriggeredRef, workers: state.workers }",
+  "camera: { x: 0, y: 0 }",
+  "effectsLayer: { chickens: #3c78a272f035749b (161 chars), dayPhase: "day", dragBox: null, earthquakeEffect: null, floatingTexts: [], fogExplored: state.fogExplored, fogVisible: state.fogVisible, moveRing: null, projectiles: [], viewBoxH: 1800, viewBoxW: 3400, workers: state.workers }",
+  "enemyBaseLayer: { anySelected: true, enemyBarnHp: 200, enemyTowers: state.enemyTowers, enemyWalls: state.enemyWalls, fogVisible: state.fogVisible, handleAttackEnemyBarn: handlers.handleAttackEnemyBarn, handleAttackEnemyTower: handlers.handleAttackEnemyTower, handleAttackEnemyWall: handlers.handleAttackEnemyWall }",
+  "enemyEliteLayer: { anySelected: true, enemyTrolls: state.enemyTrolls, enemyWarchiefs: state.enemyWarchiefs, enemyWarlords: state.enemyWarlords, fogVisible: state.fogVisible, handleAttackTroll: handlers.handleAttackTroll, handleAttackWarchief: handlers.handleAttackWarchief, handleAttackWarlord: handlers.handleAttackWarlord }",
+  "enemyGruntsLayer: { anySelected: true, commandMove: handlers.commandMove, droppedItems: state.droppedItems, enemyGrunts: state.enemyGrunts, enemyLurkers: state.enemyLurkers, fogVisible: state.fogVisible, gruntHitRef: state.gruntHitRef, handleAttackGrunt: handlers.handleAttackGrunt, handleAttackLurker: handlers.handleAttackLurker, lootCrates: state.lootCrates }",
+  "enemySiegeCastersLayer: { anySelected: true, enemyNecromancers: state.enemyNecromancers, enemySappers: state.enemySappers, enemyShamans: state.enemyShamans, enemySiege: state.enemySiege, enemyWitchDoctors: state.enemyWitchDoctors, fogVisible: state.fogVisible, handleAttackNecromancer: handlers.handleAttackNecromancer, handleAttackSapper: handlers.handleAttackSapper, handleAttackShaman: handlers.handleAttackShaman, handleAttackSiege: handlers.handleAttackSiege, handleAttackWitchDoctor: handlers.handleAttackWitchDoctor }",
+  "neutralLayer: { anySelected: true, capturedShrines: state.capturedShrines, clearedCamps: state.clearedCamps, deadGruntPositions: state.deadGruntPositions, fogVisible: state.fogVisible, handleAttackCreep: handlers.handleAttackCreep, neutralCreeps: state.neutralCreeps, shrineCapturing: null }",
+  "onSvgMouseDown: handlers.handleSvgMouseDown",
+  "onSvgMouseLeave: local fn",
+  "onSvgMouseMove: handlers.handleSvgMouseMove",
+  "onSvgMouseUp: handlers.handleSvgMouseUp",
+  "overlayRingsLayer: { buildMode: null, enemySiege: state.enemySiege, enemyTowers: state.enemyTowers, enemyTrolls: state.enemyTrolls, enemyWarchiefs: state.enemyWarchiefs, fogVisible: state.fogVisible, ghostTile: null, guardTowerResearched: false, isTileOccupied: handlers.isTileOccupied, placedBuildings: state.placedBuildings }",
+  "playerBarnLayer: { anySelected: true, buildMode: null, clientToSvg: handlers.clientToSvg, enemyGrunts: state.enemyGrunts, fogVisible: state.fogVisible, garrisoned: state.garrisoned, handleGarrison: handlers.handleGarrison, playerBarnHp: 300, rallyPoint: null, selectedType: "worker", setRallyPoint: state.setRallyPoint, setSelectedBuildingId: local fn, setSelectedType: local fn, setWorkers: state.setWorkers }",
+  "resourceNodesLayer: { buildMode: null, commandMove: handlers.commandMove, goldMines: state.goldMines, stoneNodes: state.stoneNodes, trees: state.trees }",
+  "svgRef: { current: "<svg>" }",
+  "terrainLayer: { addFloatingText: ctx.addFloatingText, anySelected: true, attackMoveMode: false, attackMoveModeRef: {"current":false}, buildMode: null, capturedShrines: state.capturedShrines, commandMove: handlers.commandMove, commandQueueMove: handlers.commandQueueMove, lootCrates: state.lootCrates, patrolMode: false, patrolModeRef: {"current":false}, selectedType: "worker", setAttackMoveMode: local fn, setPatrolMode: local fn, setRallyPoint: state.setRallyPoint, setShrineCapturing: state.setShrineCapturing, setWorkers: state.setWorkers, tiles: state.tiles, workers: state.workers }",
+  "viewBoxH: 1800",
+  "viewBoxW: 3400",
+  "workersLayer: { battleShoutUntil: 0, buildMode: null, deadWorkerPositions: state.deadWorkerPositions, fogVisible: state.fogVisible, isDraggingRef: {"current":false}, setSelectedBuildingId: local fn, setSelectedType: local fn, setWorkers: state.setWorkers, workerHitRef: state.workerHitRef, workers: state.workers }",
+  "zoom: 1",
+]
+`;
+
+exports[`RTSMap golden master > first render: fresh > MinimapPanel 1`] = `
+[
+  "enemyGrunts: state.enemyGrunts",
+  "enemyLurkers: state.enemyLurkers",
+  "enemySappers: state.enemySappers",
+  "enemyShamans: state.enemyShamans",
+  "enemySiege: state.enemySiege",
+  "enemyTrolls: state.enemyTrolls",
+  "enemyWarchiefs: state.enemyWarchiefs",
+  "enemyWarlords: state.enemyWarlords",
+  "fogExplored: state.fogExplored",
+  "fogVisible: state.fogVisible",
+  "placedBuildings: state.placedBuildings",
+  "tiles: state.tiles",
+  "workers: state.workers",
+]
+`;
+
+exports[`RTSMap golden master > first render: fresh > QuickStartPanel 1`] = `
+[
+  "onClose: local fn",
+  "onOpen: local fn",
+]
+`;
+
+exports[`RTSMap golden master > first render: fresh > RTSUI 1`] = `
+[
+  "barracksTech: state.barracksTech",
+  "battleShoutActive: false",
+  "blacksmithUpgrades: state.blacksmithUpgrades",
+  "buildMode: null",
+  "buildingCosts: { ballista: {"gold":100,"lumber":60,"stone":80,"label":"Ballista Tower","foodCapBonus":0}, barracks: {"gold":80,"lumber":60,"stone":40,"label":"Barracks","foodCapBonus":0}, blacksmith: {"gold":100,"lumber":60,"stone":80,"label":"Blacksmith","foodCapBonus":0}, farmhouse: {"gold":60,"lumber":30,"stone":0,"label":"Farmhouse","foodCapBonus":5}, frostTower: {"gold":80,"lumber":40,"stone":60,"label":"Frost Tower","foodCapBonus":0}, granary: {"gold":50,"lumber":80,"stone":20,"label":"Granary","foodCapBonus":8}, lumberShed: {"gold":40,"lumber":60,"stone":0,"label":"Lumber Shed","foodCapBonus":0}, market: {"gold":80,"lumber":60,"stone":20,"label":"Market","foodCapBonus":0}, miningCamp: {"gold":50,"lumber":30,"stone":20,"label":"Mining Camp","foodCapBonus":0}, poisonTower: {"gold":70,"lumber":40,"stone":50,"label":"Poison Tower","foodCapBonus":0}, siegeWorkshop: {"gold":100,"lumber":80,"stone":60,"label":"Siege Workshop","foodCapBonus":0}, spikeTrap: {"gold":30,"lumber":20,"stone":10,"label":"Spike Trap","foodCapBonus":0}, stable: {"gold":80,"lumber":60,"stone":30,"label":"Stable","foodCapBonus":0}, supplyStore: {"gold":80,"lumber":40,"stone":20,"label":"Farm Supply Store","foodCapBonus":0}, wall: {"gold":15,"lumber":25,"stone":0,"label":"Palisade Wall","foodCapBonus":0}, watchtower: {"gold":80,"lumber":0,"stone":60,"label":"Watchtower","foodCapBonus":0}, windmill: {"gold":60,"lumber":40,"stone":0,"label":"Windmill","foodCapBonus":0} }",
+  "earthquakeCooldown: 0",
+  "enemyBarnHp: 200",
+  "enemyBarnMaxHp: 200",
+  "farmhouse: state.farmhouse",
+  "farmhouseStorage: [{"gold":100,"lumber":100},{"gold":200,"lumber":200},{"gold":400,"lumber":400}]",
+  "farmhouseUpgradeCosts: [{"gold":50,"lumber":50},{"gold":100,"lumber":100},{"gold":200,"lumber":200}]",
+  "formationMode: "cluster"",
+  "garrisonCap: 5",
+  "garrisonedCount: 0",
+  "guardTowerResearched: false",
+  "harvestBoonActive: false",
+  "harvestBoonCooldown: 0",
+  "hasBarracks: false",
+  "hasBlacksmith: false",
+  "hasMarket: false",
+  "hasSiegeWorkshop: false",
+  "hasStable: false",
+  "hasWatchtower: false",
+  "heroAbilityCooldown: 0",
+  "heroItems: state.heroItems",
+  "heroRecruited: false",
+  "heroReviveCost: 80",
+  "heroReviveCountdown: 0",
+  "heroShoutCooldown: 0",
+  "incomeRate: { gold: 0, lumber: 0, stone: 0 }",
+  "minimapData: { attackPings: [], buildings: [], creepCamps: #08a8844b6990b3be (219 chars), droppedItems: [], enemyBarnAlive: true, enemyTowers: [{"x":12,"y":13}], enemyWalls: [], fogExplored: state.fogExplored, goldNodes: #f5df3a83b42885b5 (153 chars), grunts: [], lootCrates: [], lurkers: [], sappers: [], shamans: [], stoneNodes: #03d6e81257bf0882 (259 chars), treeNodes: #74b3c9a97613685c (686 chars), trolls: [], warRams: [], warchiefs: [], warlords: [], witchDoctors: [], workers: #f01a9de8bb816313 (155 chars) }",
+  "onBarracksTech: local fn",
+  "onBattleShout: handlers.handleBattleShout",
+  "onBlacksmithUpgrade: local fn",
+  "onBuyItem: handlers.handleBuyItem",
+  "onCavalrySprint: handlers.handleCavalrySprint",
+  "onCycleFormation: local fn",
+  "onDropItem: handlers.handleDropItem",
+  "onEarthquake: handlers.handleEarthquake",
+  "onFarmhouseAction: handlers.handleFarmhouseAction",
+  "onGarrison: handlers.handleGarrison",
+  "onGuardTower: local fn",
+  "onHarvestBoon: handlers.handleHarvestBoon",
+  "onHeroAbility: handlers.handleHeroAbility",
+  "onHoldPosition: local fn",
+  "onInstantRevive: local fn",
+  "onMinimapClick: local fn",
+  "onPatrolCommand: local fn",
+  "onRecruitHero: local fn",
+  "onResearch: handlers.handleResearch",
+  "onSwordsmanCharge: handlers.handleSwordsmanCharge",
+  "onToggleStance: local fn",
+  "onTowerDeploy: handlers.handleTowerDeploy",
+  "onTowerGarrison: handlers.handleTowerGarrison",
+  "onUngarrison: handlers.handleUngarrison",
+  "onUsePotion: handlers.handleUsePotion",
+  "onWorkerCommand: handlers.handleWorkerCommand",
+  "patrolMode: false",
+  "placedBuildings: state.placedBuildings",
+  "playerBarnHp: 300",
+  "playerBarnMaxHp: 300",
+  "resources: state.resources",
+  "selectedBuilding: null",
+  "selectedType: "worker"",
+  "selectedWorkers: #9d13b6398e7df4dd (391 chars)",
+  "shopItems: #3386b59376dd38d9 (149 chars)",
+  "stance: "aggressive"",
+  "towerGarrison: state.towerGarrison",
+  "trainingProgress: 0",
+  "trainingQueue: state.trainingQueue",
+  "underAttack: false",
+  "upgrades: state.upgrades",
+]
+`;
+
+exports[`RTSMap golden master > first render: fresh > ResourceBar 1`] = `
+[
+  "attackMoveMode: false",
+  "buildMode: null",
+  "dayPhase: "day"",
+  "dayProgress: 0",
+  "difficulty: "undefined"",
+  "doSave: local fn",
+  "enemyGrunts: state.enemyGrunts",
+  "enemySappers: state.enemySappers",
+  "enemyShamans: state.enemyShamans",
+  "enemySiege: state.enemySiege",
+  "enemyTrolls: state.enemyTrolls",
+  "enemyWarchiefs: state.enemyWarchiefs",
+  "gameOver: null",
+  "gameSpeed: 0",
+  "incomeRate: { gold: 0, lumber: 0, stone: 0 }",
+  "killCount: 0",
+  "nextWaveAt: null",
+  "onNewGame: "undefined"",
+  "patrolMode: false",
+  "resources: state.resources",
+  "saveStatus: "idle"",
+  "setGameSpeed: state.setGameSpeed",
+  "setZoom: local fn",
+  "slot: 0",
+  "soundMuted: false",
+  "startTimeRef: { current: 1768478400000 }",
+  "toggleMute: local fn",
+  "upkeepMult: 1",
+  "wave: 0",
+  "waveTimerRemainingRef: state.waveTimerRemainingRef",
+  "zoom: 1",
+]
+`;
+
+exports[`RTSMap golden master > first render: fresh > achievement params 1`] = `
+[
+  "blacksmithUpgrades: state.blacksmithUpgrades",
+  "heroItems: state.heroItems",
+  "killCount: 0",
+  "onAchievement: ctx.onAchievement",
+  "placedBuildings: state.placedBuildings",
+  "totalGold: 0",
+  "wave: 0",
+  "workers: state.workers",
+]
+`;
+
+exports[`RTSMap golden master > first render: fresh > bot snapshot 1`] = `"#f2877a80169645f5 (7205 chars)"`;
+
+exports[`RTSMap golden master > first render: fresh > calls 1`] = `
+[
+  "sound startAmbient false",
+  "sound startAmbient false",
+]
+`;
+
+exports[`RTSMap golden master > first render: fresh > fetches 1`] = `
+[
+  "GET /api/saves?deviceId=*&slot=0",
+]
+`;
+
+exports[`RTSMap golden master > first render: fresh > full markup 1`] = `"58b4083d3b0bf311"`;
+
+exports[`RTSMap golden master > first render: fresh > game context 1`] = `
+[
+  "INITIAL_SAVE: null",
+  "addDmgLog: ctx.addDmgLog",
+  "addFloatingText: ctx.addFloatingText",
+  "addProjectile: ctx.addProjectile",
+  "animationRef: state.animationRef",
+  "attackTimeoutsRef: state.attackTimeoutsRef",
+  "barnDmgThisWaveRef: state.barnDmgThisWaveRef",
+  "barracksTech: state.barracksTech",
+  "barracksTechRef: state.barracksTechRef",
+  "battleShoutUntil: 0",
+  "battleShoutUntilRef: state.battleShoutUntilRef",
+  "blacksmithUpgrades: state.blacksmithUpgrades",
+  "blacksmithUpgradesRef: state.blacksmithUpgradesRef",
+  "buildingAttackTimeoutsRef: state.buildingAttackTimeoutsRef",
+  "buildingIdRef: state.buildingIdRef",
+  "buildingRepairTimeoutsRef: state.buildingRepairTimeoutsRef",
+  "campClearedAtRef: state.campClearedAtRef",
+  "capturedShrines: state.capturedShrines",
+  "capturedShrinesRef: state.capturedShrinesRef",
+  "clearedCamps: state.clearedCamps",
+  "creepAttackTimeoutsRef: state.creepAttackTimeoutsRef",
+  "creepIdCounterRef: state.creepIdCounterRef",
+  "deadGruntPositions: state.deadGruntPositions",
+  "deadGruntPositionsRef: state.deadGruntPositionsRef",
+  "deadWorkerIdsRef: state.deadWorkerIdsRef",
+  "deadWorkerPositions: state.deadWorkerPositions",
+  "difficulty: "undefined"",
+  "dropItemIdRef: state.dropItemIdRef",
+  "droppedItems: state.droppedItems",
+  "droppedItemsRef: state.droppedItemsRef",
+  "earthquakeCooldown: 0",
+  "earthquakeEffect: null",
+  "enemyBarnHp: 200",
+  "enemyBarnHpRef: state.enemyBarnHpRef",
+  "enemyGrunts: state.enemyGrunts",
+  "enemyGruntsRef: state.enemyGruntsRef",
+  "enemyLurkers: state.enemyLurkers",
+  "enemyLurkersRef: state.enemyLurkersRef",
+  "enemyNecromancers: state.enemyNecromancers",
+  "enemyNecromancersRef: state.enemyNecromancersRef",
+  "enemySappers: state.enemySappers",
+  "enemySappersRef: state.enemySappersRef",
+  "enemyShamans: state.enemyShamans",
+  "enemyShamansRef: state.enemyShamansRef",
+  "enemySiege: state.enemySiege",
+  "enemySiegeRef: state.enemySiegeRef",
+  "enemyTowerTimersRef: state.enemyTowerTimersRef",
+  "enemyTowers: state.enemyTowers",
+  "enemyTowersRef: state.enemyTowersRef",
+  "enemyTrolls: state.enemyTrolls",
+  "enemyTrollsRef: state.enemyTrollsRef",
+  "enemyWallIdRef: state.enemyWallIdRef",
+  "enemyWalls: state.enemyWalls",
+  "enemyWallsRef: state.enemyWallsRef",
+  "enemyWarchiefs: state.enemyWarchiefs",
+  "enemyWarchiefsRef: state.enemyWarchiefsRef",
+  "enemyWarlords: state.enemyWarlords",
+  "enemyWarlordsRef: state.enemyWarlordsRef",
+  "enemyWitchDoctors: state.enemyWitchDoctors",
+  "enemyWitchDoctorsRef: state.enemyWitchDoctorsRef",
+  "farmhouse: state.farmhouse",
+  "fogExplored: state.fogExplored",
+  "fogExploredRef: state.fogExploredRef",
+  "fogVisible: state.fogVisible",
+  "fogVisibleRef: state.fogVisibleRef",
+  "gameOver: null",
+  "gameOverRef: state.gameOverRef",
+  "gameSpeed: 0",
+  "gameSpeedRef: state.gameSpeedRef",
+  "garrisoned: state.garrisoned",
+  "garrisonedRef: state.garrisonedRef",
+  "gatherTimeoutsRef: state.gatherTimeoutsRef",
+  "goldMines: state.goldMines",
+  "goldMinesRef: state.goldMinesRef",
+  "gruntAttackTimeoutsRef: state.gruntAttackTimeoutsRef",
+  "gruntHitRef: state.gruntHitRef",
+  "gruntIdRef: state.gruntIdRef",
+  "guardTowerRef: state.guardTowerRef",
+  "guardTowerResearched: false",
+  "harvestBoonActive: false",
+  "harvestBoonCooldown: 0",
+  "harvestBoonRef: state.harvestBoonRef",
+  "heroAbilityCooldown: 0",
+  "heroItems: state.heroItems",
+  "heroItemsRef: state.heroItemsRef",
+  "heroRecruited: false",
+  "heroReviveAt: null",
+  "heroReviveCountdown: 0",
+  "heroShoutCooldown: 0",
+  "heroXpRef: state.heroXpRef",
+  "incomeAccRef: state.incomeAccRef",
+  "isNightRef: state.isNightRef",
+  "killCount: 0",
+  "lastFogUpdateRef: state.lastFogUpdateRef",
+  "lastStandEnrageRef: state.lastStandEnrageRef",
+  "lootCrateIdRef: state.lootCrateIdRef",
+  "lootCrates: state.lootCrates",
+  "lootCratesRef: state.lootCratesRef",
+  "lurkerAttackTimeoutsRef: state.lurkerAttackTimeoutsRef",
+  "lurkerIdRef: state.lurkerIdRef",
+  "necromancerIdRef: state.necromancerIdRef",
+  "necromancerRaiseTimersRef: state.necromancerRaiseTimersRef",
+  "neutralCreeps: state.neutralCreeps",
+  "neutralCreepsRef: state.neutralCreepsRef",
+  "nextWaveAt: null",
+  "nextWaveAtRef: state.nextWaveAtRef",
+  "onAchievement: ctx.onAchievement",
+  "pendingPickupRef: state.pendingPickupRef",
+  "placedBuildings: state.placedBuildings",
+  "placedBuildingsRef: state.placedBuildingsRef",
+  "playerBarnHp: 300",
+  "playerBarnHpRef: state.playerBarnHpRef",
+  "prevTimeRef: state.prevTimeRef",
+  "previewTimerRef: state.previewTimerRef",
+  "rallyPoint: null",
+  "rallyPointRef: state.rallyPointRef",
+  "repairTimeoutsRef: state.repairTimeoutsRef",
+  "resources: state.resources",
+  "sallyForthThresholdsRef: state.sallyForthThresholdsRef",
+  "sapperIdRef: state.sapperIdRef",
+  "sapperKillCountRef: state.sapperKillCountRef",
+  "setBarracksTech: state.setBarracksTech",
+  "setBattleShoutUntil: state.setBattleShoutUntil",
+  "setBlacksmithUpgrades: state.setBlacksmithUpgrades",
+  "setCapturedShrines: state.setCapturedShrines",
+  "setClearedCamps: state.setClearedCamps",
+  "setDeadGruntPositions: state.setDeadGruntPositions",
+  "setDeadWorkerPositions: state.setDeadWorkerPositions",
+  "setDroppedItems: state.setDroppedItems",
+  "setEarthquakeCooldown: state.setEarthquakeCooldown",
+  "setEarthquakeEffect: state.setEarthquakeEffect",
+  "setEnemyBarnHp: state.setEnemyBarnHp",
+  "setEnemyGrunts: state.setEnemyGrunts",
+  "setEnemyLurkers: state.setEnemyLurkers",
+  "setEnemyNecromancers: state.setEnemyNecromancers",
+  "setEnemySappers: state.setEnemySappers",
+  "setEnemyShamans: state.setEnemyShamans",
+  "setEnemySiege: state.setEnemySiege",
+  "setEnemyTowers: state.setEnemyTowers",
+  "setEnemyTrolls: state.setEnemyTrolls",
+  "setEnemyWalls: state.setEnemyWalls",
+  "setEnemyWarchiefs: state.setEnemyWarchiefs",
+  "setEnemyWarlords: state.setEnemyWarlords",
+  "setEnemyWitchDoctors: state.setEnemyWitchDoctors",
+  "setFarmhouse: state.setFarmhouse",
+  "setFogExplored: state.setFogExplored",
+  "setFogVisible: state.setFogVisible",
+  "setGameOver: state.setGameOver",
+  "setGameSpeed: state.setGameSpeed",
+  "setGarrisoned: state.setGarrisoned",
+  "setGoldMines: state.setGoldMines",
+  "setGuardTowerResearched: state.setGuardTowerResearched",
+  "setHarvestBoonActive: state.setHarvestBoonActive",
+  "setHarvestBoonCooldown: state.setHarvestBoonCooldown",
+  "setHeroAbilityCooldown: state.setHeroAbilityCooldown",
+  "setHeroItems: state.setHeroItems",
+  "setHeroRecruited: state.setHeroRecruited",
+  "setHeroReviveAt: state.setHeroReviveAt",
+  "setHeroReviveCountdown: state.setHeroReviveCountdown",
+  "setHeroShoutCooldown: state.setHeroShoutCooldown",
+  "setKillCount: state.setKillCount",
+  "setLootCrates: state.setLootCrates",
+  "setNeutralCreeps: state.setNeutralCreeps",
+  "setNextWaveAt: state.setNextWaveAt",
+  "setPlacedBuildings: state.setPlacedBuildings",
+  "setPlayerBarnHp: state.setPlayerBarnHp",
+  "setRallyPoint: state.setRallyPoint",
+  "setResources: state.setResources",
+  "setShrineCapturing: state.setShrineCapturing",
+  "setShrinePlentyBuff: state.setShrinePlentyBuff",
+  "setShrineWarBuff: state.setShrineWarBuff",
+  "setStance: state.setStance",
+  "setStoneNodes: state.setStoneNodes",
+  "setTotalGold: state.setTotalGold",
+  "setTotalLumber: state.setTotalLumber",
+  "setTotalStone: state.setTotalStone",
+  "setTowerGarrison: state.setTowerGarrison",
+  "setTrainingProgress: state.setTrainingProgress",
+  "setTrainingQueue: state.setTrainingQueue",
+  "setTrees: state.setTrees",
+  "setUpgrades: state.setUpgrades",
+  "setWave: state.setWave",
+  "setWaveAnnouncement: state.setWaveAnnouncement",
+  "setWavePreview: state.setWavePreview",
+  "setWorkers: state.setWorkers",
+  "shamanHealTimersRef: state.shamanHealTimersRef",
+  "shamanIdRef: state.shamanIdRef",
+  "shrineCapturing: null",
+  "shrineCapturingRef: state.shrineCapturingRef",
+  "shrinePlentyBuff: false",
+  "shrinePlentyBuffRef: state.shrinePlentyBuffRef",
+  "shrineWarBuff: false",
+  "shrineWarBuffRef: state.shrineWarBuffRef",
+  "siegeAttackTimeoutsRef: state.siegeAttackTimeoutsRef",
+  "siegeIdRef: state.siegeIdRef",
+  "spawnTimerRef: state.spawnTimerRef",
+  "stance: "aggressive"",
+  "stanceRef: state.stanceRef",
+  "stoneNodes: state.stoneNodes",
+  "stoneNodesRef: state.stoneNodesRef",
+  "tiles: state.tiles",
+  "totalGold: 0",
+  "totalLumber: 0",
+  "totalStone: 0",
+  "towerGarrison: state.towerGarrison",
+  "towerGarrisonRef: state.towerGarrisonRef",
+  "trainingElapsedRef: state.trainingElapsedRef",
+  "trainingProgress: 0",
+  "trainingQueue: state.trainingQueue",
+  "trainingQueueRef: state.trainingQueueRef",
+  "trapTriggeredRef: state.trapTriggeredRef",
+  "trees: state.trees",
+  "treesRef: state.treesRef",
+  "triggerShakeRef: ctx.triggerShakeRef",
+  "triggerUnderAttackRef: ctx.triggerUnderAttackRef",
+  "trollAttackTimersRef: state.trollAttackTimersRef",
+  "trollIdRef: state.trollIdRef",
+  "upgrades: state.upgrades",
+  "upgradesRef: state.upgradesRef",
+  "upkeepMult: 1",
+  "upkeepMultRef: state.upkeepMultRef",
+  "upkeepPct: 0.5",
+  "warchiefIdRef: state.warchiefIdRef",
+  "warlordIdRef: state.warlordIdRef",
+  "watchtowerTimersRef: state.watchtowerTimersRef",
+  "wave: 0",
+  "waveAnnouncement: null",
+  "wavePreview: null",
+  "waveRef: state.waveRef",
+  "waveTimerRemainingRef: state.waveTimerRemainingRef",
+  "witchDoctorBuffTimersRef: state.witchDoctorBuffTimersRef",
+  "witchDoctorIdRef: state.witchDoctorIdRef",
+  "workerHitRef: state.workerHitRef",
+  "workers: state.workers",
+  "workersRef: state.workersRef",
+]
+`;
+
+exports[`RTSMap golden master > first render: fresh > handler context 1`] = `
+[
+  "barracksTech: state.barracksTech",
+  "blacksmithUpgrades: state.blacksmithUpgrades",
+  "buildMode: null",
+  "buildingIdRef: state.buildingIdRef",
+  "earthquakeCooldown: 0",
+  "enemyBarnHp: 200",
+  "formationModeRef: { current: "cluster" }",
+  "goldMines: state.goldMines",
+  "guardTowerResearched: false",
+  "harvestBoonActive: false",
+  "harvestBoonCooldown: 0",
+  "harvestBoonRef: state.harvestBoonRef",
+  "heroAbilityCooldown: 0",
+  "heroItems: state.heroItems",
+  "heroRecruited: false",
+  "heroShoutCooldown: 0",
+  "isDraggingRef: { current: false }",
+  "rallyPoint: null",
+  "resources: state.resources",
+  "setBarracksTech: state.setBarracksTech",
+  "setBattleShoutUntil: state.setBattleShoutUntil",
+  "setBlacksmithUpgrades: state.setBlacksmithUpgrades",
+  "setBuildMode: local fn",
+  "setDragBox: local fn",
+  "setEarthquakeCooldown: state.setEarthquakeCooldown",
+  "setEarthquakeEffect: state.setEarthquakeEffect",
+  "setFarmhouse: state.setFarmhouse",
+  "setGhostTile: local fn",
+  "setGuardTowerResearched: state.setGuardTowerResearched",
+  "setHarvestBoonActive: state.setHarvestBoonActive",
+  "setHarvestBoonCooldown: state.setHarvestBoonCooldown",
+  "setHeroAbilityCooldown: state.setHeroAbilityCooldown",
+  "setHeroRecruited: state.setHeroRecruited",
+  "setHeroShoutCooldown: state.setHeroShoutCooldown",
+  "setMoveRing: local fn",
+  "setPatrolMode: local fn",
+  "setRallyPoint: state.setRallyPoint",
+  "setSelectedType: local fn",
+  "setTowerGarrison: state.setTowerGarrison",
+  "setUpgrades: state.setUpgrades",
+  "stoneNodes: state.stoneNodes",
+  "svgRef: { current: "<svg>" }",
+  "towerGarrison: state.towerGarrison",
+  "trainingQueue: state.trainingQueue",
+  "trees: state.trees",
+  "upgrades: state.upgrades",
+]
+`;
+
+exports[`RTSMap golden master > first render: fresh > is demo 1`] = `false`;
+
+exports[`RTSMap golden master > first render: fresh > keyboard params 1`] = `
+[
+  "idleWorkerIndexRef: { current: 0 }",
+  "lastGroupKeyRef: { current: null }",
+  "setAttackMoveMode: local fn",
+  "setBuildMode: local fn",
+  "setCamera: local fn",
+  "setChickens: local fn",
+  "setControlGroups: local fn",
+  "setGameSpeed: state.setGameSpeed",
+  "setGhostTile: local fn",
+  "setPatrolMode: local fn",
+  "setSelectedType: local fn",
+  "svgRef: { current: "<svg>" }",
+]
+`;
+
+exports[`RTSMap golden master > first render: fresh > mount effects 1`] = `
+[
+  "+GameOverOverlay",
+  "+AlertsOverlay",
+  "+DamageLogPanel",
+  "+BuffIndicators",
+  "+ResourceBar",
+  "+ControlGroupChips",
+  "+MinimapPanel",
+  "+MapRenderer",
+  "+ControlGroupBar",
+  "+RTSUI",
+  "+QuickStartPanel",
+]
+`;
+
+exports[`RTSMap golden master > first render: fresh > page 1`] = `
+"<div class="absolute inset-0 overflow-clip bg-black">
+<div style="position: absolute; top: 38%; left: 50%; transform: translateX(-50%); background: rgba(0, 0, 0, 0.75); color: rgb(253, 230, 138); font-size: 20px; font-weight: 800; padding: 12px 36px; border-radius: 14px; z-index: 35; pointer-events: none; border: 2px solid rgba(251, 191, 36, 0.5); letter-spacing: 1px; text-align: center;">⏸ PAUSED<br>
+<span style="font-size: 12px; font-weight: 400; color: rgb(148, 163, 184);">Click ▶ Start to begin</span>
+</div>
+<button type="button" style="position: fixed; bottom: 180px; right: 8px; background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(239, 68, 68, 0.5); color: rgb(252, 165, 165); font-size: 11px; padding: 3px 8px; border-radius: 6px; z-index: 30; cursor: pointer;">📋 Combat Log </button>
+<button type="button" style="position: absolute; top: 56px; left: 50%; transform: translateX(-50%); background: rgba(124, 45, 18, 0.92); color: rgb(254, 215, 170); font-size: 13px; font-weight: 700; padding: 5px 18px; border-radius: 8px; z-index: 24; border: 1.5px solid rgb(249, 115, 22); cursor: pointer; letter-spacing: 0.5px;">🧑‍🌾 1 idle worker — click to select</button>
+<div style="position: absolute; top: 0px; left: 0px; width: 100%; background: rgba(15, 23, 42, 0.97); color: rgb(255, 255, 255); z-index: 20; border-bottom: 2px solid rgb(217, 119, 6); font-weight: 700; padding: 4px 8px; display: flex; flex-direction: column; gap: 3px;">
+<div style="display: flex; align-items: center; flex-wrap: wrap; gap: 8px; width: 100%;">
+<span style="color: rgb(253, 230, 138); background: none; padding: 0px 6px; border-radius: 5px; font-size: 13px; display: flex; align-items: center; gap: 3px;">☀️<span style="display: inline-block; width: 28px; height: 3px; background: rgb(30, 41, 59); border-radius: 2px; vertical-align: middle;">
+<span style="display: block; width: 100%; height: 100%; background: rgb(251, 191, 36); border-radius: 2px;">
+</span>
+</span>
+</span>
+<span style="color: rgb(253, 230, 138); font-weight: 400; font-size: 13px; animation: none; white-space: nowrap;">🪙150</span>
+<span style="color: rgb(187, 247, 208); font-weight: 400; font-size: 13px; animation: none; white-space: nowrap;">🌲80</span>
+<span style="color: rgb(203, 213, 225); font-weight: 400; font-size: 13px; animation: none; white-space: nowrap;">🪨30</span>
+<span style="color: rgb(252, 165, 165); font-weight: 400; font-size: 13px; animation: none; white-space: nowrap;">👥5/10</span>
+<span style="flex: 1 1 0%;">
+</span>
+<button type="button" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 2px 8px; font-size: 12px; white-space: nowrap; background: rgba(239, 68, 68, 0.3); color: rgb(253, 230, 138);" title="Cycle: Pause / 1× / 2× / 3×">▶</button>
+<span style="display: flex; align-items: center; gap: 2px;">
+<button type="button" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 0px 5px; font-size: 12px; white-space: nowrap; background: none; color: rgb(148, 163, 184); width: 18px; height: 18px;">−</button>
+<span style="font-size: 10px; color: rgb(100, 116, 139); min-width: 28px; text-align: center;">100%</span>
+<button type="button" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 0px 5px; font-size: 12px; white-space: nowrap; background: none; color: rgb(148, 163, 184); width: 18px; height: 18px;">+</button>
+</span>
+<button type="button" title="Mute" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 2px 8px; font-size: 12px; white-space: nowrap; background: rgba(255, 255, 255, 0.08); color: rgb(148, 163, 184);">🔊</button>
+<button type="button" aria-label="Save game" title="Save game" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 2px 8px; font-size: 12px; white-space: nowrap; background: rgba(255, 255, 255, 0.08); color: rgb(148, 163, 184);">💾</button>
+<button type="button" aria-label="Delete this save and start over" title="Delete this save and start over" style="border: 1px solid rgba(239, 68, 68, 0.3); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 2px 8px; font-size: 12px; white-space: nowrap; background: rgba(239, 68, 68, 0.1); color: rgb(252, 165, 165);">🗑</button>
+</div>
+<div style="display: flex; align-items: center; flex-wrap: wrap; gap: 6px; width: 100%; font-size: 11px;">
+<span style="color: rgb(71, 85, 105);">🕐0:00</span>
+<span style="color: rgb(71, 85, 105); font-size: 10px; font-weight: 400;">WASD pan · scroll zoom · Ctrl+click sel · P patrol · A atk-move · H hold · C charge · S sprint · F farmer · Q sword · R cav · G garrison · E quake</span>
+</div>
+</div>
+<div style="position: absolute; top: 52px; right: 8px; z-index: 30; background: rgba(10, 12, 24, 0.92); border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 6px; padding: 3px; box-shadow: rgba(0, 0, 0, 0.7) 0px 2px 12px; pointer-events: none;">svg#3f5a7186aec99dca 102375<div style="text-align: center; font-size: 9px; color: rgb(71, 85, 105); margin-top: 1px; letter-spacing: 1px;">MINIMAP</div>
+</div>
+<div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">svg#c9172a3a56c153a5 200282</div>
+<div class="absolute bottom-0 left-0 z-30 w-full border-t-4 border-amber-600 bg-slate-950/95 px-2 py-2 md:px-4 md:py-3" style="max-height: 40vh; overflow-y: auto;">
+<div class="grid h-full grid-cols-1 items-stretch gap-2 md:grid-cols-[200px_1fr_200px] md:gap-3 landscape:grid-cols-[140px_1fr_140px]">
+<div class="rounded border border-amber-700/60 bg-slate-900/80 p-3 text-amber-100">
+<div class="text-xs tracking-wide text-amber-300/90 uppercase">Selection</div>
+<div class="mt-1 text-sm font-semibold">Farmer</div>
+<div class="mt-1 flex items-center gap-2">
+<div class="h-2 flex-1 rounded bg-slate-700">
+<div class="h-2 rounded transition-all" style="width: 100%; background: rgb(74, 222, 128);">
+</div>
+</div>
+<span class="text-xs text-slate-300">50/50</span>
+</div>
+<div class="mt-0.5 text-xs text-slate-300">Idle</div>
+<div class="mt-0.5 text-xs text-amber-200">Empty</div>
+<div class="mt-0.5 flex items-center gap-1.5">
+<span class="text-xs text-yellow-300">☆☆☆</span>
+<div class="h-1.5 flex-1 rounded bg-slate-700">
+<div class="h-1.5 rounded bg-yellow-400 transition-all" style="width: 0%;">
+</div>
+</div>
+<span class="text-xs text-yellow-400/70">0/40xp</span>
+</div>
+</div>
+<div class="rounded border border-amber-700/60 bg-slate-900/80 p-2 md:p-3">
+<div class="mb-1 text-xs tracking-wide text-amber-300/90 uppercase md:mb-2">Commands</div>
+<div class="grid grid-cols-3 gap-1.5">
+<button type="button" class="rounded border border-amber-500/70 bg-amber-500/15 py-2.5 text-xs text-amber-100 hover:bg-amber-500/30" title="Right-click tile to move">Move</button>
+<button type="button" class="rounded border border-green-500/70 bg-green-500/15 py-2.5 text-xs text-green-100 hover:bg-green-500/30" title="Right-click resource node">Harvest</button>
+<button type="button" class="rounded border border-red-500/70 bg-red-500/15 py-2.5 text-xs text-red-100 hover:bg-red-500/30">Stop</button>
+<button type="button" class="rounded border border-orange-500/70 bg-orange-500/15 py-2.5 text-xs text-orange-100 hover:bg-orange-500/30" title="Right-click enemy to attack">⚔️ Attack</button>
+<button type="button" class="rounded border py-2.5 text-xs hover:opacity-90 border-cyan-500/70 bg-cyan-500/15 text-cyan-100 hover:bg-cyan-500/30" title="Patrol [P]">🔄 Patrol</button>
+<button type="button" class="rounded border border-yellow-500/70 bg-yellow-500/15 py-2.5 text-xs text-yellow-100 hover:bg-yellow-500/30" title="Hold [H]">🛡️ Hold</button>
+<button type="button" class="rounded border py-2.5 text-xs hover:opacity-90 border-red-400/70 bg-red-500/20 text-red-100">⚔️ Aggro</button>
+<button type="button" class="col-span-2 rounded border border-sky-500/70 bg-sky-500/15 py-2.5 text-xs text-sky-100 hover:bg-sky-500/30 disabled:opacity-40" title="Garrison — 0/5">🏰 Garrison (0/5)</button>
+</div>
+</div>
+<div class="rounded border border-amber-700/60 bg-slate-900/80 p-3 text-amber-100">
+<div class="text-xs tracking-wide text-amber-300/90 uppercase">Status</div>
+<div class="mt-1 text-xs text-slate-400">Enemy Barn</div>
+<div class="flex items-center gap-2">
+<div class="h-2 flex-1 rounded bg-slate-700">
+<div class="h-2 rounded transition-all" style="width: 100%; background: rgb(239, 68, 68);">
+</div>
+</div>
+<span class="text-xs text-red-300">200/200</span>
+</div>svg#284ef6fbdbbfb8bd 54896<div class="mt-0.5 flex flex-wrap gap-x-2 text-[10px] text-slate-500">
+<span>
+<span class="inline-block h-1.5 w-1.5 rounded-full bg-green-600 align-middle">
+</span> trees</span>
+<span>
+<span class="inline-block h-1.5 w-1.5 rounded-full bg-yellow-600 align-middle">
+</span> gold</span>
+<span>
+<span class="inline-block h-1.5 w-1.5 rounded-full bg-gray-500 align-middle">
+</span> stone</span>
+<span>
+<span class="inline-block h-1.5 w-1.5 rounded-full bg-amber-400 align-middle">
+</span> buildings</span>
+<span class="text-purple-400">✕ creeps</span>
+</div>
+<div class="mt-1 flex justify-between text-xs text-slate-400">
+<span>Pop 5/10</span>
+<span class="text-green-400">✓ No upkeep</span>
+</div>
+</div>
+</div>
+</div>
+<button type="button" aria-label="Quick start help" title="Quick start" class="fixed top-14 right-14 z-[150] h-9 w-9 rounded-lg border border-violet-600 bg-indigo-950 text-lg font-bold text-violet-200">?</button>
+<div class="fixed inset-0 z-[300] flex items-center justify-center overflow-y-auto bg-black/70 p-4">
+<div role="dialog" aria-modal="true" aria-labelledby="quickstart-title" class="w-full max-w-md rounded-xl border-2 border-yellow-500 bg-slate-900 p-5 text-slate-100">
+<h2 id="quickstart-title" class="mb-3 text-xl font-bold text-yellow-200">Quick Start</h2>
+<ol class="mb-4 list-decimal space-y-2 pl-5 text-sm">
+<li>Goal: protect your barn and destroy the enemy barn.</li>
+<li>Select a farmer, then right-click a resource to harvest it.</li>
+<li>Build a Farmhouse, then a Barracks.</li>
+<li>Train Swordsmen before the first wave or nightfall.</li>
+<li>Controls: click to select, right-click to move or attack, WASD to pan, scroll to zoom, Space to pause.</li>
+</ol>
+<button type="button" class="w-full rounded-lg bg-yellow-500 py-2 font-bold text-black">Got it</button>
+</div>
+</div>
+<button style="position: fixed; top: 3.5rem; right: 0.5rem; z-index: 150; background: rgba(30, 27, 75, 0.85); border: 1.5px solid rgb(124, 58, 237); border-radius: 0.5rem; color: rgb(196, 181, 253); font-size: 1.1rem; padding: 0.3rem 0.5rem; cursor: pointer; line-height: 1;" title="Achievements" aria-label="Achievements">🏆</button>
+</div>"
+`;
+
+exports[`RTSMap golden master > first render: saved > AlertsOverlay 1`] = `
+[
+  "gameOver: null",
+  "gameSpeed: 0",
+  "playerBarnHp: 200",
+  "underAttack: false",
+  "waveAnnouncement: null",
+  "wavePreview: null",
+]
+`;
+
+exports[`RTSMap golden master > first render: saved > BuffIndicators 1`] = `
+[
+  "dayPhase: "day"",
+  "phaseAnnouncement: null",
+  "shrinePlentyBuff: false",
+  "shrineWarBuff: false",
+]
+`;
+
+exports[`RTSMap golden master > first render: saved > ControlGroupBar 1`] = `
+[
+  "controlGroups: {}",
+  "workers: state.workers",
+]
+`;
+
+exports[`RTSMap golden master > first render: saved > ControlGroupChips 1`] = `
+[
+  "controlGroups: {}",
+  "setSelectedType: local fn",
+  "setWorkers: state.setWorkers",
+]
+`;
+
+exports[`RTSMap golden master > first render: saved > DamageLogPanel 1`] = `
+[
+  "damageLog: []",
+  "damageLogOpen: false",
+  "idleWorkerIndexRef: { current: 0 }",
+  "setCamera: local fn",
+  "setDamageLog: local fn",
+  "setDamageLogOpen: local fn",
+  "setSelectedType: local fn",
+  "setWorkers: state.setWorkers",
+  "svgRef: { current: "<svg>" }",
+  "underAttack: false",
+  "workers: state.workers",
+]
+`;
+
+exports[`RTSMap golden master > first render: saved > GameOverOverlay 1`] = `
+[
+  "gameEndTime: null",
+  "gameOver: null",
+  "isDemo: false",
+  "killCount: 0",
+  "onNewGame: "undefined"",
+  "placedBuildings: state.placedBuildings",
+  "slot: 1",
+  "startTimeRef: { current: 1768478400000 }",
+  "totalGold: 10",
+  "totalLumber: 20",
+  "totalStone: 30",
+  "wave: 4",
+  "workers: state.workers",
+]
+`;
+
+exports[`RTSMap golden master > first render: saved > MapRenderer 1`] = `
+[
+  "buildMode: null",
+  "buildingsLayer: { anySelected: false, handleAssistConstruction: handlers.handleAssistConstruction, handleFarmhouseAction: handlers.handleFarmhouseAction, handleRepairBuilding: handlers.handleRepairBuilding, handleTowerGarrison: handlers.handleTowerGarrison, placedBuildings: state.placedBuildings, resources: state.resources, selectedBuildingId: null, setSelectedBuildingId: local fn, setSelectedType: local fn, setWorkers: state.setWorkers, towerGarrison: state.towerGarrison, trapTriggeredRef: state.trapTriggeredRef, workers: state.workers }",
+  "camera: { x: 0, y: 0 }",
+  "effectsLayer: { chickens: #3c78a272f035749b (161 chars), dayPhase: "day", dragBox: null, earthquakeEffect: null, floatingTexts: [], fogExplored: state.fogExplored, fogVisible: state.fogVisible, moveRing: null, projectiles: [], viewBoxH: 1800, viewBoxW: 3400, workers: state.workers }",
+  "enemyBaseLayer: { anySelected: false, enemyBarnHp: 350, enemyTowers: state.enemyTowers, enemyWalls: state.enemyWalls, fogVisible: state.fogVisible, handleAttackEnemyBarn: handlers.handleAttackEnemyBarn, handleAttackEnemyTower: handlers.handleAttackEnemyTower, handleAttackEnemyWall: handlers.handleAttackEnemyWall }",
+  "enemyEliteLayer: { anySelected: false, enemyTrolls: state.enemyTrolls, enemyWarchiefs: state.enemyWarchiefs, enemyWarlords: state.enemyWarlords, fogVisible: state.fogVisible, handleAttackTroll: handlers.handleAttackTroll, handleAttackWarchief: handlers.handleAttackWarchief, handleAttackWarlord: handlers.handleAttackWarlord }",
+  "enemyGruntsLayer: { anySelected: false, commandMove: handlers.commandMove, droppedItems: state.droppedItems, enemyGrunts: state.enemyGrunts, enemyLurkers: state.enemyLurkers, fogVisible: state.fogVisible, gruntHitRef: state.gruntHitRef, handleAttackGrunt: handlers.handleAttackGrunt, handleAttackLurker: handlers.handleAttackLurker, lootCrates: state.lootCrates }",
+  "enemySiegeCastersLayer: { anySelected: false, enemyNecromancers: state.enemyNecromancers, enemySappers: state.enemySappers, enemyShamans: state.enemyShamans, enemySiege: state.enemySiege, enemyWitchDoctors: state.enemyWitchDoctors, fogVisible: state.fogVisible, handleAttackNecromancer: handlers.handleAttackNecromancer, handleAttackSapper: handlers.handleAttackSapper, handleAttackShaman: handlers.handleAttackShaman, handleAttackSiege: handlers.handleAttackSiege, handleAttackWitchDoctor: handlers.handleAttackWitchDoctor }",
+  "neutralLayer: { anySelected: false, capturedShrines: state.capturedShrines, clearedCamps: state.clearedCamps, deadGruntPositions: state.deadGruntPositions, fogVisible: state.fogVisible, handleAttackCreep: handlers.handleAttackCreep, neutralCreeps: state.neutralCreeps, shrineCapturing: null }",
+  "onSvgMouseDown: handlers.handleSvgMouseDown",
+  "onSvgMouseLeave: local fn",
+  "onSvgMouseMove: handlers.handleSvgMouseMove",
+  "onSvgMouseUp: handlers.handleSvgMouseUp",
+  "overlayRingsLayer: { buildMode: null, enemySiege: state.enemySiege, enemyTowers: state.enemyTowers, enemyTrolls: state.enemyTrolls, enemyWarchiefs: state.enemyWarchiefs, fogVisible: state.fogVisible, ghostTile: null, guardTowerResearched: false, isTileOccupied: handlers.isTileOccupied, placedBuildings: state.placedBuildings }",
+  "playerBarnLayer: { anySelected: false, buildMode: null, clientToSvg: handlers.clientToSvg, enemyGrunts: state.enemyGrunts, fogVisible: state.fogVisible, garrisoned: state.garrisoned, handleGarrison: handlers.handleGarrison, playerBarnHp: 200, rallyPoint: state.rallyPoint, selectedType: "worker", setRallyPoint: state.setRallyPoint, setSelectedBuildingId: local fn, setSelectedType: local fn, setWorkers: state.setWorkers }",
+  "resourceNodesLayer: { buildMode: null, commandMove: handlers.commandMove, goldMines: state.goldMines, stoneNodes: state.stoneNodes, trees: state.trees }",
+  "svgRef: { current: "<svg>" }",
+  "terrainLayer: { addFloatingText: ctx.addFloatingText, anySelected: false, attackMoveMode: false, attackMoveModeRef: {"current":false}, buildMode: null, capturedShrines: state.capturedShrines, commandMove: handlers.commandMove, commandQueueMove: handlers.commandQueueMove, lootCrates: state.lootCrates, patrolMode: false, patrolModeRef: {"current":false}, selectedType: "worker", setAttackMoveMode: local fn, setPatrolMode: local fn, setRallyPoint: state.setRallyPoint, setShrineCapturing: state.setShrineCapturing, setWorkers: state.setWorkers, tiles: state.tiles, workers: state.workers }",
+  "viewBoxH: 1800",
+  "viewBoxW: 3400",
+  "workersLayer: { battleShoutUntil: 0, buildMode: null, deadWorkerPositions: state.deadWorkerPositions, fogVisible: state.fogVisible, isDraggingRef: {"current":false}, setSelectedBuildingId: local fn, setSelectedType: local fn, setWorkers: state.setWorkers, workerHitRef: state.workerHitRef, workers: state.workers }",
+  "zoom: 1",
+]
+`;
+
+exports[`RTSMap golden master > first render: saved > MinimapPanel 1`] = `
+[
+  "enemyGrunts: state.enemyGrunts",
+  "enemyLurkers: state.enemyLurkers",
+  "enemySappers: state.enemySappers",
+  "enemyShamans: state.enemyShamans",
+  "enemySiege: state.enemySiege",
+  "enemyTrolls: state.enemyTrolls",
+  "enemyWarchiefs: state.enemyWarchiefs",
+  "enemyWarlords: state.enemyWarlords",
+  "fogExplored: state.fogExplored",
+  "fogVisible: state.fogVisible",
+  "placedBuildings: state.placedBuildings",
+  "tiles: state.tiles",
+  "workers: state.workers",
+]
+`;
+
+exports[`RTSMap golden master > first render: saved > QuickStartPanel 1`] = `
+[
+  "onClose: local fn",
+  "onOpen: local fn",
+]
+`;
+
+exports[`RTSMap golden master > first render: saved > RTSUI 1`] = `
+[
+  "barracksTech: state.barracksTech",
+  "battleShoutActive: false",
+  "blacksmithUpgrades: state.blacksmithUpgrades",
+  "buildMode: null",
+  "buildingCosts: { ballista: {"gold":100,"lumber":60,"stone":80,"label":"Ballista Tower","foodCapBonus":0}, barracks: {"gold":80,"lumber":60,"stone":40,"label":"Barracks","foodCapBonus":0}, blacksmith: {"gold":100,"lumber":60,"stone":80,"label":"Blacksmith","foodCapBonus":0}, farmhouse: {"gold":60,"lumber":30,"stone":0,"label":"Farmhouse","foodCapBonus":5}, frostTower: {"gold":80,"lumber":40,"stone":60,"label":"Frost Tower","foodCapBonus":0}, granary: {"gold":50,"lumber":80,"stone":20,"label":"Granary","foodCapBonus":8}, lumberShed: {"gold":40,"lumber":60,"stone":0,"label":"Lumber Shed","foodCapBonus":0}, market: {"gold":80,"lumber":60,"stone":20,"label":"Market","foodCapBonus":0}, miningCamp: {"gold":50,"lumber":30,"stone":20,"label":"Mining Camp","foodCapBonus":0}, poisonTower: {"gold":70,"lumber":40,"stone":50,"label":"Poison Tower","foodCapBonus":0}, siegeWorkshop: {"gold":100,"lumber":80,"stone":60,"label":"Siege Workshop","foodCapBonus":0}, spikeTrap: {"gold":30,"lumber":20,"stone":10,"label":"Spike Trap","foodCapBonus":0}, stable: {"gold":80,"lumber":60,"stone":30,"label":"Stable","foodCapBonus":0}, supplyStore: {"gold":80,"lumber":40,"stone":20,"label":"Farm Supply Store","foodCapBonus":0}, wall: {"gold":15,"lumber":25,"stone":0,"label":"Palisade Wall","foodCapBonus":0}, watchtower: {"gold":80,"lumber":0,"stone":60,"label":"Watchtower","foodCapBonus":0}, windmill: {"gold":60,"lumber":40,"stone":0,"label":"Windmill","foodCapBonus":0} }",
+  "earthquakeCooldown: 0",
+  "enemyBarnHp: 350",
+  "enemyBarnMaxHp: 200",
+  "farmhouse: state.farmhouse",
+  "farmhouseStorage: [{"gold":100,"lumber":100},{"gold":200,"lumber":200},{"gold":400,"lumber":400}]",
+  "farmhouseUpgradeCosts: [{"gold":50,"lumber":50},{"gold":100,"lumber":100},{"gold":200,"lumber":200}]",
+  "formationMode: "cluster"",
+  "garrisonCap: 5",
+  "garrisonedCount: 0",
+  "guardTowerResearched: false",
+  "harvestBoonActive: false",
+  "harvestBoonCooldown: 0",
+  "hasBarracks: true",
+  "hasBlacksmith: true",
+  "hasMarket: true",
+  "hasSiegeWorkshop: false",
+  "hasStable: false",
+  "hasWatchtower: true",
+  "heroAbilityCooldown: 0",
+  "heroItems: state.heroItems",
+  "heroRecruited: false",
+  "heroReviveCost: 100",
+  "heroReviveCountdown: 0",
+  "heroShoutCooldown: 0",
+  "incomeRate: { gold: 0, lumber: 0, stone: 0 }",
+  "minimapData: { attackPings: [], buildings: #24f9f70903247a82 (131 chars), creepCamps: #08a8844b6990b3be (219 chars), droppedItems: [], enemyBarnAlive: true, enemyTowers: [{"x":12,"y":13}], enemyWalls: [], fogExplored: state.fogExplored, goldNodes: [{"x":9,"y":9}], grunts: [], lootCrates: [], lurkers: [], sappers: [], shamans: [], stoneNodes: [{"x":8,"y":2}], treeNodes: [{"x":4,"y":2}], trolls: [], warRams: [], warchiefs: [], warlords: [], witchDoctors: [], workers: [{"x":3.4,"y":3.6,"selected":false},{"x":5,"y":5,"selected":false}] }",
+  "onBarracksTech: local fn",
+  "onBattleShout: handlers.handleBattleShout",
+  "onBlacksmithUpgrade: local fn",
+  "onBuyItem: handlers.handleBuyItem",
+  "onCavalrySprint: handlers.handleCavalrySprint",
+  "onCycleFormation: local fn",
+  "onDropItem: handlers.handleDropItem",
+  "onEarthquake: handlers.handleEarthquake",
+  "onFarmhouseAction: handlers.handleFarmhouseAction",
+  "onGarrison: handlers.handleGarrison",
+  "onGuardTower: local fn",
+  "onHarvestBoon: handlers.handleHarvestBoon",
+  "onHeroAbility: handlers.handleHeroAbility",
+  "onHoldPosition: local fn",
+  "onInstantRevive: local fn",
+  "onMinimapClick: local fn",
+  "onPatrolCommand: local fn",
+  "onRecruitHero: local fn",
+  "onResearch: handlers.handleResearch",
+  "onSwordsmanCharge: handlers.handleSwordsmanCharge",
+  "onToggleStance: local fn",
+  "onTowerDeploy: handlers.handleTowerDeploy",
+  "onTowerGarrison: handlers.handleTowerGarrison",
+  "onUngarrison: handlers.handleUngarrison",
+  "onUsePotion: handlers.handleUsePotion",
+  "onWorkerCommand: handlers.handleWorkerCommand",
+  "patrolMode: false",
+  "placedBuildings: state.placedBuildings",
+  "playerBarnHp: 200",
+  "playerBarnMaxHp: 300",
+  "resources: state.resources",
+  "selectedBuilding: null",
+  "selectedType: "worker"",
+  "selectedWorkers: []",
+  "shopItems: #3386b59376dd38d9 (149 chars)",
+  "stance: "aggressive"",
+  "towerGarrison: state.towerGarrison",
+  "trainingProgress: 0",
+  "trainingQueue: state.trainingQueue",
+  "underAttack: false",
+  "upgrades: state.upgrades",
+]
+`;
+
+exports[`RTSMap golden master > first render: saved > ResourceBar 1`] = `
+[
+  "attackMoveMode: false",
+  "buildMode: null",
+  "dayPhase: "day"",
+  "dayProgress: 0",
+  "difficulty: ctx.difficulty",
+  "doSave: local fn",
+  "enemyGrunts: state.enemyGrunts",
+  "enemySappers: state.enemySappers",
+  "enemyShamans: state.enemyShamans",
+  "enemySiege: state.enemySiege",
+  "enemyTrolls: state.enemyTrolls",
+  "enemyWarchiefs: state.enemyWarchiefs",
+  "gameOver: null",
+  "gameSpeed: 0",
+  "incomeRate: { gold: 0, lumber: 0, stone: 0 }",
+  "killCount: 0",
+  "nextWaveAt: null",
+  "onNewGame: "undefined"",
+  "patrolMode: false",
+  "resources: state.resources",
+  "saveStatus: "idle"",
+  "setGameSpeed: state.setGameSpeed",
+  "setZoom: local fn",
+  "slot: 1",
+  "soundMuted: false",
+  "startTimeRef: { current: 1768478400000 }",
+  "toggleMute: local fn",
+  "upkeepMult: 1",
+  "wave: 4",
+  "waveTimerRemainingRef: state.waveTimerRemainingRef",
+  "zoom: 1",
+]
+`;
+
+exports[`RTSMap golden master > first render: saved > achievement params 1`] = `
+[
+  "blacksmithUpgrades: state.blacksmithUpgrades",
+  "heroItems: state.heroItems",
+  "killCount: 0",
+  "onAchievement: ctx.onAchievement",
+  "placedBuildings: state.placedBuildings",
+  "totalGold: 10",
+  "wave: 4",
+  "workers: state.workers",
+]
+`;
+
+exports[`RTSMap golden master > first render: saved > bot snapshot 1`] = `"#f8f9ee2d15d69710 (6162 chars)"`;
+
+exports[`RTSMap golden master > first render: saved > calls 1`] = `
+[
+  "sound startAmbient false",
+  "sound startAmbient false",
+]
+`;
+
+exports[`RTSMap golden master > first render: saved > fetches 1`] = `
+[
+  "GET /api/saves?deviceId=*&slot=1",
+]
+`;
+
+exports[`RTSMap golden master > first render: saved > full markup 1`] = `"117a26a16fcd7f91"`;
+
+exports[`RTSMap golden master > first render: saved > game context 1`] = `
+[
+  "INITIAL_SAVE: state.INITIAL_SAVE",
+  "addDmgLog: ctx.addDmgLog",
+  "addFloatingText: ctx.addFloatingText",
+  "addProjectile: ctx.addProjectile",
+  "animationRef: state.animationRef",
+  "attackTimeoutsRef: state.attackTimeoutsRef",
+  "barnDmgThisWaveRef: state.barnDmgThisWaveRef",
+  "barracksTech: state.barracksTech",
+  "barracksTechRef: state.barracksTechRef",
+  "battleShoutUntil: 0",
+  "battleShoutUntilRef: state.battleShoutUntilRef",
+  "blacksmithUpgrades: state.blacksmithUpgrades",
+  "blacksmithUpgradesRef: state.blacksmithUpgradesRef",
+  "buildingAttackTimeoutsRef: state.buildingAttackTimeoutsRef",
+  "buildingIdRef: state.buildingIdRef",
+  "buildingRepairTimeoutsRef: state.buildingRepairTimeoutsRef",
+  "campClearedAtRef: state.campClearedAtRef",
+  "capturedShrines: state.capturedShrines",
+  "capturedShrinesRef: state.capturedShrinesRef",
+  "clearedCamps: state.clearedCamps",
+  "creepAttackTimeoutsRef: state.creepAttackTimeoutsRef",
+  "creepIdCounterRef: state.creepIdCounterRef",
+  "deadGruntPositions: state.deadGruntPositions",
+  "deadGruntPositionsRef: state.deadGruntPositionsRef",
+  "deadWorkerIdsRef: state.deadWorkerIdsRef",
+  "deadWorkerPositions: state.deadWorkerPositions",
+  "difficulty: ctx.difficulty",
+  "dropItemIdRef: state.dropItemIdRef",
+  "droppedItems: state.droppedItems",
+  "droppedItemsRef: state.droppedItemsRef",
+  "earthquakeCooldown: 0",
+  "earthquakeEffect: null",
+  "enemyBarnHp: 350",
+  "enemyBarnHpRef: state.enemyBarnHpRef",
+  "enemyGrunts: state.enemyGrunts",
+  "enemyGruntsRef: state.enemyGruntsRef",
+  "enemyLurkers: state.enemyLurkers",
+  "enemyLurkersRef: state.enemyLurkersRef",
+  "enemyNecromancers: state.enemyNecromancers",
+  "enemyNecromancersRef: state.enemyNecromancersRef",
+  "enemySappers: state.enemySappers",
+  "enemySappersRef: state.enemySappersRef",
+  "enemyShamans: state.enemyShamans",
+  "enemyShamansRef: state.enemyShamansRef",
+  "enemySiege: state.enemySiege",
+  "enemySiegeRef: state.enemySiegeRef",
+  "enemyTowerTimersRef: state.enemyTowerTimersRef",
+  "enemyTowers: state.enemyTowers",
+  "enemyTowersRef: state.enemyTowersRef",
+  "enemyTrolls: state.enemyTrolls",
+  "enemyTrollsRef: state.enemyTrollsRef",
+  "enemyWallIdRef: state.enemyWallIdRef",
+  "enemyWalls: state.enemyWalls",
+  "enemyWallsRef: state.enemyWallsRef",
+  "enemyWarchiefs: state.enemyWarchiefs",
+  "enemyWarchiefsRef: state.enemyWarchiefsRef",
+  "enemyWarlords: state.enemyWarlords",
+  "enemyWarlordsRef: state.enemyWarlordsRef",
+  "enemyWitchDoctors: state.enemyWitchDoctors",
+  "enemyWitchDoctorsRef: state.enemyWitchDoctorsRef",
+  "farmhouse: state.farmhouse",
+  "fogExplored: state.fogExplored",
+  "fogExploredRef: state.fogExploredRef",
+  "fogVisible: state.fogVisible",
+  "fogVisibleRef: state.fogVisibleRef",
+  "gameOver: null",
+  "gameOverRef: state.gameOverRef",
+  "gameSpeed: 0",
+  "gameSpeedRef: state.gameSpeedRef",
+  "garrisoned: state.garrisoned",
+  "garrisonedRef: state.garrisonedRef",
+  "gatherTimeoutsRef: state.gatherTimeoutsRef",
+  "goldMines: state.goldMines",
+  "goldMinesRef: state.goldMinesRef",
+  "gruntAttackTimeoutsRef: state.gruntAttackTimeoutsRef",
+  "gruntHitRef: state.gruntHitRef",
+  "gruntIdRef: state.gruntIdRef",
+  "guardTowerRef: state.guardTowerRef",
+  "guardTowerResearched: false",
+  "harvestBoonActive: false",
+  "harvestBoonCooldown: 0",
+  "harvestBoonRef: state.harvestBoonRef",
+  "heroAbilityCooldown: 0",
+  "heroItems: state.heroItems",
+  "heroItemsRef: state.heroItemsRef",
+  "heroRecruited: false",
+  "heroReviveAt: null",
+  "heroReviveCountdown: 0",
+  "heroShoutCooldown: 0",
+  "heroXpRef: state.heroXpRef",
+  "incomeAccRef: state.incomeAccRef",
+  "isNightRef: state.isNightRef",
+  "killCount: 0",
+  "lastFogUpdateRef: state.lastFogUpdateRef",
+  "lastStandEnrageRef: state.lastStandEnrageRef",
+  "lootCrateIdRef: state.lootCrateIdRef",
+  "lootCrates: state.lootCrates",
+  "lootCratesRef: state.lootCratesRef",
+  "lurkerAttackTimeoutsRef: state.lurkerAttackTimeoutsRef",
+  "lurkerIdRef: state.lurkerIdRef",
+  "necromancerIdRef: state.necromancerIdRef",
+  "necromancerRaiseTimersRef: state.necromancerRaiseTimersRef",
+  "neutralCreeps: state.neutralCreeps",
+  "neutralCreepsRef: state.neutralCreepsRef",
+  "nextWaveAt: null",
+  "nextWaveAtRef: state.nextWaveAtRef",
+  "onAchievement: ctx.onAchievement",
+  "pendingPickupRef: state.pendingPickupRef",
+  "placedBuildings: state.placedBuildings",
+  "placedBuildingsRef: state.placedBuildingsRef",
+  "playerBarnHp: 200",
+  "playerBarnHpRef: state.playerBarnHpRef",
+  "prevTimeRef: state.prevTimeRef",
+  "previewTimerRef: state.previewTimerRef",
+  "rallyPoint: state.rallyPoint",
+  "rallyPointRef: state.rallyPointRef",
+  "repairTimeoutsRef: state.repairTimeoutsRef",
+  "resources: state.resources",
+  "sallyForthThresholdsRef: state.sallyForthThresholdsRef",
+  "sapperIdRef: state.sapperIdRef",
+  "sapperKillCountRef: state.sapperKillCountRef",
+  "setBarracksTech: state.setBarracksTech",
+  "setBattleShoutUntil: state.setBattleShoutUntil",
+  "setBlacksmithUpgrades: state.setBlacksmithUpgrades",
+  "setCapturedShrines: state.setCapturedShrines",
+  "setClearedCamps: state.setClearedCamps",
+  "setDeadGruntPositions: state.setDeadGruntPositions",
+  "setDeadWorkerPositions: state.setDeadWorkerPositions",
+  "setDroppedItems: state.setDroppedItems",
+  "setEarthquakeCooldown: state.setEarthquakeCooldown",
+  "setEarthquakeEffect: state.setEarthquakeEffect",
+  "setEnemyBarnHp: state.setEnemyBarnHp",
+  "setEnemyGrunts: state.setEnemyGrunts",
+  "setEnemyLurkers: state.setEnemyLurkers",
+  "setEnemyNecromancers: state.setEnemyNecromancers",
+  "setEnemySappers: state.setEnemySappers",
+  "setEnemyShamans: state.setEnemyShamans",
+  "setEnemySiege: state.setEnemySiege",
+  "setEnemyTowers: state.setEnemyTowers",
+  "setEnemyTrolls: state.setEnemyTrolls",
+  "setEnemyWalls: state.setEnemyWalls",
+  "setEnemyWarchiefs: state.setEnemyWarchiefs",
+  "setEnemyWarlords: state.setEnemyWarlords",
+  "setEnemyWitchDoctors: state.setEnemyWitchDoctors",
+  "setFarmhouse: state.setFarmhouse",
+  "setFogExplored: state.setFogExplored",
+  "setFogVisible: state.setFogVisible",
+  "setGameOver: state.setGameOver",
+  "setGameSpeed: state.setGameSpeed",
+  "setGarrisoned: state.setGarrisoned",
+  "setGoldMines: state.setGoldMines",
+  "setGuardTowerResearched: state.setGuardTowerResearched",
+  "setHarvestBoonActive: state.setHarvestBoonActive",
+  "setHarvestBoonCooldown: state.setHarvestBoonCooldown",
+  "setHeroAbilityCooldown: state.setHeroAbilityCooldown",
+  "setHeroItems: state.setHeroItems",
+  "setHeroRecruited: state.setHeroRecruited",
+  "setHeroReviveAt: state.setHeroReviveAt",
+  "setHeroReviveCountdown: state.setHeroReviveCountdown",
+  "setHeroShoutCooldown: state.setHeroShoutCooldown",
+  "setKillCount: state.setKillCount",
+  "setLootCrates: state.setLootCrates",
+  "setNeutralCreeps: state.setNeutralCreeps",
+  "setNextWaveAt: state.setNextWaveAt",
+  "setPlacedBuildings: state.setPlacedBuildings",
+  "setPlayerBarnHp: state.setPlayerBarnHp",
+  "setRallyPoint: state.setRallyPoint",
+  "setResources: state.setResources",
+  "setShrineCapturing: state.setShrineCapturing",
+  "setShrinePlentyBuff: state.setShrinePlentyBuff",
+  "setShrineWarBuff: state.setShrineWarBuff",
+  "setStance: state.setStance",
+  "setStoneNodes: state.setStoneNodes",
+  "setTotalGold: state.setTotalGold",
+  "setTotalLumber: state.setTotalLumber",
+  "setTotalStone: state.setTotalStone",
+  "setTowerGarrison: state.setTowerGarrison",
+  "setTrainingProgress: state.setTrainingProgress",
+  "setTrainingQueue: state.setTrainingQueue",
+  "setTrees: state.setTrees",
+  "setUpgrades: state.setUpgrades",
+  "setWave: state.setWave",
+  "setWaveAnnouncement: state.setWaveAnnouncement",
+  "setWavePreview: state.setWavePreview",
+  "setWorkers: state.setWorkers",
+  "shamanHealTimersRef: state.shamanHealTimersRef",
+  "shamanIdRef: state.shamanIdRef",
+  "shrineCapturing: null",
+  "shrineCapturingRef: state.shrineCapturingRef",
+  "shrinePlentyBuff: false",
+  "shrinePlentyBuffRef: state.shrinePlentyBuffRef",
+  "shrineWarBuff: false",
+  "shrineWarBuffRef: state.shrineWarBuffRef",
+  "siegeAttackTimeoutsRef: state.siegeAttackTimeoutsRef",
+  "siegeIdRef: state.siegeIdRef",
+  "spawnTimerRef: state.spawnTimerRef",
+  "stance: "aggressive"",
+  "stanceRef: state.stanceRef",
+  "stoneNodes: state.stoneNodes",
+  "stoneNodesRef: state.stoneNodesRef",
+  "tiles: state.tiles",
+  "totalGold: 10",
+  "totalLumber: 20",
+  "totalStone: 30",
+  "towerGarrison: state.towerGarrison",
+  "towerGarrisonRef: state.towerGarrisonRef",
+  "trainingElapsedRef: state.trainingElapsedRef",
+  "trainingProgress: 0",
+  "trainingQueue: state.trainingQueue",
+  "trainingQueueRef: state.trainingQueueRef",
+  "trapTriggeredRef: state.trapTriggeredRef",
+  "trees: state.trees",
+  "treesRef: state.treesRef",
+  "triggerShakeRef: ctx.triggerShakeRef",
+  "triggerUnderAttackRef: ctx.triggerUnderAttackRef",
+  "trollAttackTimersRef: state.trollAttackTimersRef",
+  "trollIdRef: state.trollIdRef",
+  "upgrades: state.upgrades",
+  "upgradesRef: state.upgradesRef",
+  "upkeepMult: 1",
+  "upkeepMultRef: state.upkeepMultRef",
+  "upkeepPct: 0.15",
+  "warchiefIdRef: state.warchiefIdRef",
+  "warlordIdRef: state.warlordIdRef",
+  "watchtowerTimersRef: state.watchtowerTimersRef",
+  "wave: 4",
+  "waveAnnouncement: null",
+  "wavePreview: null",
+  "waveRef: state.waveRef",
+  "waveTimerRemainingRef: state.waveTimerRemainingRef",
+  "witchDoctorBuffTimersRef: state.witchDoctorBuffTimersRef",
+  "witchDoctorIdRef: state.witchDoctorIdRef",
+  "workerHitRef: state.workerHitRef",
+  "workers: state.workers",
+  "workersRef: state.workersRef",
+]
+`;
+
+exports[`RTSMap golden master > first render: saved > handler context 1`] = `
+[
+  "barracksTech: state.barracksTech",
+  "blacksmithUpgrades: state.blacksmithUpgrades",
+  "buildMode: null",
+  "buildingIdRef: state.buildingIdRef",
+  "earthquakeCooldown: 0",
+  "enemyBarnHp: 350",
+  "formationModeRef: { current: "cluster" }",
+  "goldMines: state.goldMines",
+  "guardTowerResearched: false",
+  "harvestBoonActive: false",
+  "harvestBoonCooldown: 0",
+  "harvestBoonRef: state.harvestBoonRef",
+  "heroAbilityCooldown: 0",
+  "heroItems: state.heroItems",
+  "heroRecruited: false",
+  "heroShoutCooldown: 0",
+  "isDraggingRef: { current: false }",
+  "rallyPoint: state.rallyPoint",
+  "resources: state.resources",
+  "setBarracksTech: state.setBarracksTech",
+  "setBattleShoutUntil: state.setBattleShoutUntil",
+  "setBlacksmithUpgrades: state.setBlacksmithUpgrades",
+  "setBuildMode: local fn",
+  "setDragBox: local fn",
+  "setEarthquakeCooldown: state.setEarthquakeCooldown",
+  "setEarthquakeEffect: state.setEarthquakeEffect",
+  "setFarmhouse: state.setFarmhouse",
+  "setGhostTile: local fn",
+  "setGuardTowerResearched: state.setGuardTowerResearched",
+  "setHarvestBoonActive: state.setHarvestBoonActive",
+  "setHarvestBoonCooldown: state.setHarvestBoonCooldown",
+  "setHeroAbilityCooldown: state.setHeroAbilityCooldown",
+  "setHeroRecruited: state.setHeroRecruited",
+  "setHeroShoutCooldown: state.setHeroShoutCooldown",
+  "setMoveRing: local fn",
+  "setPatrolMode: local fn",
+  "setRallyPoint: state.setRallyPoint",
+  "setSelectedType: local fn",
+  "setTowerGarrison: state.setTowerGarrison",
+  "setUpgrades: state.setUpgrades",
+  "stoneNodes: state.stoneNodes",
+  "svgRef: { current: "<svg>" }",
+  "towerGarrison: state.towerGarrison",
+  "trainingQueue: state.trainingQueue",
+  "trees: state.trees",
+  "upgrades: state.upgrades",
+]
+`;
+
+exports[`RTSMap golden master > first render: saved > is demo 1`] = `false`;
+
+exports[`RTSMap golden master > first render: saved > keyboard params 1`] = `
+[
+  "idleWorkerIndexRef: { current: 0 }",
+  "lastGroupKeyRef: { current: null }",
+  "setAttackMoveMode: local fn",
+  "setBuildMode: local fn",
+  "setCamera: local fn",
+  "setChickens: local fn",
+  "setControlGroups: local fn",
+  "setGameSpeed: state.setGameSpeed",
+  "setGhostTile: local fn",
+  "setPatrolMode: local fn",
+  "setSelectedType: local fn",
+  "svgRef: { current: "<svg>" }",
+]
+`;
+
+exports[`RTSMap golden master > first render: saved > mount effects 1`] = `
+[
+  "+GameOverOverlay",
+  "+AlertsOverlay",
+  "+DamageLogPanel",
+  "+BuffIndicators",
+  "+ResourceBar",
+  "+ControlGroupChips",
+  "+MinimapPanel",
+  "+MapRenderer",
+  "+ControlGroupBar",
+  "+RTSUI",
+  "+QuickStartPanel",
+]
+`;
+
+exports[`RTSMap golden master > first render: saved > page 1`] = `
+"<div class="absolute inset-0 overflow-clip bg-black">
+<div style="position: absolute; top: 38%; left: 50%; transform: translateX(-50%); background: rgba(0, 0, 0, 0.75); color: rgb(253, 230, 138); font-size: 20px; font-weight: 800; padding: 12px 36px; border-radius: 14px; z-index: 35; pointer-events: none; border: 2px solid rgba(251, 191, 36, 0.5); letter-spacing: 1px; text-align: center;">⏸ PAUSED<br>
+<span style="font-size: 12px; font-weight: 400; color: rgb(148, 163, 184);">Click ▶ Start to begin</span>
+</div>
+<button type="button" style="position: fixed; bottom: 180px; right: 8px; background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(239, 68, 68, 0.5); color: rgb(252, 165, 165); font-size: 11px; padding: 3px 8px; border-radius: 6px; z-index: 30; cursor: pointer;">📋 Combat Log </button>
+<button type="button" style="position: absolute; top: 56px; left: 50%; transform: translateX(-50%); background: rgba(124, 45, 18, 0.92); color: rgb(254, 215, 170); font-size: 13px; font-weight: 700; padding: 5px 18px; border-radius: 8px; z-index: 24; border: 1.5px solid rgb(249, 115, 22); cursor: pointer; letter-spacing: 0.5px;">🧑‍🌾 1 idle worker — click to select</button>
+<div style="position: absolute; top: 0px; left: 0px; width: 100%; background: rgba(15, 23, 42, 0.97); color: rgb(255, 255, 255); z-index: 20; border-bottom: 2px solid rgb(217, 119, 6); font-weight: 700; padding: 4px 8px; display: flex; flex-direction: column; gap: 3px;">
+<div style="display: flex; align-items: center; flex-wrap: wrap; gap: 8px; width: 100%;">
+<span style="color: rgb(253, 230, 138); background: none; padding: 0px 6px; border-radius: 5px; font-size: 13px; display: flex; align-items: center; gap: 3px;">☀️<span style="display: inline-block; width: 28px; height: 3px; background: rgb(30, 41, 59); border-radius: 2px; vertical-align: middle;">
+<span style="display: block; width: 100%; height: 100%; background: rgb(251, 191, 36); border-radius: 2px;">
+</span>
+</span>
+</span>
+<span style="color: rgb(253, 230, 138); font-weight: 400; font-size: 13px; animation: none; white-space: nowrap;">🪙400</span>
+<span style="color: rgb(187, 247, 208); font-weight: 400; font-size: 13px; animation: none; white-space: nowrap;">🌲300</span>
+<span style="color: rgb(203, 213, 225); font-weight: 400; font-size: 13px; animation: none; white-space: nowrap;">🪨200</span>
+<span style="color: rgb(252, 165, 165); font-weight: 400; font-size: 13px; animation: none; white-space: nowrap;">👥3/20</span>
+<span style="flex: 1 1 0%;">
+</span>
+<button type="button" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 2px 8px; font-size: 12px; white-space: nowrap; background: rgba(239, 68, 68, 0.3); color: rgb(253, 230, 138);" title="Cycle: Pause / 1× / 2× / 3×">▶</button>
+<span style="display: flex; align-items: center; gap: 2px;">
+<button type="button" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 0px 5px; font-size: 12px; white-space: nowrap; background: none; color: rgb(148, 163, 184); width: 18px; height: 18px;">−</button>
+<span style="font-size: 10px; color: rgb(100, 116, 139); min-width: 28px; text-align: center;">100%</span>
+<button type="button" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 0px 5px; font-size: 12px; white-space: nowrap; background: none; color: rgb(148, 163, 184); width: 18px; height: 18px;">+</button>
+</span>
+<button type="button" title="Mute" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 2px 8px; font-size: 12px; white-space: nowrap; background: rgba(255, 255, 255, 0.08); color: rgb(148, 163, 184);">🔊</button>
+<button type="button" aria-label="Save game" title="Save game" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 2px 8px; font-size: 12px; white-space: nowrap; background: rgba(255, 255, 255, 0.08); color: rgb(148, 163, 184);">💾</button>
+<button type="button" aria-label="Delete this save and start over" title="Delete this save and start over" style="border: 1px solid rgba(239, 68, 68, 0.3); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 2px 8px; font-size: 12px; white-space: nowrap; background: rgba(239, 68, 68, 0.1); color: rgb(252, 165, 165);">🗑</button>
+</div>
+<div style="display: flex; align-items: center; flex-wrap: wrap; gap: 6px; width: 100%; font-size: 11px;">
+<span style="font-size: 11px; padding: 0px 5px; border-radius: 4px; background: rgba(248, 113, 113, 0.12); color: rgb(248, 113, 113);">💀 Hard</span>
+<span style="color: rgb(249, 115, 22); background: rgba(249, 115, 22, 0.15); padding: 0px 6px; border-radius: 4px;">Wave 4</span>
+<span style="color: rgb(71, 85, 105);">🕐0:00</span>
+<span style="color: rgb(71, 85, 105); font-size: 10px; font-weight: 400;">WASD pan · scroll zoom · Ctrl+click sel · P patrol · A atk-move · H hold · C charge · S sprint · F farmer · Q sword · R cav · G garrison · E quake</span>
+</div>
+</div>
+<div style="position: absolute; top: 52px; right: 8px; z-index: 30; background: rgba(10, 12, 24, 0.92); border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 6px; padding: 3px; box-shadow: rgba(0, 0, 0, 0.7) 0px 2px 12px; pointer-events: none;">svg#cb86670ffef1e5c7 102146<div style="text-align: center; font-size: 9px; color: rgb(71, 85, 105); margin-top: 1px; letter-spacing: 1px;">MINIMAP</div>
+</div>
+<div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">svg#864c7a4609ff50a0 113695</div>
+<div class="absolute bottom-0 left-0 z-30 w-full border-t-4 border-amber-600 bg-slate-950/95 px-2 py-2 md:px-4 md:py-3" style="max-height: 40vh; overflow-y: auto;">
+<div class="grid h-full grid-cols-1 items-stretch gap-2 md:grid-cols-[200px_1fr_200px] md:gap-3 landscape:grid-cols-[140px_1fr_140px]">
+<div class="rounded border border-amber-700/60 bg-slate-900/80 p-3 text-amber-100">
+<div class="text-xs tracking-wide text-amber-300/90 uppercase">Selection</div>
+<div class="mt-2 text-xs text-slate-400">Nothing selected</div>
+</div>
+<div class="rounded border border-amber-700/60 bg-slate-900/80 p-2 md:p-3">
+<div class="mb-1 text-xs tracking-wide text-amber-300/90 uppercase md:mb-2">Commands</div>
+</div>
+<div class="rounded border border-amber-700/60 bg-slate-900/80 p-3 text-amber-100">
+<div class="text-xs tracking-wide text-amber-300/90 uppercase">Status</div>
+<div class="mt-1 text-xs text-slate-400">Enemy Barn</div>
+<div class="flex items-center gap-2">
+<div class="h-2 flex-1 rounded bg-slate-700">
+<div class="h-2 rounded transition-all" style="width: 175%; background: rgb(239, 68, 68);">
+</div>
+</div>
+<span class="text-xs text-red-300">350/200</span>
+</div>svg#990ab8bc83422451 49173<div class="mt-0.5 flex flex-wrap gap-x-2 text-[10px] text-slate-500">
+<span>
+<span class="inline-block h-1.5 w-1.5 rounded-full bg-green-600 align-middle">
+</span> trees</span>
+<span>
+<span class="inline-block h-1.5 w-1.5 rounded-full bg-yellow-600 align-middle">
+</span> gold</span>
+<span>
+<span class="inline-block h-1.5 w-1.5 rounded-full bg-gray-500 align-middle">
+</span> stone</span>
+<span>
+<span class="inline-block h-1.5 w-1.5 rounded-full bg-amber-400 align-middle">
+</span> buildings</span>
+<span class="text-purple-400">✕ creeps</span>
+</div>
+<div class="mt-1 flex justify-between text-xs text-slate-400">
+<span>Pop 3/20</span>
+<span class="text-green-400">✓ No upkeep</span>
+</div>
+</div>
+</div>
+</div>
+<button type="button" aria-label="Quick start help" title="Quick start" class="fixed top-14 right-14 z-[150] h-9 w-9 rounded-lg border border-violet-600 bg-indigo-950 text-lg font-bold text-violet-200">?</button>
+<div class="fixed inset-0 z-[300] flex items-center justify-center overflow-y-auto bg-black/70 p-4">
+<div role="dialog" aria-modal="true" aria-labelledby="quickstart-title" class="w-full max-w-md rounded-xl border-2 border-yellow-500 bg-slate-900 p-5 text-slate-100">
+<h2 id="quickstart-title" class="mb-3 text-xl font-bold text-yellow-200">Quick Start</h2>
+<ol class="mb-4 list-decimal space-y-2 pl-5 text-sm">
+<li>Goal: protect your barn and destroy the enemy barn.</li>
+<li>Select a farmer, then right-click a resource to harvest it.</li>
+<li>Build a Farmhouse, then a Barracks.</li>
+<li>Train Swordsmen before the first wave or nightfall.</li>
+<li>Controls: click to select, right-click to move or attack, WASD to pan, scroll to zoom, Space to pause.</li>
+</ol>
+<button type="button" class="w-full rounded-lg bg-yellow-500 py-2 font-bold text-black">Got it</button>
+</div>
+</div>
+<button style="position: fixed; top: 3.5rem; right: 0.5rem; z-index: 150; background: rgba(30, 27, 75, 0.85); border: 1.5px solid rgb(124, 58, 237); border-radius: 0.5rem; color: rgb(196, 181, 253); font-size: 1.1rem; padding: 0.3rem 0.5rem; cursor: pointer; line-height: 1;" title="Achievements" aria-label="Achievements">🏆</button>
+</div>"
+`;
+
+exports[`RTSMap golden master > handles the command card callbacks > patrol page 1`] = `
+[
+  "page#cc9d15d361478f63",
+  "- <span style="color: rgb(71, 85, 105); font-size: 10px; font-weight: 400;">WASD pan · scroll zoom · Ctrl+click sel · P patrol · A atk-move · H hold · C charge · S sprint · F farmer · Q sword · R cav · G garrison · E quake</span>",
+  "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">svg#c9172a3a56c153a5 200282</div>",
+  "- <button type="button" class="rounded border py-2.5 text-xs hover:opacity-90 border-cyan-500/70 bg-cyan-500/15 text-cyan-100 hover:bg-cyan-500/30" title="Patrol [P]">🔄 Patrol</button>",
+  "+ <span style="color: rgb(34, 211, 238); background: rgba(6, 182, 212, 0.2); padding: 0px 8px; border-radius: 4px;">🔄 Patrol · RClick dest · Esc</span>",
+  "+ <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">svg#29a34a02927591c9 201532</div>",
+  "+ <button type="button" class="rounded border py-2.5 text-xs hover:opacity-90 border-cyan-400 bg-cyan-500/30 text-cyan-100" title="Patrol [P]">🔄 Set Route…</button>",
+]
+`;
+
+exports[`RTSMap golden master > handles the command card callbacks 1`] = `
+[
+  "patrol true ref=true",
+  "patrol false",
+  "hold f1cec77aaf40cf52",
+  "{"id":1,"x":3,"y":3,"selected":true,"movingTo":null,"path":[],"gathering":null,"attacking":null,"repairing":null,"chargeCooldown":0,"sprintCooldown":0,"sprinting":false,"waypoints":[],"attackMove":false,"attackMoveTarget":null,"carrying":{"gold":0,"lumber":0,"stone":0},"state":"idle","group":null,"hp":50,"maxHp":50,"patrol":null,"holdPosition":true,"unitType":"farmer","xp":0,"level":0}",
+  "{"id":3,"x":3,"y":4,"selected":false,"movingTo":{"x":4,"y":5},"path":[],"gathering":{"type":"gold","idx":0},"attacking":null,"repairing":null,"chargeCooldown":0,"sprintCooldown":0,"sprinting":false,"waypoints":[{"x":2,"y":2}],"attackMove":true,"attackMoveTarget":{"x":1,"y":1},"carrying":{"gold":0,"lumber":0,"stone":0},"state":"moving","group":null,"hp":50,"maxHp":50,"patrol":{"a":{"x":0,"y":0},"b":{"x":1,"y":1},"heading":"a"},"holdPosition":false,"unitType":"farmer","xp":0,"level":0}",
+  "stance passive",
+  "stance aggressive",
+  "formation line ref=line",
+  "formation wedge ref=wedge",
+  "formation box ref=box",
+  "formation cluster ref=cluster",
+  "formation line ref=line",
+  "minimap 0,0 camera={"x":-464,"y":168}",
+  "minimap 12,12 camera={"x":-464,"y":-100}",
+  "minimap 25,25 camera={"x":-464,"y":-100}",
+  "minimap 25,0 camera={"x":-800,"y":-100}",
+  "minimap 0,25 camera={"x":800,"y":-100}",
+  "minimap -40,90 camera={"x":800,"y":-100}",
+  "handleFarmhouseAction(recruitHero)",
+  "handleFarmhouseAction(blacksmith:ironHide)",
+  "handleFarmhouseAction(guardTower)",
+  "handleFarmhouseAction(barracks:warDrums)",
+  "shout true",
+  "shout false",
+  "barracks true,false,false,false,false,false",
+  "siegeWorkshop false,true,false,false,false,false",
+  "market false,false,true,false,false,false",
+  "blacksmith false,false,false,true,false,false",
+  "stable false,false,false,false,true,false",
+  "watchtower false,false,false,false,false,true",
+  "garrison 1/5",
+]
+`;
+
+exports[`RTSMap golden master > keeps the barn menu tab while the game changes around it > mounts 1`] = `
+[
+  "+AchievementPanel",
+  "-MinimapPanel",
+]
+`;
+
+exports[`RTSMap golden master > keeps the barn menu tab while the game changes around it 1`] = `"flex-1 rounded-t px-2 py-1 text-xs font-semibold transition-colors bg-amber-700/60 text-amber-100"`;
+
+exports[`RTSMap golden master > keeps the last fifty damage entries > capped 1`] = `"#380049c3ff1cc7ee (2491 chars)"`;
+
+exports[`RTSMap golden master > keeps the last fifty damage entries > one 1`] = `"[{"source":"grunt","amount":3,"t":1768478400000}]"`;
+
+exports[`RTSMap golden master > keeps the last fifty damage entries > open 1`] = `
+[
+  "page#cc6b36853bac1be2",
+  "- <button type="button" style="position: fixed; bottom: 180px; right: 8px; background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(239, 68, 68, 0.5); color: rgb(252, 165, 165); font-size: 11px; padding: 3px 8px; border-radius: 6px; z-index: 30; cursor: pointer;">📋 Combat Log </button>",
+  "- <span style="display: block; width: 100%; height: 100%; background: rgb(251, 191, 36); border-radius: 2px;">",
+  "+ <button type="button" style="position: fixed; bottom: 180px; right: 8px; background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(239, 68, 68, 0.5); color: rgb(252, 165, 165); font-size: 11px; padding: 3px 8px; border-radius: 6px; z-index: 30; cursor: pointer;">📋 Combat Log (50)</button>",
+  "+ <div style="position: fixed; bottom: 210px; right: 8px; width: 220px; max-height: 280px; overflow-y: auto; background: rgba(10, 10, 20, 0.95); border: 1px solid rgba(239, 68, 68, 0.4); border-radius: 8px; z-index: 30; padding: 8px; font-size: 11px; color: rgb(241, 245, 249);">",
+  "+ <div style="font-weight: 700; color: rgb(239, 68, 68); margin-bottom: 6px; border-bottom: 1px solid rgba(239, 68, 68, 0.3); padding-bottom: 4px;">🏰 Barn Damage Log</div>",
+  "+ <div style="display: flex; justify-content: space-between; padding: 2px 0px; border-bottom: 1px solid rgba(255, 255, 255, 0.05); color: rgb(252, 165, 165);">",
+  "+ <span>hit 54</span>",
+  "+ <span style="color: rgb(239, 68, 68); font-weight: 700;">-54 <span style="color: rgb(100, 116, 139); font-weight: 400;">0s ago</span>",
+  "+ <div style="display: flex; justify-content: space-between; padding: 2px 0px; border-bottom: 1px solid rgba(255, 255, 255, 0.05); color: rgb(148, 163, 184);">",
+  "+ <span>hit 53</span>",
+  "+ <span style="color: rgb(239, 68, 68); font-weight: 700;">-53 <span style="color: rgb(100, 116, 139); font-weight: 400;">0s ago</span>",
+  "+ <div style="display: flex; justify-content: space-between; padding: 2px 0px; border-bottom: 1px solid rgba(255, 255, 255, 0.05); color: rgb(148, 163, 184);">",
+  "+ <span>hit 52</span>",
+  "+ <span style="color: rgb(239, 68, 68); font-weight: 700;">-52 <span style="color: rgb(100, 116, 139); font-weight: 400;">0s ago</span>",
+  "+ <div style="display: flex; justify-content: space-between; padding: 2px 0px; border-bottom: 1px solid rgba(255, 255, 255, 0.05); color: rgb(148, 163, 184);">",
+  "+ <span>hit 51</span>",
+  "+ <span style="color: rgb(239, 68, 68); font-weight: 700;">-51 <span style="color: rgb(100, 116, 139); font-weight: 400;">0s ago</span>",
+  "+ <div style="display: flex; justify-content: space-between; padding: 2px 0px; border-bottom: 1px solid rgba(255, 255, 255, 0.05); color: rgb(148, 163, 184);">",
+  "+ <span>hit 50</span>",
+  "+ <span style="color: rgb(239, 68, 68); font-weight: 700;">-50 <span style="color: rgb(100, 116, 139); font-weight: 400;">0s ago</span>",
+  "+ <div style="display: flex; justify-content: space-between; padding: 2px 0px; border-bottom: 1px solid rgba(255, 255, 255, 0.05); color: rgb(148, 163, 184);">",
+  "+ <span>hit 49</span>",
+  "+ <span style="color: rgb(239, 68, 68); font-weight: 700;">-49 <span style="color: rgb(100, 116, 139); font-weight: 400;">0s ago</span>",
+  "+ </span>",
+  "+ <div style="display: flex; justify-content: space-between; padding: 2px 0px; border-bottom: 1px solid rgba(255, 255, 255, 0.05); color: rgb(148, 163, 184);">",
+  "+ <span>hit 48</span>",
+  "+ <span style="color: rgb(239, 68, 68); font-weight: 700;">-48 <span style="color: rgb(100, 116, 139); font-weight: 400;">0s ago</span>",
+  "+ </span>",
+  "+ <div style="display: flex; justify-content: space-between; padding: 2px 0px; border-bottom: 1px solid rgba(255, 255, 255, 0.05); color: rgb(148, 163, 184);">",
+  "+ <span>hit 47</span>",
+  "+ <span style="color: rgb(239, 68, 68); font-weight: 700;">-47 <span style="color: rgb(100, 116, 139); font-weight: 400;">0s ago</span>",
+  "+ </span>",
+  "+ <div style="display: flex; justify-content: space-between; padding: 2px 0px; border-bottom: 1px solid rgba(255, 255, 255, 0.05); color: rgb(148, 163, 184);">",
+  "+ <span>hit 46</span>",
+  "+ <span style="color: rgb(239, 68, 68); font-weight: 700;">-46 <span style="color: rgb(100, 116, 139); font-weight: 400;">0s ago</span>",
+  "+ </span>",
+  "+ <div style="display: flex; justify-content: space-between; padding: 2px 0px; border-bottom: 1px solid rgba(255, 255, 255, 0.05); color: rgb(148, 163, 184);">",
+  "+ <span>hit 45</span>",
+  "+ <span style="color: rgb(239, 68, 68); font-weight: 700;">-45 <span style="color: rgb(100, 116, 139); font-weight: 400;">0s ago</span>",
+  "+ </span>",
+  "+ <div style="display: flex; justify-content: space-between; padding: 2px 0px; border-bottom: 1px solid rgba(255, 255, 255, 0.05); color: rgb(148, 163, 184);">",
+  "+ <span>hit 44</span>",
+  "+ <span style="color: rgb(239, 68, 68); font-weight: 700;">-44 <span style="color: rgb(100, 116, 139); font-weight: 400;">0s ago</span>",
+  "+ </span>",
+  "+ <div style="display: flex; justify-content: space-between; padding: 2px 0px; border-bottom: 1px solid rgba(255, 255, 255, 0.05); color: rgb(148, 163, 184);">",
+  "+ <span>hit 43</span>",
+  "+ <span style="color: rgb(239, 68, 68); font-weight: 700;">-43 <span style="color: rgb(100, 116, 139); font-weight: 400;">0s ago</span>",
+  "+ </span>",
+  "+ <div style="display: flex; justify-content: space-between; padding: 2px 0px; border-bottom: 1px solid rgba(255, 255, 255, 0.05); color: rgb(148, 163, 184);">",
+  "+ <span>hit 42</span>",
+  "+ <span style="color: rgb(239, 68, 68); font-weight: 700;">-42 <span style="color: rgb(100, 116, 139); font-weight: 400;">0s ago</span>",
+  "+ </span>",
+  "+ <div style="display: flex; justify-content: space-between; padding: 2px 0px; border-bottom: 1px solid rgba(255, 255, 255, 0.05); color: rgb(148, 163, 184);">",
+  "+ <span>hit 41</span>",
+  "+ <span style="color: rgb(239, 68, 68); font-weight: 700;">-41 <span style="color: rgb(100, 116, 139); font-weight: 400;">0s ago</span>",
+  "+ </span>",
+  "+ <div style="display: flex; justify-content: space-between; padding: 2px 0px; border-bottom: 1px solid rgba(255, 255, 255, 0.05); color: rgb(148, 163, 184);">",
+  "+ <span>hit 40</span>",
+  "+ <span style="color: rgb(239, 68, 68); font-weight: 700;">-40 <span style="color: rgb(100, 116, 139); font-weight: 400;">0s ago</span>",
+  "+ </span>",
+  "+ <div style="display: flex; justify-content: space-between; padding: 2px 0px; border-bottom: 1px solid rgba(255, 255, 255, 0.05); color: rgb(148, 163, 184);">",
+  "+ <span>hit 39</span>",
+  "+ <span style="color: rgb(239, 68, 68); font-weight: 700;">-39 <span style="color: rgb(100, 116, 139); font-weight: 400;">0s ago</span>",
+  "+ </span>",
+  "+ <div style="display: flex; justify-content: space-between; padding: 2px 0px; border-bottom: 1px solid rgba(255, 255, 255, 0.05); color: rgb(148, 163, 184);">",
+  "+ <span>hit 38</span>",
+  "+ <span style="color: rgb(239, 68, 68); font-weight: 700;">-38 <span style="color: rgb(100, 116, 139); font-weight: 400;">0s ago</span>",
+  "+ </span>",
+  "+ <div style="display: flex; justify-content: space-between; padding: 2px 0px; border-bottom: 1px solid rgba(255, 255, 255, 0.05); color: rgb(148, 163, 184);">",
+  "+ <span>hit 37</span>",
+  "+ <span style="color: rgb(239, 68, 68); font-weight: 700;">-37 <span style="color: rgb(100, 116, 139); font-weight: 400;">0s ago</span>",
+  "+ </span>",
+  "+ <div style="display: flex; justify-content: space-between; padding: 2px 0px; border-bottom: 1px solid rgba(255, 255, 255, 0.05); color: rgb(148, 163, 184);">",
+  "+ <span>hit 36</span>",
+  "+ <span style="color: rgb(239, 68, 68); font-weight: 700;">-36 <span style="color: rgb(100, 116, 139); font-weight: 400;">0s ago</span>",
+  "+ </span>",
+  "+ <div style="display: flex; justify-content: space-between; padding: 2px 0px; border-bottom: 1px solid rgba(255, 255, 255, 0.05); color: rgb(148, 163, 184);">",
+  "+ <span>hit 35</span>",
+  "+ <span style="color: rgb(239, 68, 68); font-weight: 700;">-35 <span style="color: rgb(100, 116, 139); font-weight: 400;">0s ago</span>",
+  "+ </span>",
+  "+ <button type="button" style="margin-top: 6px; background: rgba(239, 68, 68, 0.15); border: 1px solid rgba(239, 68, 68, 0.3); color: rgb(252, 165, 165); font-size: 10px; padding: 2px 8px; border-radius: 4px; cursor: pointer; width: 100%;">Clear</button>",
+  "+ <span style="display: block; width: 99.1667%; height: 100%; background: rgb(251, 191, 36); border-radius: 2px;">",
+  "+ </span>",
+  "+ </span>",
+  "+ </span>",
+  "+ </span>",
+  "+ </span>",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+]
+`;
+
+exports[`RTSMap golden master > pauses behind the quick start panel 1`] = `
+[
+  0,
+  0,
+  0,
+  3,
+]
+`;
+
+exports[`RTSMap golden master > raises and expires the under-attack alert > alert 1`] = `
+[
+  "page#0bac3da6a3ea2be0",
+  "- <button type="button" style="position: absolute; top: 56px; left: 50%; transform: translateX(-50%); background: rgba(124, 45, 18, 0.92); color: rgb(254, 215, 170); font-size: 13px; font-weight: 700; padding: 5px 18px; border-radius: 8px; z-index: 24; border: 1.5px solid rgb(249, 115, 22); cursor: pointer; letter-spacing: 0.5px;">🧑‍🌾 1 idle worker — click to select</button>",
+  "- </div>svg#284ef6fbdbbfb8bd 54896<div class="mt-0.5 flex flex-wrap gap-x-2 text-[10px] text-slate-500">",
+  "+ <div style="position: absolute; top: 56px; left: 50%; transform: translateX(-50%); background: rgba(185, 28, 28, 0.92); color: rgb(254, 202, 202); font-size: 15px; font-weight: 800; padding: 6px 28px; border-radius: 8px; z-index: 26; pointer-events: none; border: 2px solid rgb(239, 68, 68); letter-spacing: 1px; animation: 0.6s infinite pulse;">⚠ UNDER ATTACK ⚠</div>",
+  "+ <button type="button" style="position: absolute; top: 90px; left: 50%; transform: translateX(-50%); background: rgba(124, 45, 18, 0.92); color: rgb(254, 215, 170); font-size: 13px; font-weight: 700; padding: 5px 18px; border-radius: 8px; z-index: 24; border: 1.5px solid rgb(249, 115, 22); cursor: pointer; letter-spacing: 0.5px;">🧑‍🌾 1 idle worker — click to select</button>",
+  "+ </div>svg#851cf0a17b29b76b 54997<div class="mt-0.5 flex flex-wrap gap-x-2 text-[10px] text-slate-500">",
+]
+`;
+
+exports[`RTSMap golden master > raises and expires the under-attack alert 1`] = `
+[
+  "start attack=false pings=[]",
+  "hit attack=true pings=[[4,5,0]]",
+  "ping aged, memo untouched attack=true pings=[[4,5,0]]",
+  "memo recomputed attack=true pings=[]",
+  "second hit attack=true pings=[[6,7,2600]]",
+  "still raised attack=true pings=[[6,7,2600]]",
+  "hit without position attack=true pings=[[6,7,2600]]",
+  "just before expiry attack=true pings=[[6,7,2600]]",
+  "expired attack=false pings=[[6,7,2600]]",
+  "old pings pruned attack=true pings=[[8,8,9700]]",
+]
+`;
+
+exports[`RTSMap golden master > recreates doSave and minimapData only for their dependencies 1`] = `
+[
+  "resources doSave=true minimap=false achievement=false",
+  "workers doSave=false minimap=true achievement=false",
+  "enemyGrunts doSave=false minimap=true achievement=false",
+  "enemyBarnHp doSave=true minimap=true achievement=false",
+  "playerBarnHp doSave=false minimap=false achievement=false",
+  "placedBuildings doSave=false minimap=true achievement=false",
+  "clearedCamps doSave=false minimap=true achievement=false",
+  "goldMines doSave=false minimap=true achievement=false",
+  "stoneNodes doSave=false minimap=true achievement=false",
+  "trees doSave=false minimap=true achievement=false",
+  "enemyTowers doSave=false minimap=true achievement=false",
+  "enemySiege doSave=false minimap=true achievement=false",
+  "enemyShamans doSave=false minimap=true achievement=false",
+  "enemyTrolls doSave=false minimap=true achievement=false",
+  "enemySappers doSave=false minimap=true achievement=false",
+  "enemyWitchDoctors doSave=false minimap=true achievement=false",
+  "enemyWarchiefs doSave=false minimap=true achievement=false",
+  "enemyNecromancers doSave=false minimap=false achievement=false",
+  "fogExplored doSave=true minimap=true achievement=false",
+  "fogVisible doSave=false minimap=false achievement=false",
+  "pings doSave=false minimap=true achievement=false",
+  "enemyWalls doSave=false minimap=true achievement=false",
+  "lootCrates doSave=false minimap=true achievement=false",
+  "droppedItems doSave=false minimap=true achievement=false",
+  "enemyWarlords doSave=false minimap=true achievement=false",
+  "enemyLurkers doSave=false minimap=true achievement=false",
+  "farmhouse doSave=true minimap=false achievement=false",
+  "upgrades doSave=false minimap=false achievement=false",
+  "wave doSave=false minimap=false achievement=false",
+  "killCount doSave=true minimap=false achievement=false",
+  "totalGold doSave=true minimap=false achievement=false",
+  "totalLumber doSave=true minimap=false achievement=false",
+  "totalStone doSave=true minimap=false achievement=false",
+  "rallyPoint doSave=true minimap=false achievement=false",
+  "guardTower doSave=true minimap=false achievement=false",
+  "barracksTech doSave=true minimap=false achievement=false",
+  "blacksmith doSave=true minimap=false achievement=false",
+  "stance doSave=false minimap=false achievement=false",
+]
+`;
+
+exports[`RTSMap golden master > registers timers and listeners: demo 1`] = `
+[
+  "interval 1000",
+  "interval 1000",
+  "interval 250",
+  "interval 30000",
+  "interval 30000",
+  "interval 100",
+  "interval 5000",
+  "interval 200",
+  "interval 200",
+  "interval 500",
+  "interval 90000",
+  "interval 60000",
+  "interval 5000",
+  "interval 100",
+  "interval 250",
+  "interval 5000",
+  "interval 1000",
+  "interval 2000",
+  "interval 350",
+  "listen farm3j:cloud-save",
+  "listen wheel",
+  "listen keydown",
+  "listen keydown",
+  "listen keyup",
+  "listen blur",
+  "listen mousemove",
+  "listen beforeunload",
+  "listen keydown",
+  "listen keydown",
+  "listen keydown",
+  "listen keydown",
+  "cleared during mount 0",
+  "intervals on equal rerender 1",
+  "cleared on unmount 19",
+  "unlisten wheel",
+  "unlisten keydown",
+  "unlisten keydown",
+  "unlisten keyup",
+  "unlisten blur",
+  "unlisten mousemove",
+  "unlisten beforeunload",
+  "unlisten keydown",
+  "unlisten keydown",
+  "unlisten keydown",
+  "unlisten keydown",
+  "unlisten farm3j:cloud-save",
+  "timers left 0",
+]
+`;
+
+exports[`RTSMap golden master > registers timers and listeners: fresh 1`] = `
+[
+  "interval 1000",
+  "interval 1000",
+  "interval 250",
+  "interval 30000",
+  "interval 30000",
+  "interval 100",
+  "interval 5000",
+  "interval 200",
+  "interval 200",
+  "interval 500",
+  "interval 90000",
+  "interval 60000",
+  "interval 5000",
+  "interval 100",
+  "interval 250",
+  "interval 5000",
+  "interval 1000",
+  "interval 2000",
+  "listen farm3j:cloud-save",
+  "listen wheel",
+  "listen keydown",
+  "listen keydown",
+  "listen keyup",
+  "listen blur",
+  "listen mousemove",
+  "listen beforeunload",
+  "listen keydown",
+  "listen keydown",
+  "listen keydown",
+  "listen keydown",
+  "listen keydown",
+  "cleared during mount 0",
+  "intervals on equal rerender 0",
+  "cleared on unmount 18",
+  "unlisten wheel",
+  "unlisten keydown",
+  "unlisten keydown",
+  "unlisten keyup",
+  "unlisten blur",
+  "unlisten mousemove",
+  "unlisten beforeunload",
+  "unlisten keydown",
+  "unlisten keydown",
+  "unlisten keydown",
+  "unlisten keydown",
+  "unlisten farm3j:cloud-save",
+  "unlisten keydown",
+  "timers left 1",
+]
+`;
+
+exports[`RTSMap golden master > registers timers and listeners: saved 1`] = `
+[
+  "interval 1000",
+  "interval 1000",
+  "interval 250",
+  "interval 30000",
+  "interval 30000",
+  "interval 100",
+  "interval 5000",
+  "interval 200",
+  "interval 200",
+  "interval 500",
+  "interval 90000",
+  "interval 60000",
+  "interval 5000",
+  "interval 100",
+  "interval 250",
+  "interval 5000",
+  "interval 1000",
+  "interval 2000",
+  "listen farm3j:cloud-save",
+  "listen wheel",
+  "listen keydown",
+  "listen keydown",
+  "listen keyup",
+  "listen blur",
+  "listen mousemove",
+  "listen beforeunload",
+  "listen keydown",
+  "listen keydown",
+  "listen keydown",
+  "listen keydown",
+  "listen keydown",
+  "cleared during mount 0",
+  "intervals on equal rerender 0",
+  "cleared on unmount 18",
+  "unlisten wheel",
+  "unlisten keydown",
+  "unlisten keydown",
+  "unlisten keyup",
+  "unlisten blur",
+  "unlisten mousemove",
+  "unlisten beforeunload",
+  "unlisten keydown",
+  "unlisten keydown",
+  "unlisten keydown",
+  "unlisten keydown",
+  "unlisten farm3j:cloud-save",
+  "unlisten keydown",
+  "timers left 1",
+]
+`;
+
+exports[`RTSMap golden master > respawns cleared creep camps after three minutes 1`] = `
+[
+  "paused cleared={"set":[1,2]} marks=1 creeps=[[3,2,14,2,45],[4,2,15,2,45],[5,3,6,6,45],[6,3,7,6,45],[7,4,17,8,45],[8,4,18,8,45],[9,5,8,17,45],[10,5,9,17,45],[11,6,20,14,45],[12,6,21,14,45],[13,7,14,20,45],[14,7,15,20,45]] texts=",
+  "too early cleared={"set":[1,2]} marks=1 creeps=[[3,2,14,2,45],[4,2,15,2,45],[5,3,6,6,45],[6,3,7,6,45],[7,4,17,8,45],[8,4,18,8,45],[9,5,8,17,45],[10,5,9,17,45],[11,6,20,14,45],[12,6,21,14,45],[13,7,14,20,45],[14,7,15,20,45]] texts=",
+  "respawned cleared={"set":[2]} marks= creeps=[[3,2,14,2,45],[4,2,15,2,45],[5,3,6,6,45],[6,3,7,6,45],[7,4,17,8,45],[8,4,18,8,45],[9,5,8,17,45],[10,5,9,17,45],[11,6,20,14,45],[12,6,21,14,45],[13,7,14,20,45],[14,7,15,20,45],[1000,1,2,14,45],[1001,1,3,14,45]] texts=âš  Creeps Respawned! #f87171",
+  "afterwards cleared={"set":[2]} marks= creeps=[[3,2,14,2,45],[4,2,15,2,45],[5,3,6,6,45],[6,3,7,6,45],[7,4,17,8,45],[8,4,18,8,45],[9,5,8,17,45],[10,5,9,17,45],[11,6,20,14,45],[12,6,21,14,45],[13,7,14,20,45],[14,7,15,20,45],[1000,1,2,14,45],[1001,1,3,14,45]] texts=",
+  "game over cleared={"set":[2]} marks=2 creeps=[[3,2,14,2,45],[4,2,15,2,45],[5,3,6,6,45],[6,3,7,6,45],[7,4,17,8,45],[8,4,18,8,45],[9,5,8,17,45],[10,5,9,17,45],[11,6,20,14,45],[12,6,21,14,45],[13,7,14,20,45],[14,7,15,20,45],[1000,1,2,14,45],[1001,1,3,14,45]] texts=",
+]
+`;
+
+exports[`RTSMap golden master > saves on demand, on a timer and before unload > autosave 1`] = `
+[
+  "writeSave slot=1 income={"gold":1,"lumber":2,"stone":3} {"version":1,"resources":{"gold":400,"lumber":300,"stone":200,"food":3,"foodCap":20},"workers":[{"id":1,"x":3,"y":4,"hp":20,"maxHp":40,"unitType":"farmer","group":1,"xp":10,"level":0,"gathering":null,"state":"idle"},{"id":2,"x":5,"y":5,"hp":90,"maxHp":120,"unitType":"swordsman","group":null,"xp":130,"level":2,"gathering":null,"state":"idle"}],"trees":[{"x":4,"y":2,"amount":10},{"x":5,"y":2,"amount":0}],"goldMines":[{"x":4,"y":5,"amount":0},{"x":9,"y":9,"amount":50}],"stoneNodes":[{"x":8,"y":2,"amount":30}],"placedBuildings":[{"id":1,"type":"barracks","x":6,"y":6,"hp":50,"maxHp":200},{"id":2,"type":"watchtower","x":7,"y":6,"hp":150,"maxHp":150},{"id":3,"type":"market","x":8,"y":6,"hp":100,"maxHp":100},{"id":4,"type":"blacksmith","x":9,"y":6,"hp":100,"maxHp":100}],"buildingNextId":5,"farmhouse":{"built":true,"level":2},"upgrades":{"sharperTools":1,"swiftHarvest":0,"ironWill":0},"wave":4,"killCount":0,"totalGold":10,"totalLumber":20,"totalStone":30,"playerBarnHp":200,"enemyBarnHp":350,"rallyPoint":{"x":6,"y":8},"fogExplored":"fog","guardTowerResearched":false,"barracksTech":{"veteranTraining":false,"warDrums":false},"blacksmithUpgrades":{"steelEdge":1,"ironHide":0},"savedAt":1768478430000,"difficultyId":"hard"}",
+]
+`;
+
+exports[`RTSMap golden master > saves on demand, on a timer and before unload > autosave restarted 1`] = `
+[
+  "writeSave slot=1 income={"gold":0,"lumber":0,"stone":0} {"version":1,"resources":{"gold":400,"lumber":300,"stone":200,"food":3,"foodCap":20},"workers":[{"id":1,"x":3,"y":4,"hp":20,"maxHp":40,"unitType":"farmer","group":1,"xp":10,"level":0,"gathering":null,"state":"idle"},{"id":2,"x":5,"y":5,"hp":90,"maxHp":120,"unitType":"swordsman","group":null,"xp":130,"level":2,"gathering":null,"state":"idle"}],"trees":[{"x":4,"y":2,"amount":10},{"x":5,"y":2,"amount":0}],"goldMines":[{"x":4,"y":5,"amount":0},{"x":9,"y":9,"amount":50}],"stoneNodes":[{"x":8,"y":2,"amount":30}],"placedBuildings":[{"id":1,"type":"barracks","x":6,"y":6,"hp":50,"maxHp":200},{"id":2,"type":"watchtower","x":7,"y":6,"hp":150,"maxHp":150},{"id":3,"type":"market","x":8,"y":6,"hp":100,"maxHp":100},{"id":4,"type":"blacksmith","x":9,"y":6,"hp":100,"maxHp":100}],"buildingNextId":5,"farmhouse":{"built":true,"level":2},"upgrades":{"sharperTools":1,"swiftHarvest":0,"ironWill":0},"wave":4,"killCount":0,"totalGold":77,"totalLumber":20,"totalStone":30,"playerBarnHp":200,"enemyBarnHp":350,"rallyPoint":{"x":6,"y":8},"fogExplored":"fog","guardTowerResearched":false,"barracksTech":{"veteranTraining":false,"warDrums":false},"blacksmithUpgrades":{"steelEdge":1,"ironHide":0},"savedAt":1768478480000,"difficultyId":"hard"}",
+]
+`;
+
+exports[`RTSMap golden master > saves on demand, on a timer and before unload > income 1`] = `"{"gold":2,"lumber":4,"stone":6}"`;
+
+exports[`RTSMap golden master > saves on demand, on a timer and before unload > income again 1`] = `"{"gold":0,"lumber":0,"stone":0}"`;
+
+exports[`RTSMap golden master > saves on demand, on a timer and before unload > manual 1`] = `
+[
+  "writeSave slot=1 income={"gold":0,"lumber":0,"stone":0} {"version":1,"resources":{"gold":400,"lumber":300,"stone":200,"food":3,"foodCap":20},"workers":[{"id":1,"x":3,"y":4,"hp":20,"maxHp":40,"unitType":"farmer","group":1,"xp":10,"level":0,"gathering":null,"state":"idle"},{"id":2,"x":5,"y":5,"hp":90,"maxHp":120,"unitType":"swordsman","group":null,"xp":130,"level":2,"gathering":null,"state":"idle"}],"trees":[{"x":4,"y":2,"amount":10},{"x":5,"y":2,"amount":0}],"goldMines":[{"x":4,"y":5,"amount":0},{"x":9,"y":9,"amount":50}],"stoneNodes":[{"x":8,"y":2,"amount":30}],"placedBuildings":[{"id":1,"type":"barracks","x":6,"y":6,"hp":50,"maxHp":200},{"id":2,"type":"watchtower","x":7,"y":6,"hp":150,"maxHp":150},{"id":3,"type":"market","x":8,"y":6,"hp":100,"maxHp":100},{"id":4,"type":"blacksmith","x":9,"y":6,"hp":100,"maxHp":100}],"buildingNextId":5,"farmhouse":{"built":true,"level":2},"upgrades":{"sharperTools":1,"swiftHarvest":0,"ironWill":0},"wave":4,"killCount":0,"totalGold":10,"totalLumber":20,"totalStone":30,"playerBarnHp":200,"enemyBarnHp":350,"rallyPoint":{"x":6,"y":8},"fogExplored":"fog","guardTowerResearched":false,"barracksTech":{"veteranTraining":false,"warDrums":false},"blacksmithUpgrades":{"steelEdge":1,"ironHide":0},"savedAt":1768478400000,"difficultyId":"hard"}",
+]
+`;
+
+exports[`RTSMap golden master > saves on demand, on a timer and before unload > reset 1`] = `"{"gold":0,"lumber":0,"stone":0}"`;
+
+exports[`RTSMap golden master > saves on demand, on a timer and before unload > saved page 1`] = `
+[
+  "page#fe82da154936f0ac",
+  "- <button type="button" aria-label="Save game" title="Save game" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 2px 8px; font-size: 12px; white-space: nowrap; background: rgba(255, 255, 255, 0.08); color: rgb(148, 163, 184);">💾</button>",
+  "+ <button type="button" aria-label="Save game" title="Save game" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 2px 8px; font-size: 12px; white-space: nowrap; background: rgba(74, 222, 128, 0.2); color: rgb(74, 222, 128);">✓</button>",
+]
+`;
+
+exports[`RTSMap golden master > saves on demand, on a timer and before unload > ui income 1`] = `"{"gold":2,"lumber":4,"stone":6}"`;
+
+exports[`RTSMap golden master > saves on demand, on a timer and before unload > unload 1`] = `
+[
+  "writeSave slot=1 income={"gold":0,"lumber":0,"stone":0} {"version":1,"resources":{"gold":400,"lumber":300,"stone":200,"food":3,"foodCap":20},"workers":[{"id":50,"x":2,"y":2,"hp":150,"maxHp":150,"unitType":"hero","group":null,"xp":0,"level":0,"gathering":null,"state":"idle"}],"trees":[{"x":4,"y":2,"amount":10},{"x":5,"y":2,"amount":0}],"goldMines":[{"x":4,"y":5,"amount":0},{"x":9,"y":9,"amount":50}],"stoneNodes":[{"x":8,"y":2,"amount":30}],"placedBuildings":[{"id":1,"type":"barracks","x":6,"y":6,"hp":50,"maxHp":200},{"id":2,"type":"watchtower","x":7,"y":6,"hp":150,"maxHp":150},{"id":3,"type":"market","x":8,"y":6,"hp":100,"maxHp":100},{"id":4,"type":"blacksmith","x":9,"y":6,"hp":100,"maxHp":100}],"buildingNextId":5,"farmhouse":{"built":true,"level":2},"upgrades":{"sharperTools":1,"swiftHarvest":0,"ironWill":0},"wave":4,"killCount":0,"totalGold":77,"totalLumber":20,"totalStone":30,"playerBarnHp":200,"enemyBarnHp":350,"rallyPoint":{"x":6,"y":8},"fogExplored":"fog","guardTowerResearched":false,"barracksTech":{"veteranTraining":false,"warDrums":false},"blacksmithUpgrades":{"steelEdge":1,"ironHide":0},"savedAt":1768478480000,"difficultyId":"hard"}",
+]
+`;
+
+exports[`RTSMap golden master > selects a building for the command card > page 1`] = `
+[
+  "page#3c8980a0959653df",
+  "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">svg#864c7a4609ff50a0 113695</div>",
+  "- <div class="text-xs tracking-wide text-amber-300/90 uppercase">Selection</div>",
+  "- <div class="mt-2 text-xs text-slate-400">Nothing selected</div>",
+  "+ <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">svg#9093e904bf534da1 113863</div>",
+  "+ <div class="text-xs tracking-wide text-amber-300/90 uppercase">Structure</div>",
+  "+ <div class="mt-1 text-sm font-semibold">🗼 Watchtower</div>",
+  "+ <div class="mt-1 flex items-center gap-2">",
+  "+ <div class="h-2 rounded transition-all" style="width: 100%; background: rgb(74, 222, 128);">",
+  "+ <span class="text-xs text-slate-300">150/150</span>",
+  "+ <div class="mt-0.5 text-xs text-slate-400">Ranged attack · garrison 3 units</div>",
+  "+ <div class="mt-0.5 text-xs text-sky-300">👥 Garrison: 0/3</div>",
+  "+ <div class="grid grid-cols-2 gap-1.5">",
+  "+ <button type="button" class="rounded border border-sky-500/70 bg-sky-500/15 py-2.5 text-xs text-sky-100 hover:bg-sky-500/30 disabled:opacity-40" title="Garrison selected units into this tower for bonus dmg [G]">🏰 Garrison (0/3)</button>",
+  "+ <button type="button" class="rounded border border-slate-500/70 bg-slate-700/30 py-2.5 text-xs text-slate-200 hover:bg-slate-600/30 disabled:opacity-40" disabled="" title="Deploy garrisoned units back to the field">🚪 Deploy (0)</button>",
+  "+ <div class="h-2 flex-1 rounded bg-slate-700">",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+]
+`;
+
+exports[`RTSMap golden master > selects a building for the command card > selected 1`] = `"{"id":2,"type":"watchtower","x":7,"y":6,"hp":150,"maxHp":150}"`;
+
+exports[`RTSMap golden master > sells an instant revive 1`] = `
+[
+  "too poor cost=95 gold=94 at=1768478450000 heroes=[] texts=",
+  "bought fresh cost=95 gold=0 at=null heroes=[[6,2,2,150,150,0,0]] texts=🦸 Revived! #fbbf24",
+  "bought veteran cost=200 gold=300 at=null heroes=[[1,2,2,170,170,200,2]] texts=🦸 Revived! #fbbf24|🦸 Revived! #fbbf24",
+]
+`;
+
+exports[`RTSMap golden master > shakes the screen and toggles sound > mute 1`] = `
+[
+  false,
+  true,
+  true,
+  false,
+]
+`;
+
+exports[`RTSMap golden master > shakes the screen and toggles sound > shaking 1`] = `"transform: translate(-5.99934px, 5.04917px);"`;
+
+exports[`RTSMap golden master > turns a dead hero into a revive countdown and back 1`] = `
+[
+  "dead but never recruited heroes=[[50,8,8,0,150,0,0]] at=null countdown=0 xp=null texts=",
+  "recruited without a hero heroes=[] at=null countdown=0 xp=null texts=",
+  "fell heroes=[] at=30000 countdown=0 xp={"xp":150,"level":2} texts=🦸 Barnabas Fallen! #f97316",
+  "counting heroes=[] at=29500 countdown=30 xp={"xp":150,"level":2} texts=🦸 Barnabas Fallen! #f97316",
+  "nearly heroes=[] at=500 countdown=1 xp={"xp":150,"level":2} texts=",
+  "returned heroes=[[6,2,2,170,170,150,2]] at=null countdown=0 xp={"xp":150,"level":2} texts=🦸 Barnabas Returns! #fbbf24",
+  "settled heroes=[[6,2,2,170,170,150,2]] at=null countdown=0 xp={"xp":150,"level":2} texts=",
+  "capped delay heroes=[] at=60000 countdown=0 xp={"xp":150,"level":2} texts=🦸 Barnabas Fallen! #f97316",
+  "revived without experience heroes=[[6,2,2,150,150,0,0]] at=null countdown=0 xp=null texts=🦸 Barnabas Fallen! #f97316|🦸 Barnabas Returns! #fbbf24",
+  "no countdown after game over heroes=[[6,2,2,0,150,0,0]] at=null countdown=0 xp=null texts=🦸 Barnabas Fallen! #f97316|🦸 Barnabas Returns! #fbbf24",
+]
+`;
+
+exports[`RTSMap golden master > unlocks achievements once and shows a toast > panel 1`] = `
+[
+  "page#cd24b4f25c38527a",
+  "- <span style="display: block; width: 100%; height: 100%; background: rgb(251, 191, 36); border-radius: 2px;">",
+  "- <span style="color: rgb(71, 85, 105);">🕐0:00</span>",
+  "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">svg#c9172a3a56c153a5 200282</div>",
+  "- <button style="position: fixed; top: 3.5rem; right: 0.5rem; z-index: 150; background: rgba(30, 27, 75, 0.85); border: 1.5px solid rgb(124, 58, 237); border-radius: 0.5rem; color: rgb(196, 181, 253); font-size: 1.1rem; padding: 0.3rem 0.5rem; cursor: pointer; line-height: 1;" title="Achievements" aria-label="Achievements">🏆</button>",
+  "+ <span style="display: block; width: 84.1667%; height: 100%; background: rgb(251, 191, 36); border-radius: 2px;">",
+  "+ <span style="color: rgb(74, 222, 128);">☠100</span>",
+  "+ <span style="color: rgb(71, 85, 105);">🕐0:09</span>",
+  "+ <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">svg#db9827713d33493f 200284</div>",
+  "+ <button style="position: fixed; top: 3.5rem; right: 0.5rem; z-index: 150; background: rgba(109, 40, 217, 0.9); border: 1.5px solid rgb(124, 58, 237); border-radius: 0.5rem; color: rgb(196, 181, 253); font-size: 1.1rem; padding: 0.3rem 0.5rem; cursor: pointer; line-height: 1;" title="Achievements" aria-label="Achievements">🏆</button>",
+  "+ <div style="position: fixed; top: 5.5rem; right: 0.5rem; z-index: 160; background: rgba(15, 12, 40, 0.97); border: 1.5px solid rgb(124, 58, 237); border-radius: 0.75rem; padding: 0.75rem; width: 17rem; max-height: 70vh; overflow-y: auto; box-shadow: rgba(109, 40, 217, 0.4) 0px 8px 32px;">",
+  "+ <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">",
+  "+ <span style="color: rgb(196, 181, 253); font-weight: 700; font-size: 0.85rem; letter-spacing: 0.05em;">🏆 Achievements (2/18)</span>",
+  "+ <button style="background: none; border: medium; color: rgb(124, 58, 237); font-size: 1rem; cursor: pointer; line-height: 1; padding: 0.1rem 0.3rem;">✕</button>",
+  "+ <div style="height: 4px; background: rgb(30, 27, 75); border-radius: 2px; margin-bottom: 0.6rem;">",
+  "+ <div style="height: 100%; width: 11.1111%; background: linear-gradient(90deg, rgb(124, 58, 237), rgb(168, 85, 247)); border-radius: 2px; transition: width 0.3s;">",
+  "+ </div>",
+  "+ </div>",
+  "+ <div style="display: flex; flex-direction: column; gap: 0.35rem;">",
+  "+ <div style="display: flex; align-items: flex-start; gap: 0.5rem; padding: 0.35rem 0.5rem; background: rgba(109, 40, 217, 0.2); border: 1px solid rgb(124, 58, 237); border-radius: 0.4rem; opacity: 1;">",
+  "+ <span style="font-size: 1.1rem; flex-shrink: 0; margin-top: 0.05rem;">⚔️</span>",
+  "+ <div>",
+  "+ <div style="font-size: 0.75rem; font-weight: 700; color: rgb(245, 243, 255);">First Blood</div>",
+  "+ <div style="font-size: 0.62rem; color: rgb(196, 181, 253); line-height: 1.3;">Kill your first enemy</div>",
+  "+ </div>",
+  "+ </div>",
+  "+ <div style="display: flex; align-items: flex-start; gap: 0.5rem; padding: 0.35rem 0.5rem; background: rgba(109, 40, 217, 0.2); border: 1px solid rgb(124, 58, 237); border-radius: 0.4rem; opacity: 1;">",
+  "+ <span style="font-size: 1.1rem; flex-shrink: 0; margin-top: 0.05rem;">💀</span>",
+  "+ <div>",
+  "+ <div style="font-size: 0.75rem; font-weight: 700; color: rgb(245, 243, 255);">Century Kill</div>",
+  "+ <div style="font-size: 0.62rem; color: rgb(196, 181, 253); line-height: 1.3;">Kill 100 enemies in a run</div>",
+  "+ </div>",
+  "+ </div>",
+  "+ <div style="display: flex; align-items: flex-start; gap: 0.5rem; padding: 0.35rem 0.5rem; background: rgba(255, 255, 255, 0.03); border: 1px solid rgb(46, 16, 101); border-radius: 0.4rem; opacity: 0.5;">",
+  "+ <span style="font-size: 1.1rem; flex-shrink: 0; margin-top: 0.05rem;">🔒</span>",
+  "+ <div>",
+  "+ <div style="font-size: 0.75rem; font-weight: 700; color: rgb(107, 114, 128);">Butcher</div>",
+  "+ <div style="font-size: 0.62rem; color: rgb(75, 85, 99); line-height: 1.3;">Kill 500 enemies in a run</div>",
+  "+ </div>",
+  "+ </div>",
+  "+ <div style="display: flex; align-items: flex-start; gap: 0.5rem; padding: 0.35rem 0.5rem; background: rgba(255, 255, 255, 0.03); border: 1px solid rgb(46, 16, 101); border-radius: 0.4rem; opacity: 0.5;">",
+  "+ <span style="font-size: 1.1rem; flex-shrink: 0; margin-top: 0.05rem;">🔒</span>",
+  "+ <div>",
+  "+ <div style="font-size: 0.75rem; font-weight: 700; color: rgb(107, 114, 128);">Battle Tested</div>",
+  "+ <div style="font-size: 0.62rem; color: rgb(75, 85, 99); line-height: 1.3;">Survive to wave 10</div>",
+  "+ </div>",
+  "+ </div>",
+  "+ <div style="display: flex; align-items: flex-start; gap: 0.5rem; padding: 0.35rem 0.5rem; background: rgba(255, 255, 255, 0.03); border: 1px solid rgb(46, 16, 101); border-radius: 0.4rem; opacity: 0.5;">",
+  "+ <span style="font-size: 1.1rem; flex-shrink: 0; margin-top: 0.05rem;">🔒</span>",
+  "+ <div>",
+  "+ <div style="font-size: 0.75rem; font-weight: 700; color: rgb(107, 114, 128);">Survivor</div>",
+  "+ <div style="font-size: 0.62rem; color: rgb(75, 85, 99); line-height: 1.3;">Survive to wave 20</div>",
+  "+ </div>",
+  "+ </div>",
+  "+ <div style="display: flex; align-items: flex-start; gap: 0.5rem; padding: 0.35rem 0.5rem; background: rgba(255, 255, 255, 0.03); border: 1px solid rgb(46, 16, 101); border-radius: 0.4rem; opacity: 0.5;">",
+  "+ <span style="font-size: 1.1rem; flex-shrink: 0; margin-top: 0.05rem;">🔒</span>",
+  "+ <div>",
+  "+ <div style="font-size: 0.75rem; font-weight: 700; color: rgb(107, 114, 128);">War Veteran</div>",
+  "+ <div style="font-size: 0.62rem; color: rgb(75, 85, 99); line-height: 1.3;">Survive to wave 30</div>",
+  "+ </div>",
+  "+ </div>",
+  "+ <div style="display: flex; align-items: flex-start; gap: 0.5rem; padding: 0.35rem 0.5rem; background: rgba(255, 255, 255, 0.03); border: 1px solid rgb(46, 16, 101); border-radius: 0.4rem; opacity: 0.5;">",
+  "+ <span style="font-size: 1.1rem; flex-shrink: 0; margin-top: 0.05rem;">🔒</span>",
+  "+ <div>",
+  "+ <div style="font-size: 0.75rem; font-weight: 700; color: rgb(107, 114, 128);">Legendary</div>",
+  "+ <div style="font-size: 0.62rem; color: rgb(75, 85, 99); line-height: 1.3;">Survive to wave 50</div>",
+  "+ </div>",
+  "+ </div>",
+  "+ <div style="display: flex; align-items: flex-start; gap: 0.5rem; padding: 0.35rem 0.5rem; background: rgba(255, 255, 255, 0.03); border: 1px solid rgb(46, 16, 101); border-radius: 0.4rem; opacity: 0.5;">",
+  "+ <span style="font-size: 1.1rem; flex-shrink: 0; margin-top: 0.05rem;">🔒</span>",
+  "+ <div>",
+  "+ <div style="font-size: 0.75rem; font-weight: 700; color: rgb(107, 114, 128);">Pack Leader</div>",
+  "+ <div style="font-size: 0.62rem; color: rgb(75, 85, 99); line-height: 1.3;">Command 6 or more units at once</div>",
+  "+ </div>",
+  "+ </div>",
+  "+ <div style="display: flex; align-items: flex-start; gap: 0.5rem; padding: 0.35rem 0.5rem; background: rgba(255, 255, 255, 0.03); border: 1px solid rgb(46, 16, 101); border-radius: 0.4rem; opacity: 0.5;">",
+  "+ <span style="font-size: 1.1rem; flex-shrink: 0; margin-top: 0.05rem;">🔒</span>",
+  "+ <div>",
+  "+ <div style="font-size: 0.75rem; font-weight: 700; color: rgb(107, 114, 128);">Fortified</div>",
+  "+ <div style="font-size: 0.62rem; color: rgb(75, 85, 99); line-height: 1.3;">Build 3 walls</div>",
+  "+ </div>",
+  "+ </div>",
+  "+ <div style="display: flex; align-items: flex-start; gap: 0.5rem; padding: 0.35rem 0.5rem; background: rgba(255, 255, 255, 0.03); border: 1px solid rgb(46, 16, 101); border-radius: 0.4rem; opacity: 0.5;">",
+  "+ <span style="font-size: 1.1rem; flex-shrink: 0; margin-top: 0.05rem;">🔒</span>",
+  "+ <div>",
+  "+ <div style="font-size: 0.75rem; font-weight: 700; color: rgb(107, 114, 128);">Blacksmith's Best</div>",
+  "+ <div style="font-size: 0.62rem; color: rgb(75, 85, 99); line-height: 1.3;">Max out a Blacksmith upgrade to level 2</div>",
+  "+ </div>",
+  "+ </div>",
+  "+ <div style="display: flex; align-items: flex-start; gap: 0.5rem; padding: 0.35rem 0.5rem; background: rgba(255, 255, 255, 0.03); border: 1px solid rgb(46, 16, 101); border-radius: 0.4rem; opacity: 0.5;">",
+  "+ <span style="font-size: 1.1rem; flex-shrink: 0; margin-top: 0.05rem;">🔒</span>",
+  "+ <div>",
+  "+ <div style="font-size: 0.75rem; font-weight: 700; color: rgb(107, 114, 128);">Flawless</div>",
+  "+ <div style="font-size: 0.62rem; color: rgb(75, 85, 99); line-height: 1.3;">Complete a wave with no barn damage</div>",
+  "+ </div>",
+  "+ </div>",
+  "+ <div style="display: flex; align-items: flex-start; gap: 0.5rem; padding: 0.35rem 0.5rem; background: rgba(255, 255, 255, 0.03); border: 1px solid rgb(46, 16, 101); border-radius: 0.4rem; opacity: 0.5;">",
+  "+ <span style="font-size: 1.1rem; flex-shrink: 0; margin-top: 0.05rem;">🔒</span>",
+  "+ <div>",
+  "+ <div style="font-size: 0.75rem; font-weight: 700; color: rgb(107, 114, 128);">Sapper Slayer</div>",
+  "+ <div style="font-size: 0.62rem; color: rgb(75, 85, 99); line-height: 1.3;">Kill 5 sappers before they explode</div>",
+  "+ </div>",
+  "+ </div>",
+  "+ <div style="display: flex; align-items: flex-start; gap: 0.5rem; padding: 0.35rem 0.5rem; background: rgba(255, 255, 255, 0.03); border: 1px solid rgb(46, 16, 101); border-radius: 0.4rem; opacity: 0.5;">",
+  "+ <span style="font-size: 1.1rem; flex-shrink: 0; margin-top: 0.05rem;">🔒</span>",
+  "+ <div>",
+  "+ <div style="font-size: 0.75rem; font-weight: 700; color: rgb(107, 114, 128);">Warchief Slayer</div>",
+  "+ <div style="font-size: 0.62rem; color: rgb(75, 85, 99); line-height: 1.3;">Defeat an Enemy Warchief</div>",
+  "+ </div>",
+  "+ </div>",
+  "+ <div style="display: flex; align-items: flex-start; gap: 0.5rem; padding: 0.35rem 0.5rem; background: rgba(255, 255, 255, 0.03); border: 1px solid rgb(46, 16, 101); border-radius: 0.4rem; opacity: 0.5;">",
+  "+ <span style="font-size: 1.1rem; flex-shrink: 0; margin-top: 0.05rem;">🔒</span>",
+  "+ <div>",
+  "+ <div style="font-size: 0.75rem; font-weight: 700; color: rgb(107, 114, 128);">Warlord Slayer</div>",
+  "+ <div style="font-size: 0.62rem; color: rgb(75, 85, 99); line-height: 1.3;">Defeat the Enemy Warlord</div>",
+  "+ </div>",
+  "+ </div>",
+  "+ <div style="display: flex; align-items: flex-start; gap: 0.5rem; padding: 0.35rem 0.5rem; background: rgba(255, 255, 255, 0.03); border: 1px solid rgb(46, 16, 101); border-radius: 0.4rem; opacity: 0.5;">",
+  "+ <span style="font-size: 1.1rem; flex-shrink: 0; margin-top: 0.05rem;">🔒</span>",
+  "+ <div>",
+  "+ <div style="font-size: 0.75rem; font-weight: 700; color: rgb(107, 114, 128);">Shadow Slayer</div>",
+  "+ <div style="font-size: 0.62rem; color: rgb(75, 85, 99); line-height: 1.3;">Kill 10 Night Lurkers</div>",
+  "+ </div>",
+  "+ </div>",
+  "+ <div style="display: flex; align-items: flex-start; gap: 0.5rem; padding: 0.35rem 0.5rem; background: rgba(255, 255, 255, 0.03); border: 1px solid rgb(46, 16, 101); border-radius: 0.4rem; opacity: 0.5;">",
+  "+ <span style="font-size: 1.1rem; flex-shrink: 0; margin-top: 0.05rem;">🔒</span>",
+  "+ <div>",
+  "+ <div style="font-size: 0.75rem; font-weight: 700; color: rgb(107, 114, 128);">Veteran Corps</div>",
+  "+ <div style="font-size: 0.62rem; color: rgb(75, 85, 99); line-height: 1.3;">Field 3 level-3 units simultaneously</div>",
+  "+ </div>",
+  "+ </div>",
+  "+ <div style="display: flex; align-items: flex-start; gap: 0.5rem; padding: 0.35rem 0.5rem; background: rgba(255, 255, 255, 0.03); border: 1px solid rgb(46, 16, 101); border-radius: 0.4rem; opacity: 0.5;">",
+  "+ <span style="font-size: 1.1rem; flex-shrink: 0; margin-top: 0.05rem;">🔒</span>",
+  "+ <div>",
+  "+ <div style="font-size: 0.75rem; font-weight: 700; color: rgb(107, 114, 128);">Gold Baron</div>",
+  "+ <div style="font-size: 0.62rem; color: rgb(75, 85, 99); line-height: 1.3;">Earn 1000 total gold in a run</div>",
+  "+ </div>",
+  "+ </div>",
+  "+ <div style="display: flex; align-items: flex-start; gap: 0.5rem; padding: 0.35rem 0.5rem; background: rgba(255, 255, 255, 0.03); border: 1px solid rgb(46, 16, 101); border-radius: 0.4rem; opacity: 0.5;">",
+  "+ <span style="font-size: 1.1rem; flex-shrink: 0; margin-top: 0.05rem;">🔒</span>",
+  "+ <div>",
+  "+ <div style="font-size: 0.75rem; font-weight: 700; color: rgb(107, 114, 128);">Well Armed</div>",
+  "+ <div style="font-size: 0.62rem; color: rgb(75, 85, 99); line-height: 1.3;">Equip Barnabas with 3 hero items</div>",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+  "+ </div>",
+]
+`;
+
+exports[`RTSMap golden master > unlocks achievements once and shows a toast > panel mounts 1`] = `
+[
+  "+AchievementPanel",
+  "-AchievementPanel",
+  "+AchievementPanel",
+  "-AchievementPanel",
+]
+`;
+
+exports[`RTSMap golden master > unlocks achievements once and shows a toast > panel nodes 1`] = `"4255b82436ad7718"`;
+
+exports[`RTSMap golden master > unlocks achievements once and shows a toast > sounds 1`] = `
+[
+  "sound startAmbient false",
+  "sound startAmbient false",
+  "sound achievementUnlock",
+  "sound achievementUnlock",
+]
+`;
+
+exports[`RTSMap golden master > unlocks achievements once and shows a toast > toast 1`] = `
+[
+  "page#563298ab20150fca",
+  "+ <div style="position: fixed; bottom: 5.5rem; left: 50%; transform: translateX(-50%); z-index: 200; background: linear-gradient(135deg, rgb(30, 27, 75) 0%, rgb(76, 29, 149) 100%); border: 1.5px solid rgb(168, 85, 247); border-radius: 0.75rem; padding: 0.6rem 1.2rem; display: flex; align-items: center; gap: 0.6rem; box-shadow: rgba(168, 85, 247, 0.5) 0px 4px 24px; pointer-events: none; animation: 0.3s fadeInUp;">",
+  "+ <span style="font-size: 1.4rem;">⚔️</span>",
+  "+ <div>",
+  "+ <div style="font-size: 0.6rem; color: rgb(196, 181, 253); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700;">Achievement Unlocked</div>",
+  "+ <div style="font-size: 0.85rem; color: rgb(245, 243, 255); font-weight: 700;">First Blood</div>",
+  "+ <div style="font-size: 0.65rem; color: rgb(221, 214, 254);">Kill your first enemy</div>",
+  "+ </div>",
+  "+ </div>",
+]
+`;
+
+exports[`RTSMap golden master > unlocks achievements once and shows a toast > tracked 1`] = `
+[
+  "page#e96cdb5289432db3",
+  "- <span style="display: block; width: 100%; height: 100%; background: rgb(251, 191, 36); border-radius: 2px;">",
+  "- <span style="color: rgb(71, 85, 105);">🕐0:00</span>",
+  "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">svg#c9172a3a56c153a5 200282</div>",
+  "+ <span style="display: block; width: 92.5%; height: 100%; background: rgb(251, 191, 36); border-radius: 2px;">",
+  "+ <span style="color: rgb(74, 222, 128);">☠100</span>",
+  "+ <span style="color: rgb(71, 85, 105);">🕐0:04</span>",
+  "+ <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">svg#c62c77be5fc474ed 200283</div>",
+  "+ <div style="position: fixed; bottom: 5.5rem; left: 50%; transform: translateX(-50%); z-index: 200; background: linear-gradient(135deg, rgb(30, 27, 75) 0%, rgb(76, 29, 149) 100%); border: 1.5px solid rgb(168, 85, 247); border-radius: 0.75rem; padding: 0.6rem 1.2rem; display: flex; align-items: center; gap: 0.6rem; box-shadow: rgba(168, 85, 247, 0.5) 0px 4px 24px; pointer-events: none; animation: 0.3s fadeInUp;">",
+  "+ <span style="font-size: 1.4rem;">💀</span>",
+  "+ <div>",
+  "+ <div style="font-size: 0.6rem; color: rgb(196, 181, 253); text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700;">Achievement Unlocked</div>",
+  "+ <div style="font-size: 0.85rem; color: rgb(245, 243, 255); font-weight: 700;">Century Kill</div>",
+  "+ <div style="font-size: 0.65rem; color: rgb(221, 214, 254);">Kill 100 enemies in a run</div>",
+  "+ </div>",
+  "+ </div>",
+]
+`;
