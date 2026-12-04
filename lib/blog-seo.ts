@@ -6,7 +6,7 @@ export function generateBlogPostJsonLd(post: Post, siteUrl: string): object {
   const imageUrl = post.coverImage
     ? post.coverImage.startsWith('http')
       ? post.coverImage
-      : `${baseUrl}${post.coverImage}`
+      : new URL(post.coverImage, baseUrl + '/').href
     : undefined;
 
   const jsonLd: Record<string, unknown> = {
@@ -30,7 +30,7 @@ export function generateBlogPostJsonLd(post: Post, siteUrl: string): object {
       name: 'Farm 3j',
       logo: {
         '@type': 'ImageObject',
-        url: `${baseUrl}/logo.png`,
+        url: `${baseUrl}/placeholder-logo.png`,
       },
     },
     keywords: post.tags.join(', '),

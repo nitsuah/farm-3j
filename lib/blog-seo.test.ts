@@ -64,7 +64,7 @@ describe('generateBlogPostJsonLd', () => {
         name: 'Farm 3j',
         logo: {
           '@type': 'ImageObject',
-          url: 'https://example.com/logo.png',
+          url: 'https://example.com/placeholder-logo.png',
         },
       },
       keywords: 'farm, rts',
@@ -100,7 +100,7 @@ describe('generateBlogPostJsonLd', () => {
           name: 'Farm 3j',
           logo: {
             '@type': 'ImageObject',
-            url: 'https://example.com/logo.png',
+            url: 'https://example.com/placeholder-logo.png',
           },
         },
         keywords: 'gaming',
@@ -122,7 +122,7 @@ describe('generateBlogPostJsonLd', () => {
           name: 'Farm 3j',
           logo: {
             '@type': 'ImageObject',
-            url: 'https://example.com/logo.png',
+            url: 'https://example.com/placeholder-logo.png',
           },
         },
       })
