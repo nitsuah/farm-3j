@@ -37,7 +37,7 @@ export function tickWorkers(
     // Attack-move: scan for nearby enemies while marching
     const engaged = scanAttackMove(w, env);
     if (engaged) return engaged;
-    // Hold position: stay put, auto-attack nearby enemies without chasing
+    // Hold position: stay put, fight what is in reach without chasing
     if (w.holdPosition) return tickHoldPosition(w, env);
     // Aggressive stance: idle combat units auto-engage nearby enemies
     const aggro = scanAggressiveStance(w, env);
