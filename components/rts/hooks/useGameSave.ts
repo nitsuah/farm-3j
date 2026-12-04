@@ -1,0 +1,106 @@
+'use client';
+import { useCallback, useEffect, useState } from 'react';
+
+import { writeSave, type SaveSlot } from '../game/persistence';
+import type { DifficultyConfig } from '../RTSGameRoot';
+import type { RTSGameStateReturn } from './useRTSGameState';
+
+// The save action, its status flash and the 30 s auto-save.
+export function useGameSave(
+  {
+    resources,
+    farmhouse,
+    killCount,
+    totalGold,
+    totalLumber,
+    totalStone,
+    enemyBarnHp,
+    rallyPoint,
+    fogExplored,
+    guardTowerResearched,
+    barracksTech,
+    blacksmithUpgrades,
+    gameOver,
+    workersRef,
+    treesRef,
+    goldMinesRef,
+    stoneNodesRef,
+    placedBuildingsRef,
+    buildingIdRef,
+    upgradesRef,
+    waveRef,
+    playerBarnHpRef,
+  }: RTSGameStateReturn,
+  difficulty: DifficultyConfig | undefined,
+  slot: SaveSlot
+) {
+  const [saveStatus, setSaveStatus] = useState<'idle' | 'saved'>('idle');
+
+  const doSave = useCallback(() => {
+    writeSave(
+      {
+        version: 1,
+        resources,
+        workers: workersRef.current.map(w => ({
+          id: w.id,
+          x: Math.round(w.x),
+          y: Math.round(w.y),
+          hp: w.hp,
+          maxHp: w.maxHp,
+          unitType: w.unitType,
+          group: w.group,
+          xp: w.xp,
+          level: w.level,
+          gathering: w.gathering,
+          state: w.state,
+        })),
+        trees: treesRef.current,
+        goldMines: goldMinesRef.current,
+        stoneNodes: stoneNodesRef.current,
+        placedBuildings: placedBuildingsRef.current,
+        buildingNextId: buildingIdRef.current,
+        farmhouse,
+        upgrades: upgradesRef.current,
+        wave: waveRef.current,
+        killCount,
+        totalGold,
+        totalLumber,
+        totalStone,
+        playerBarnHp: playerBarnHpRef.current,
+        enemyBarnHp,
+        rallyPoint,
+        fogExplored,
+        guardTowerResearched,
+        barracksTech,
+        blacksmithUpgrades,
+        savedAt: Date.now(),
+        difficultyId: difficulty?.id,
+      },
+      slot
+    );
+    setSaveStatus('saved');
+    setTimeout(() => setSaveStatus('idle'), 2000);
+  }, [
+    resources,
+    farmhouse,
+    killCount,
+    totalGold,
+    totalLumber,
+    totalStone,
+    enemyBarnHp,
+    rallyPoint,
+    fogExplored,
+    guardTowerResearched,
+    barracksTech,
+    blacksmithUpgrades,
+  ]);
+
+  // Auto-save every 30 seconds
+  useEffect(() => {
+    if (gameOver) return;
+    const id = setInterval(doSave, 30000);
+    return () => clearInterval(id);
+  }, [gameOver, doSave]);
+
+  return { saveStatus, doSave };
+}
