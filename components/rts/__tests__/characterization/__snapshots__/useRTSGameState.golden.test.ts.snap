@@ -1,0 +1,3251 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`useRTSGameState golden master > builds the same workers, creeps and default world > creeps 1`] = `"[{"id":1,"campId":1,"x":2,"y":14,"homeX":2,"homeY":14,"hp":45,"maxHp":45,"state":"idle","targetWorkerId":null},{"id":2,"campId":1,"x":3,"y":14,"homeX":3,"homeY":14,"hp":45,"maxHp":45,"state":"idle","targetWorkerId":null},{"id":3,"campId":2,"x":14,"y":2,"homeX":14,"homeY":2,"hp":45,"maxHp":45,"state":"idle","targetWorkerId":null},{"id":4,"campId":2,"x":15,"y":2,"homeX":15,"homeY":2,"hp":45,"maxHp":45,"state":"idle","targetWorkerId":null},{"id":5,"campId":3,"x":6,"y":6,"homeX":6,"homeY":6,"hp":45,"maxHp":45,"state":"idle","targetWorkerId":null},{"id":6,"campId":3,"x":7,"y":6,"homeX":7,"homeY":6,"hp":45,"maxHp":45,"state":"idle","targetWorkerId":null},{"id":7,"campId":4,"x":17,"y":8,"homeX":17,"homeY":8,"hp":45,"maxHp":45,"state":"idle","targetWorkerId":null},{"id":8,"campId":4,"x":18,"y":8,"homeX":18,"homeY":8,"hp":45,"maxHp":45,"state":"idle","targetWorkerId":null},{"id":9,"campId":5,"x":8,"y":17,"homeX":8,"homeY":17,"hp":45,"maxHp":45,"state":"idle","targetWorkerId":null},{"id":10,"campId":5,"x":9,"y":17,"homeX":9,"homeY":17,"hp":45,"maxHp":45,"state":"idle","targetWorkerId":null},{"id":11,"campId":6,"x":20,"y":14,"homeX":20,"homeY":14,"hp":45,"maxHp":45,"state":"idle","targetWorkerId":null},{"id":12,"campId":6,"x":21,"y":14,"homeX":21,"homeY":14,"hp":45,"maxHp":45,"state":"idle","targetWorkerId":null},{"id":13,"campId":7,"x":14,"y":20,"homeX":14,"homeY":20,"hp":45,"maxHp":45,"state":"idle","targetWorkerId":null},{"id":14,"campId":7,"x":15,"y":20,"homeX":15,"homeY":20,"hp":45,"maxHp":45,"state":"idle","targetWorkerId":null}]"`;
+
+exports[`useRTSGameState golden master > builds the same workers, creeps and default world > default world 1`] = `"4da758d2efbed083"`;
+
+exports[`useRTSGameState golden master > builds the same workers, creeps and default world > worker 1`] = `"{"id":3,"x":4,"y":5,"selected":false,"movingTo":null,"path":[],"gathering":null,"attacking":null,"repairing":null,"chargeCooldown":0,"sprintCooldown":0,"sprinting":false,"waypoints":[],"attackMove":false,"attackMoveTarget":null,"carrying":{"gold":0,"lumber":0,"stone":0},"state":"idle","group":null,"hp":50,"maxHp":50,"patrol":null,"holdPosition":false,"unitType":"farmer","xp":0,"level":0}"`;
+
+exports[`useRTSGameState golden master > counts cooldowns down every second and re-renders on each tick 1`] = `
+[
+  "start renders=1 hero=0 shout=0 boon=0 quake=0 workers=0/0,0/0,0/0,0/0,0/0",
+  "idle sameWorkers=true renders=2 hero=0 shout=0 boon=0 quake=0 workers=0/0,0/0,0/0,0/0,0/0",
+  "one sameWorkers=false renders=4 hero=1 shout=0 boon=2 quake=0 workers=1/0,0/0,0/0,0/0,0/0",
+  "two sameWorkers=false renders=5 hero=0 shout=0 boon=1 quake=0 workers=0/0,0/0,0/0,0/0,0/0",
+  "three sameWorkers=true renders=6 hero=0 shout=0 boon=0 quake=0 workers=0/0,0/0,0/0,0/0,0/0",
+  "four sameWorkers=true renders=7 hero=0 shout=0 boon=0 quake=0 workers=0/0,0/0,0/0,0/0,0/0",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setBarracksTech > identities 1`] = `
+[
+  "barracksTech",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setBarracksTech > values 1`] = `
+[
+  "barracksTech: {"veteranTraining":false,"warDrums":false} -> {"veteranTraining":true,"warDrums":true}",
+  "barracksTechRef: {"veteranTraining":false,"warDrums":false} -> {"veteranTraining":true,"warDrums":true}",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setBattleShoutUntil > identities 1`] = `
+[
+  "battleShoutUntil",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setBattleShoutUntil > values 1`] = `
+[
+  "battleShoutUntil: 0 -> 27",
+  "battleShoutUntilRef: 0 -> 27",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setBlacksmithUpgrades > identities 1`] = `
+[
+  "blacksmithUpgrades",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setBlacksmithUpgrades > values 1`] = `
+[
+  "blacksmithUpgrades: {"steelEdge":0,"ironHide":0} -> {"steelEdge":1,"ironHide":2}",
+  "blacksmithUpgradesRef: {"steelEdge":0,"ironHide":0} -> {"steelEdge":1,"ironHide":2}",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setCapturedShrines > identities 1`] = `
+[
+  "capturedShrines",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setCapturedShrines > values 1`] = `
+[
+  "capturedShrines: {"set":[]} -> {"set":[18]}",
+  "capturedShrinesRef: {"set":[]} -> {"set":[18]}",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setClearedCamps > identities 1`] = `
+[
+  "clearedCamps",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setClearedCamps > values 1`] = `
+[
+  "clearedCamps: {"set":[]} -> {"set":[3]}",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setDeadGruntPositions > identities 1`] = `
+[
+  "deadGruntPositions",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setDeadGruntPositions > values 1`] = `
+[
+  "deadGruntPositions: [] -> [{"x":1,"y":2,"t":3}]",
+  "deadGruntPositionsRef: [] -> [{"x":1,"y":2,"t":3}]",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setDeadWorkerPositions > identities 1`] = `
+[
+  "deadWorkerPositions",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setDeadWorkerPositions > values 1`] = `
+[
+  "deadWorkerPositions: [] -> [{"x":4,"y":5,"t":6,"unitType":"hero"}]",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setDroppedItems > identities 1`] = `
+[
+  "droppedItems",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setDroppedItems > values 1`] = `
+[
+  "droppedItems: [] -> [{"id":17}]",
+  "droppedItemsRef: [] -> [{"id":17}]",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setEarthquakeCooldown > identities 1`] = `
+[
+  "earthquakeCooldown",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setEarthquakeCooldown > values 1`] = `
+[
+  "earthquakeCooldown: 0 -> 29",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setEarthquakeEffect > identities 1`] = `
+[
+  "earthquakeEffect",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setEarthquakeEffect > values 1`] = `
+[
+  "earthquakeEffect: null -> {"x":1,"y":2,"at":3}",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setEnemyBarnHp > identities 1`] = `
+[
+  "enemyBarnHp",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setEnemyBarnHp > values 1`] = `
+[
+  "enemyBarnHp: 200 -> 19",
+  "enemyBarnHpRef: 200 -> 19",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setEnemyGrunts > identities 1`] = `
+[
+  "enemyGrunts",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setEnemyGrunts > values 1`] = `
+[
+  "enemyGrunts: [] -> [{"id":1}]",
+  "enemyGruntsRef: [] -> [{"id":1}]",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setEnemyLurkers > identities 1`] = `
+[
+  "enemyLurkers",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setEnemyLurkers > values 1`] = `
+[
+  "enemyLurkers: [] -> [{"id":12}]",
+  "enemyLurkersRef: [] -> [{"id":12}]",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setEnemyNecromancers > identities 1`] = `
+[
+  "enemyNecromancers",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setEnemyNecromancers > values 1`] = `
+[
+  "enemyNecromancers: [] -> [{"id":8}]",
+  "enemyNecromancersRef: [] -> [{"id":8}]",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setEnemySappers > identities 1`] = `
+[
+  "enemySappers",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setEnemySappers > values 1`] = `
+[
+  "enemySappers: [] -> [{"id":14}]",
+  "enemySappersRef: [] -> [{"id":14}]",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setEnemyShamans > identities 1`] = `
+[
+  "enemyShamans",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setEnemyShamans > values 1`] = `
+[
+  "enemyShamans: [] -> [{"id":7}]",
+  "enemyShamansRef: [] -> [{"id":7}]",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setEnemySiege > identities 1`] = `
+[
+  "enemySiege",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setEnemySiege > values 1`] = `
+[
+  "enemySiege: [] -> [{"id":6}]",
+  "enemySiegeRef: [] -> [{"id":6}]",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setEnemyTowers > identities 1`] = `
+[
+  "enemyTowers",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setEnemyTowers > values 1`] = `
+[
+  "enemyTowers: [{"id":-1,"x":12,"y":13,"hp":120,"maxHp":120}] -> [{"id":4}]",
+  "enemyTowersRef: [{"id":-1,"x":12,"y":13,"hp":120,"maxHp":120}] -> [{"id":4}]",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setEnemyTrolls > identities 1`] = `
+[
+  "enemyTrolls",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setEnemyTrolls > values 1`] = `
+[
+  "enemyTrolls: [] -> [{"id":13}]",
+  "enemyTrollsRef: [] -> [{"id":13}]",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setEnemyWalls > identities 1`] = `
+[
+  "enemyWalls",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setEnemyWalls > values 1`] = `
+[
+  "enemyWalls: [] -> [{"id":5}]",
+  "enemyWallsRef: [] -> [{"id":5}]",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setEnemyWarchiefs > identities 1`] = `
+[
+  "enemyWarchiefs",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setEnemyWarchiefs > values 1`] = `
+[
+  "enemyWarchiefs: [] -> [{"id":10}]",
+  "enemyWarchiefsRef: [] -> [{"id":10}]",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setEnemyWarlords > identities 1`] = `
+[
+  "enemyWarlords",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setEnemyWarlords > values 1`] = `
+[
+  "enemyWarlords: [] -> [{"id":11}]",
+  "enemyWarlordsRef: [] -> [{"id":11}]",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setEnemyWitchDoctors > identities 1`] = `
+[
+  "enemyWitchDoctors",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setEnemyWitchDoctors > values 1`] = `
+[
+  "enemyWitchDoctors: [] -> [{"id":9}]",
+  "enemyWitchDoctorsRef: [] -> [{"id":9}]",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setFarmhouse > identities 1`] = `
+[
+  "farmhouse",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setFarmhouse > values 1`] = `
+[
+  "farmhouse: {"built":false,"level":0} -> {"built":true,"level":3}",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setFogExplored > identities 1`] = `
+[
+  "fogExplored",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setFogExplored > values 1`] = `
+[
+  "fogExplored: #89013830c107de63 (701 chars) -> ["10"]",
+  "fogExploredRef: #89013830c107de63 (701 chars) -> ["10"]",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setFogVisible > identities 1`] = `
+[
+  "fogVisible",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setFogVisible > values 1`] = `
+[
+  "fogVisible: #89013830c107de63 (701 chars) -> ["01"]",
+  "fogVisibleRef: #89013830c107de63 (701 chars) -> ["01"]",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setGameOver > identities 1`] = `
+[
+  "gameOver",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setGameOver > values 1`] = `
+[
+  "gameOver: null -> "victory"",
+  "gameOverRef: null -> "victory"",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setGameSpeed > identities 1`] = `
+[
+  "gameSpeed",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setGameSpeed > values 1`] = `
+[
+  "gameSpeed: 0 -> 3",
+  "gameSpeedRef: 0 -> 3",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setGarrisoned > identities 1`] = `
+[
+  "garrisoned",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setGarrisoned > values 1`] = `
+[
+  "garrisoned: [] -> [{"id":21}]",
+  "garrisonedRef: [] -> [{"id":21}]",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setGoldMines > identities 1`] = `
+[
+  "goldMines",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setGoldMines > values 1`] = `
+[
+  "goldMines: #b525c8c5efb5cdef (283 chars) -> [{"x":8,"y":9,"amount":2}]",
+  "goldMinesRef: #b525c8c5efb5cdef (283 chars) -> [{"x":8,"y":9,"amount":2}]",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setGuardTowerResearched > identities 1`] = `
+[
+  "guardTowerResearched",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setGuardTowerResearched > values 1`] = `
+[
+  "guardTowerResearched: false -> true",
+  "guardTowerRef: false -> true",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setHarvestBoonActive > identities 1`] = `
+[
+  "harvestBoonActive",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setHarvestBoonActive > values 1`] = `
+[
+  "harvestBoonActive: false -> true",
+  "harvestBoonRef: false -> true",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setHarvestBoonCooldown > identities 1`] = `
+[
+  "harvestBoonCooldown",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setHarvestBoonCooldown > values 1`] = `
+[
+  "harvestBoonCooldown: 0 -> 28",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setHeroAbilityCooldown > identities 1`] = `
+[
+  "heroAbilityCooldown",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setHeroAbilityCooldown > values 1`] = `
+[
+  "heroAbilityCooldown: 0 -> 25",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setHeroItems > identities 1`] = `
+[
+  "heroItems",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setHeroItems > values 1`] = `
+[
+  "heroItems: [] -> [{"slotId":16}]",
+  "heroItemsRef: [] -> [{"slotId":16}]",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setHeroRecruited > identities 1`] = `
+[
+  "heroRecruited",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setHeroRecruited > values 1`] = `
+[
+  "heroRecruited: false -> true",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setHeroReviveAt > identities 1`] = `
+[
+  "heroReviveAt",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setHeroReviveAt > values 1`] = `
+[
+  "heroReviveAt: null -> 23",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setHeroReviveCountdown > identities 1`] = `
+[
+  "heroReviveCountdown",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setHeroReviveCountdown > values 1`] = `
+[
+  "heroReviveCountdown: 0 -> 24",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setHeroShoutCooldown > identities 1`] = `
+[
+  "heroShoutCooldown",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setHeroShoutCooldown > values 1`] = `
+[
+  "heroShoutCooldown: 0 -> 26",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setKillCount > identities 1`] = `
+[
+  "killCount",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setKillCount > values 1`] = `
+[
+  "killCount: 0 -> 30",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setLootCrates > identities 1`] = `
+[
+  "lootCrates",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setLootCrates > values 1`] = `
+[
+  "lootCrates: [] -> [{"id":15}]",
+  "lootCratesRef: [] -> [{"id":15}]",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setNeutralCreeps > identities 1`] = `
+[
+  "neutralCreeps",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setNeutralCreeps > values 1`] = `
+[
+  "neutralCreeps: #84b0dda1433c0c28 (1550 chars) -> [{"id":2}]",
+  "neutralCreepsRef: #84b0dda1433c0c28 (1550 chars) -> [{"id":2}]",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setNextWaveAt > identities 1`] = `
+[
+  "nextWaveAt",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setNextWaveAt > values 1`] = `
+[
+  "nextWaveAt: null -> 12345",
+  "nextWaveAtRef: null -> 12345",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setPlacedBuildings > identities 1`] = `
+[
+  "placedBuildings",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setPlacedBuildings > values 1`] = `
+[
+  "placedBuildings: [] -> [{"id":70,"type":"wall","x":1,"y":1,"hp":1,"maxHp":2}]",
+  "placedBuildingsRef: [] -> [{"id":70,"type":"wall","x":1,"y":1,"hp":1,"maxHp":2}]",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setPlayerBarnHp > identities 1`] = `
+[
+  "playerBarnHp",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setPlayerBarnHp > values 1`] = `
+[
+  "playerBarnHp: 300 -> 20",
+  "playerBarnHpRef: 300 -> 20",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setRallyPoint > identities 1`] = `
+[
+  "rallyPoint",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setRallyPoint > values 1`] = `
+[
+  "rallyPoint: null -> {"x":6,"y":7}",
+  "rallyPointRef: null -> {"x":6,"y":7}",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setResources > identities 1`] = `
+[
+  "resources",
+  "upkeepPct",
+  "upkeepMult",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setResources > values 1`] = `
+[
+  "resources: {"gold":150,"lumber":80,"stone":30,"food":5,"foodCap":10} -> {"gold":1,"lumber":1,"stone":1,"food":6,"foodCap":10}",
+  "upkeepPct: 0.5 -> 0.6",
+  "upkeepMult: 1 -> 0.7",
+  "upkeepMultRef: 1 -> 0.7",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setShrineCapturing > identities 1`] = `
+[
+  "shrineCapturing",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setShrineCapturing > values 1`] = `
+[
+  "shrineCapturing: null -> {"shrineId":1,"workerId":2,"startedAt":3}",
+  "shrineCapturingRef: null -> {"shrineId":1,"workerId":2,"startedAt":3}",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setShrinePlentyBuff > identities 1`] = `
+[
+  "shrinePlentyBuff",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setShrinePlentyBuff > values 1`] = `
+[
+  "shrinePlentyBuff: false -> true",
+  "shrinePlentyBuffRef: false -> true",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setShrineWarBuff > identities 1`] = `
+[
+  "shrineWarBuff",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setShrineWarBuff > values 1`] = `
+[
+  "shrineWarBuff: false -> true",
+  "shrineWarBuffRef: false -> true",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setStance > identities 1`] = `
+[
+  "stance",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setStance > values 1`] = `
+[
+  "stance: "aggressive" -> "passive"",
+  "stanceRef: "aggressive" -> "passive"",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setStoneNodes > identities 1`] = `
+[
+  "stoneNodes",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setStoneNodes > values 1`] = `
+[
+  "stoneNodes: #dd73e5a3bd05f939 (480 chars) -> [{"x":7,"y":9,"amount":3}]",
+  "stoneNodesRef: #dd73e5a3bd05f939 (480 chars) -> [{"x":7,"y":9,"amount":3}]",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setTotalGold > identities 1`] = `
+[
+  "totalGold",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setTotalGold > values 1`] = `
+[
+  "totalGold: 0 -> 31",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setTotalLumber > identities 1`] = `
+[
+  "totalLumber",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setTotalLumber > values 1`] = `
+[
+  "totalLumber: 0 -> 32",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setTotalStone > identities 1`] = `
+[
+  "totalStone",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setTotalStone > values 1`] = `
+[
+  "totalStone: 0 -> 33",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setTowerGarrison > identities 1`] = `
+[
+  "towerGarrison",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setTowerGarrison > values 1`] = `
+[
+  "towerGarrison: {} -> {"22":[]}",
+  "towerGarrisonRef: {} -> {"22":[]}",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setTrainingProgress > identities 1`] = `
+[
+  "trainingProgress",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setTrainingProgress > values 1`] = `
+[
+  "trainingProgress: 0 -> 34",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setTrainingQueue > identities 1`] = `
+[
+  "trainingQueue",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setTrainingQueue > values 1`] = `
+[
+  "trainingQueue: [] -> [{"type":"cavalry"}]",
+  "trainingQueueRef: [] -> [{"type":"cavalry"}]",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setTrees > identities 1`] = `
+[
+  "trees",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setTrees > values 1`] = `
+[
+  "trees: #9905d7021efbb315 (1226 chars) -> [{"x":9,"y":9,"amount":1}]",
+  "treesRef: #9905d7021efbb315 (1226 chars) -> [{"x":9,"y":9,"amount":1}]",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setUpgrades > identities 1`] = `
+[
+  "upgrades",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setUpgrades > values 1`] = `
+[
+  "upgrades: {"sharperTools":0,"swiftHarvest":0,"ironWill":0} -> {"sharperTools":3,"swiftHarvest":3,"ironWill":3}",
+  "upgradesRef: {"sharperTools":0,"swiftHarvest":0,"ironWill":0} -> {"sharperTools":3,"swiftHarvest":3,"ironWill":3}",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setWave > identities 1`] = `
+[
+  "wave",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setWave > values 1`] = `
+[
+  "wave: 0 -> 17",
+  "waveRef: 0 -> 17",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setWaveAnnouncement > identities 1`] = `
+[
+  "waveAnnouncement",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setWaveAnnouncement > values 1`] = `
+[
+  "waveAnnouncement: null -> "announce"",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setWavePreview > identities 1`] = `
+[
+  "wavePreview",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setWavePreview > values 1`] = `
+[
+  "wavePreview: null -> "preview"",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setWorkers > identities 1`] = `
+[
+  "workers",
+]
+`;
+
+exports[`useRTSGameState golden master > effect of setWorkers > values 1`] = `
+[
+  "workers: #90e5e916a202a741 (2075 chars) -> [{"id":99,"chargeCooldown":0,"sprintCooldown":0}]",
+  "workersRef: #90e5e916a202a741 (2075 chars) -> [{"id":99,"chargeCooldown":0,"sprintCooldown":0}]",
+]
+`;
+
+exports[`useRTSGameState golden master > exports the same names 1`] = `
+[
+  "DEFAULT_GOLD_MINES",
+  "DEFAULT_TREES",
+  "makeCreeps",
+  "makeWorker",
+  "useRTSGameState",
+]
+`;
+
+exports[`useRTSGameState golden master > initial state: demo > fetches 1`] = `[]`;
+
+exports[`useRTSGameState golden master > initial state: demo > keys in order 1`] = `
+"INITIAL_SAVE
+tiles
+fogExplored
+setFogExplored
+fogExploredRef
+fogVisible
+setFogVisible
+fogVisibleRef
+placedBuildings
+setPlacedBuildings
+buildingIdRef
+placedBuildingsRef
+resources
+setResources
+trees
+setTrees
+treesRef
+goldMines
+setGoldMines
+goldMinesRef
+stoneNodes
+setStoneNodes
+stoneNodesRef
+workers
+setWorkers
+workersRef
+enemyGrunts
+setEnemyGrunts
+enemyGruntsRef
+gruntIdRef
+gruntAttackTimeoutsRef
+neutralCreeps
+setNeutralCreeps
+neutralCreepsRef
+clearedCamps
+setClearedCamps
+campClearedAtRef
+creepAttackTimeoutsRef
+creepIdCounterRef
+wave
+setWave
+waveRef
+enemyTowers
+setEnemyTowers
+enemyTowersRef
+enemyTowerTimersRef
+enemyWalls
+setEnemyWalls
+enemyWallsRef
+enemyWallIdRef
+enemySiege
+setEnemySiege
+enemySiegeRef
+siegeIdRef
+enemyShamans
+setEnemyShamans
+enemyShamansRef
+shamanIdRef
+shamanHealTimersRef
+enemyNecromancers
+setEnemyNecromancers
+enemyNecromancersRef
+necromancerIdRef
+necromancerRaiseTimersRef
+enemyWitchDoctors
+setEnemyWitchDoctors
+enemyWitchDoctorsRef
+witchDoctorIdRef
+witchDoctorBuffTimersRef
+enemyWarchiefs
+setEnemyWarchiefs
+enemyWarchiefsRef
+warchiefIdRef
+enemyWarlords
+setEnemyWarlords
+enemyWarlordsRef
+warlordIdRef
+enemyLurkers
+setEnemyLurkers
+enemyLurkersRef
+lurkerIdRef
+lurkerAttackTimeoutsRef
+enemyTrolls
+setEnemyTrolls
+enemyTrollsRef
+trollIdRef
+trollAttackTimersRef
+enemySappers
+setEnemySappers
+enemySappersRef
+sapperIdRef
+deadGruntPositions
+setDeadGruntPositions
+deadGruntPositionsRef
+deadWorkerPositions
+setDeadWorkerPositions
+deadWorkerIdsRef
+lootCrates
+setLootCrates
+lootCratesRef
+lootCrateIdRef
+heroItems
+setHeroItems
+heroItemsRef
+droppedItems
+setDroppedItems
+droppedItemsRef
+dropItemIdRef
+pendingPickupRef
+waveAnnouncement
+setWaveAnnouncement
+wavePreview
+setWavePreview
+previewTimerRef
+gameOver
+setGameOver
+gameOverRef
+spawnTimerRef
+nextWaveAt
+setNextWaveAt
+nextWaveAtRef
+waveTimerRemainingRef
+capturedShrines
+setCapturedShrines
+capturedShrinesRef
+shrineCapturing
+setShrineCapturing
+shrineCapturingRef
+shrineWarBuff
+setShrineWarBuff
+shrineWarBuffRef
+shrinePlentyBuff
+setShrinePlentyBuff
+shrinePlentyBuffRef
+gameSpeed
+setGameSpeed
+gameSpeedRef
+barnDmgThisWaveRef
+sallyForthThresholdsRef
+lastStandEnrageRef
+enemyBarnHp
+setEnemyBarnHp
+enemyBarnHpRef
+playerBarnHp
+setPlayerBarnHp
+playerBarnHpRef
+garrisoned
+setGarrisoned
+garrisonedRef
+towerGarrison
+setTowerGarrison
+towerGarrisonRef
+heroRecruited
+setHeroRecruited
+heroReviveAt
+setHeroReviveAt
+heroReviveCountdown
+setHeroReviveCountdown
+heroXpRef
+heroAbilityCooldown
+setHeroAbilityCooldown
+heroShoutCooldown
+setHeroShoutCooldown
+battleShoutUntil
+setBattleShoutUntil
+battleShoutUntilRef
+harvestBoonCooldown
+setHarvestBoonCooldown
+harvestBoonActive
+setHarvestBoonActive
+harvestBoonRef
+earthquakeCooldown
+setEarthquakeCooldown
+earthquakeEffect
+setEarthquakeEffect
+killCount
+setKillCount
+totalGold
+setTotalGold
+totalLumber
+setTotalLumber
+totalStone
+setTotalStone
+farmhouse
+setFarmhouse
+rallyPoint
+setRallyPoint
+rallyPointRef
+stance
+setStance
+stanceRef
+upgrades
+setUpgrades
+upgradesRef
+blacksmithUpgrades
+setBlacksmithUpgrades
+blacksmithUpgradesRef
+guardTowerResearched
+setGuardTowerResearched
+guardTowerRef
+barracksTech
+setBarracksTech
+barracksTechRef
+upkeepPct
+upkeepMult
+upkeepMultRef
+trainingQueue
+setTrainingQueue
+trainingQueueRef
+trainingElapsedRef
+trainingProgress
+setTrainingProgress
+isNightRef
+incomeAccRef
+sapperKillCountRef
+gatherTimeoutsRef
+attackTimeoutsRef
+repairTimeoutsRef
+watchtowerTimersRef
+trapTriggeredRef
+buildingAttackTimeoutsRef
+siegeAttackTimeoutsRef
+buildingRepairTimeoutsRef
+animationRef
+prevTimeRef
+lastFogUpdateRef
+workerHitRef
+gruntHitRef"
+`;
+
+exports[`useRTSGameState golden master > initial state: demo > state 1`] = `
+"INITIAL_SAVE = null
+tiles = #6dbcbf615cb951bc (4955 chars)
+fogExplored = #89013830c107de63 (701 chars)
+setFogExplored fn/1
+fogExploredRef ref #89013830c107de63 (701 chars)
+fogVisible = #89013830c107de63 (701 chars)
+setFogVisible fn/1
+fogVisibleRef ref #89013830c107de63 (701 chars)
+placedBuildings = []
+setPlacedBuildings fn/1
+buildingIdRef ref 1
+placedBuildingsRef ref []
+resources = {"gold":200,"lumber":120,"stone":40,"food":5,"foodCap":10}
+setResources fn/1
+trees = #9905d7021efbb315 (1226 chars)
+setTrees fn/1
+treesRef ref #9905d7021efbb315 (1226 chars)
+goldMines = [{"x":4,"y":5,"amount":250},{"x":1,"y":11,"amount":250},{"x":3,"y":18,"amount":300},{"x":9,"y":3,"amount":250},{"x":12,"y":12,"amount":350},{"x":8,"y":20,"amount":300},{"x":20,"y":8,"amount":300},{"x":18,"y":18,"amount":300},{"x":23,"y":12,"amount":250},{"x":12,"y":23,"amount":250}]
+setGoldMines fn/1
+goldMinesRef ref [{"x":4,"y":5,"amount":250},{"x":1,"y":11,"amount":250},{"x":3,"y":18,"amount":300},{"x":9,"y":3,"amount":250},{"x":12,"y":12,"amount":350},{"x":8,"y":20,"amount":300},{"x":20,"y":8,"amount":300},{"x":18,"y":18,"amount":300},{"x":23,"y":12,"amount":250},{"x":12,"y":23,"amount":250}]
+stoneNodes = [{"x":4,"y":1,"amount":180},{"x":1,"y":4,"amount":180},{"x":2,"y":15,"amount":160},{"x":5,"y":13,"amount":160},{"x":13,"y":2,"amount":160},{"x":15,"y":4,"amount":160},{"x":9,"y":9,"amount":180},{"x":11,"y":7,"amount":160},{"x":7,"y":11,"amount":160},{"x":6,"y":20,"amount":160},{"x":20,"y":6,"amount":160},{"x":14,"y":14,"amount":180},{"x":10,"y":22,"amount":160},{"x":22,"y":10,"amount":160},{"x":20,"y":20,"amount":160},{"x":24,"y":18,"amount":160},{"x":18,"y":24,"amount":160}]
+setStoneNodes fn/1
+stoneNodesRef ref [{"x":4,"y":1,"amount":180},{"x":1,"y":4,"amount":180},{"x":2,"y":15,"amount":160},{"x":5,"y":13,"amount":160},{"x":13,"y":2,"amount":160},{"x":15,"y":4,"amount":160},{"x":9,"y":9,"amount":180},{"x":11,"y":7,"amount":160},{"x":7,"y":11,"amount":160},{"x":6,"y":20,"amount":160},{"x":20,"y":6,"amount":160},{"x":14,"y":14,"amount":180},{"x":10,"y":22,"amount":160},{"x":22,"y":10,"amount":160},{"x":20,"y":20,"amount":160},{"x":24,"y":18,"amount":160},{"x":18,"y":24,"amount":160}]
+workers = #90e5e916a202a741 (2075 chars)
+setWorkers fn/1
+workersRef ref #90e5e916a202a741 (2075 chars)
+enemyGrunts = []
+setEnemyGrunts fn/1
+enemyGruntsRef ref []
+gruntIdRef ref 1
+gruntAttackTimeoutsRef ref {}
+neutralCreeps = #84b0dda1433c0c28 (1550 chars)
+setNeutralCreeps fn/1
+neutralCreepsRef ref #84b0dda1433c0c28 (1550 chars)
+clearedCamps = {"set":[]}
+setClearedCamps fn/1
+campClearedAtRef ref {}
+creepAttackTimeoutsRef ref {}
+creepIdCounterRef ref 1000
+wave = 0
+setWave fn/1
+waveRef ref 0
+enemyTowers = [{"id":-1,"x":12,"y":13,"hp":120,"maxHp":120}]
+setEnemyTowers fn/1
+enemyTowersRef ref [{"id":-1,"x":12,"y":13,"hp":120,"maxHp":120}]
+enemyTowerTimersRef ref {}
+enemyWalls = []
+setEnemyWalls fn/1
+enemyWallsRef ref []
+enemyWallIdRef ref 7000
+enemySiege = []
+setEnemySiege fn/1
+enemySiegeRef ref []
+siegeIdRef ref 1000
+enemyShamans = []
+setEnemyShamans fn/1
+enemyShamansRef ref []
+shamanIdRef ref 2000
+shamanHealTimersRef ref {}
+enemyNecromancers = []
+setEnemyNecromancers fn/1
+enemyNecromancersRef ref []
+necromancerIdRef ref 7000
+necromancerRaiseTimersRef ref {}
+enemyWitchDoctors = []
+setEnemyWitchDoctors fn/1
+enemyWitchDoctorsRef ref []
+witchDoctorIdRef ref 8000
+witchDoctorBuffTimersRef ref {}
+enemyWarchiefs = []
+setEnemyWarchiefs fn/1
+enemyWarchiefsRef ref []
+warchiefIdRef ref 9000
+enemyWarlords = []
+setEnemyWarlords fn/1
+enemyWarlordsRef ref []
+warlordIdRef ref 10000
+enemyLurkers = []
+setEnemyLurkers fn/1
+enemyLurkersRef ref []
+lurkerIdRef ref 11000
+lurkerAttackTimeoutsRef ref {}
+enemyTrolls = []
+setEnemyTrolls fn/1
+enemyTrollsRef ref []
+trollIdRef ref 3000
+trollAttackTimersRef ref {}
+enemySappers = []
+setEnemySappers fn/1
+enemySappersRef ref []
+sapperIdRef ref 4000
+deadGruntPositions = []
+setDeadGruntPositions fn/1
+deadGruntPositionsRef ref []
+deadWorkerPositions = []
+setDeadWorkerPositions fn/1
+deadWorkerIdsRef ref {"set":[]}
+lootCrates = []
+setLootCrates fn/1
+lootCratesRef ref []
+lootCrateIdRef ref 5000
+heroItems = []
+setHeroItems fn/1
+heroItemsRef ref []
+droppedItems = []
+setDroppedItems fn/1
+droppedItemsRef ref []
+dropItemIdRef ref 9000
+pendingPickupRef ref {"set":[]}
+waveAnnouncement = null
+setWaveAnnouncement fn/1
+wavePreview = null
+setWavePreview fn/1
+previewTimerRef ref null
+gameOver = null
+setGameOver fn/1
+gameOverRef ref null
+spawnTimerRef ref null
+nextWaveAt = null
+setNextWaveAt fn/1
+nextWaveAtRef ref null
+waveTimerRemainingRef ref null
+capturedShrines = {"set":[]}
+setCapturedShrines fn/1
+capturedShrinesRef ref {"set":[]}
+shrineCapturing = null
+setShrineCapturing fn/1
+shrineCapturingRef ref null
+shrineWarBuff = false
+setShrineWarBuff fn/1
+shrineWarBuffRef ref false
+shrinePlentyBuff = false
+setShrinePlentyBuff fn/1
+shrinePlentyBuffRef ref false
+gameSpeed = 0
+setGameSpeed fn/1
+gameSpeedRef ref 0
+barnDmgThisWaveRef ref 0
+sallyForthThresholdsRef ref {"set":[150,100,50]}
+lastStandEnrageRef ref false
+enemyBarnHp = 200
+setEnemyBarnHp fn/1
+enemyBarnHpRef ref 200
+playerBarnHp = 300
+setPlayerBarnHp fn/1
+playerBarnHpRef ref 300
+garrisoned = []
+setGarrisoned fn/1
+garrisonedRef ref []
+towerGarrison = {}
+setTowerGarrison fn/1
+towerGarrisonRef ref {}
+heroRecruited = false
+setHeroRecruited fn/1
+heroReviveAt = null
+setHeroReviveAt fn/1
+heroReviveCountdown = 0
+setHeroReviveCountdown fn/1
+heroXpRef ref null
+heroAbilityCooldown = 0
+setHeroAbilityCooldown fn/1
+heroShoutCooldown = 0
+setHeroShoutCooldown fn/1
+battleShoutUntil = 0
+setBattleShoutUntil fn/1
+battleShoutUntilRef ref 0
+harvestBoonCooldown = 0
+setHarvestBoonCooldown fn/1
+harvestBoonActive = false
+setHarvestBoonActive fn/1
+harvestBoonRef ref false
+earthquakeCooldown = 0
+setEarthquakeCooldown fn/1
+earthquakeEffect = null
+setEarthquakeEffect fn/1
+killCount = 0
+setKillCount fn/1
+totalGold = 0
+setTotalGold fn/1
+totalLumber = 0
+setTotalLumber fn/1
+totalStone = 0
+setTotalStone fn/1
+farmhouse = {"built":false,"level":0}
+setFarmhouse fn/1
+rallyPoint = null
+setRallyPoint fn/1
+rallyPointRef ref null
+stance = "aggressive"
+setStance fn/1
+stanceRef ref "aggressive"
+upgrades = {"sharperTools":0,"swiftHarvest":0,"ironWill":0}
+setUpgrades fn/1
+upgradesRef ref {"sharperTools":0,"swiftHarvest":0,"ironWill":0}
+blacksmithUpgrades = {"steelEdge":0,"ironHide":0}
+setBlacksmithUpgrades fn/1
+blacksmithUpgradesRef ref {"steelEdge":0,"ironHide":0}
+guardTowerResearched = false
+setGuardTowerResearched fn/1
+guardTowerRef ref false
+barracksTech = {"veteranTraining":false,"warDrums":false}
+setBarracksTech fn/1
+barracksTechRef ref {"veteranTraining":false,"warDrums":false}
+upkeepPct = 0.5
+upkeepMult = 1
+upkeepMultRef ref 1
+trainingQueue = []
+setTrainingQueue fn/1
+trainingQueueRef ref []
+trainingElapsedRef ref 0
+trainingProgress = 0
+setTrainingProgress fn/1
+isNightRef ref false
+incomeAccRef ref {"gold":0,"lumber":0,"stone":0}
+sapperKillCountRef ref 0
+gatherTimeoutsRef ref {}
+attackTimeoutsRef ref {}
+repairTimeoutsRef ref {}
+watchtowerTimersRef ref {}
+trapTriggeredRef ref {}
+buildingAttackTimeoutsRef ref {}
+siegeAttackTimeoutsRef ref {}
+buildingRepairTimeoutsRef ref {}
+animationRef ref null
+prevTimeRef ref null
+lastFogUpdateRef ref 0
+workerHitRef ref {"map":[]}
+gruntHitRef ref {"map":[]}"
+`;
+
+exports[`useRTSGameState golden master > initial state: demo > tiles 1`] = `"6dbcbf615cb951bc"`;
+
+exports[`useRTSGameState golden master > initial state: fresh > fetches 1`] = `
+[
+  "GET /api/saves?deviceId=*&slot=0",
+]
+`;
+
+exports[`useRTSGameState golden master > initial state: fresh > keys in order 1`] = `
+"INITIAL_SAVE
+tiles
+fogExplored
+setFogExplored
+fogExploredRef
+fogVisible
+setFogVisible
+fogVisibleRef
+placedBuildings
+setPlacedBuildings
+buildingIdRef
+placedBuildingsRef
+resources
+setResources
+trees
+setTrees
+treesRef
+goldMines
+setGoldMines
+goldMinesRef
+stoneNodes
+setStoneNodes
+stoneNodesRef
+workers
+setWorkers
+workersRef
+enemyGrunts
+setEnemyGrunts
+enemyGruntsRef
+gruntIdRef
+gruntAttackTimeoutsRef
+neutralCreeps
+setNeutralCreeps
+neutralCreepsRef
+clearedCamps
+setClearedCamps
+campClearedAtRef
+creepAttackTimeoutsRef
+creepIdCounterRef
+wave
+setWave
+waveRef
+enemyTowers
+setEnemyTowers
+enemyTowersRef
+enemyTowerTimersRef
+enemyWalls
+setEnemyWalls
+enemyWallsRef
+enemyWallIdRef
+enemySiege
+setEnemySiege
+enemySiegeRef
+siegeIdRef
+enemyShamans
+setEnemyShamans
+enemyShamansRef
+shamanIdRef
+shamanHealTimersRef
+enemyNecromancers
+setEnemyNecromancers
+enemyNecromancersRef
+necromancerIdRef
+necromancerRaiseTimersRef
+enemyWitchDoctors
+setEnemyWitchDoctors
+enemyWitchDoctorsRef
+witchDoctorIdRef
+witchDoctorBuffTimersRef
+enemyWarchiefs
+setEnemyWarchiefs
+enemyWarchiefsRef
+warchiefIdRef
+enemyWarlords
+setEnemyWarlords
+enemyWarlordsRef
+warlordIdRef
+enemyLurkers
+setEnemyLurkers
+enemyLurkersRef
+lurkerIdRef
+lurkerAttackTimeoutsRef
+enemyTrolls
+setEnemyTrolls
+enemyTrollsRef
+trollIdRef
+trollAttackTimersRef
+enemySappers
+setEnemySappers
+enemySappersRef
+sapperIdRef
+deadGruntPositions
+setDeadGruntPositions
+deadGruntPositionsRef
+deadWorkerPositions
+setDeadWorkerPositions
+deadWorkerIdsRef
+lootCrates
+setLootCrates
+lootCratesRef
+lootCrateIdRef
+heroItems
+setHeroItems
+heroItemsRef
+droppedItems
+setDroppedItems
+droppedItemsRef
+dropItemIdRef
+pendingPickupRef
+waveAnnouncement
+setWaveAnnouncement
+wavePreview
+setWavePreview
+previewTimerRef
+gameOver
+setGameOver
+gameOverRef
+spawnTimerRef
+nextWaveAt
+setNextWaveAt
+nextWaveAtRef
+waveTimerRemainingRef
+capturedShrines
+setCapturedShrines
+capturedShrinesRef
+shrineCapturing
+setShrineCapturing
+shrineCapturingRef
+shrineWarBuff
+setShrineWarBuff
+shrineWarBuffRef
+shrinePlentyBuff
+setShrinePlentyBuff
+shrinePlentyBuffRef
+gameSpeed
+setGameSpeed
+gameSpeedRef
+barnDmgThisWaveRef
+sallyForthThresholdsRef
+lastStandEnrageRef
+enemyBarnHp
+setEnemyBarnHp
+enemyBarnHpRef
+playerBarnHp
+setPlayerBarnHp
+playerBarnHpRef
+garrisoned
+setGarrisoned
+garrisonedRef
+towerGarrison
+setTowerGarrison
+towerGarrisonRef
+heroRecruited
+setHeroRecruited
+heroReviveAt
+setHeroReviveAt
+heroReviveCountdown
+setHeroReviveCountdown
+heroXpRef
+heroAbilityCooldown
+setHeroAbilityCooldown
+heroShoutCooldown
+setHeroShoutCooldown
+battleShoutUntil
+setBattleShoutUntil
+battleShoutUntilRef
+harvestBoonCooldown
+setHarvestBoonCooldown
+harvestBoonActive
+setHarvestBoonActive
+harvestBoonRef
+earthquakeCooldown
+setEarthquakeCooldown
+earthquakeEffect
+setEarthquakeEffect
+killCount
+setKillCount
+totalGold
+setTotalGold
+totalLumber
+setTotalLumber
+totalStone
+setTotalStone
+farmhouse
+setFarmhouse
+rallyPoint
+setRallyPoint
+rallyPointRef
+stance
+setStance
+stanceRef
+upgrades
+setUpgrades
+upgradesRef
+blacksmithUpgrades
+setBlacksmithUpgrades
+blacksmithUpgradesRef
+guardTowerResearched
+setGuardTowerResearched
+guardTowerRef
+barracksTech
+setBarracksTech
+barracksTechRef
+upkeepPct
+upkeepMult
+upkeepMultRef
+trainingQueue
+setTrainingQueue
+trainingQueueRef
+trainingElapsedRef
+trainingProgress
+setTrainingProgress
+isNightRef
+incomeAccRef
+sapperKillCountRef
+gatherTimeoutsRef
+attackTimeoutsRef
+repairTimeoutsRef
+watchtowerTimersRef
+trapTriggeredRef
+buildingAttackTimeoutsRef
+siegeAttackTimeoutsRef
+buildingRepairTimeoutsRef
+animationRef
+prevTimeRef
+lastFogUpdateRef
+workerHitRef
+gruntHitRef"
+`;
+
+exports[`useRTSGameState golden master > initial state: fresh > state 1`] = `
+"INITIAL_SAVE = null
+tiles = #6dbcbf615cb951bc (4955 chars)
+fogExplored = #89013830c107de63 (701 chars)
+setFogExplored fn/1
+fogExploredRef ref #89013830c107de63 (701 chars)
+fogVisible = #89013830c107de63 (701 chars)
+setFogVisible fn/1
+fogVisibleRef ref #89013830c107de63 (701 chars)
+placedBuildings = []
+setPlacedBuildings fn/1
+buildingIdRef ref 1
+placedBuildingsRef ref []
+resources = {"gold":150,"lumber":80,"stone":30,"food":5,"foodCap":10}
+setResources fn/1
+trees = #9905d7021efbb315 (1226 chars)
+setTrees fn/1
+treesRef ref #9905d7021efbb315 (1226 chars)
+goldMines = [{"x":4,"y":5,"amount":250},{"x":1,"y":11,"amount":250},{"x":3,"y":18,"amount":300},{"x":9,"y":3,"amount":250},{"x":12,"y":12,"amount":350},{"x":8,"y":20,"amount":300},{"x":20,"y":8,"amount":300},{"x":18,"y":18,"amount":300},{"x":23,"y":12,"amount":250},{"x":12,"y":23,"amount":250}]
+setGoldMines fn/1
+goldMinesRef ref [{"x":4,"y":5,"amount":250},{"x":1,"y":11,"amount":250},{"x":3,"y":18,"amount":300},{"x":9,"y":3,"amount":250},{"x":12,"y":12,"amount":350},{"x":8,"y":20,"amount":300},{"x":20,"y":8,"amount":300},{"x":18,"y":18,"amount":300},{"x":23,"y":12,"amount":250},{"x":12,"y":23,"amount":250}]
+stoneNodes = [{"x":4,"y":1,"amount":180},{"x":1,"y":4,"amount":180},{"x":2,"y":15,"amount":160},{"x":5,"y":13,"amount":160},{"x":13,"y":2,"amount":160},{"x":15,"y":4,"amount":160},{"x":9,"y":9,"amount":180},{"x":11,"y":7,"amount":160},{"x":7,"y":11,"amount":160},{"x":6,"y":20,"amount":160},{"x":20,"y":6,"amount":160},{"x":14,"y":14,"amount":180},{"x":10,"y":22,"amount":160},{"x":22,"y":10,"amount":160},{"x":20,"y":20,"amount":160},{"x":24,"y":18,"amount":160},{"x":18,"y":24,"amount":160}]
+setStoneNodes fn/1
+stoneNodesRef ref [{"x":4,"y":1,"amount":180},{"x":1,"y":4,"amount":180},{"x":2,"y":15,"amount":160},{"x":5,"y":13,"amount":160},{"x":13,"y":2,"amount":160},{"x":15,"y":4,"amount":160},{"x":9,"y":9,"amount":180},{"x":11,"y":7,"amount":160},{"x":7,"y":11,"amount":160},{"x":6,"y":20,"amount":160},{"x":20,"y":6,"amount":160},{"x":14,"y":14,"amount":180},{"x":10,"y":22,"amount":160},{"x":22,"y":10,"amount":160},{"x":20,"y":20,"amount":160},{"x":24,"y":18,"amount":160},{"x":18,"y":24,"amount":160}]
+workers = #90e5e916a202a741 (2075 chars)
+setWorkers fn/1
+workersRef ref #90e5e916a202a741 (2075 chars)
+enemyGrunts = []
+setEnemyGrunts fn/1
+enemyGruntsRef ref []
+gruntIdRef ref 1
+gruntAttackTimeoutsRef ref {}
+neutralCreeps = #84b0dda1433c0c28 (1550 chars)
+setNeutralCreeps fn/1
+neutralCreepsRef ref #84b0dda1433c0c28 (1550 chars)
+clearedCamps = {"set":[]}
+setClearedCamps fn/1
+campClearedAtRef ref {}
+creepAttackTimeoutsRef ref {}
+creepIdCounterRef ref 1000
+wave = 0
+setWave fn/1
+waveRef ref 0
+enemyTowers = [{"id":-1,"x":12,"y":13,"hp":120,"maxHp":120}]
+setEnemyTowers fn/1
+enemyTowersRef ref [{"id":-1,"x":12,"y":13,"hp":120,"maxHp":120}]
+enemyTowerTimersRef ref {}
+enemyWalls = []
+setEnemyWalls fn/1
+enemyWallsRef ref []
+enemyWallIdRef ref 7000
+enemySiege = []
+setEnemySiege fn/1
+enemySiegeRef ref []
+siegeIdRef ref 1000
+enemyShamans = []
+setEnemyShamans fn/1
+enemyShamansRef ref []
+shamanIdRef ref 2000
+shamanHealTimersRef ref {}
+enemyNecromancers = []
+setEnemyNecromancers fn/1
+enemyNecromancersRef ref []
+necromancerIdRef ref 7000
+necromancerRaiseTimersRef ref {}
+enemyWitchDoctors = []
+setEnemyWitchDoctors fn/1
+enemyWitchDoctorsRef ref []
+witchDoctorIdRef ref 8000
+witchDoctorBuffTimersRef ref {}
+enemyWarchiefs = []
+setEnemyWarchiefs fn/1
+enemyWarchiefsRef ref []
+warchiefIdRef ref 9000
+enemyWarlords = []
+setEnemyWarlords fn/1
+enemyWarlordsRef ref []
+warlordIdRef ref 10000
+enemyLurkers = []
+setEnemyLurkers fn/1
+enemyLurkersRef ref []
+lurkerIdRef ref 11000
+lurkerAttackTimeoutsRef ref {}
+enemyTrolls = []
+setEnemyTrolls fn/1
+enemyTrollsRef ref []
+trollIdRef ref 3000
+trollAttackTimersRef ref {}
+enemySappers = []
+setEnemySappers fn/1
+enemySappersRef ref []
+sapperIdRef ref 4000
+deadGruntPositions = []
+setDeadGruntPositions fn/1
+deadGruntPositionsRef ref []
+deadWorkerPositions = []
+setDeadWorkerPositions fn/1
+deadWorkerIdsRef ref {"set":[]}
+lootCrates = []
+setLootCrates fn/1
+lootCratesRef ref []
+lootCrateIdRef ref 5000
+heroItems = []
+setHeroItems fn/1
+heroItemsRef ref []
+droppedItems = []
+setDroppedItems fn/1
+droppedItemsRef ref []
+dropItemIdRef ref 9000
+pendingPickupRef ref {"set":[]}
+waveAnnouncement = null
+setWaveAnnouncement fn/1
+wavePreview = null
+setWavePreview fn/1
+previewTimerRef ref null
+gameOver = null
+setGameOver fn/1
+gameOverRef ref null
+spawnTimerRef ref null
+nextWaveAt = null
+setNextWaveAt fn/1
+nextWaveAtRef ref null
+waveTimerRemainingRef ref null
+capturedShrines = {"set":[]}
+setCapturedShrines fn/1
+capturedShrinesRef ref {"set":[]}
+shrineCapturing = null
+setShrineCapturing fn/1
+shrineCapturingRef ref null
+shrineWarBuff = false
+setShrineWarBuff fn/1
+shrineWarBuffRef ref false
+shrinePlentyBuff = false
+setShrinePlentyBuff fn/1
+shrinePlentyBuffRef ref false
+gameSpeed = 0
+setGameSpeed fn/1
+gameSpeedRef ref 0
+barnDmgThisWaveRef ref 0
+sallyForthThresholdsRef ref {"set":[150,100,50]}
+lastStandEnrageRef ref false
+enemyBarnHp = 200
+setEnemyBarnHp fn/1
+enemyBarnHpRef ref 200
+playerBarnHp = 300
+setPlayerBarnHp fn/1
+playerBarnHpRef ref 300
+garrisoned = []
+setGarrisoned fn/1
+garrisonedRef ref []
+towerGarrison = {}
+setTowerGarrison fn/1
+towerGarrisonRef ref {}
+heroRecruited = false
+setHeroRecruited fn/1
+heroReviveAt = null
+setHeroReviveAt fn/1
+heroReviveCountdown = 0
+setHeroReviveCountdown fn/1
+heroXpRef ref null
+heroAbilityCooldown = 0
+setHeroAbilityCooldown fn/1
+heroShoutCooldown = 0
+setHeroShoutCooldown fn/1
+battleShoutUntil = 0
+setBattleShoutUntil fn/1
+battleShoutUntilRef ref 0
+harvestBoonCooldown = 0
+setHarvestBoonCooldown fn/1
+harvestBoonActive = false
+setHarvestBoonActive fn/1
+harvestBoonRef ref false
+earthquakeCooldown = 0
+setEarthquakeCooldown fn/1
+earthquakeEffect = null
+setEarthquakeEffect fn/1
+killCount = 0
+setKillCount fn/1
+totalGold = 0
+setTotalGold fn/1
+totalLumber = 0
+setTotalLumber fn/1
+totalStone = 0
+setTotalStone fn/1
+farmhouse = {"built":false,"level":0}
+setFarmhouse fn/1
+rallyPoint = null
+setRallyPoint fn/1
+rallyPointRef ref null
+stance = "aggressive"
+setStance fn/1
+stanceRef ref "aggressive"
+upgrades = {"sharperTools":0,"swiftHarvest":0,"ironWill":0}
+setUpgrades fn/1
+upgradesRef ref {"sharperTools":0,"swiftHarvest":0,"ironWill":0}
+blacksmithUpgrades = {"steelEdge":0,"ironHide":0}
+setBlacksmithUpgrades fn/1
+blacksmithUpgradesRef ref {"steelEdge":0,"ironHide":0}
+guardTowerResearched = false
+setGuardTowerResearched fn/1
+guardTowerRef ref false
+barracksTech = {"veteranTraining":false,"warDrums":false}
+setBarracksTech fn/1
+barracksTechRef ref {"veteranTraining":false,"warDrums":false}
+upkeepPct = 0.5
+upkeepMult = 1
+upkeepMultRef ref 1
+trainingQueue = []
+setTrainingQueue fn/1
+trainingQueueRef ref []
+trainingElapsedRef ref 0
+trainingProgress = 0
+setTrainingProgress fn/1
+isNightRef ref false
+incomeAccRef ref {"gold":0,"lumber":0,"stone":0}
+sapperKillCountRef ref 0
+gatherTimeoutsRef ref {}
+attackTimeoutsRef ref {}
+repairTimeoutsRef ref {}
+watchtowerTimersRef ref {}
+trapTriggeredRef ref {}
+buildingAttackTimeoutsRef ref {}
+siegeAttackTimeoutsRef ref {}
+buildingRepairTimeoutsRef ref {}
+animationRef ref null
+prevTimeRef ref null
+lastFogUpdateRef ref 0
+workerHitRef ref {"map":[]}
+gruntHitRef ref {"map":[]}"
+`;
+
+exports[`useRTSGameState golden master > initial state: fresh > tiles 1`] = `"6dbcbf615cb951bc"`;
+
+exports[`useRTSGameState golden master > initial state: full > fetches 1`] = `
+[
+  "GET /api/saves?deviceId=*&slot=1",
+]
+`;
+
+exports[`useRTSGameState golden master > initial state: full > keys in order 1`] = `
+"INITIAL_SAVE
+tiles
+fogExplored
+setFogExplored
+fogExploredRef
+fogVisible
+setFogVisible
+fogVisibleRef
+placedBuildings
+setPlacedBuildings
+buildingIdRef
+placedBuildingsRef
+resources
+setResources
+trees
+setTrees
+treesRef
+goldMines
+setGoldMines
+goldMinesRef
+stoneNodes
+setStoneNodes
+stoneNodesRef
+workers
+setWorkers
+workersRef
+enemyGrunts
+setEnemyGrunts
+enemyGruntsRef
+gruntIdRef
+gruntAttackTimeoutsRef
+neutralCreeps
+setNeutralCreeps
+neutralCreepsRef
+clearedCamps
+setClearedCamps
+campClearedAtRef
+creepAttackTimeoutsRef
+creepIdCounterRef
+wave
+setWave
+waveRef
+enemyTowers
+setEnemyTowers
+enemyTowersRef
+enemyTowerTimersRef
+enemyWalls
+setEnemyWalls
+enemyWallsRef
+enemyWallIdRef
+enemySiege
+setEnemySiege
+enemySiegeRef
+siegeIdRef
+enemyShamans
+setEnemyShamans
+enemyShamansRef
+shamanIdRef
+shamanHealTimersRef
+enemyNecromancers
+setEnemyNecromancers
+enemyNecromancersRef
+necromancerIdRef
+necromancerRaiseTimersRef
+enemyWitchDoctors
+setEnemyWitchDoctors
+enemyWitchDoctorsRef
+witchDoctorIdRef
+witchDoctorBuffTimersRef
+enemyWarchiefs
+setEnemyWarchiefs
+enemyWarchiefsRef
+warchiefIdRef
+enemyWarlords
+setEnemyWarlords
+enemyWarlordsRef
+warlordIdRef
+enemyLurkers
+setEnemyLurkers
+enemyLurkersRef
+lurkerIdRef
+lurkerAttackTimeoutsRef
+enemyTrolls
+setEnemyTrolls
+enemyTrollsRef
+trollIdRef
+trollAttackTimersRef
+enemySappers
+setEnemySappers
+enemySappersRef
+sapperIdRef
+deadGruntPositions
+setDeadGruntPositions
+deadGruntPositionsRef
+deadWorkerPositions
+setDeadWorkerPositions
+deadWorkerIdsRef
+lootCrates
+setLootCrates
+lootCratesRef
+lootCrateIdRef
+heroItems
+setHeroItems
+heroItemsRef
+droppedItems
+setDroppedItems
+droppedItemsRef
+dropItemIdRef
+pendingPickupRef
+waveAnnouncement
+setWaveAnnouncement
+wavePreview
+setWavePreview
+previewTimerRef
+gameOver
+setGameOver
+gameOverRef
+spawnTimerRef
+nextWaveAt
+setNextWaveAt
+nextWaveAtRef
+waveTimerRemainingRef
+capturedShrines
+setCapturedShrines
+capturedShrinesRef
+shrineCapturing
+setShrineCapturing
+shrineCapturingRef
+shrineWarBuff
+setShrineWarBuff
+shrineWarBuffRef
+shrinePlentyBuff
+setShrinePlentyBuff
+shrinePlentyBuffRef
+gameSpeed
+setGameSpeed
+gameSpeedRef
+barnDmgThisWaveRef
+sallyForthThresholdsRef
+lastStandEnrageRef
+enemyBarnHp
+setEnemyBarnHp
+enemyBarnHpRef
+playerBarnHp
+setPlayerBarnHp
+playerBarnHpRef
+garrisoned
+setGarrisoned
+garrisonedRef
+towerGarrison
+setTowerGarrison
+towerGarrisonRef
+heroRecruited
+setHeroRecruited
+heroReviveAt
+setHeroReviveAt
+heroReviveCountdown
+setHeroReviveCountdown
+heroXpRef
+heroAbilityCooldown
+setHeroAbilityCooldown
+heroShoutCooldown
+setHeroShoutCooldown
+battleShoutUntil
+setBattleShoutUntil
+battleShoutUntilRef
+harvestBoonCooldown
+setHarvestBoonCooldown
+harvestBoonActive
+setHarvestBoonActive
+harvestBoonRef
+earthquakeCooldown
+setEarthquakeCooldown
+earthquakeEffect
+setEarthquakeEffect
+killCount
+setKillCount
+totalGold
+setTotalGold
+totalLumber
+setTotalLumber
+totalStone
+setTotalStone
+farmhouse
+setFarmhouse
+rallyPoint
+setRallyPoint
+rallyPointRef
+stance
+setStance
+stanceRef
+upgrades
+setUpgrades
+upgradesRef
+blacksmithUpgrades
+setBlacksmithUpgrades
+blacksmithUpgradesRef
+guardTowerResearched
+setGuardTowerResearched
+guardTowerRef
+barracksTech
+setBarracksTech
+barracksTechRef
+upkeepPct
+upkeepMult
+upkeepMultRef
+trainingQueue
+setTrainingQueue
+trainingQueueRef
+trainingElapsedRef
+trainingProgress
+setTrainingProgress
+isNightRef
+incomeAccRef
+sapperKillCountRef
+gatherTimeoutsRef
+attackTimeoutsRef
+repairTimeoutsRef
+watchtowerTimersRef
+trapTriggeredRef
+buildingAttackTimeoutsRef
+siegeAttackTimeoutsRef
+buildingRepairTimeoutsRef
+animationRef
+prevTimeRef
+lastFogUpdateRef
+workerHitRef
+gruntHitRef"
+`;
+
+exports[`useRTSGameState golden master > initial state: full > state 1`] = `
+"INITIAL_SAVE = #9a9d7a4e80003478 (1921 chars)
+tiles = #6dbcbf615cb951bc (4955 chars)
+fogExplored = #d103564bb4caefd0 (701 chars)
+setFogExplored fn/1
+fogExploredRef ref #d103564bb4caefd0 (701 chars)
+fogVisible = #89013830c107de63 (701 chars)
+setFogVisible fn/1
+fogVisibleRef ref #89013830c107de63 (701 chars)
+placedBuildings = [{"id":1,"type":"wall","x":5,"y":5,"hp":10,"maxHp":80},{"id":2,"type":"barracks","x":6,"y":5,"hp":250,"maxHp":250},{"id":3,"type":"nonsense","x":7,"y":5,"hp":100,"maxHp":100}]
+setPlacedBuildings fn/1
+buildingIdRef ref 9
+placedBuildingsRef ref [{"id":1,"type":"wall","x":5,"y":5,"hp":10,"maxHp":80},{"id":2,"type":"barracks","x":6,"y":5,"hp":250,"maxHp":250},{"id":3,"type":"nonsense","x":7,"y":5,"hp":100,"maxHp":100}]
+resources = {"gold":11,"lumber":22,"stone":33,"food":9,"foodCap":10}
+setResources fn/1
+trees = [{"x":1,"y":1,"amount":5}]
+setTrees fn/1
+treesRef ref [{"x":1,"y":1,"amount":5}]
+goldMines = [{"x":2,"y":2,"amount":6}]
+setGoldMines fn/1
+goldMinesRef ref [{"x":2,"y":2,"amount":6}]
+stoneNodes = [{"x":3,"y":3,"amount":7}]
+setStoneNodes fn/1
+stoneNodesRef ref [{"x":3,"y":3,"amount":7}]
+workers = #0c3c67ecac170add (1595 chars)
+setWorkers fn/1
+workersRef ref #0c3c67ecac170add (1595 chars)
+enemyGrunts = []
+setEnemyGrunts fn/1
+enemyGruntsRef ref []
+gruntIdRef ref 1
+gruntAttackTimeoutsRef ref {}
+neutralCreeps = #84b0dda1433c0c28 (1550 chars)
+setNeutralCreeps fn/1
+neutralCreepsRef ref #84b0dda1433c0c28 (1550 chars)
+clearedCamps = {"set":[]}
+setClearedCamps fn/1
+campClearedAtRef ref {}
+creepAttackTimeoutsRef ref {}
+creepIdCounterRef ref 1000
+wave = 8
+setWave fn/1
+waveRef ref 8
+enemyTowers = [{"id":-1,"x":12,"y":13,"hp":120,"maxHp":120}]
+setEnemyTowers fn/1
+enemyTowersRef ref [{"id":-1,"x":12,"y":13,"hp":120,"maxHp":120}]
+enemyTowerTimersRef ref {}
+enemyWalls = []
+setEnemyWalls fn/1
+enemyWallsRef ref []
+enemyWallIdRef ref 7000
+enemySiege = []
+setEnemySiege fn/1
+enemySiegeRef ref []
+siegeIdRef ref 1000
+enemyShamans = []
+setEnemyShamans fn/1
+enemyShamansRef ref []
+shamanIdRef ref 2000
+shamanHealTimersRef ref {}
+enemyNecromancers = []
+setEnemyNecromancers fn/1
+enemyNecromancersRef ref []
+necromancerIdRef ref 7000
+necromancerRaiseTimersRef ref {}
+enemyWitchDoctors = []
+setEnemyWitchDoctors fn/1
+enemyWitchDoctorsRef ref []
+witchDoctorIdRef ref 8000
+witchDoctorBuffTimersRef ref {}
+enemyWarchiefs = []
+setEnemyWarchiefs fn/1
+enemyWarchiefsRef ref []
+warchiefIdRef ref 9000
+enemyWarlords = []
+setEnemyWarlords fn/1
+enemyWarlordsRef ref []
+warlordIdRef ref 10000
+enemyLurkers = []
+setEnemyLurkers fn/1
+enemyLurkersRef ref []
+lurkerIdRef ref 11000
+lurkerAttackTimeoutsRef ref {}
+enemyTrolls = []
+setEnemyTrolls fn/1
+enemyTrollsRef ref []
+trollIdRef ref 3000
+trollAttackTimersRef ref {}
+enemySappers = []
+setEnemySappers fn/1
+enemySappersRef ref []
+sapperIdRef ref 4000
+deadGruntPositions = []
+setDeadGruntPositions fn/1
+deadGruntPositionsRef ref []
+deadWorkerPositions = []
+setDeadWorkerPositions fn/1
+deadWorkerIdsRef ref {"set":[]}
+lootCrates = []
+setLootCrates fn/1
+lootCratesRef ref []
+lootCrateIdRef ref 5000
+heroItems = []
+setHeroItems fn/1
+heroItemsRef ref []
+droppedItems = []
+setDroppedItems fn/1
+droppedItemsRef ref []
+dropItemIdRef ref 9000
+pendingPickupRef ref {"set":[]}
+waveAnnouncement = null
+setWaveAnnouncement fn/1
+wavePreview = null
+setWavePreview fn/1
+previewTimerRef ref null
+gameOver = null
+setGameOver fn/1
+gameOverRef ref null
+spawnTimerRef ref null
+nextWaveAt = null
+setNextWaveAt fn/1
+nextWaveAtRef ref null
+waveTimerRemainingRef ref null
+capturedShrines = {"set":[]}
+setCapturedShrines fn/1
+capturedShrinesRef ref {"set":[]}
+shrineCapturing = null
+setShrineCapturing fn/1
+shrineCapturingRef ref null
+shrineWarBuff = false
+setShrineWarBuff fn/1
+shrineWarBuffRef ref false
+shrinePlentyBuff = false
+setShrinePlentyBuff fn/1
+shrinePlentyBuffRef ref false
+gameSpeed = 0
+setGameSpeed fn/1
+gameSpeedRef ref 0
+barnDmgThisWaveRef ref 0
+sallyForthThresholdsRef ref {"set":[150,100,50]}
+lastStandEnrageRef ref false
+enemyBarnHp = 234
+setEnemyBarnHp fn/1
+enemyBarnHpRef ref 234
+playerBarnHp = 123
+setPlayerBarnHp fn/1
+playerBarnHpRef ref 123
+garrisoned = []
+setGarrisoned fn/1
+garrisonedRef ref []
+towerGarrison = {}
+setTowerGarrison fn/1
+towerGarrisonRef ref {}
+heroRecruited = false
+setHeroRecruited fn/1
+heroReviveAt = null
+setHeroReviveAt fn/1
+heroReviveCountdown = 0
+setHeroReviveCountdown fn/1
+heroXpRef ref null
+heroAbilityCooldown = 0
+setHeroAbilityCooldown fn/1
+heroShoutCooldown = 0
+setHeroShoutCooldown fn/1
+battleShoutUntil = 0
+setBattleShoutUntil fn/1
+battleShoutUntilRef ref 0
+harvestBoonCooldown = 0
+setHarvestBoonCooldown fn/1
+harvestBoonActive = false
+setHarvestBoonActive fn/1
+harvestBoonRef ref false
+earthquakeCooldown = 0
+setEarthquakeCooldown fn/1
+earthquakeEffect = null
+setEarthquakeEffect fn/1
+killCount = 41
+setKillCount fn/1
+totalGold = 900
+setTotalGold fn/1
+totalLumber = 800
+setTotalLumber fn/1
+totalStone = 700
+setTotalStone fn/1
+farmhouse = {"built":true,"level":2}
+setFarmhouse fn/1
+rallyPoint = {"x":9,"y":9}
+setRallyPoint fn/1
+rallyPointRef ref {"x":9,"y":9}
+stance = "aggressive"
+setStance fn/1
+stanceRef ref "aggressive"
+upgrades = {"sharperTools":1,"swiftHarvest":2,"ironWill":1}
+setUpgrades fn/1
+upgradesRef ref {"sharperTools":1,"swiftHarvest":2,"ironWill":1}
+blacksmithUpgrades = {"steelEdge":2,"ironHide":1}
+setBlacksmithUpgrades fn/1
+blacksmithUpgradesRef ref {"steelEdge":2,"ironHide":1}
+guardTowerResearched = true
+setGuardTowerResearched fn/1
+guardTowerRef ref true
+barracksTech = {"veteranTraining":true,"warDrums":false}
+setBarracksTech fn/1
+barracksTechRef ref {"veteranTraining":true,"warDrums":false}
+upkeepPct = 0.9
+upkeepMult = 0.4
+upkeepMultRef ref 0.4
+trainingQueue = []
+setTrainingQueue fn/1
+trainingQueueRef ref []
+trainingElapsedRef ref 0
+trainingProgress = 0
+setTrainingProgress fn/1
+isNightRef ref false
+incomeAccRef ref {"gold":0,"lumber":0,"stone":0}
+sapperKillCountRef ref 0
+gatherTimeoutsRef ref {}
+attackTimeoutsRef ref {}
+repairTimeoutsRef ref {}
+watchtowerTimersRef ref {}
+trapTriggeredRef ref {}
+buildingAttackTimeoutsRef ref {}
+siegeAttackTimeoutsRef ref {}
+buildingRepairTimeoutsRef ref {}
+animationRef ref null
+prevTimeRef ref null
+lastFogUpdateRef ref 0
+workerHitRef ref {"map":[]}
+gruntHitRef ref {"map":[]}"
+`;
+
+exports[`useRTSGameState golden master > initial state: full > tiles 1`] = `"6dbcbf615cb951bc"`;
+
+exports[`useRTSGameState golden master > initial state: hard > fetches 1`] = `
+[
+  "GET /api/saves?deviceId=*&slot=0",
+]
+`;
+
+exports[`useRTSGameState golden master > initial state: hard > keys in order 1`] = `
+"INITIAL_SAVE
+tiles
+fogExplored
+setFogExplored
+fogExploredRef
+fogVisible
+setFogVisible
+fogVisibleRef
+placedBuildings
+setPlacedBuildings
+buildingIdRef
+placedBuildingsRef
+resources
+setResources
+trees
+setTrees
+treesRef
+goldMines
+setGoldMines
+goldMinesRef
+stoneNodes
+setStoneNodes
+stoneNodesRef
+workers
+setWorkers
+workersRef
+enemyGrunts
+setEnemyGrunts
+enemyGruntsRef
+gruntIdRef
+gruntAttackTimeoutsRef
+neutralCreeps
+setNeutralCreeps
+neutralCreepsRef
+clearedCamps
+setClearedCamps
+campClearedAtRef
+creepAttackTimeoutsRef
+creepIdCounterRef
+wave
+setWave
+waveRef
+enemyTowers
+setEnemyTowers
+enemyTowersRef
+enemyTowerTimersRef
+enemyWalls
+setEnemyWalls
+enemyWallsRef
+enemyWallIdRef
+enemySiege
+setEnemySiege
+enemySiegeRef
+siegeIdRef
+enemyShamans
+setEnemyShamans
+enemyShamansRef
+shamanIdRef
+shamanHealTimersRef
+enemyNecromancers
+setEnemyNecromancers
+enemyNecromancersRef
+necromancerIdRef
+necromancerRaiseTimersRef
+enemyWitchDoctors
+setEnemyWitchDoctors
+enemyWitchDoctorsRef
+witchDoctorIdRef
+witchDoctorBuffTimersRef
+enemyWarchiefs
+setEnemyWarchiefs
+enemyWarchiefsRef
+warchiefIdRef
+enemyWarlords
+setEnemyWarlords
+enemyWarlordsRef
+warlordIdRef
+enemyLurkers
+setEnemyLurkers
+enemyLurkersRef
+lurkerIdRef
+lurkerAttackTimeoutsRef
+enemyTrolls
+setEnemyTrolls
+enemyTrollsRef
+trollIdRef
+trollAttackTimersRef
+enemySappers
+setEnemySappers
+enemySappersRef
+sapperIdRef
+deadGruntPositions
+setDeadGruntPositions
+deadGruntPositionsRef
+deadWorkerPositions
+setDeadWorkerPositions
+deadWorkerIdsRef
+lootCrates
+setLootCrates
+lootCratesRef
+lootCrateIdRef
+heroItems
+setHeroItems
+heroItemsRef
+droppedItems
+setDroppedItems
+droppedItemsRef
+dropItemIdRef
+pendingPickupRef
+waveAnnouncement
+setWaveAnnouncement
+wavePreview
+setWavePreview
+previewTimerRef
+gameOver
+setGameOver
+gameOverRef
+spawnTimerRef
+nextWaveAt
+setNextWaveAt
+nextWaveAtRef
+waveTimerRemainingRef
+capturedShrines
+setCapturedShrines
+capturedShrinesRef
+shrineCapturing
+setShrineCapturing
+shrineCapturingRef
+shrineWarBuff
+setShrineWarBuff
+shrineWarBuffRef
+shrinePlentyBuff
+setShrinePlentyBuff
+shrinePlentyBuffRef
+gameSpeed
+setGameSpeed
+gameSpeedRef
+barnDmgThisWaveRef
+sallyForthThresholdsRef
+lastStandEnrageRef
+enemyBarnHp
+setEnemyBarnHp
+enemyBarnHpRef
+playerBarnHp
+setPlayerBarnHp
+playerBarnHpRef
+garrisoned
+setGarrisoned
+garrisonedRef
+towerGarrison
+setTowerGarrison
+towerGarrisonRef
+heroRecruited
+setHeroRecruited
+heroReviveAt
+setHeroReviveAt
+heroReviveCountdown
+setHeroReviveCountdown
+heroXpRef
+heroAbilityCooldown
+setHeroAbilityCooldown
+heroShoutCooldown
+setHeroShoutCooldown
+battleShoutUntil
+setBattleShoutUntil
+battleShoutUntilRef
+harvestBoonCooldown
+setHarvestBoonCooldown
+harvestBoonActive
+setHarvestBoonActive
+harvestBoonRef
+earthquakeCooldown
+setEarthquakeCooldown
+earthquakeEffect
+setEarthquakeEffect
+killCount
+setKillCount
+totalGold
+setTotalGold
+totalLumber
+setTotalLumber
+totalStone
+setTotalStone
+farmhouse
+setFarmhouse
+rallyPoint
+setRallyPoint
+rallyPointRef
+stance
+setStance
+stanceRef
+upgrades
+setUpgrades
+upgradesRef
+blacksmithUpgrades
+setBlacksmithUpgrades
+blacksmithUpgradesRef
+guardTowerResearched
+setGuardTowerResearched
+guardTowerRef
+barracksTech
+setBarracksTech
+barracksTechRef
+upkeepPct
+upkeepMult
+upkeepMultRef
+trainingQueue
+setTrainingQueue
+trainingQueueRef
+trainingElapsedRef
+trainingProgress
+setTrainingProgress
+isNightRef
+incomeAccRef
+sapperKillCountRef
+gatherTimeoutsRef
+attackTimeoutsRef
+repairTimeoutsRef
+watchtowerTimersRef
+trapTriggeredRef
+buildingAttackTimeoutsRef
+siegeAttackTimeoutsRef
+buildingRepairTimeoutsRef
+animationRef
+prevTimeRef
+lastFogUpdateRef
+workerHitRef
+gruntHitRef"
+`;
+
+exports[`useRTSGameState golden master > initial state: hard > state 1`] = `
+"INITIAL_SAVE = null
+tiles = #6dbcbf615cb951bc (4955 chars)
+fogExplored = #89013830c107de63 (701 chars)
+setFogExplored fn/1
+fogExploredRef ref #89013830c107de63 (701 chars)
+fogVisible = #89013830c107de63 (701 chars)
+setFogVisible fn/1
+fogVisibleRef ref #89013830c107de63 (701 chars)
+placedBuildings = []
+setPlacedBuildings fn/1
+buildingIdRef ref 1
+placedBuildingsRef ref []
+resources = {"gold":80,"lumber":40,"stone":15,"food":5,"foodCap":10}
+setResources fn/1
+trees = #9905d7021efbb315 (1226 chars)
+setTrees fn/1
+treesRef ref #9905d7021efbb315 (1226 chars)
+goldMines = [{"x":4,"y":5,"amount":250},{"x":1,"y":11,"amount":250},{"x":3,"y":18,"amount":300},{"x":9,"y":3,"amount":250},{"x":12,"y":12,"amount":350},{"x":8,"y":20,"amount":300},{"x":20,"y":8,"amount":300},{"x":18,"y":18,"amount":300},{"x":23,"y":12,"amount":250},{"x":12,"y":23,"amount":250}]
+setGoldMines fn/1
+goldMinesRef ref [{"x":4,"y":5,"amount":250},{"x":1,"y":11,"amount":250},{"x":3,"y":18,"amount":300},{"x":9,"y":3,"amount":250},{"x":12,"y":12,"amount":350},{"x":8,"y":20,"amount":300},{"x":20,"y":8,"amount":300},{"x":18,"y":18,"amount":300},{"x":23,"y":12,"amount":250},{"x":12,"y":23,"amount":250}]
+stoneNodes = [{"x":4,"y":1,"amount":180},{"x":1,"y":4,"amount":180},{"x":2,"y":15,"amount":160},{"x":5,"y":13,"amount":160},{"x":13,"y":2,"amount":160},{"x":15,"y":4,"amount":160},{"x":9,"y":9,"amount":180},{"x":11,"y":7,"amount":160},{"x":7,"y":11,"amount":160},{"x":6,"y":20,"amount":160},{"x":20,"y":6,"amount":160},{"x":14,"y":14,"amount":180},{"x":10,"y":22,"amount":160},{"x":22,"y":10,"amount":160},{"x":20,"y":20,"amount":160},{"x":24,"y":18,"amount":160},{"x":18,"y":24,"amount":160}]
+setStoneNodes fn/1
+stoneNodesRef ref [{"x":4,"y":1,"amount":180},{"x":1,"y":4,"amount":180},{"x":2,"y":15,"amount":160},{"x":5,"y":13,"amount":160},{"x":13,"y":2,"amount":160},{"x":15,"y":4,"amount":160},{"x":9,"y":9,"amount":180},{"x":11,"y":7,"amount":160},{"x":7,"y":11,"amount":160},{"x":6,"y":20,"amount":160},{"x":20,"y":6,"amount":160},{"x":14,"y":14,"amount":180},{"x":10,"y":22,"amount":160},{"x":22,"y":10,"amount":160},{"x":20,"y":20,"amount":160},{"x":24,"y":18,"amount":160},{"x":18,"y":24,"amount":160}]
+workers = #90e5e916a202a741 (2075 chars)
+setWorkers fn/1
+workersRef ref #90e5e916a202a741 (2075 chars)
+enemyGrunts = []
+setEnemyGrunts fn/1
+enemyGruntsRef ref []
+gruntIdRef ref 1
+gruntAttackTimeoutsRef ref {}
+neutralCreeps = #84b0dda1433c0c28 (1550 chars)
+setNeutralCreeps fn/1
+neutralCreepsRef ref #84b0dda1433c0c28 (1550 chars)
+clearedCamps = {"set":[]}
+setClearedCamps fn/1
+campClearedAtRef ref {}
+creepAttackTimeoutsRef ref {}
+creepIdCounterRef ref 1000
+wave = 0
+setWave fn/1
+waveRef ref 0
+enemyTowers = [{"id":-1,"x":12,"y":13,"hp":120,"maxHp":120}]
+setEnemyTowers fn/1
+enemyTowersRef ref [{"id":-1,"x":12,"y":13,"hp":120,"maxHp":120}]
+enemyTowerTimersRef ref {}
+enemyWalls = []
+setEnemyWalls fn/1
+enemyWallsRef ref []
+enemyWallIdRef ref 7000
+enemySiege = []
+setEnemySiege fn/1
+enemySiegeRef ref []
+siegeIdRef ref 1000
+enemyShamans = []
+setEnemyShamans fn/1
+enemyShamansRef ref []
+shamanIdRef ref 2000
+shamanHealTimersRef ref {}
+enemyNecromancers = []
+setEnemyNecromancers fn/1
+enemyNecromancersRef ref []
+necromancerIdRef ref 7000
+necromancerRaiseTimersRef ref {}
+enemyWitchDoctors = []
+setEnemyWitchDoctors fn/1
+enemyWitchDoctorsRef ref []
+witchDoctorIdRef ref 8000
+witchDoctorBuffTimersRef ref {}
+enemyWarchiefs = []
+setEnemyWarchiefs fn/1
+enemyWarchiefsRef ref []
+warchiefIdRef ref 9000
+enemyWarlords = []
+setEnemyWarlords fn/1
+enemyWarlordsRef ref []
+warlordIdRef ref 10000
+enemyLurkers = []
+setEnemyLurkers fn/1
+enemyLurkersRef ref []
+lurkerIdRef ref 11000
+lurkerAttackTimeoutsRef ref {}
+enemyTrolls = []
+setEnemyTrolls fn/1
+enemyTrollsRef ref []
+trollIdRef ref 3000
+trollAttackTimersRef ref {}
+enemySappers = []
+setEnemySappers fn/1
+enemySappersRef ref []
+sapperIdRef ref 4000
+deadGruntPositions = []
+setDeadGruntPositions fn/1
+deadGruntPositionsRef ref []
+deadWorkerPositions = []
+setDeadWorkerPositions fn/1
+deadWorkerIdsRef ref {"set":[]}
+lootCrates = []
+setLootCrates fn/1
+lootCratesRef ref []
+lootCrateIdRef ref 5000
+heroItems = []
+setHeroItems fn/1
+heroItemsRef ref []
+droppedItems = []
+setDroppedItems fn/1
+droppedItemsRef ref []
+dropItemIdRef ref 9000
+pendingPickupRef ref {"set":[]}
+waveAnnouncement = null
+setWaveAnnouncement fn/1
+wavePreview = null
+setWavePreview fn/1
+previewTimerRef ref null
+gameOver = null
+setGameOver fn/1
+gameOverRef ref null
+spawnTimerRef ref null
+nextWaveAt = null
+setNextWaveAt fn/1
+nextWaveAtRef ref null
+waveTimerRemainingRef ref null
+capturedShrines = {"set":[]}
+setCapturedShrines fn/1
+capturedShrinesRef ref {"set":[]}
+shrineCapturing = null
+setShrineCapturing fn/1
+shrineCapturingRef ref null
+shrineWarBuff = false
+setShrineWarBuff fn/1
+shrineWarBuffRef ref false
+shrinePlentyBuff = false
+setShrinePlentyBuff fn/1
+shrinePlentyBuffRef ref false
+gameSpeed = 0
+setGameSpeed fn/1
+gameSpeedRef ref 0
+barnDmgThisWaveRef ref 0
+sallyForthThresholdsRef ref {"set":[150,100,50]}
+lastStandEnrageRef ref false
+enemyBarnHp = 200
+setEnemyBarnHp fn/1
+enemyBarnHpRef ref 200
+playerBarnHp = 300
+setPlayerBarnHp fn/1
+playerBarnHpRef ref 300
+garrisoned = []
+setGarrisoned fn/1
+garrisonedRef ref []
+towerGarrison = {}
+setTowerGarrison fn/1
+towerGarrisonRef ref {}
+heroRecruited = false
+setHeroRecruited fn/1
+heroReviveAt = null
+setHeroReviveAt fn/1
+heroReviveCountdown = 0
+setHeroReviveCountdown fn/1
+heroXpRef ref null
+heroAbilityCooldown = 0
+setHeroAbilityCooldown fn/1
+heroShoutCooldown = 0
+setHeroShoutCooldown fn/1
+battleShoutUntil = 0
+setBattleShoutUntil fn/1
+battleShoutUntilRef ref 0
+harvestBoonCooldown = 0
+setHarvestBoonCooldown fn/1
+harvestBoonActive = false
+setHarvestBoonActive fn/1
+harvestBoonRef ref false
+earthquakeCooldown = 0
+setEarthquakeCooldown fn/1
+earthquakeEffect = null
+setEarthquakeEffect fn/1
+killCount = 0
+setKillCount fn/1
+totalGold = 0
+setTotalGold fn/1
+totalLumber = 0
+setTotalLumber fn/1
+totalStone = 0
+setTotalStone fn/1
+farmhouse = {"built":false,"level":0}
+setFarmhouse fn/1
+rallyPoint = null
+setRallyPoint fn/1
+rallyPointRef ref null
+stance = "aggressive"
+setStance fn/1
+stanceRef ref "aggressive"
+upgrades = {"sharperTools":0,"swiftHarvest":0,"ironWill":0}
+setUpgrades fn/1
+upgradesRef ref {"sharperTools":0,"swiftHarvest":0,"ironWill":0}
+blacksmithUpgrades = {"steelEdge":0,"ironHide":0}
+setBlacksmithUpgrades fn/1
+blacksmithUpgradesRef ref {"steelEdge":0,"ironHide":0}
+guardTowerResearched = false
+setGuardTowerResearched fn/1
+guardTowerRef ref false
+barracksTech = {"veteranTraining":false,"warDrums":false}
+setBarracksTech fn/1
+barracksTechRef ref {"veteranTraining":false,"warDrums":false}
+upkeepPct = 0.5
+upkeepMult = 1
+upkeepMultRef ref 1
+trainingQueue = []
+setTrainingQueue fn/1
+trainingQueueRef ref []
+trainingElapsedRef ref 0
+trainingProgress = 0
+setTrainingProgress fn/1
+isNightRef ref false
+incomeAccRef ref {"gold":0,"lumber":0,"stone":0}
+sapperKillCountRef ref 0
+gatherTimeoutsRef ref {}
+attackTimeoutsRef ref {}
+repairTimeoutsRef ref {}
+watchtowerTimersRef ref {}
+trapTriggeredRef ref {}
+buildingAttackTimeoutsRef ref {}
+siegeAttackTimeoutsRef ref {}
+buildingRepairTimeoutsRef ref {}
+animationRef ref null
+prevTimeRef ref null
+lastFogUpdateRef ref 0
+workerHitRef ref {"map":[]}
+gruntHitRef ref {"map":[]}"
+`;
+
+exports[`useRTSGameState golden master > initial state: hard > tiles 1`] = `"6dbcbf615cb951bc"`;
+
+exports[`useRTSGameState golden master > initial state: legacy > fetches 1`] = `
+[
+  "GET /api/saves?deviceId=*&slot=1",
+]
+`;
+
+exports[`useRTSGameState golden master > initial state: legacy > keys in order 1`] = `
+"INITIAL_SAVE
+tiles
+fogExplored
+setFogExplored
+fogExploredRef
+fogVisible
+setFogVisible
+fogVisibleRef
+placedBuildings
+setPlacedBuildings
+buildingIdRef
+placedBuildingsRef
+resources
+setResources
+trees
+setTrees
+treesRef
+goldMines
+setGoldMines
+goldMinesRef
+stoneNodes
+setStoneNodes
+stoneNodesRef
+workers
+setWorkers
+workersRef
+enemyGrunts
+setEnemyGrunts
+enemyGruntsRef
+gruntIdRef
+gruntAttackTimeoutsRef
+neutralCreeps
+setNeutralCreeps
+neutralCreepsRef
+clearedCamps
+setClearedCamps
+campClearedAtRef
+creepAttackTimeoutsRef
+creepIdCounterRef
+wave
+setWave
+waveRef
+enemyTowers
+setEnemyTowers
+enemyTowersRef
+enemyTowerTimersRef
+enemyWalls
+setEnemyWalls
+enemyWallsRef
+enemyWallIdRef
+enemySiege
+setEnemySiege
+enemySiegeRef
+siegeIdRef
+enemyShamans
+setEnemyShamans
+enemyShamansRef
+shamanIdRef
+shamanHealTimersRef
+enemyNecromancers
+setEnemyNecromancers
+enemyNecromancersRef
+necromancerIdRef
+necromancerRaiseTimersRef
+enemyWitchDoctors
+setEnemyWitchDoctors
+enemyWitchDoctorsRef
+witchDoctorIdRef
+witchDoctorBuffTimersRef
+enemyWarchiefs
+setEnemyWarchiefs
+enemyWarchiefsRef
+warchiefIdRef
+enemyWarlords
+setEnemyWarlords
+enemyWarlordsRef
+warlordIdRef
+enemyLurkers
+setEnemyLurkers
+enemyLurkersRef
+lurkerIdRef
+lurkerAttackTimeoutsRef
+enemyTrolls
+setEnemyTrolls
+enemyTrollsRef
+trollIdRef
+trollAttackTimersRef
+enemySappers
+setEnemySappers
+enemySappersRef
+sapperIdRef
+deadGruntPositions
+setDeadGruntPositions
+deadGruntPositionsRef
+deadWorkerPositions
+setDeadWorkerPositions
+deadWorkerIdsRef
+lootCrates
+setLootCrates
+lootCratesRef
+lootCrateIdRef
+heroItems
+setHeroItems
+heroItemsRef
+droppedItems
+setDroppedItems
+droppedItemsRef
+dropItemIdRef
+pendingPickupRef
+waveAnnouncement
+setWaveAnnouncement
+wavePreview
+setWavePreview
+previewTimerRef
+gameOver
+setGameOver
+gameOverRef
+spawnTimerRef
+nextWaveAt
+setNextWaveAt
+nextWaveAtRef
+waveTimerRemainingRef
+capturedShrines
+setCapturedShrines
+capturedShrinesRef
+shrineCapturing
+setShrineCapturing
+shrineCapturingRef
+shrineWarBuff
+setShrineWarBuff
+shrineWarBuffRef
+shrinePlentyBuff
+setShrinePlentyBuff
+shrinePlentyBuffRef
+gameSpeed
+setGameSpeed
+gameSpeedRef
+barnDmgThisWaveRef
+sallyForthThresholdsRef
+lastStandEnrageRef
+enemyBarnHp
+setEnemyBarnHp
+enemyBarnHpRef
+playerBarnHp
+setPlayerBarnHp
+playerBarnHpRef
+garrisoned
+setGarrisoned
+garrisonedRef
+towerGarrison
+setTowerGarrison
+towerGarrisonRef
+heroRecruited
+setHeroRecruited
+heroReviveAt
+setHeroReviveAt
+heroReviveCountdown
+setHeroReviveCountdown
+heroXpRef
+heroAbilityCooldown
+setHeroAbilityCooldown
+heroShoutCooldown
+setHeroShoutCooldown
+battleShoutUntil
+setBattleShoutUntil
+battleShoutUntilRef
+harvestBoonCooldown
+setHarvestBoonCooldown
+harvestBoonActive
+setHarvestBoonActive
+harvestBoonRef
+earthquakeCooldown
+setEarthquakeCooldown
+earthquakeEffect
+setEarthquakeEffect
+killCount
+setKillCount
+totalGold
+setTotalGold
+totalLumber
+setTotalLumber
+totalStone
+setTotalStone
+farmhouse
+setFarmhouse
+rallyPoint
+setRallyPoint
+rallyPointRef
+stance
+setStance
+stanceRef
+upgrades
+setUpgrades
+upgradesRef
+blacksmithUpgrades
+setBlacksmithUpgrades
+blacksmithUpgradesRef
+guardTowerResearched
+setGuardTowerResearched
+guardTowerRef
+barracksTech
+setBarracksTech
+barracksTechRef
+upkeepPct
+upkeepMult
+upkeepMultRef
+trainingQueue
+setTrainingQueue
+trainingQueueRef
+trainingElapsedRef
+trainingProgress
+setTrainingProgress
+isNightRef
+incomeAccRef
+sapperKillCountRef
+gatherTimeoutsRef
+attackTimeoutsRef
+repairTimeoutsRef
+watchtowerTimersRef
+trapTriggeredRef
+buildingAttackTimeoutsRef
+siegeAttackTimeoutsRef
+buildingRepairTimeoutsRef
+animationRef
+prevTimeRef
+lastFogUpdateRef
+workerHitRef
+gruntHitRef"
+`;
+
+exports[`useRTSGameState golden master > initial state: legacy > state 1`] = `
+"INITIAL_SAVE = {"version":1,"resources":{"gold":1,"lumber":2,"stone":3,"food":0,"foodCap":0},"workers":[],"goldMine":{"x":8,"y":8,"amount":55},"placedBuildings":[],"fogExplored":["1"]}
+tiles = #6dbcbf615cb951bc (4955 chars)
+fogExplored = #89013830c107de63 (701 chars)
+setFogExplored fn/1
+fogExploredRef ref #89013830c107de63 (701 chars)
+fogVisible = #89013830c107de63 (701 chars)
+setFogVisible fn/1
+fogVisibleRef ref #89013830c107de63 (701 chars)
+placedBuildings = []
+setPlacedBuildings fn/1
+buildingIdRef ref 1
+placedBuildingsRef ref []
+resources = {"gold":1,"lumber":2,"stone":3,"food":0,"foodCap":0}
+setResources fn/1
+trees = #9905d7021efbb315 (1226 chars)
+setTrees fn/1
+treesRef ref #9905d7021efbb315 (1226 chars)
+goldMines = [{"x":8,"y":8,"amount":55}]
+setGoldMines fn/1
+goldMinesRef ref [{"x":8,"y":8,"amount":55}]
+stoneNodes = [{"x":4,"y":1,"amount":180},{"x":1,"y":4,"amount":180},{"x":2,"y":15,"amount":160},{"x":5,"y":13,"amount":160},{"x":13,"y":2,"amount":160},{"x":15,"y":4,"amount":160},{"x":9,"y":9,"amount":180},{"x":11,"y":7,"amount":160},{"x":7,"y":11,"amount":160},{"x":6,"y":20,"amount":160},{"x":20,"y":6,"amount":160},{"x":14,"y":14,"amount":180},{"x":10,"y":22,"amount":160},{"x":22,"y":10,"amount":160},{"x":20,"y":20,"amount":160},{"x":24,"y":18,"amount":160},{"x":18,"y":24,"amount":160}]
+setStoneNodes fn/1
+stoneNodesRef ref [{"x":4,"y":1,"amount":180},{"x":1,"y":4,"amount":180},{"x":2,"y":15,"amount":160},{"x":5,"y":13,"amount":160},{"x":13,"y":2,"amount":160},{"x":15,"y":4,"amount":160},{"x":9,"y":9,"amount":180},{"x":11,"y":7,"amount":160},{"x":7,"y":11,"amount":160},{"x":6,"y":20,"amount":160},{"x":20,"y":6,"amount":160},{"x":14,"y":14,"amount":180},{"x":10,"y":22,"amount":160},{"x":22,"y":10,"amount":160},{"x":20,"y":20,"amount":160},{"x":24,"y":18,"amount":160},{"x":18,"y":24,"amount":160}]
+workers = #90e5e916a202a741 (2075 chars)
+setWorkers fn/1
+workersRef ref #90e5e916a202a741 (2075 chars)
+enemyGrunts = []
+setEnemyGrunts fn/1
+enemyGruntsRef ref []
+gruntIdRef ref 1
+gruntAttackTimeoutsRef ref {}
+neutralCreeps = #84b0dda1433c0c28 (1550 chars)
+setNeutralCreeps fn/1
+neutralCreepsRef ref #84b0dda1433c0c28 (1550 chars)
+clearedCamps = {"set":[]}
+setClearedCamps fn/1
+campClearedAtRef ref {}
+creepAttackTimeoutsRef ref {}
+creepIdCounterRef ref 1000
+wave = 0
+setWave fn/1
+waveRef ref 0
+enemyTowers = [{"id":-1,"x":12,"y":13,"hp":120,"maxHp":120}]
+setEnemyTowers fn/1
+enemyTowersRef ref [{"id":-1,"x":12,"y":13,"hp":120,"maxHp":120}]
+enemyTowerTimersRef ref {}
+enemyWalls = []
+setEnemyWalls fn/1
+enemyWallsRef ref []
+enemyWallIdRef ref 7000
+enemySiege = []
+setEnemySiege fn/1
+enemySiegeRef ref []
+siegeIdRef ref 1000
+enemyShamans = []
+setEnemyShamans fn/1
+enemyShamansRef ref []
+shamanIdRef ref 2000
+shamanHealTimersRef ref {}
+enemyNecromancers = []
+setEnemyNecromancers fn/1
+enemyNecromancersRef ref []
+necromancerIdRef ref 7000
+necromancerRaiseTimersRef ref {}
+enemyWitchDoctors = []
+setEnemyWitchDoctors fn/1
+enemyWitchDoctorsRef ref []
+witchDoctorIdRef ref 8000
+witchDoctorBuffTimersRef ref {}
+enemyWarchiefs = []
+setEnemyWarchiefs fn/1
+enemyWarchiefsRef ref []
+warchiefIdRef ref 9000
+enemyWarlords = []
+setEnemyWarlords fn/1
+enemyWarlordsRef ref []
+warlordIdRef ref 10000
+enemyLurkers = []
+setEnemyLurkers fn/1
+enemyLurkersRef ref []
+lurkerIdRef ref 11000
+lurkerAttackTimeoutsRef ref {}
+enemyTrolls = []
+setEnemyTrolls fn/1
+enemyTrollsRef ref []
+trollIdRef ref 3000
+trollAttackTimersRef ref {}
+enemySappers = []
+setEnemySappers fn/1
+enemySappersRef ref []
+sapperIdRef ref 4000
+deadGruntPositions = []
+setDeadGruntPositions fn/1
+deadGruntPositionsRef ref []
+deadWorkerPositions = []
+setDeadWorkerPositions fn/1
+deadWorkerIdsRef ref {"set":[]}
+lootCrates = []
+setLootCrates fn/1
+lootCratesRef ref []
+lootCrateIdRef ref 5000
+heroItems = []
+setHeroItems fn/1
+heroItemsRef ref []
+droppedItems = []
+setDroppedItems fn/1
+droppedItemsRef ref []
+dropItemIdRef ref 9000
+pendingPickupRef ref {"set":[]}
+waveAnnouncement = null
+setWaveAnnouncement fn/1
+wavePreview = null
+setWavePreview fn/1
+previewTimerRef ref null
+gameOver = null
+setGameOver fn/1
+gameOverRef ref null
+spawnTimerRef ref null
+nextWaveAt = null
+setNextWaveAt fn/1
+nextWaveAtRef ref null
+waveTimerRemainingRef ref null
+capturedShrines = {"set":[]}
+setCapturedShrines fn/1
+capturedShrinesRef ref {"set":[]}
+shrineCapturing = null
+setShrineCapturing fn/1
+shrineCapturingRef ref null
+shrineWarBuff = false
+setShrineWarBuff fn/1
+shrineWarBuffRef ref false
+shrinePlentyBuff = false
+setShrinePlentyBuff fn/1
+shrinePlentyBuffRef ref false
+gameSpeed = 0
+setGameSpeed fn/1
+gameSpeedRef ref 0
+barnDmgThisWaveRef ref 0
+sallyForthThresholdsRef ref {"set":[150,100,50]}
+lastStandEnrageRef ref false
+enemyBarnHp = 200
+setEnemyBarnHp fn/1
+enemyBarnHpRef ref 200
+playerBarnHp = 300
+setPlayerBarnHp fn/1
+playerBarnHpRef ref 300
+garrisoned = []
+setGarrisoned fn/1
+garrisonedRef ref []
+towerGarrison = {}
+setTowerGarrison fn/1
+towerGarrisonRef ref {}
+heroRecruited = false
+setHeroRecruited fn/1
+heroReviveAt = null
+setHeroReviveAt fn/1
+heroReviveCountdown = 0
+setHeroReviveCountdown fn/1
+heroXpRef ref null
+heroAbilityCooldown = 0
+setHeroAbilityCooldown fn/1
+heroShoutCooldown = 0
+setHeroShoutCooldown fn/1
+battleShoutUntil = 0
+setBattleShoutUntil fn/1
+battleShoutUntilRef ref 0
+harvestBoonCooldown = 0
+setHarvestBoonCooldown fn/1
+harvestBoonActive = false
+setHarvestBoonActive fn/1
+harvestBoonRef ref false
+earthquakeCooldown = 0
+setEarthquakeCooldown fn/1
+earthquakeEffect = null
+setEarthquakeEffect fn/1
+killCount = 0
+setKillCount fn/1
+totalGold = 0
+setTotalGold fn/1
+totalLumber = 0
+setTotalLumber fn/1
+totalStone = 0
+setTotalStone fn/1
+farmhouse = {"built":false,"level":0}
+setFarmhouse fn/1
+rallyPoint = null
+setRallyPoint fn/1
+rallyPointRef ref null
+stance = "aggressive"
+setStance fn/1
+stanceRef ref "aggressive"
+upgrades = {"sharperTools":0,"swiftHarvest":0,"ironWill":0}
+setUpgrades fn/1
+upgradesRef ref {"sharperTools":0,"swiftHarvest":0,"ironWill":0}
+blacksmithUpgrades = {"steelEdge":0,"ironHide":0}
+setBlacksmithUpgrades fn/1
+blacksmithUpgradesRef ref {"steelEdge":0,"ironHide":0}
+guardTowerResearched = false
+setGuardTowerResearched fn/1
+guardTowerRef ref false
+barracksTech = {"veteranTraining":false,"warDrums":false}
+setBarracksTech fn/1
+barracksTechRef ref {"veteranTraining":false,"warDrums":false}
+upkeepPct = 0
+upkeepMult = 1
+upkeepMultRef ref 1
+trainingQueue = []
+setTrainingQueue fn/1
+trainingQueueRef ref []
+trainingElapsedRef ref 0
+trainingProgress = 0
+setTrainingProgress fn/1
+isNightRef ref false
+incomeAccRef ref {"gold":0,"lumber":0,"stone":0}
+sapperKillCountRef ref 0
+gatherTimeoutsRef ref {}
+attackTimeoutsRef ref {}
+repairTimeoutsRef ref {}
+watchtowerTimersRef ref {}
+trapTriggeredRef ref {}
+buildingAttackTimeoutsRef ref {}
+siegeAttackTimeoutsRef ref {}
+buildingRepairTimeoutsRef ref {}
+animationRef ref null
+prevTimeRef ref null
+lastFogUpdateRef ref 0
+workerHitRef ref {"map":[]}
+gruntHitRef ref {"map":[]}"
+`;
+
+exports[`useRTSGameState golden master > initial state: legacy > tiles 1`] = `"6dbcbf615cb951bc"`;
+
+exports[`useRTSGameState golden master > schedules the same intervals in the same order > cleared 1`] = `6`;
+
+exports[`useRTSGameState golden master > schedules the same intervals in the same order > mount 1`] = `
+[
+  "1000 f4cae96c0e0d0881",
+  "1000 d28c02c1e9694e68",
+]
+`;
+
+exports[`useRTSGameState golden master > schedules the same intervals in the same order > with cooldowns 1`] = `6`;
+
+exports[`useRTSGameState golden master > upkeep at food 0 of 0 1`] = `
+[
+  0,
+  1,
+  1,
+]
+`;
+
+exports[`useRTSGameState golden master > upkeep at food 5 of 0 1`] = `
+[
+  0,
+  1,
+  1,
+]
+`;
+
+exports[`useRTSGameState golden master > upkeep at food 5 of 10 1`] = `
+[
+  0.5,
+  1,
+  1,
+]
+`;
+
+exports[`useRTSGameState golden master > upkeep at food 6 of 10 1`] = `
+[
+  0.6,
+  0.7,
+  0.7,
+]
+`;
+
+exports[`useRTSGameState golden master > upkeep at food 8 of 10 1`] = `
+[
+  0.8,
+  0.7,
+  0.7,
+]
+`;
+
+exports[`useRTSGameState golden master > upkeep at food 9 of 10 1`] = `
+[
+  0.9,
+  0.4,
+  0.4,
+]
+`;
