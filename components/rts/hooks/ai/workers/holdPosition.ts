@@ -1,8 +1,11 @@
-// Hold position: stay put and auto-attack nearby enemies without chasing.
+// Hold position: stay put, fight whatever is within reach and never chase.
 
 import type { WorkerState } from '../../../game/types';
 import { tileDist } from '../../../game/map';
+import { tickAttacking } from './attacking';
 import type { WorkerTickEnv } from './env';
+import { tickBarnHeal, tickBuildingRepair } from './repair';
+import { tickCatapultAutoFire, tickTrebuchetAutoFire } from './siegeAutoFire';
 
 export function tickHoldPosition(
   w: WorkerState,
@@ -28,6 +31,8 @@ export function tickHoldPosition(
     w.unitType !== 'trebuchet'
   ) {
     const HP_RANGE = 1.8;
+    // Matches the reach in tickAttackLurker, so a lurker is not engaged early
+    const LURKER_RANGE = 1.5;
     const nearGruntH = enemyGruntsRef.current.find(
       g => g.hp > 0 && tileDist(w.x, w.y, g.x, g.y) <= HP_RANGE
     );
@@ -137,7 +142,7 @@ export function tickHoldPosition(
         state: 'attacking' as const,
       };
     const nearLKH = enemyLurkersRef.current.find(
-      lk => lk.hp > 0 && tileDist(w.x, w.y, lk.x, lk.y) <= HP_RANGE
+      lk => lk.hp > 0 && tileDist(w.x, w.y, lk.x, lk.y) <= LURKER_RANGE
     );
     if (nearLKH)
       return {
@@ -170,8 +175,33 @@ export function tickHoldPosition(
     if (isGruntDead || isRamDead)
       return { ...w, attacking: null, state: 'idle' };
   }
+  // An order left over from before holding (or issued while holding) is only
+  // kept if the target is in reach. The enemy barn handler has no reach check,
+  // so a leftover barn order is dropped outright.
+  if (w.attacking && (w.state === 'idle' || w.state === 'moving')) {
+    const keep = w.attacking.targetType !== 'enemyBarn';
+    return {
+      ...w,
+      movingTo: null,
+      path: [],
+      attacking: keep ? w.attacking : null,
+      state: keep ? 'attacking' : 'idle',
+    };
+  }
   // Block movement while holding position
   if (w.state === 'moving')
     return { ...w, movingTo: null, path: [], state: 'idle' };
+
+  const attacked = tickAttacking(w, env);
+  // The attack handlers answer an out-of-reach target by walking to it
+  if (attacked?.state === 'moving')
+    return { ...w, attacking: null, state: 'idle' };
+  if (attacked) return attacked;
+
+  // Stationary actions still apply while holding
+  tickCatapultAutoFire(w, env);
+  tickTrebuchetAutoFire(w, env);
+  tickBuildingRepair(w, env);
+  tickBarnHeal(w, env);
   return w;
 }

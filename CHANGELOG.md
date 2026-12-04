@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- Fix: RTS units on hold position now fight. A holding unit damages enemies within reach and still never walks: a target that leaves reach (or an out-of-reach attack order, including one left over from before pressing H) is dropped instead of chased. Idle holding catapults and trebuchets auto-fire, and holding units get the usual repair and barn-heal ticks.
+
 - Refactor: split the two largest RTS files with no behaviour change (#474). `tickWorkers` now delegates to per-state modules in `components/rts/hooks/ai/workers/`, and `useRTSHandlers` composes per-domain modules in `components/rts/hooks/handlers/`; import paths and exported names are unchanged. Golden-master tests recorded against the old code cover both.
 
 - CI: nightly journeys pin moved to nitsuah/.github#472: if the report upload fails, no issues are filed or closed.

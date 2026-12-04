@@ -8555,42 +8555,101 @@ refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false
 exports[`tickWorkers golden master > hold position drops dead targets 1`] = `
 "--- round 0
 Date.now
+setTimeout #1 1200
 result len 4->4
   worker 1: new{attacking:null,state:"idle"}
   worker 2: new{attacking:null,state:"idle"}
   worker 3: same
-  worker 4: same
-refs attack={} gather={} repair={} building={}
+  worker 4: new{attacking:null,state:"idle"}
+refs attack={"3":1} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
+fire #1
+setWorkers(fn)
+Date.now
+addFloatingText [6,5,"-25","#f97316"]
+addFloatingText [5,5,"⚔️","#fbbf24"]
+setEnemyGrunts(fn)
+  apply setWorkers: len 4->4 
+  apply setEnemyGrunts: len 2->2 1:new{hp:75}
 refs attack={} gather={} repair={} building={}
-refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
+refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[[3,1000002]] sally=[] lastStand=false gruntId=900 dropId=500
 --- round 1
 Date.now
+setTimeout #2 1200
 result len 4->4
   worker 1: new{attacking:{"targetType":"grunt","gruntId":3},state:"attacking"}
   worker 2: new{attacking:{"targetType":"grunt","gruntId":3},state:"attacking"}
   worker 3: same
-  worker 4: same
+  worker 4: new{attacking:{"targetType":"grunt","gruntId":3},state:"attacking"}
+refs attack={"3":2} gather={} repair={} building={}
+refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[[3,1000002]] sally=[] lastStand=false gruntId=900 dropId=500
+fire #2
+setWorkers(fn)
+Date.now
+addFloatingText [6,5,"-25","#f97316"]
+addFloatingText [5,5,"⚔️","#fbbf24"]
+setEnemyGrunts(fn)
+  apply setWorkers: len 4->4 
+  apply setEnemyGrunts: len 2->2 1:new{hp:50}
 refs attack={} gather={} repair={} building={}
-refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
-refs attack={} gather={} repair={} building={}
-refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
+refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[[3,1000004]] sally=[] lastStand=false gruntId=900 dropId=500
 --- round 2
 Date.now
+setTimeout #3 1200
+setTimeout #4 1200
+setTimeout #5 1200
+setTimeout #6 1200
 result len 4->4
   worker 1: same
   worker 2: same
   worker 3: same
   worker 4: same
+refs attack={"1":3,"2":4,"3":5,"4":6} gather={} repair={} building={}
+refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[[3,1000004]] sally=[] lastStand=false gruntId=900 dropId=500
+fire #3
+setWorkers(fn)
+Date.now
+addFloatingText [6,5,"-25","#f97316"]
+addFloatingText [5,5,"⚔️","#fbbf24"]
+setEnemyGrunts(fn)
+  apply setWorkers: len 4->4 
+  apply setEnemyGrunts: len 2->2 1:new{hp:25}
+fire #4
+setWorkers(fn)
+Date.now
+addFloatingText [6,5,"-25","#f97316"]
+addFloatingText [5,5,"⚔️","#fbbf24"]
+setEnemyGrunts(fn)
+addFloatingText [5,5,"⭐ Level 1!","#fbbf24"]
+  apply setWorkers: len 4->4 0:new{xp:10} 1:new{hp:110,maxHp:110,xp:40,level:1} 2:new{xp:10} 3:new{xp:10}
+  apply setEnemyGrunts: len 2->2 1:new{hp:0}
+fire #5
+setWorkers(fn)
+Date.now
+addFloatingText [6,5,"-25","#f97316"]
+addFloatingText [5,5,"⚔️","#fbbf24"]
+setEnemyGrunts(fn)
+addFloatingText [5,5,"⭐ Level 1!","#fbbf24"]
+  apply setWorkers: len 4->4 0:new{xp:20} 1:new{xp:50} 2:new{hp:110,maxHp:110,xp:50,level:1} 3:new{xp:20}
+  apply setEnemyGrunts: len 2->2 1:new{}
+fire #6
+setWorkers(fn)
+Date.now
+addFloatingText [6,5,"-25","#f97316"]
+addFloatingText [5,5,"⚔️","#fbbf24"]
+setEnemyGrunts(fn)
+addFloatingText [5,5,"⭐ Level 1!","#fbbf24"]
+  apply setWorkers: len 4->4 0:new{xp:30} 1:new{xp:60} 2:new{xp:60} 3:new{hp:110,maxHp:110,xp:60,level:1}
+  apply setEnemyGrunts: len 2->2 1:new{}
 refs attack={} gather={} repair={} building={}
-refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
-refs attack={} gather={} repair={} building={}
-refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500"
+refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[[3,1000009]] sally=[] lastStand=false gruntId=900 dropId=500"
 `;
 
 exports[`tickWorkers golden master > hold position excluded unit types and s… 1`] = `
 "--- round 0
 Date.now
+addProjectile [5,5,6,5,"rock",3500]
+setTimeout #1 3500
 result len 6->6
   worker 1: same
   worker 2: same
@@ -8598,12 +8657,19 @@ result len 6->6
   worker 4: new{movingTo:null,state:"idle"}
   worker 5: same
   worker 6: same
-refs attack={} gather={} repair={} building={}
+refs attack={"2":1} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
+fire #1
+addFloatingText [5,5,"🪨 Fire!","#f97316"]
+setEnemyGrunts(fn)
+addFloatingText [6,5,"-22","#f97316"]
+  apply setEnemyGrunts: len 1->1 0:new{hp:78}
 refs attack={} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
 --- round 1
 Date.now
+addProjectile [5,5,6,5,"rock",3500]
+setTimeout #2 3500
 result len 6->6
   worker 1: same
   worker 2: same
@@ -8611,12 +8677,20 @@ result len 6->6
   worker 4: new{attacking:{"targetType":"grunt","gruntId":1},state:"attacking"}
   worker 5: same
   worker 6: same
-refs attack={} gather={} repair={} building={}
+refs attack={"2":2} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
+fire #2
+addFloatingText [5,5,"🪨 Fire!","#f97316"]
+setEnemyGrunts(fn)
+addFloatingText [6,5,"-22","#f97316"]
+  apply setEnemyGrunts: len 1->1 0:new{hp:56}
 refs attack={} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
 --- round 2
 Date.now
+addProjectile [5,5,6,5,"rock",3500]
+setTimeout #3 3500
+setTimeout #4 1200
 result len 6->6
   worker 1: same
   worker 2: same
@@ -8624,10 +8698,23 @@ result len 6->6
   worker 4: same
   worker 5: same
   worker 6: same
-refs attack={} gather={} repair={} building={}
+refs attack={"2":3,"4":4} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
+fire #3
+addFloatingText [5,5,"🪨 Fire!","#f97316"]
+setEnemyGrunts(fn)
+addFloatingText [6,5,"-22","#f97316"]
+  apply setEnemyGrunts: len 1->1 0:new{hp:34}
+fire #4
+setWorkers(fn)
+Date.now
+addFloatingText [6,5,"-25","#f97316"]
+addFloatingText [5,5,"⚔️","#fbbf24"]
+setEnemyGrunts(fn)
+  apply setWorkers: len 6->6 
+  apply setEnemyGrunts: len 1->1 0:new{hp:9}
 refs attack={} gather={} repair={} building={}
-refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500"
+refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[[1,1000004]] sally=[] lastStand=false gruntId=900 dropId=500"
 `;
 
 exports[`tickWorkers golden master > hold position scan from creep 1`] = `
@@ -8641,18 +8728,28 @@ refs attack={} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
 --- round 1
 Date.now
+setTimeout #1 1200
 result len 1->1
   worker 1: same
-refs attack={} gather={} repair={} building={}
+refs attack={"1":1} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
+fire #1
+setEnemySiege(fn)
+addFloatingText [6,5,"-25","#ef4444"]
+  apply setEnemySiege: len 1->1 0:new{hp:75}
 refs attack={} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
 --- round 2
 Date.now
+setTimeout #2 1200
 result len 1->1
   worker 1: same
-refs attack={} gather={} repair={} building={}
+refs attack={"1":2} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
+fire #2
+setEnemySiege(fn)
+addFloatingText [6,5,"-25","#ef4444"]
+  apply setEnemySiege: len 1->1 0:new{hp:50}
 refs attack={} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500"
 `;
@@ -8668,20 +8765,38 @@ refs attack={} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
 --- round 1
 Date.now
+setTimeout #1 1200
 result len 1->1
   worker 1: same
-refs attack={} gather={} repair={} building={}
+refs attack={"1":1} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
+fire #1
+setWorkers(fn)
+Date.now
+addFloatingText [6,5,"-25","#f97316"]
+addFloatingText [5,5,"⚔️","#fbbf24"]
+setEnemyGrunts(fn)
+  apply setWorkers: len 1->1 
+  apply setEnemyGrunts: len 1->1 0:new{hp:75}
 refs attack={} gather={} repair={} building={}
-refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
+refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[[10,1000003]] sally=[] lastStand=false gruntId=900 dropId=500
 --- round 2
 Date.now
+setTimeout #2 1200
 result len 1->1
   worker 1: same
+refs attack={"1":2} gather={} repair={} building={}
+refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[[10,1000003]] sally=[] lastStand=false gruntId=900 dropId=500
+fire #2
+setWorkers(fn)
+Date.now
+addFloatingText [6,5,"-25","#f97316"]
+addFloatingText [5,5,"⚔️","#fbbf24"]
+setEnemyGrunts(fn)
+  apply setWorkers: len 1->1 
+  apply setEnemyGrunts: len 1->1 0:new{hp:50}
 refs attack={} gather={} repair={} building={}
-refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
-refs attack={} gather={} repair={} building={}
-refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500"
+refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[[10,1000005]] sally=[] lastStand=false gruntId=900 dropId=500"
 `;
 
 exports[`tickWorkers golden master > hold position scan from lurker 1`] = `
@@ -8695,18 +8810,28 @@ refs attack={} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
 --- round 1
 Date.now
+setTimeout #1 1200
 result len 1->1
   worker 1: same
-refs attack={} gather={} repair={} building={}
+refs attack={"1":1} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
+fire #1
+setEnemyLurkers(fn)
+addFloatingText [6,5,"-25","#99f6e4"]
+  apply setEnemyLurkers: len 1->1 0:new{hp:75}
 refs attack={} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
 --- round 2
 Date.now
+setTimeout #2 1200
 result len 1->1
   worker 1: same
-refs attack={} gather={} repair={} building={}
+refs attack={"1":2} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
+fire #2
+setEnemyLurkers(fn)
+addFloatingText [6,5,"-25","#99f6e4"]
+  apply setEnemyLurkers: len 1->1 0:new{hp:50}
 refs attack={} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500"
 `;
@@ -8722,18 +8847,28 @@ refs attack={} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
 --- round 1
 Date.now
+setTimeout #1 1200
 result len 1->1
   worker 1: same
-refs attack={} gather={} repair={} building={}
+refs attack={"1":1} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
+fire #1
+setEnemyNecromancers(fn)
+addFloatingText [6,5,"-25","#ef4444"]
+  apply setEnemyNecromancers: len 1->1 0:new{hp:75}
 refs attack={} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
 --- round 2
 Date.now
+setTimeout #2 1200
 result len 1->1
   worker 1: same
-refs attack={} gather={} repair={} building={}
+refs attack={"1":2} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
+fire #2
+setEnemyNecromancers(fn)
+addFloatingText [6,5,"-25","#ef4444"]
+  apply setEnemyNecromancers: len 1->1 0:new{hp:50}
 refs attack={} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500"
 `;
@@ -8749,18 +8884,28 @@ refs attack={} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
 --- round 1
 Date.now
+setTimeout #1 1200
 result len 1->1
   worker 1: same
-refs attack={} gather={} repair={} building={}
+refs attack={"1":1} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
+fire #1
+setEnemySappers(fn)
+addFloatingText [6,5,"-25","#ef4444"]
+  apply setEnemySappers: len 1->1 0:new{hp:75}
 refs attack={} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
 --- round 2
 Date.now
+setTimeout #2 1200
 result len 1->1
   worker 1: same
-refs attack={} gather={} repair={} building={}
+refs attack={"1":2} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
+fire #2
+setEnemySappers(fn)
+addFloatingText [6,5,"-25","#ef4444"]
+  apply setEnemySappers: len 1->1 0:new{hp:50}
 refs attack={} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500"
 `;
@@ -8776,18 +8921,28 @@ refs attack={} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
 --- round 1
 Date.now
+setTimeout #1 1200
 result len 1->1
   worker 1: same
-refs attack={} gather={} repair={} building={}
+refs attack={"1":1} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
+fire #1
+setEnemyShamans(fn)
+addFloatingText [6,5,"-25","#ef4444"]
+  apply setEnemyShamans: len 1->1 0:new{hp:75}
 refs attack={} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
 --- round 2
 Date.now
+setTimeout #2 1200
 result len 1->1
   worker 1: same
-refs attack={} gather={} repair={} building={}
+refs attack={"1":2} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
+fire #2
+setEnemyShamans(fn)
+addFloatingText [6,5,"-25","#ef4444"]
+  apply setEnemyShamans: len 1->1 0:new{hp:50}
 refs attack={} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500"
 `;
@@ -8803,18 +8958,28 @@ refs attack={} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
 --- round 1
 Date.now
+setTimeout #1 1200
 result len 1->1
   worker 1: same
-refs attack={} gather={} repair={} building={}
+refs attack={"1":1} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
+fire #1
+setEnemySiege(fn)
+addFloatingText [6,5,"-25","#ef4444"]
+  apply setEnemySiege: len 1->1 0:new{hp:75}
 refs attack={} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
 --- round 2
 Date.now
+setTimeout #2 1200
 result len 1->1
   worker 1: same
-refs attack={} gather={} repair={} building={}
+refs attack={"1":2} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
+fire #2
+setEnemySiege(fn)
+addFloatingText [6,5,"-25","#ef4444"]
+  apply setEnemySiege: len 1->1 0:new{hp:50}
 refs attack={} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500"
 `;
@@ -8830,18 +8995,28 @@ refs attack={} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
 --- round 1
 Date.now
+setTimeout #1 1200
 result len 1->1
   worker 1: same
-refs attack={} gather={} repair={} building={}
+refs attack={"1":1} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
+fire #1
+setEnemyTrolls(fn)
+addFloatingText [6,5,"-25","#ef4444"]
+  apply setEnemyTrolls: len 1->1 0:new{hp:75}
 refs attack={} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
 --- round 2
 Date.now
+setTimeout #2 1200
 result len 1->1
   worker 1: same
-refs attack={} gather={} repair={} building={}
+refs attack={"1":2} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
+fire #2
+setEnemyTrolls(fn)
+addFloatingText [6,5,"-25","#ef4444"]
+  apply setEnemyTrolls: len 1->1 0:new{hp:50}
 refs attack={} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500"
 `;
@@ -8857,18 +9032,28 @@ refs attack={} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
 --- round 1
 Date.now
+setTimeout #1 1200
 result len 1->1
   worker 1: same
-refs attack={} gather={} repair={} building={}
+refs attack={"1":1} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
+fire #1
+setEnemyWarchiefs(fn)
+addFloatingText [6,5,"-25","#ef4444"]
+  apply setEnemyWarchiefs: len 1->1 0:new{hp:75}
 refs attack={} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
 --- round 2
 Date.now
+setTimeout #2 1200
 result len 1->1
   worker 1: same
-refs attack={} gather={} repair={} building={}
+refs attack={"1":2} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
+fire #2
+setEnemyWarchiefs(fn)
+addFloatingText [6,5,"-25","#ef4444"]
+  apply setEnemyWarchiefs: len 1->1 0:new{hp:50}
 refs attack={} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500"
 `;
@@ -8884,18 +9069,28 @@ refs attack={} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
 --- round 1
 Date.now
+setTimeout #1 1200
 result len 1->1
   worker 1: same
-refs attack={} gather={} repair={} building={}
+refs attack={"1":1} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
+fire #1
+setEnemyWarlords(fn)
+addFloatingText [6,5,"-25","#ef4444"]
+  apply setEnemyWarlords: len 1->1 0:new{hp:75}
 refs attack={} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
 --- round 2
 Date.now
+setTimeout #2 1200
 result len 1->1
   worker 1: same
-refs attack={} gather={} repair={} building={}
+refs attack={"1":2} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
+fire #2
+setEnemyWarlords(fn)
+addFloatingText [6,5,"-25","#ef4444"]
+  apply setEnemyWarlords: len 1->1 0:new{hp:50}
 refs attack={} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500"
 `;
@@ -8911,18 +9106,28 @@ refs attack={} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
 --- round 1
 Date.now
+setTimeout #1 1200
 result len 1->1
   worker 1: same
-refs attack={} gather={} repair={} building={}
+refs attack={"1":1} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
+fire #1
+setEnemyWitchDoctors(fn)
+addFloatingText [6,5,"-25","#ef4444"]
+  apply setEnemyWitchDoctors: len 1->1 0:new{hp:75}
 refs attack={} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
 --- round 2
 Date.now
+setTimeout #2 1200
 result len 1->1
   worker 1: same
-refs attack={} gather={} repair={} building={}
+refs attack={"1":2} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500
+fire #2
+setEnemyWitchDoctors(fn)
+addFloatingText [6,5,"-25","#ef4444"]
+  apply setEnemyWitchDoctors: len 1->1 0:new{hp:50}
 refs attack={} gather={} repair={} building={}
 refs income={"gold":0,"lumber":0,"stone":0} gruntHit=[] sally=[] lastStand=false gruntId=900 dropId=500"
 `;
@@ -9334,13 +9539,13 @@ exports[`tickWorkers golden master > seeded random worlds 1`] = `
 2 2a98fb90150e26b3 2549
 3 07379c4f55cf95e5 2204
 4 c5f8f9d5baab990a 3875
-5 60c853b2e0f82808 3119
+5 1ae3268737378f54 3152
 6 e3eeac99105ea723 2392
 7 f439d45b4599a14a 1874
-8 cfc4c78aef1e6331 3198
+8 89af1fe5f1a963d5 4077
 9 3a16bbd9b30adc58 3261
-10 75baa869bc50f787 4564
-11 e53b312f4449cced 2556
+10 05d40941cbec5034 5303
+11 b3dc7125e017bbef 2931
 12 cef30eb324f9b022 2255
 13 c754ca9577c80d80 2444
 14 062426ce24e27fcb 2708
@@ -9350,7 +9555,7 @@ exports[`tickWorkers golden master > seeded random worlds 1`] = `
 18 2b2825b551774fb8 2933
 19 7a7b9ee35de73485 1772
 20 faefd607a89b060c 2920
-21 c1e2ef8c49fb607a 2389
+21 492d857fb3a93547 2633
 22 493efcd6513e93b7 3097
 23 f439d45b4599a14a 1874
 24 a5146aad995f277a 5348
@@ -9359,18 +9564,18 @@ exports[`tickWorkers golden master > seeded random worlds 1`] = `
 27 8752282739ea03ad 2166
 28 3ed064e400c06490 2959
 29 54cb9fd767bec400 2117
-30 abf0e4a3137d55ab 9454
-31 9557eb0a1c65775a 3366
+30 a0b6cf4f0f4be99a 10285
+31 b00122d1762f6c15 3543
 32 6e81eb7023357179 2810
 33 d4948063cb0c3dd6 2880
-34 d9ca8340714a4dfc 2871
-35 f3383726e2999d79 5812
-36 a8003203c1db010f 3079
-37 e4329dd204101304 2598
+34 07db031e23a54e9c 2939
+35 8c65fa074e1f34d7 6202
+36 d64550e59f8c5510 3125
+37 5f15001b1a99d8ec 3252
 38 b05c68f88fa9ec92 3767
 39 9d1c62603022ade9 3081
-40 d2d7cfb0fd3f4361 3521
-41 e0e37a08173b02f1 5310
+40 053ff4c134875d83 4123
+41 fd8df5a26be918de 5338
 42 589eabfde15e5d0d 2527
 43 43193df66fd514e8 2121
 44 c8423b1439362eab 2888
@@ -9378,11 +9583,11 @@ exports[`tickWorkers golden master > seeded random worlds 1`] = `
 46 df36714f7a70fbcd 2809
 47 a942550ff322fa87 1928
 48 aeca1fc6e905ecab 3345
-49 939245d4b1a2f535 2920
+49 9cf4c5f208f96155 3200
 50 785bea0e059bb61b 2494
-51 c8d08842ad959391 2038
+51 589e6a771dbfdd2c 2530
 52 55e2a0dc1da883c8 2468
-53 5305527024e7dbdd 3505
+53 e51babd67a6d08a8 4853
 54 888acb4d9e8c3770 7877
 55 93e913cbbc38ca73 2451
 56 f50e2805ef458b2e 2717
@@ -9391,7 +9596,7 @@ exports[`tickWorkers golden master > seeded random worlds 1`] = `
 59 95e072e7a973d82e 2135
 60 702e3a2b3308c418 4907
 61 0191195871ba9b2b 3138
-62 f5cf5d229f40d036 3443
+62 aa2fdfa7684361ae 4086
 63 f439d45b4599a14a 1874
 64 2f092f33a1520606 3029
 65 261c234aca343132 2733
@@ -9402,22 +9607,22 @@ exports[`tickWorkers golden master > seeded random worlds 1`] = `
 70 9ec69e0e7fd33b3c 6424
 71 85ff774bb06ad5df 2191
 72 17469c4d636bfd5d 3210
-73 9cf0a656eaa23eb9 4188
+73 89a26698d60bcd3e 4535
 74 9fa288c45eb21827 3778
 75 0b1f186bc22306c2 1817
 76 aa43d841eb07d5f1 2709
 77 9d39a961292a5915 2587
-78 9bb45080e64c91ce 2817
-79 7e135d3668ee90ea 6118
+78 cbcb739f6b14d78d 2845
+79 703ae4df1117c0f5 6146
 80 8feb6550a78101a6 2561
 81 97bf5aed8c1f6996 2334
 82 47d2cfb2bd85822f 5594
-83 72ce73d924404fe4 1937
-84 1e110932d6bac63b 2819
-85 0814240da07fec01 2320
+83 ecc9462cbdffae99 2361
+84 fd08400ef80494dc 4314
+85 1071b9382a18ceb7 2692
 86 0bcac06591ae4119 4132
 87 4f7670e3f859e2b0 2219
-88 4073778f1edc9e6b 3634
+88 b784211b2f77746d 4339
 89 0cf63843744150b8 2237
 90 1c20abd4bad8dc61 3100
 91 b592a6156428e693 2615
@@ -9427,47 +9632,47 @@ exports[`tickWorkers golden master > seeded random worlds 1`] = `
 95 a3be91a1522a6190 3395
 96 ed615fd75d835db8 2357
 97 ddc3687a34fc9987 2536
-98 b0a50927d3fa627f 2657
+98 475cd738f422e804 3259
 99 372c2591f9e04320 3224
 100 9361dd06121fd5a8 5482
-101 314fbede487e1b6c 3128
+101 eb4d5ec478ac255b 3305
 102 908b1757aad38c9c 3070
-103 92215ec195ef0cb6 4541
+103 3b5e815b65bca265 4957
 104 f2b961994cd8ba4d 3324
 105 aa1857510895c9f9 3386
 106 e63bd93f60e777be 4099
-107 f8187485e40703af 2069
+107 fea7fc6dbd67fa42 2674
 108 d7de3f665a633a84 2933
-109 770139f94cdfce31 2897
+109 f9289cd9967da3a9 2943
 110 6907064fb555e1ed 5143
 111 75843821fb644bdd 4010
 112 13ed8ee060e4efd3 3252
 113 7455bf84dc5cd730 3097
 114 de0a81c259523e55 2885
-115 0d08f85dce0e4e0a 3428
+115 705b25a3cb43c2a3 4239
 116 7d0393352d2bfa42 4588
 117 475e2201acc4060c 2396
-118 ccff99206fb546b9 2869
-119 e10d6ab387be6c27 2542
+118 07d3cc7025d1b535 3041
+119 94ae7739a1ef2b5c 2588
 120 21856b0bd108368a 3221
-121 dbef9eff04597685 3234
+121 d57febc04f844b3f 3923
 122 cae858acc84e2320 2596
 123 79a602115d49e7a1 2238
-124 7317958e4e4dfd96 2411
+124 d106aad7c75e0b4d 4053
 125 433794537c47cb29 2511
 126 772542cf30ebbb15 4321
 127 3e4d6a34d1fb24b4 3949
 128 03e22ae71344031b 2411
 129 594e031ee59cbcbd 2604
 130 30b8915cbc18878f 3493
-131 1c34b90027ce5ef9 4216
+131 5a72c9913e201a94 4959
 132 f364737b2cf95128 3322
 133 3f373843aa2ccade 2580
 134 ff14730d4d289708 3589
 135 4ede31d5a410cca1 3698
 136 034cc4c467f32b5d 4525
 137 7e56b74109e434a3 3145
-138 6db70c47d1d1f95c 3068
+138 0fbfeeda6304e998 5417
 139 68d900dc53eaf60b 2367
 140 6a565b512f739b93 2626
 141 045988ac34794209 2720
@@ -9475,26 +9680,26 @@ exports[`tickWorkers golden master > seeded random worlds 1`] = `
 143 5a23ef9078e87ad5 4372
 144 d2e770aaadc14ff5 2896
 145 0afdfaea3baefe08 4345
-146 76b528643ae367d5 2384
-147 0b2de7b527c3b70c 2268
+146 e8fdb010ad5b561a 4063
+147 9f4db4049d726ba7 3095
 148 fe012e31c9bbee60 4398
 149 64d6c2762ee5f59c 2885
-150 e60c43c53484fd91 3119
+150 e33a4b39a358b05f 3445
 151 b6e2c3b1688393dd 2264
-152 3527cc2124752fc8 3448
-153 15056f89cc18189f 3027
+152 52557322d0cd3e54 3976
+153 10c0b3e6266096cb 3420
 154 9bca020147a5c2c1 3230
 155 539f36e5c6bed030 2654
 156 63fbd7b7ccb61178 3276
-157 a3015570a6e703ad 3663
+157 fa0889df2bf446a1 3962
 158 ed615fd75d835db8 2357
 159 7d983283d50840af 2930
 160 73f22cc63dfadbb8 2534
 161 4b1d2fb9c8d41f18 1874
 162 fbd0f093317af180 4356
-163 6343df08682a15c9 3039
+163 deb08ebd39b66fb5 3752
 164 e80c8b8f59923104 3483
-165 e7820d4fde0dc7e0 3050
+165 94883fce3ca211ba 3096
 166 5b36e0a4b165056a 2605
 167 3a7febee7de7ce32 3184
 168 9ccf3ac9b2410ed5 3030
@@ -9503,32 +9708,32 @@ exports[`tickWorkers golden master > seeded random worlds 1`] = `
 171 a2a3a405baa1248f 2546
 172 6142d5b4641a29d5 2474
 173 7b7a70684f7fac7c 5574
-174 eb39c7c1a9acc98b 3833
+174 5511686457d3ba2c 4324
 175 3656d178f29e89c4 3660
 176 0f35a431a3a50d5c 8866
 177 7075184ad7303cac 2159
 178 2c00fff60d05a6ba 7285
 179 7c52e763aed70fe3 3047
-180 914b71cdb7f4bff1 2874
-181 2d1a8d088c7b4b62 2039
+180 d3632c59eaac4b7e 3715
+181 42f216652e28f637 2812
 182 cd46f54585766b61 3061
 183 311ac710a8924cdc 2380
 184 e6c2518be08cf1b7 3246
 185 b50d27cf85240024 2454
 186 ff2742e6d32c6d7a 3160
-187 53e801292e05f6f5 2688
-188 37558a801f62009f 2561
+187 9f9c26db530546c4 2734
+188 90f82db889ffe9b8 2589
 189 563121cf5b60c85d 2550
 190 36b228d3abb06f33 3125
-191 35cf03c036d306b9 2488
+191 a4cc4212246a3528 2716
 192 78b82e28d61fe988 3296
 193 721d00d93deef517 2113
-194 b54974e07bf94573 2761
+194 26e248dce2b8ac08 3845
 195 8183e5fb90465731 3279
 196 0248e796507b4d80 2345
 197 6234797cf6c97122 2060
 198 603bb95be6a86558 4390
-199 d85d3f1aa5328829 2966
+199 36240eed6ca30301 3646
 200 767ab75b2c5e8a5a 2899
 201 0f48a2cc72639594 2922
 202 df2fa9bb3a9dd7cb 5121
@@ -9536,30 +9741,30 @@ exports[`tickWorkers golden master > seeded random worlds 1`] = `
 204 1bf9f8bdcd0b9162 3294
 205 e0118e3f49d13b1e 4168
 206 3134e5597226461c 5190
-207 7789edebb70b1982 3899
-208 5ebd1fca6526f00f 4451
+207 aec4cde32d8d60c4 5022
+208 f93ee18e043d77fd 5509
 209 acfbacc2cdedba9c 3237
 210 f47d8bdc5aa31347 3646
 211 0374f2de424a602b 3444
-212 d7b0084cc6967212 4204
-213 071ed5a6252f0dca 3567
+212 aec6731d35d088fb 4488
+213 a0df6b949c2a66aa 6701
 214 0dca7d5f67e0b27e 3344
-215 05d7ca9f20900701 2991
+215 8505ba33aea8ffbb 3059
 216 4ef7dc38ddd013e3 6538
-217 ea41f932cbf08f75 2859
-218 ca619689f2c48538 2967
+217 4c40e9b37771c5c7 2905
+218 b13e32f34d2a01e0 3013
 219 28ea72df4b160fe3 3065
 220 1d7e27eff7fef594 3921
 221 32cb5f7f5b28fd27 2664
 222 4d4f5bfd0dc764aa 4247
 223 ff633a3500f6edc1 3747
-224 9b580741bc4e670d 2588
+224 cecc944096f4c122 3360
 225 04b75dab3dc14b02 1976
-226 f2b0ff044cfff414 4265
-227 6f61d865b7323f04 2776
+226 d4d2f53457d480b6 4436
+227 2d2f229ae2af88fb 3255
 228 fb3c18caeb0456b3 3880
 229 2c14ab56ac400687 3103
-230 6162b2255508f0ee 3724
+230 404b0bc8304fe1e0 4442
 231 a339ae10132c5d5b 2003
 232 63737e5665d4db5b 3060
 233 365344f70dcbb988 2109
@@ -9573,67 +9778,67 @@ exports[`tickWorkers golden master > seeded random worlds 1`] = `
 241 1ae85c0ccad1c85f 3158
 242 c5328924ef5f6d75 3500
 243 d307411d1b0b41a5 2355
-244 d6336b5c48b2acf5 5509
+244 77240ba9ad027e39 6700
 245 ff8456a827e24dae 5288
 246 3a6d846c2b62e0d5 4867
 247 ab62121d85592c75 3548
 248 0b9482b93780dc73 3603
-249 1335412f1af9ca5d 1976
+249 31f2b561639269ce 2036
 250 eaa32a3e8d1e52c2 3672
-251 10619bce67d3137d 2822
+251 05656f430c722295 3226
 252 3231a703e6842348 3119
 253 0e49fcbbe1ad5404 2554
 254 7eaae0e14e1b165b 4687
 255 07e95a5ef8aee8cb 3133
 256 3f7943224b133774 2636
-257 adc45bd6ce7f19ea 2705
-258 b1170417b09b7a0b 3337
+257 cff322f3379459cc 3196
+258 4242c974d2a86a0c 4163
 259 49a8938d3284b326 1967
 260 e1c4914c10eba241 2804
-261 7e0f936c07e920ea 2834
+261 2b9dea52d7cd10d0 3317
 262 1a2bcc885aa9c078 2983
 263 3eb01447db03e69c 3554
-264 e2939242c1c64583 3172
+264 b2b205e60b38012e 3988
 265 1305ff3386aca2f0 2351
 266 6604172a8d81ae6a 4529
-267 04db131a1353a42d 2371
-268 623e220149a33301 2811
+267 edcdbf172c976833 2534
+268 6f18b1bf724c0cab 3464
 269 c925b22381f32800 2504
 270 361bf94bf1aa1d9f 3454
-271 89ecc7daa8f4409e 2969
-272 495f55346ce57751 3067
+271 383551af1504766c 3553
+272 a5c2bb2d2a40e1f6 3614
 273 77731082c18c4436 2485
 274 61f15098d85e09f3 6193
 275 3f9029d6180a820f 2323
 276 51c747431fef97f4 2792
 277 33c12059ece95b31 2851
 278 e5d8331ce7bfd372 2566
-279 90218316499f6234 2994
+279 19f453554ac47f68 3375
 280 60c3cf011d5503cc 3250
 281 deb4bf2ba34dc1ce 2678
 282 60a6f70e39a54c23 3858
-283 1335412f1af9ca5d 1976
-284 8b77e7dbd22ae7e6 3590
+283 3f071204f57893fd 2517
+284 5b8a7d57513e4d4c 4251
 285 68889aa3af69b0b7 6456
-286 c710bf0876e8ac87 3731
-287 116e4a79c348fe0e 3112
+286 899c02e80b45b503 4504
+287 dbc0c907ca794a32 3840
 288 9d09fb8d4279c28a 3963
-289 b7a50b24649a01f1 2151
+289 477dbb450ee1c6ab 2943
 290 79c458eaff0168ef 2745
 291 c6b87c9b57051a65 2291
 292 7bf381a9a59532cd 2447
 293 28be8d7190c3ba44 2030
 294 95b7a312abeed71c 2769
 295 9e738e5e6fe97701 3167
-296 6383deae2ba7a33d 2833
+296 cef2f532e1996e2a 2866
 297 0fbaa14bf2437aa8 2188
 298 16a0941722604dcc 3668
 299 5b5fad3e1e246b7f 3862
 300 03e22ae71344031b 2411
 301 033a2b985c4914f5 2219
 302 82236dfa0e45156b 3709
-303 e9268372f551507e 3056
-304 9e05f61dd7b88ec3 4219
+303 7de8d1c415ca6883 3661
+304 fd04156edb85f9d4 4895
 305 85b5c9cff01a9601 4848
 306 42a6e1bc39b0e9da 2651
 307 0dbc1af2d796841e 3981
@@ -9644,42 +9849,42 @@ exports[`tickWorkers golden master > seeded random worlds 1`] = `
 312 2a4b47bfb2d4369e 2789
 313 35a682303b2a8897 6951
 314 b99b06fd768526f3 3490
-315 a0a90109017f0552 5583
+315 1fa9ea5891b9f93f 6006
 316 94eb77e73d5eafe3 3997
 317 7c0b33bc9e6d4253 2112
-318 472c79a2c4e2184a 5008
-319 28e5543322025a21 3517
-320 cce6da7f1896e31f 2433
+318 303e27e88a6e2b89 5036
+319 b003fa484f9782e6 3545
+320 d8b70919a37a3cd6 3498
 321 4c636c56c1ecb8c0 2938
 322 6b42eac2ba3146cf 3437
 323 33018787be3b6d5e 2897
-324 0c7cd4a00d6a4b88 2406
-325 5077be19a5512a13 3921
+324 1de8625b7ce1f656 2943
+325 8043fa45add73d5a 3967
 326 0cea36c8c897bef2 5070
 327 572cb499149d8bb5 2997
-328 438b3ef8c4ae3344 2715
+328 a8869fbde64d5761 3105
 329 67feb29120b36081 3330
 330 c4d1cae42b1a7d54 3592
-331 ba91f77c556d1e06 2306
+331 8e43aca91b883668 2623
 332 4cc944864d47d53f 2656
 333 888e8898c6725409 2044
 334 10bc60bad34117a2 3542
 335 93d57a8394fb3acd 1934
 336 851592dc79e89b7c 2663
-337 288e749ee56123ad 2142
+337 fbee4210bbb59070 2196
 338 8c05c404075e8fce 3306
 339 bca26baa0109c011 2132
 340 eaaabf37c74a17b4 2454
-341 0229e74721d32910 3494
+341 4bb30700d3b873cc 6497
 342 a86181bafa979695 4119
 343 5afc01dc223bcc25 2123
-344 e083c82cbb04548a 6504
+344 8f4ca744aa91fd7d 6537
 345 503b4640190a3631 2543
 346 341a8c5394796c4c 4664
-347 65aec2afa2711a93 2785
+347 c428908ad7214227 4585
 348 3ffafe0aac0c2eae 2805
 349 666c757d1bf3e71b 2908
-350 84f9617bb6229416 5942
+350 52f49a6ccf2a5177 6849
 351 9d23c0ab9981307d 2778
 352 ebff6464b794cdde 3497
 353 c170d65a6d519ec8 2606
@@ -9687,12 +9892,12 @@ exports[`tickWorkers golden master > seeded random worlds 1`] = `
 355 f439d45b4599a14a 1874
 356 c215f41130e340eb 2255
 357 57621d66e3954f93 3430
-358 72361d22a4194716 4399
+358 64c792abf596fe85 5003
 359 23321721e01d96f6 2655
 360 c57e8949f79bd154 3195
 361 63aeaec4a35a6da5 2739
 362 dd5b4f43827a6276 3461
-363 d16661738c0661bb 2521
+363 d97c1c264d0aa0d9 2567
 364 fdaea5f5542de3c3 2903
 365 e781758e9e218f0c 3589
 366 39ce6d41d293cd4a 3797
@@ -9703,19 +9908,19 @@ exports[`tickWorkers golden master > seeded random worlds 1`] = `
 371 8df89bf984c02953 2945
 372 b08239b52cca3f81 2770
 373 8142a7e4f0c7233b 2719
-374 080f93a72c22fd26 3319
+374 c4144be41a579c58 3484
 375 aaad65fcf8950baf 2159
 376 07b142845313db81 4380
 377 dbd812d244ad7332 3112
 378 c6b8dfcbaff0d0c0 4860
-379 1f6bd9e4da8edcc6 1976
+379 3bcd40d32cbc208e 2610
 380 0fdc0227e8a7ffc1 3644
 381 9ee24a0d9bb534a4 3113
 382 fcf124f94447c183 2399
 383 a77d934cee457d19 3364
 384 9e7995cb675834cb 5407
 385 8062cd8fdaabde31 2642
-386 05d93bfe5b44dbcb 3297
+386 e5b73218e54097a1 3325
 387 85fcf81ab8c1fc02 1928
 388 67269983a923b041 3370
 389 4794a65d2089bd79 3357
@@ -9727,10 +9932,10 @@ exports[`tickWorkers golden master > seeded random worlds 1`] = `
 395 52d209636cdd4438 2903
 396 3ecf0633990ddbdc 4271
 397 8a06a5943fbdc16a 2787
-398 8bd94ba31175135e 4361
+398 5a0065c196e1471c 4394
 399 895d9d19404bd5b0 2389
 400 8acf5e355f9a5e13 3324
-401 f06b93f90a5b1b0e 3533
+401 b87e2b0f1ceaeec2 4409
 402 f886afcba6d06c95 3443
 403 0e672c9c00bd676a 2467
 404 9750e78f24bf85fd 4053
@@ -9744,15 +9949,15 @@ exports[`tickWorkers golden master > seeded random worlds 1`] = `
 412 3592d2f14f2d5d04 4517
 413 ba75a1b1a984de85 2460
 414 c2ef6a34a740a8d9 2243
-415 541efd993e7948c8 3889
+415 e18444a93a1a9083 4060
 416 abbc3dc66d98c89d 2255
 417 59122db7c2f8de6d 2660
-418 bb82bc0675a28972 2593
-419 a1147d603e646767 2816
-420 8f40ffc166e1b67c 2684
-421 fb12ea2d7968f7cc 3623
+418 43727577df088a72 2882
+419 ef833356e9b2139d 2849
+420 5c0baa2554027c84 2717
+421 71c1f86e1dd17ac3 4301
 422 e5bd0ccd36c4ab7e 2497
-423 834a3a0b77a11368 3513
+423 2957ed6c6e8b84fe 3996
 424 edb56a07fe8a4f70 2925
 425 43cd73848558123a 3877
 426 d3f7eb63df781aa0 4683
@@ -9760,30 +9965,30 @@ exports[`tickWorkers golden master > seeded random worlds 1`] = `
 428 ce50f74db7dbe325 3117
 429 0e38ed632929b5c1 2797
 430 ea4e1f9d67f2b686 2526
-431 9c71e6446cff393b 2288
+431 54e0c91b88a659ef 2317
 432 e2a44abe8a51bb56 3775
 433 82934f09cebe47e2 2594
-434 35cbac8ca379c79b 2345
+434 9901391e07d29add 2391
 435 0487992747237ee1 4704
 436 79ffb9c6565841eb 2813
 437 a942550ff322fa87 1928
 438 610e0133ba9f650b 3114
-439 f94583378440f5c7 1901
+439 d31cd592f1aab1af 1934
 440 0f4c57e0905a9877 3790
-441 6d3c711d5ca546e7 3856
+441 f8ca685c04c69d1a 3910
 442 f9ac39019268f4b6 2345
 443 fa306c7c3c18a9a3 3847
 444 b2b0e0ccf358ae33 3482
-445 b3b5151bbdc9c8bf 2322
+445 34e83cecc7c76847 3313
 446 f1930bf3de95ac91 3353
-447 773a95984b0764ce 2499
-448 872b1ff76aaad290 2913
+447 37eb9dfe8243546a 3413
+448 4beebaa86843e467 3825
 449 7b115d69e6538ff8 3042
 450 c32bfa60c7110724 2733
 451 f70e3cb57c2071b9 3199
 452 d44e1393fae23bb4 2601
 453 f796513c8aa80859 3864
-454 a435908fb08a2880 3381
+454 13f57a82e1038171 3903
 455 19b72e0571ed06e8 2570
 456 82b475108c1294a2 4123
 457 35e5b77b496f38f9 2619
@@ -9795,27 +10000,27 @@ exports[`tickWorkers golden master > seeded random worlds 1`] = `
 463 ed4aaf4771e22005 2031
 464 5e7521d71451e05a 4033
 465 04b75dab3dc14b02 1976
-466 3290254b1590bb61 6544
+466 8eb84c12de30ff4e 6966
 467 0e23b64b05882741 2827
-468 77a458a7a7fc0fa5 3311
+468 1822a8d71e1a520d 3339
 469 28c45cee3e2b5ac5 2171
-470 c9b6ece08e898aee 2823
+470 bc1cc6e9696b2abd 3960
 471 d10f23470566b741 2069
 472 f4d3e641b0b55878 3065
-473 66a3b62a21476487 2970
+473 d2ac0ad1fd4d58c9 3497
 474 cef30eb324f9b022 2255
 475 f8fcf675420e710f 2121
 476 ee122040250ff301 3475
 477 ac0358f89f0817d2 2716
-478 2c11bb36befb733c 3966
+478 e63871500f9c44cb 4868
 479 a9cb9e2c68ebcbe1 2748
 480 5ceb5f2d9456851c 2738
 481 08051bfeffa3a07d 6720
 482 03e22ae71344031b 2411
-483 525aa6c76e9f2104 3291
+483 6c69342aeed35c03 3319
 484 4e7f4dc3541a82be 3321
 485 b1622866d1b2c481 2667
-486 814c83c4da8ac9a0 3505
+486 403374569f50cc9d 3538
 487 b1203186b4189172 1772
 488 51db5e87a012305e 3782
 489 c11c1a54421f8909 2036
@@ -9824,30 +10029,30 @@ exports[`tickWorkers golden master > seeded random worlds 1`] = `
 492 d1ded161f8cbdf2d 2141
 493 3181c4f1a7cc3d29 3542
 494 5441d3729e59e390 3630
-495 20ea1ebd0f1df6c1 4129
-496 ce6a56ab0bab765d 7504
+495 69db384f7eefb7b0 5264
+496 02aef90fe9760013 8623
 497 c1e944f12bbc7b29 2171
 498 fb784fe1e1a03d0d 5878
 499 0d65fa1632b78f04 2123
-500 051413e1955eedf8 3657
+500 77a05a5e37fca1b2 3685
 501 443d2b7dc67aa58a 2432
 502 60af3a2c33e1ba63 3266
 503 72df25ea48335bb6 2858
-504 440d44d3d7741d8f 3193
+504 6d45de3aa73a7f47 3239
 505 5852c0472a795722 2458
 506 a69b80a19d85a489 5448
 507 324784f45f9e7a81 1976
 508 b86df7b441e5f358 2798
 509 1f7ce35e67cfa6be 2737
 510 460e4305a0d5c0dd 2847
-511 1f6bd9e4da8edcc6 1976
+511 393219c5f107f0e8 2030
 512 ad27aec343f9d9bf 2934
 513 0afcc2344700b1d4 2465
-514 44fd9f375c9ae059 3061
+514 2504e9bffc19cfd7 4088
 515 cd51837bd5b595ab 2274
 516 5a15ab97449c974d 2726
-517 658e2d663eb12502 5835
-518 7ff33f68a45c46ba 4057
+517 aadc629660bc9853 5868
+518 8bd7acc512721a7f 4861
 519 3f4211fd678d79e6 1836
 520 45c91e0db2e7e291 3402
 521 a06d8dd588bde07b 2078
@@ -9856,27 +10061,27 @@ exports[`tickWorkers golden master > seeded random worlds 1`] = `
 524 26934e411e389bc8 2973
 525 7090772808d5b4f2 4820
 526 bb35ff492d033c37 2690
-527 e228583105309147 2021
-528 2841f39048b2cf5b 2703
+527 ba81349d55a35e88 2736
+528 08f240dc62e4abae 2731
 529 cbce520e684380dd 2258
 530 27e7e1b7838762ca 7446
 531 b8f9fc2caa71512d 2606
 532 cf50b8badb09a74a 2561
 533 3a19c472e6606cdf 2692
 534 f4d3abe44cb6c64c 2501
-535 55d1541ba4f84cb1 2338
+535 d261216e99d9efb0 2507
 536 7599881ab1ec6f0a 2742
-537 eb25528276dcbf39 2004
+537 0d9a4d5f238c8c70 2032
 538 e9683c4329756c42 2752
 539 f439d45b4599a14a 1874
 540 b7979aa9da4814a2 3234
 541 688a8a8cc5f0481e 3269
 542 62efae05b97cb6f3 3037
-543 477d7d9c5cfd27d5 3956
+543 0264b69e4a94b8f1 3984
 544 c31eaf9ecdc125d2 3952
 545 672d5d0836a91a15 3005
-546 2019014a9c66c4ef 3111
-547 71c54f98fb73d5d1 2443
+546 deb6f7260c86730b 3957
+547 6e720cdd4819f6db 3725
 548 0a3d7bb5c247cb76 2832
 549 e5ce4c5c650d7895 5864
 550 e1e0428ecb9d4481 3444
@@ -9897,20 +10102,20 @@ exports[`tickWorkers golden master > seeded random worlds 1`] = `
 565 a8e821f2d85da34c 3571
 566 cef30eb324f9b022 2255
 567 aa9afefe069913c7 4232
-568 517bd3dbc8864516 3941
-569 bb665390dcc8c012 2247
+568 894502068f36faad 5026
+569 e797db7fb9b4802d 2827
 570 b61d331b05cc6c77 2760
 571 e750700f48fbee7a 3701
-572 91d189c5c7f056de 2447
-573 16b64d8a789189a9 2412
+572 1776851f42e34d1a 2865
+573 32a2e1c0bcec7eff 3207
 574 fe5b0e938fd4ecf8 2759
 575 db546239eff2ac9c 3167
 576 c4db364c64d57b37 5342
 577 92828e21306a7d39 4721
 578 9bf39466a9736c6d 2929
 579 80a81be1b33bb513 3167
-580 f47d9470ec8083f6 4068
-581 cfdebbd7eded5448 3083
+580 17dee015c78577c8 4336
+581 f17db466bfd4b5eb 3405
 582 8f7d9b89879fa438 3707
 583 2976574640b44697 2507
 584 67ad5b41caecb4cf 2459
@@ -9926,8 +10131,8 @@ exports[`tickWorkers golden master > seeded random worlds 1`] = `
 594 817a4fc6dd8ce87a 3275
 595 9b53b61bfbb7faef 1772
 596 c5b675335eb558f0 2871
-597 1e83b8c8d18cd002 2525
-598 3e099b69c64953fd 2454
+597 481b5f389076d74c 2875
+598 7b6090f53d4b2cb4 3218
 599 aca26370b43e38ef 3455"
 `;
 
