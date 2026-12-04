@@ -39,6 +39,7 @@ function run(
         ...initial,
         [target]: { ...initial[target], [change.key]: source[change.key] },
       });
+      env.seed(change.key, source[change.key]);
     }
     call.run(hook.result.current, env.log);
     env.flush();
@@ -97,16 +98,21 @@ describe('useRTSHandlers golden master', () => {
     expect(handlerModule.SHOP_ITEMS).toMatchSnapshot();
     expect(handlerModule.FORMATION_OFFSETS_BY_MODE).toMatchSnapshot();
     const env = createEnv(WORLDS.rich!());
-    const hook = renderHandlers(env.props(WORLDS.rich!(), 0));
-    expect(Object.keys(hook.result.current)).toMatchSnapshot();
-    const first = hook.result.current;
-    hook.rerender(env.props(WORLDS.rich!(), 0));
-    expect(
-      Object.entries(hook.result.current)
-        .filter(([k, v]) => first[k as keyof typeof first] !== v)
-        .map(([k]) => k)
-    ).toMatchSnapshot('identities that change on an equal re-render');
-    env.restore();
+    try {
+      const initial = env.props(WORLDS.rich!(), 0);
+      const hook = renderHandlers(initial);
+      expect(Object.keys(hook.result.current)).toMatchSnapshot();
+      const first = hook.result.current;
+      hook.rerender({ ...initial });
+      expect(
+        Object.entries(hook.result.current)
+          .filter(([k, v]) => first[k as keyof typeof first] !== v)
+          .map(([k]) => k)
+      ).toMatchSnapshot('identities that change on an equal re-render');
+    } finally {
+      env.restore();
+      cleanup();
+    }
   });
 
   it.each(CALLS)('$name in the rich world', call => {

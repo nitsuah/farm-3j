@@ -116,7 +116,7 @@ exports[`useRTSHandlers golden master > buy battle_sword in the rich world 1`] =
 setResources@0(fn)
 addFloatingText@0 [6,6,"🗡️ Purchased!","#c084fc"]
 Snd.ability
-  apply setHeroItems: len 1->2 1:{"id":70,"itemId":"battle_sword"}
+  apply setHeroItems: len 2->3 2:{"id":70,"itemId":"battle_sword"}
   apply setResources: new{gold:4925}
 ref isDraggingRef=false
 ref buildingIdRef=40
@@ -140,7 +140,7 @@ exports[`useRTSHandlers golden master > buy boots_speed in the rich world 1`] = 
 setResources@0(fn)
 addFloatingText@0 [6,6,"👟 Purchased!","#c084fc"]
 Snd.ability
-  apply setHeroItems: len 1->2 1:{"id":70,"itemId":"boots_speed"}
+  apply setHeroItems: len 2->3 2:{"id":70,"itemId":"boots_speed"}
   apply setResources: new{gold:4925}
 ref isDraggingRef=false
 ref buildingIdRef=40
@@ -164,7 +164,7 @@ exports[`useRTSHandlers golden master > buy healing_potion in the rich world 1`]
 setResources@0(fn)
 addFloatingText@0 [6,6,"🧪 Purchased!","#c084fc"]
 Snd.ability
-  apply setHeroItems: len 1->2 1:{"id":70,"itemId":"healing_potion"}
+  apply setHeroItems: len 2->3 2:{"id":70,"itemId":"healing_potion"}
   apply setResources: new{gold:4925}
 ref isDraggingRef=false
 ref buildingIdRef=40
@@ -188,7 +188,7 @@ exports[`useRTSHandlers golden master > buy shield_pendant in the rich world 1`]
 setResources@0(fn)
 addFloatingText@0 [6,6,"🛡️ Purchased!","#c084fc"]
 Snd.ability
-  apply setHeroItems: len 1->2 1:{"id":70,"itemId":"shield_pendant"}
+  apply setHeroItems: len 2->3 2:{"id":70,"itemId":"shield_pendant"}
   apply setResources: new{gold:4925}
 ref isDraggingRef=false
 ref buildingIdRef=40
@@ -258,127 +258,127 @@ ref gatherTimeoutsRef={"2":801,"7":802}
 ref attackTimeoutsRef={"3":803}"
 `;
 
-exports[`useRTSHandlers golden master > closures after re-rendering addFloatingText from rich 1`] = `"rich cb236c105016 dragging 7f9fbac0cc97"`;
+exports[`useRTSHandlers golden master > closures after re-rendering addFloatingText from rich 1`] = `"rich 891f779c67e8 dragging 7f9fbac0cc97"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering barracksTech from cooldowns 1`] = `"rich 12ee55708bf2 dragging ba5fe5b61bd0"`;
+exports[`useRTSHandlers golden master > closures after re-rendering barracksTech from cooldowns 1`] = `"rich 9dd0bf03f39d dragging ba5fe5b61bd0"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering blacksmithUpgrades from cooldowns 1`] = `"rich 1b1c099353f8 dragging dba1bc04cb02"`;
+exports[`useRTSHandlers golden master > closures after re-rendering blacksmithUpgrades from cooldowns 1`] = `"rich 0fb6eb930049 dragging dba1bc04cb02"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering blacksmithUpgrades from rallyAndBuild 1`] = `"rich 181c886648e3 dragging e57f9f4be132"`;
+exports[`useRTSHandlers golden master > closures after re-rendering blacksmithUpgrades from rallyAndBuild 1`] = `"rich 41beb0c92b06 dragging 153aa394f8c5"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering buildMode from rallyAndBuild 1`] = `"rich acd66fc67c93 dragging d4f3d2804296"`;
+exports[`useRTSHandlers golden master > closures after re-rendering buildMode from rallyAndBuild 1`] = `"rich fcd07d3bcc0b dragging 2ac0dfac4901"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering earthquakeCooldown from cooldowns 1`] = `"rich fc5db5442620 dragging 6071fb190a7e"`;
+exports[`useRTSHandlers golden master > closures after re-rendering earthquakeCooldown from cooldowns 1`] = `"rich 27d263a35b52 dragging 6071fb190a7e"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering enemyBarnHp from poor 1`] = `"rich 65f3f7ef6946 dragging 060f72b1627e"`;
+exports[`useRTSHandlers golden master > closures after re-rendering enemyBarnHp from poor 1`] = `"rich 1691753fa24f dragging 060f72b1627e"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering farmhouse from cooldowns 1`] = `"rich 9db1153c43c8 dragging 3d9225188f3f"`;
+exports[`useRTSHandlers golden master > closures after re-rendering farmhouse from cooldowns 1`] = `"rich e8fadbff2046 dragging 3d9225188f3f"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering farmhouse from poor 1`] = `"rich 40ec4ab3f8ca dragging b94fca7af99d"`;
+exports[`useRTSHandlers golden master > closures after re-rendering farmhouse from poor 1`] = `"rich e6892e78b829 dragging 230f02f4887a"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering farmhouse from rallyAndBuild 1`] = `"rich aae6121c0b40 dragging 86104d12497c"`;
+exports[`useRTSHandlers golden master > closures after re-rendering farmhouse from rallyAndBuild 1`] = `"rich 4a8bc5920cad dragging daa6f496cf47"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering guardTowerResearched from cooldowns 1`] = `"rich 6d2e0c3f9956 dragging 9ab50795d78c"`;
+exports[`useRTSHandlers golden master > closures after re-rendering guardTowerResearched from cooldowns 1`] = `"rich 8c5c4ce1e862 dragging 9ab50795d78c"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering harvestBoonActive from boonActive 1`] = `"rich 14dc05efadd3 dragging c3fd5d654553"`;
+exports[`useRTSHandlers golden master > closures after re-rendering harvestBoonActive from boonActive 1`] = `"rich ac79ca37b162 dragging c3fd5d654553"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering harvestBoonCooldown from cooldowns 1`] = `"rich 14dc05efadd3 dragging c3fd5d654553"`;
+exports[`useRTSHandlers golden master > closures after re-rendering harvestBoonCooldown from cooldowns 1`] = `"rich ac79ca37b162 dragging c3fd5d654553"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering heroAbilityCooldown from cooldowns 1`] = `"rich bfea16551b30 dragging f08fbd519572"`;
+exports[`useRTSHandlers golden master > closures after re-rendering heroAbilityCooldown from cooldowns 1`] = `"rich 7c6310a65661 dragging f08fbd519572"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering heroItems from cooldowns 1`] = `"rich f4e9192cfea9 dragging 53b108294fd1"`;
+exports[`useRTSHandlers golden master > closures after re-rendering heroItems from cooldowns 1`] = `"rich 1df831759107 dragging 5e77d3143272"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering heroRecruited from cooldowns 1`] = `"rich e19f77e69735 dragging 4d7d2afc854d"`;
+exports[`useRTSHandlers golden master > closures after re-rendering heroRecruited from cooldowns 1`] = `"rich 6012ce9caf16 dragging 4d7d2afc854d"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering heroShoutCooldown from cooldowns 1`] = `"rich 0c7466d4db47 dragging cc85f3f89f66"`;
+exports[`useRTSHandlers golden master > closures after re-rendering heroShoutCooldown from cooldowns 1`] = `"rich e0ab5d31a59e dragging cc85f3f89f66"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering placedBuildings from poor 1`] = `"rich bb31bc30e664 dragging f4272138566f"`;
+exports[`useRTSHandlers golden master > closures after re-rendering placedBuildings from poor 1`] = `"rich fcf714135255 dragging f4272138566f"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering rallyPoint from rallyAndBuild 1`] = `"rich b54b451a19b6 dragging 3fbd9da55da4"`;
+exports[`useRTSHandlers golden master > closures after re-rendering rallyPoint from rallyAndBuild 1`] = `"rich 57dab1bc11b0 dragging 3fbd9da55da4"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering resources from poor 1`] = `"rich 54887f345a84 dragging 3ccc108c08e0"`;
+exports[`useRTSHandlers golden master > closures after re-rendering resources from poor 1`] = `"rich 053b99a6ec71 dragging d7633a7929b1"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setBarracksTech from rich 1`] = `"rich d23b46fc765a dragging 926cd349389d"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setBarracksTech from rich 1`] = `"rich bcf9b027d18d dragging 926cd349389d"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setBattleShoutUntil from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setBattleShoutUntil from rich 1`] = `"rich c2b2e15455c8 dragging bcffd386f4e1"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setBlacksmithUpgrades from rich 1`] = `"rich 58f30cde7197 dragging ef241b53e993"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setBlacksmithUpgrades from rich 1`] = `"rich 983905af6558 dragging ef241b53e993"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setBuildMode from rich 1`] = `"rich 12b31f3c3568 dragging c6bc1cc5024d"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setBuildMode from rich 1`] = `"rich bebc3a82ad2b dragging c6bc1cc5024d"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setDragBox from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setDragBox from rich 1`] = `"rich c2b2e15455c8 dragging bcffd386f4e1"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setDroppedItems from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setDroppedItems from rich 1`] = `"rich c2b2e15455c8 dragging bcffd386f4e1"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setEarthquakeCooldown from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setEarthquakeCooldown from rich 1`] = `"rich c2b2e15455c8 dragging bcffd386f4e1"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setEarthquakeEffect from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setEarthquakeEffect from rich 1`] = `"rich c2b2e15455c8 dragging bcffd386f4e1"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setEnemyGrunts from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setEnemyGrunts from rich 1`] = `"rich c2b2e15455c8 dragging bcffd386f4e1"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setEnemyNecromancers from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setEnemyNecromancers from rich 1`] = `"rich c2b2e15455c8 dragging bcffd386f4e1"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setEnemySappers from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setEnemySappers from rich 1`] = `"rich c2b2e15455c8 dragging bcffd386f4e1"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setEnemyShamans from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setEnemyShamans from rich 1`] = `"rich c2b2e15455c8 dragging bcffd386f4e1"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setEnemySiege from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setEnemySiege from rich 1`] = `"rich c2b2e15455c8 dragging bcffd386f4e1"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setEnemyTrolls from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setEnemyTrolls from rich 1`] = `"rich c2b2e15455c8 dragging bcffd386f4e1"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setEnemyWarchiefs from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setEnemyWarchiefs from rich 1`] = `"rich c2b2e15455c8 dragging bcffd386f4e1"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setEnemyWarlords from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setEnemyWarlords from rich 1`] = `"rich c2b2e15455c8 dragging bcffd386f4e1"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setEnemyWitchDoctors from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setEnemyWitchDoctors from rich 1`] = `"rich c2b2e15455c8 dragging bcffd386f4e1"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setFarmhouse from rich 1`] = `"rich bc8b0bcc6cb1 dragging 5adf13ad5dc9"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setFarmhouse from rich 1`] = `"rich 14762d7227e1 dragging 5adf13ad5dc9"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setGarrisoned from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setGarrisoned from rich 1`] = `"rich c2b2e15455c8 dragging bcffd386f4e1"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setGhostTile from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setGhostTile from rich 1`] = `"rich c2b2e15455c8 dragging bcffd386f4e1"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setGuardTowerResearched from rich 1`] = `"rich 4d60f20121e7 dragging 5656968088b8"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setGuardTowerResearched from rich 1`] = `"rich 6f9112d4d940 dragging 5656968088b8"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setHarvestBoonActive from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setHarvestBoonActive from rich 1`] = `"rich c2b2e15455c8 dragging bcffd386f4e1"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setHarvestBoonCooldown from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setHarvestBoonCooldown from rich 1`] = `"rich c2b2e15455c8 dragging bcffd386f4e1"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setHeroAbilityCooldown from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setHeroAbilityCooldown from rich 1`] = `"rich c2b2e15455c8 dragging bcffd386f4e1"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setHeroItems from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setHeroItems from rich 1`] = `"rich c2b2e15455c8 dragging bcffd386f4e1"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setHeroRecruited from rich 1`] = `"rich c28c0672c719 dragging 36b3aa3a5769"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setHeroRecruited from rich 1`] = `"rich 393d2add1f56 dragging 36b3aa3a5769"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setHeroShoutCooldown from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setHeroShoutCooldown from rich 1`] = `"rich c2b2e15455c8 dragging bcffd386f4e1"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setMoveRing from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setMoveRing from rich 1`] = `"rich c2b2e15455c8 dragging bcffd386f4e1"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setPatrolMode from rich 1`] = `"rich bfc65c3e0101 dragging 7da126f71084"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setPatrolMode from rich 1`] = `"rich 061ee8d0b458 dragging 7da126f71084"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setPlacedBuildings from rich 1`] = `"rich ec50032e972d dragging c04872400d5d"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setPlacedBuildings from rich 1`] = `"rich d06eb10fe12d dragging c04872400d5d"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setRallyPoint from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setRallyPoint from rich 1`] = `"rich c2b2e15455c8 dragging bcffd386f4e1"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setResources from rich 1`] = `"rich 1d58ec323864 dragging d20aa5bd9761"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setResources from rich 1`] = `"rich cf6110379e64 dragging d20aa5bd9761"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setSelectedType from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setSelectedType from rich 1`] = `"rich c2b2e15455c8 dragging bcffd386f4e1"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setTowerGarrison from rich 1`] = `"rich 54f06cbbfb66 dragging bcffd386f4e1"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setTowerGarrison from rich 1`] = `"rich c2b2e15455c8 dragging bcffd386f4e1"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setTrainingQueue from rich 1`] = `"rich 563a92c65666 dragging 2f601ecd2c8d"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setTrainingQueue from rich 1`] = `"rich 55d5fa430e73 dragging 2f601ecd2c8d"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setUpgrades from rich 1`] = `"rich fd753106d825 dragging 69e0e0877c35"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setUpgrades from rich 1`] = `"rich 0e3c8d654a32 dragging 69e0e0877c35"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering setWorkers from rich 1`] = `"rich 5894851e1ae1 dragging 25eb8f400a28"`;
+exports[`useRTSHandlers golden master > closures after re-rendering setWorkers from rich 1`] = `"rich 0639d7302e62 dragging 25eb8f400a28"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering trainingQueue from cooldowns 1`] = `"rich f7dd8fb476d7 dragging 1e978c5fbc39"`;
+exports[`useRTSHandlers golden master > closures after re-rendering trainingQueue from cooldowns 1`] = `"rich e6452417186c dragging 1e978c5fbc39"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering upgrades from cooldowns 1`] = `"rich 5ae72fbb6416 dragging 05e928600b22"`;
+exports[`useRTSHandlers golden master > closures after re-rendering upgrades from cooldowns 1`] = `"rich 569399b912fb dragging 05e928600b22"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering upgrades from rallyAndBuild 1`] = `"rich ef4a8987b61c dragging ac6c969b92b1"`;
+exports[`useRTSHandlers golden master > closures after re-rendering upgrades from rallyAndBuild 1`] = `"rich 7b3dc75b79ac dragging 07e1503c60e4"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering workers from nothingSelected 1`] = `"rich 47242b30ed17 dragging b25f81b5d8c5"`;
+exports[`useRTSHandlers golden master > closures after re-rendering workers from nothingSelected 1`] = `"rich 3027dcf8a400 dragging 4d2e477bf803"`;
 
 exports[`useRTSHandlers golden master > commandMove at edge in the rich world 1`] = `
 "Date.now
@@ -479,7 +479,7 @@ exports[`useRTSHandlers golden master > drop item 1 in the rich world 1`] = `
 "setDroppedItems@0(fn)
 setHeroItems@0(fn)
   apply setDroppedItems: len 0->1 0:{"id":70,"itemId":"battle_sword","x":6,"y":7}
-  apply setHeroItems: len 1->0 
+  apply setHeroItems: len 2->1 0:new{id:2,itemId:"healing_potion"}
 ref isDraggingRef=false
 ref buildingIdRef=40
 ref dropItemIdRef=71
@@ -492,7 +492,7 @@ exports[`useRTSHandlers golden master > drop item 2 in the rich world 1`] = `
 "setDroppedItems@0(fn)
 setHeroItems@0(fn)
   apply setDroppedItems: len 0->1 0:{"id":70,"itemId":"healing_potion","x":6,"y":7}
-  apply setHeroItems: len 1->1 
+  apply setHeroItems: len 2->1 
 ref isDraggingRef=false
 ref buildingIdRef=40
 ref dropItemIdRef=71
@@ -569,20 +569,20 @@ harvest boon 5545759cb844
 earthquake fc3a39963ec3
 swordsman charge f9b8f17a000d
 cavalry sprint 3d36b1cca1d1
-buy boots_speed 93e0a7dee649
+buy boots_speed 8d59c374cafe
 buy boots_speed unaffordable 5545759cb844
-buy battle_sword e3f01acbb493
+buy battle_sword 074ae9747c49
 buy battle_sword unaffordable 5545759cb844
-buy shield_pendant b1813e4887bf
+buy shield_pendant 78b3e8cdb84f
 buy shield_pendant unaffordable 5545759cb844
-buy healing_potion d6b6dd09025f
+buy healing_potion 2f172d9c0a5d
 buy healing_potion unaffordable 5545759cb844
 buy tome_xp f0ee1c7c7e3a
 buy tome_xp unaffordable 5545759cb844
-drop item 1 072d4623f0db
-drop item 2 9d96768b48a3
+drop item 1 7e8dc374f2ae
+drop item 2 7c9b2080017c
 drop item 9 5545759cb844
-use potion 08ca4e7cb0d9
+use potion 43346a5c7cf8
 farmhouse build 554fdf6e1e53
 farmhouse upgrade 554fdf6e1e53
 farmhouse train dadc0f2a954d
@@ -700,13 +700,13 @@ harvest boon 5545759cb844
 earthquake 5545759cb844
 swordsman charge f9b8f17a000d
 cavalry sprint 3d36b1cca1d1
-buy boots_speed 93e0a7dee649
+buy boots_speed 8d59c374cafe
 buy boots_speed unaffordable 5545759cb844
-buy battle_sword e3f01acbb493
+buy battle_sword 074ae9747c49
 buy battle_sword unaffordable 5545759cb844
-buy shield_pendant b1813e4887bf
+buy shield_pendant 78b3e8cdb84f
 buy shield_pendant unaffordable 5545759cb844
-buy healing_potion d6b6dd09025f
+buy healing_potion 2f172d9c0a5d
 buy healing_potion unaffordable 5545759cb844
 buy tome_xp f0ee1c7c7e3a
 buy tome_xp unaffordable 5545759cb844
@@ -962,20 +962,20 @@ harvest boon 3a6d8fcba49a
 earthquake 5545759cb844
 swordsman charge f9b8f17a000d
 cavalry sprint 3d36b1cca1d1
-buy boots_speed 93e0a7dee649
+buy boots_speed 8d59c374cafe
 buy boots_speed unaffordable 5545759cb844
-buy battle_sword e3f01acbb493
+buy battle_sword 074ae9747c49
 buy battle_sword unaffordable 5545759cb844
-buy shield_pendant b1813e4887bf
+buy shield_pendant 78b3e8cdb84f
 buy shield_pendant unaffordable 5545759cb844
-buy healing_potion d6b6dd09025f
+buy healing_potion 2f172d9c0a5d
 buy healing_potion unaffordable 5545759cb844
 buy tome_xp 61d8025c16dc
 buy tome_xp unaffordable 5545759cb844
-drop item 1 072d4623f0db
-drop item 2 9d96768b48a3
+drop item 1 7e8dc374f2ae
+drop item 2 7c9b2080017c
 drop item 9 5545759cb844
-use potion 77199da5caed
+use potion 55dce1cde57c
 farmhouse build 554fdf6e1e53
 farmhouse upgrade 554fdf6e1e53
 farmhouse train dadc0f2a954d
@@ -1093,13 +1093,13 @@ harvest boon 1b27f6732eca
 earthquake 1b27f6732eca
 swordsman charge 1b27f6732eca
 cavalry sprint a7215cc15713
-buy boots_speed ce140dd2cea0
+buy boots_speed 0bbd99f85b2f
 buy boots_speed unaffordable 1b27f6732eca
-buy battle_sword d87b1302e74e
+buy battle_sword 3eb8eba723ef
 buy battle_sword unaffordable 1b27f6732eca
-buy shield_pendant 3d53a67f4236
+buy shield_pendant a72e611c62cb
 buy shield_pendant unaffordable 1b27f6732eca
-buy healing_potion 39f25a9e6dc6
+buy healing_potion b7546c3a4baa
 buy healing_potion unaffordable 1b27f6732eca
 buy tome_xp b5a0827c9ac9
 buy tome_xp unaffordable 1b27f6732eca
@@ -1224,20 +1224,20 @@ harvest boon 3a6d8fcba49a
 earthquake fc3a39963ec3
 swordsman charge 5545759cb844
 cavalry sprint 5545759cb844
-buy boots_speed 93e0a7dee649
+buy boots_speed 8d59c374cafe
 buy boots_speed unaffordable 5545759cb844
-buy battle_sword e3f01acbb493
+buy battle_sword 074ae9747c49
 buy battle_sword unaffordable 5545759cb844
-buy shield_pendant b1813e4887bf
+buy shield_pendant 78b3e8cdb84f
 buy shield_pendant unaffordable 5545759cb844
-buy healing_potion d6b6dd09025f
+buy healing_potion 2f172d9c0a5d
 buy healing_potion unaffordable 5545759cb844
 buy tome_xp f0ee1c7c7e3a
 buy tome_xp unaffordable 5545759cb844
-drop item 1 072d4623f0db
-drop item 2 9d96768b48a3
+drop item 1 7e8dc374f2ae
+drop item 2 7c9b2080017c
 drop item 9 5545759cb844
-use potion 08ca4e7cb0d9
+use potion 43346a5c7cf8
 farmhouse build 554fdf6e1e53
 farmhouse upgrade 554fdf6e1e53
 farmhouse train dadc0f2a954d
@@ -1355,20 +1355,20 @@ harvest boon 3a6d8fcba49a
 earthquake fc3a39963ec3
 swordsman charge f9b8f17a000d
 cavalry sprint 3d36b1cca1d1
-buy boots_speed 93e0a7dee649
+buy boots_speed 8d59c374cafe
 buy boots_speed unaffordable 5545759cb844
-buy battle_sword e3f01acbb493
+buy battle_sword 074ae9747c49
 buy battle_sword unaffordable 5545759cb844
-buy shield_pendant b1813e4887bf
+buy shield_pendant 78b3e8cdb84f
 buy shield_pendant unaffordable 5545759cb844
-buy healing_potion d6b6dd09025f
+buy healing_potion 2f172d9c0a5d
 buy healing_potion unaffordable 5545759cb844
 buy tome_xp f0ee1c7c7e3a
 buy tome_xp unaffordable 5545759cb844
-drop item 1 072d4623f0db
-drop item 2 9d96768b48a3
+drop item 1 7e8dc374f2ae
+drop item 2 7c9b2080017c
 drop item 9 5545759cb844
-use potion 08ca4e7cb0d9
+use potion 43346a5c7cf8
 farmhouse build 554fdf6e1e53
 farmhouse upgrade 554fdf6e1e53
 farmhouse train dadc0f2a954d
@@ -1496,10 +1496,10 @@ buy healing_potion 5545759cb844
 buy healing_potion unaffordable 5545759cb844
 buy tome_xp 5545759cb844
 buy tome_xp unaffordable 5545759cb844
-drop item 1 072d4623f0db
-drop item 2 9d96768b48a3
+drop item 1 7e8dc374f2ae
+drop item 2 7c9b2080017c
 drop item 9 5545759cb844
-use potion 08ca4e7cb0d9
+use potion 43346a5c7cf8
 farmhouse build 5545759cb844
 farmhouse upgrade 5545759cb844
 farmhouse train 5545759cb844
@@ -1617,20 +1617,20 @@ harvest boon f5b47c2abda2
 earthquake 8916e9c1a3f0
 swordsman charge 993e0f042f0a
 cavalry sprint 1ef0cd56151b
-buy boots_speed 07f810417436
+buy boots_speed 21457284ae62
 buy boots_speed unaffordable cd376b40cea5
-buy battle_sword ccad32047b4f
+buy battle_sword 7533871d08c8
 buy battle_sword unaffordable cd376b40cea5
-buy shield_pendant 3717bf1a8d8c
+buy shield_pendant f0cce7c95b24
 buy shield_pendant unaffordable cd376b40cea5
-buy healing_potion e7e07e91fb64
+buy healing_potion 93cddf529eaa
 buy healing_potion unaffordable cd376b40cea5
 buy tome_xp 691c90a3232a
 buy tome_xp unaffordable cd376b40cea5
-drop item 1 bde82de6b599
-drop item 2 2f483373cc34
+drop item 1 8555eb66df3e
+drop item 2 b8d94f0a20c6
 drop item 9 cd376b40cea5
-use potion 02212675c9e6
+use potion d6cc8b9451cd
 farmhouse build d34ea567f41f
 farmhouse upgrade d34ea567f41f
 farmhouse train 8445169599fc
@@ -1748,20 +1748,20 @@ harvest boon 3a6d8fcba49a
 earthquake fc3a39963ec3
 swordsman charge f9b8f17a000d
 cavalry sprint 3d36b1cca1d1
-buy boots_speed 93e0a7dee649
+buy boots_speed 8d59c374cafe
 buy boots_speed unaffordable 5545759cb844
-buy battle_sword e3f01acbb493
+buy battle_sword 074ae9747c49
 buy battle_sword unaffordable 5545759cb844
-buy shield_pendant b1813e4887bf
+buy shield_pendant 78b3e8cdb84f
 buy shield_pendant unaffordable 5545759cb844
-buy healing_potion d6b6dd09025f
+buy healing_potion 2f172d9c0a5d
 buy healing_potion unaffordable 5545759cb844
 buy tome_xp f0ee1c7c7e3a
 buy tome_xp unaffordable 5545759cb844
-drop item 1 072d4623f0db
-drop item 2 9d96768b48a3
+drop item 1 7e8dc374f2ae
+drop item 2 7c9b2080017c
 drop item 9 5545759cb844
-use potion 08ca4e7cb0d9
+use potion 43346a5c7cf8
 farmhouse build 554fdf6e1e53
 farmhouse upgrade 554fdf6e1e53
 farmhouse train dadc0f2a954d
@@ -2758,23 +2758,9 @@ ref attackTimeoutsRef={"3":803}"
 
 exports[`useRTSHandlers golden master > keeps the module exports and returned keys > identities that change on an equal re-render 1`] = `
 [
-  "commandMove",
-  "isTileOccupied",
-  "handleSvgMouseUp",
-  "handleTowerGarrison",
-  "handleHeroAbility",
-  "handleBattleShout",
-  "handleHarvestBoon",
-  "handleBuyItem",
-  "handleDropItem",
-  "handleUsePotion",
-  "handleEarthquake",
-  "handleSwordsmanCharge",
-  "handleCavalrySprint",
   "handleFarmhouseAction",
   "handleWorkerCommand",
   "handleResearch",
-  "handleAssistConstruction",
   "handleAttackEnemyBarn",
   "handleAttackEnemyTower",
   "handleAttackEnemyWall",
@@ -3331,7 +3317,7 @@ setHeroItems@0(fn)
 addFloatingText@0 [6,6,"🧪 +75 HP","#4ade80"]
 Snd.ability
   apply setWorkers: len 8->8 0:new{hp:135}
-  apply setHeroItems: len 1->1 
+  apply setHeroItems: len 2->1 
 ref isDraggingRef=false
 ref buildingIdRef=40
 ref dropItemIdRef=70

@@ -129,7 +129,10 @@ const rich = (): WorldData => ({
     towerGarrisonRef: {},
     gatherTimeoutsRef: { 2: 801, 7: 802 },
     attackTimeoutsRef: { 3: 803 },
-    heroItemsRef: [{ id: 1, itemId: 'battle_sword' }],
+    heroItemsRef: [
+      { id: 1, itemId: 'battle_sword' },
+      { id: 2, itemId: 'healing_potion' },
+    ],
     enemyGruntsRef: enemies(7, 7),
     enemyShamansRef: enemies(5, 6),
     enemyTrollsRef: enemies(6, 5),
@@ -270,6 +273,7 @@ export interface Env {
   refs: Record<string, { current: unknown }>;
   dump: () => void;
   restore: () => void;
+  seed: (key: string, value: unknown) => void;
 }
 
 export interface HookProps {
@@ -411,7 +415,7 @@ export function createEnv(data: WorldData): Env {
   const state: Record<string, unknown> = {};
   const boxFor = (name: string) => {
     const key = name.slice(3);
-    const refName = {
+    const refNames: Record<string, string> = {
       Workers: 'workersRef',
       EnemyGrunts: 'enemyGruntsRef',
       EnemyShamans: 'enemyShamansRef',
@@ -421,7 +425,8 @@ export function createEnv(data: WorldData): Env {
       Garrisoned: 'garrisonedRef',
       HeroItems: 'heroItemsRef',
       TowerGarrison: 'towerGarrisonRef',
-    }[key];
+    };
+    const refName = refNames[key];
     if (refName) return refs[refName]!;
     const prop = key[0]!.toLowerCase() + key.slice(1);
     if (!(prop in state))
@@ -480,6 +485,11 @@ export function createEnv(data: WorldData): Env {
     log,
     refs,
     props,
+    seed: (key: string, value: unknown) => {
+      const name = `set${key[0]!.toUpperCase()}${key.slice(1)}`;
+      if (SETTER_KEYS.includes(name))
+        boxFor(name).current = structuredClone(value);
+    },
     flush: () => {
       let job = queue.shift();
       while (job) {
