@@ -68,6 +68,8 @@ export function encode(value: unknown): string {
   return (
     JSON.stringify(value, (_key, v: unknown) => {
       if (typeof v === 'function') return 'fn';
+      if (typeof Element !== 'undefined' && v instanceof Element)
+        return `<${v.tagName}>`;
       if (v instanceof Set) return { set: [...v] };
       if (v instanceof Map) return { map: [...v] };
       if (v === undefined) return 'undefined';
