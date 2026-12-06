@@ -1,6 +1,9 @@
 import { type GalleryItem } from './gallery';
 
-export function generateGalleryItemJsonLd(item: GalleryItem, siteUrl: string): object {
+export function generateGalleryItemJsonLd(
+  item: GalleryItem,
+  siteUrl: string
+): object {
   const baseUrl = siteUrl.replace(/\/$/, '');
   const itemUrl = `${baseUrl}/gallery/${item.slug}`;
   const imageUrl = item.coverImage
