@@ -7,7 +7,7 @@ export function generateGalleryItemJsonLd(
   const baseUrl = siteUrl.replace(/\/$/, '');
   const itemUrl = `${baseUrl}/gallery/${item.slug}`;
   const imageUrl = item.coverImage
-    ? item.coverImage.startsWith('http')
+    ? /^https?:\/\//.test(item.coverImage)
       ? item.coverImage
       : new URL(item.coverImage, baseUrl + '/').href
     : undefined;

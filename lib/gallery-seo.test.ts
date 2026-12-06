@@ -131,4 +131,24 @@ describe('generateGalleryItemJsonLd', () => {
       })
     );
   });
+
+  it('resolves relative http- prefixed filename against site URL', () => {
+    const item: GalleryItem = {
+      ...baseItem,
+      slug: 'http-banner',
+      title: 'HTTP Banner',
+      date: '2024-01-19',
+      excerpt: 'HTTP banner test.',
+      content: 'Full content http banner.',
+      tags: ['test'],
+      coverImage: 'http-banner.png',
+    };
+    const result = generateGalleryItemJsonLd(item, 'https://example.com');
+    expect(result).toEqual(
+      expect.objectContaining({
+        contentUrl: 'https://example.com/http-banner.png',
+        image: 'https://example.com/http-banner.png',
+      })
+    );
+  });
 });
