@@ -123,7 +123,7 @@ export function useCombatResolution(ctx: RTSGameContext): (dt: number) => void {
             `${data?.emoji} ${data?.name}!`,
             '#c084fc'
           );
-        } else {
+        } else if (heroItemsRef.current.length >= HERO_MAX_ITEMS) {
           // Inventory full: the item stays on the ground. Tell the player,
           // at most once per INVENTORY_FULL_NOTICE_MS.
           const noticeNow = Date.now();
@@ -137,6 +137,8 @@ export function useCombatResolution(ctx: RTSGameContext): (dt: number) => void {
               '#fbbf24'
             );
           }
+        } else {
+          // Unknown item (not in HERO_ITEM_DATA) - ignore silently
         }
       }
     }
