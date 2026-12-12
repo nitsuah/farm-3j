@@ -18,13 +18,10 @@ function fullInventoryCtx(
   ctx.droppedItemsRef.current = [
     makeDroppedItem({ id: 4, itemId, x: 5, y: 5 }),
   ];
-  ctx.heroItemsRef.current = Array.from(
-    { length: HERO_MAX_ITEMS },
-    (_, i) => ({
-      id: 100 + i,
-      itemId: 'boots_speed' as const,
-    })
-  );
+  ctx.heroItemsRef.current = Array.from({ length: HERO_MAX_ITEMS }, (_, i) => ({
+    id: 100 + i,
+    itemId: 'boots_speed' as const,
+  }));
   return ctx;
 }
 
