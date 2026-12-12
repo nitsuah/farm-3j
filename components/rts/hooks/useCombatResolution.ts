@@ -10,6 +10,13 @@ import {
 import { tileDist } from '../game/map';
 import type { RTSGameContext } from './context';
 
+// Minimum gap between "Inventory full" notices. The hero stays on the dropped
+// item's tile, so without a gap the notice would repeat every frame.
+const INVENTORY_FULL_NOTICE_MS = 2000;
+// Keyed by the (stable) heroItemsRef object, so it survives re-renders without
+// adding a field to RTSGameContext.
+const inventoryFullNoticeAt = new WeakMap<object, number>();
+
 // Returns a stable tick function called each rAF frame by useGameLoop.
 export function useCombatResolution(ctx: RTSGameContext): (dt: number) => void {
   const {
@@ -116,6 +123,22 @@ export function useCombatResolution(ctx: RTSGameContext): (dt: number) => void {
             `${data?.emoji} ${data?.name}!`,
             '#c084fc'
           );
+        } else if (heroItemsRef.current.length >= HERO_MAX_ITEMS) {
+          // Inventory full: the item stays on the ground. Tell the player,
+          // at most once per INVENTORY_FULL_NOTICE_MS.
+          const noticeNow = Date.now();
+          const lastNotice = inventoryFullNoticeAt.get(heroItemsRef) ?? 0;
+          if (noticeNow - lastNotice >= INVENTORY_FULL_NOTICE_MS) {
+            inventoryFullNoticeAt.set(heroItemsRef, noticeNow);
+            addFloatingText(
+              Math.round(heroForPickup.x),
+              Math.round(heroForPickup.y),
+              'Inventory full',
+              '#fbbf24'
+            );
+          }
+        } else {
+          // Unknown item (not in HERO_ITEM_DATA) - ignore silently
         }
       }
     }
