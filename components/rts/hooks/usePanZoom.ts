@@ -8,12 +8,52 @@ import {
   ZOOM_STEP,
 } from '../game/constants';
 
+import { useTouchInput } from './useTouchInput';
+
 // Pan, zoom, and screen-shake state + input handlers extracted from RTSMap.
 // Owns the SVG ref so the scroll-wheel effect can read getBoundingClientRect.
 export function usePanZoom() {
   const [zoom, setZoom] = useState(1);
   const [camera, setCamera] = useState({ x: 0, y: 0 });
   const [screenShake, setScreenShake] = useState(0);
+
+  const bounds = {
+    minX: -(GRID_SIZE * TILE_SIZE),
+    maxX: GRID_SIZE * TILE_SIZE,
+    minY: -200,
+    maxY: GRID_SIZE * TILE_SIZE,
+  };
+
+  const handlePan = useCallback(
+    (dx: number, dy: number) => {
+      setCamera((c) => ({
+        x: Math.max(bounds.minX, Math.min(bounds.maxX, c.x + dx)),
+        y: Math.max(bounds.minY, Math.min(bounds.maxY, c.y + dy)),
+      }));
+    },
+    []
+  );
+
+  const handlePinch = useCallback(
+    (scale: number, centerX: number, centerY: number) => {
+      setZoom((prev) => {
+        const next = Math.max(ZOOM_MIN, Math.min(ZOOM_MAX, prev * scale));
+        return next;
+      });
+    },
+    []
+  );
+
+  const handleCancel = useCallback(() => {
+    // Suppress selection/order on gesture cancel
+  }, []);
+
+  const touchInput = useTouchInput({
+    onPan: handlePan,
+    onPinch: handlePinch,
+    onCancel: handleCancel,
+  });
+
   const screenShakeTimerRef = useRef<number | null>(null);
   const triggerShake = useCallback((magnitude = 1) => {
     setScreenShake(magnitude);
@@ -226,5 +266,11 @@ export function usePanZoom() {
     screenShake,
     triggerShake,
     triggerShakeRef,
+    handleTouchStart: touchInput.handleTouchStart,
+    handleTouchMove: touchInput.handleTouchMove,
+    handleTouchEnd: touchInput.handleTouchEnd,
+    handleTouchCancel: touchInput.handleTouchCancel,
+    isTouching: touchInput.isTouching,
+    isGestureCancelled: touchInput.isGestureCancelled,
   };
 }

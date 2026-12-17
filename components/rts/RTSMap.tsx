@@ -173,6 +173,10 @@ const RTSMap: React.FC<{
     screenShake,
     triggerShake: _triggerShake,
     triggerShakeRef,
+    handleTouchStart,
+    handleTouchMove,
+    handleTouchEnd,
+    handleTouchCancel,
   } = usePanZoom();
   const [soundMuted, setSoundMutedState] = useState(getSoundMuted);
   const toggleMute = () => {
@@ -477,6 +481,9 @@ const RTSMap: React.FC<{
             placedBuildings,
             tiles,
             workers,
+            camera,
+            zoom,
+            setCamera,
           }}
         />
       )}
