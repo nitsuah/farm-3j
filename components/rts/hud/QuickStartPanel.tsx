@@ -1,15 +1,15 @@
 'use client';
 
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
 
 const SEEN_KEY = 'farm3j_quickstart_seen';
 
 const STEPS = [
-  'Goal: protect your barn and destroy the enemy barn.',
-  'Select a farmer, then right-click a resource to harvest it.',
-  'Build a Farmhouse, then a Barracks.',
-  'Train Swordsmen before the first wave or nightfall.',
-  'Controls: click to select, right-click to move or attack, WASD to pan, scroll to zoom, Space to pause.',
+  'Goal: protect barn destroy the enemy barn.',
+  'Select farmer, then right-click resource harvest it.',
+  'Build Farmhouse, Barracks.',
+  'Train Swordsmen before first wave nightfall.',
+  'Controls: click select, right-click move or attack, WASD pan, scroll zoom, Space pause.',
 ];
 
 interface QuickStartPanelProps {
@@ -24,8 +24,13 @@ export const QuickStartPanel: React.FC<QuickStartPanelProps> = ({
   onClose,
 }) => {
   const [open, setOpen] = useState(false);
+  const dialogRef = useRef<HTMLDivElement>(null);
+  const openerRef = useRef<HTMLButtonElement>(null);
+  const previouslyFocusedRef = useRef<HTMLElement | null>(null);
   const onOpenRef = useRef(onOpen);
+  const onCloseRef = useRef(onClose);
   onOpenRef.current = onOpen;
+  onCloseRef.current = onClose;
 
   useEffect(() => {
     let seen = false;
@@ -37,16 +42,63 @@ export const QuickStartPanel: React.FC<QuickStartPanelProps> = ({
     if (!seen) setOpen(true);
   }, []);
 
-  useEffect(() => {
+  useLayoutEffect(() => {
     if (!open) return;
     onOpenRef.current();
-    // Game hotkeys (including Space) must not act while the panel is up.
+    previouslyFocusedRef.current = document.activeElement as HTMLElement | null;
+
+    const focusableSelectors =
+      'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])';
+    const getFocusableElements = () =>
+      Array.from(
+        dialogRef.current?.querySelectorAll<HTMLElement>(focusableSelectors) ?? []
+      );
+
+    const focusFirst = () => {
+      const focusable = getFocusableElements();
+      if (focusable.length > 0 && focusable[0]) focusable[0].focus();
+    };
+
+    focusFirst();
+
     const block = (event: KeyboardEvent) => {
       event.stopImmediatePropagation();
-      // "Got it" is the only control, so Tab keeps focus on it.
-      if (event.key === 'Tab') event.preventDefault();
-      if (event.key === 'Escape') close();
+
+      if (event.key === 'Escape') {
+        close();
+        return;
+      }
+
+      if (event.key === 'Tab') {
+        const focusable = getFocusableElements();
+        if (focusable.length === 0) return;
+
+        const currentIndex = focusable.findIndex(
+          (el) => el === document.activeElement
+        );
+        if (currentIndex === -1) {
+          if (focusable[0]) {
+            focusable[0].focus();
+            event.preventDefault();
+          }
+          return;
+        }
+
+        if (event.shiftKey) {
+          const last = focusable[focusable.length - 1];
+          if (currentIndex === 0 && last) {
+            last.focus();
+            event.preventDefault();
+          }
+        } else {
+          if (currentIndex === focusable.length - 1 && focusable[0]) {
+            focusable[0].focus();
+            event.preventDefault();
+          }
+        }
+      }
     };
+
     window.addEventListener('keydown', block, true);
     return () => window.removeEventListener('keydown', block, true);
   }, [open]);
@@ -57,27 +109,32 @@ export const QuickStartPanel: React.FC<QuickStartPanelProps> = ({
     } catch {
       // storage full or blocked: still close
     }
+    onCloseRef.current();
     setOpen(false);
-    onClose();
+    const target = previouslyFocusedRef.current ?? openerRef.current;
+    if (target?.isConnected) target.focus();
   }
 
   return (
     <>
       <button
+        ref={openerRef}
         type="button"
         onClick={() => setOpen(true)}
-        aria-label="Quick start help"
-        title="Quick start"
-        className="fixed top-14 right-14 z-[150] h-9 w-9 rounded-lg border border-violet-600 bg-indigo-950 text-lg font-bold text-violet-200"
+        aria-label="Open Quick Start"
+        aria-haspopup="dialog"
+        className="fixed bottom-4 right-4 z-[200] rounded-lg bg-yellow-500 p-2 text-black hover:bg-yellow-400"
       >
         ?
       </button>
       {open && (
         <div className="fixed inset-0 z-[300] flex items-center justify-center overflow-y-auto bg-black/70 p-4">
           <div
+            ref={dialogRef}
             role="dialog"
             aria-modal="true"
             aria-labelledby="quickstart-title"
+            aria-describedby="quickstart-steps"
             className="w-full max-w-md rounded-xl border-2 border-yellow-500 bg-slate-900 p-5 text-slate-100"
           >
             <h2
@@ -86,8 +143,13 @@ export const QuickStartPanel: React.FC<QuickStartPanelProps> = ({
             >
               Quick Start
             </h2>
-            <ol className="mb-4 list-decimal space-y-2 pl-5 text-sm">
-              {STEPS.map(step => (
+            <ol
+              id="quickstart-steps"
+              role="list"
+              aria-label="Quick start steps"
+              className="mb-4 list-decimal space-y-2 pl-5 text-sm select-text"
+            >
+              {STEPS.map((step) => (
                 <li key={step}>{step}</li>
               ))}
             </ol>
