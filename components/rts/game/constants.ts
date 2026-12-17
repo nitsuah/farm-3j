@@ -372,7 +372,6 @@ export const SHRINES: {
   },
 ];
 
-
 // ---------- Enemy barn counterfire & base expansion ----------
 export const BARN_COUNTER_RANGE = 5;
 export const BARN_COUNTER_DMG = 7;
@@ -451,4 +450,4 @@ export const DEFAULT_STONE_NODES: ResourceNode[] = [
   { x: 24, y: 18, amount: 160 },
   { x: 18, y: 24, amount: 160 },
 ];
-export * from "./constantsBuildings";
+export * from './constantsBuildings';
