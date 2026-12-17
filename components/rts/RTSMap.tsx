@@ -362,6 +362,25 @@ const RTSMap: React.FC<{
   const anySelected = selectedWorkers.length > 0;
   const minimapData = useMinimapData(gameState, minimapPings);
 
+  // Listen for orientation to pause/resume game in portrait
+  const [isPortrait, setIsPortrait] = useState(false);
+  useEffect(() => {
+    const handleOrientationChange = () => {
+      const portrait = window.innerHeight > window.innerWidth && window.innerHeight >= 768;
+      setIsPortrait(portrait);
+    };
+    handleOrientationChange();
+    window.addEventListener('resize', handleOrientationChange);
+    window.addEventListener('orientationchange', handleOrientationChange);
+    return () => {
+      window.removeEventListener('resize', handleOrientationChange);
+      window.removeEventListener('orientationchange', handleOrientationChange);
+    };
+  }, []);
+
+  // Pause game loop when in portrait mode
+  const effectiveGameSpeed = isPortrait ? 0 : gameSpeed;
+
   return (
     <div
       className="absolute inset-0 overflow-clip bg-black"
@@ -400,7 +419,7 @@ const RTSMap: React.FC<{
       <AlertsOverlay
         {...{
           gameOver,
-          gameSpeed,
+          gameSpeed: effectiveGameSpeed,
           playerBarnHp,
           underAttack,
           waveAnnouncement,
@@ -440,7 +459,7 @@ const RTSMap: React.FC<{
           enemyTrolls,
           enemyWarchiefs,
           gameOver,
-          gameSpeed,
+          gameSpeed: effectiveGameSpeed,
           incomeRate,
           killCount,
           nextWaveAt,
