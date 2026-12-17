@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 - Refactor: split building/production/upgrade cost constants out of `components/rts/game/constants.ts` into `components/rts/game/constantsBuildings.ts` with no behavior change (#513).
+- Refactor: split enemy constants out of rts/game/constants.ts into constantsEnemy.ts, re-exported for no behavior change (#514).
 
 - CI: bump the Playwright container image to v1.66.0 in the journeys and live-crawl workflows to match the pinned `@playwright/test` 1.66.0 (browser revision mismatch broke the nightly run).
 
