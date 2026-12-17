@@ -366,7 +366,8 @@ const RTSMap: React.FC<{
   const [isPortrait, setIsPortrait] = useState(false);
   useEffect(() => {
     const handleOrientationChange = () => {
-      const portrait = window.innerHeight > window.innerWidth && window.innerHeight >= 768;
+      const portrait =
+        window.innerHeight > window.innerWidth && window.innerHeight >= 768;
       setIsPortrait(portrait);
     };
     handleOrientationChange();

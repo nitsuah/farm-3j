@@ -34,7 +34,9 @@ export const RTSUI: React.FC<RTSUIProps> = props => {
   } = props;
 
   const [hudMode, setHudMode] = useState<HUDMode>('desktop');
-  const [activeTab, setActiveTab] = useState<'resources' | 'threat' | 'status'>('resources');
+  const [activeTab, setActiveTab] = useState<'resources' | 'threat' | 'status'>(
+    'resources'
+  );
 
   // Detect viewport and set HUD mode
   React.useEffect(() => {
@@ -105,7 +107,7 @@ export const RTSUI: React.FC<RTSUIProps> = props => {
           paddingRight: `calc(0.5rem + env(safe-area-inset-right))`,
         }}
       >
-        <div className="grid grid-cols-3 gap-1.5 items-start">
+        <div className="grid grid-cols-3 items-start gap-1.5">
           <div className="min-w-0">
             <SelectionPanel {...props} />
           </div>
@@ -155,9 +157,9 @@ export const RTSUI: React.FC<RTSUIProps> = props => {
             aria-controls={`panel-${tab}`}
             id={`tab-${tab}`}
             onClick={() => setActiveTab(tab)}
-            className={`px-3 py-1 text-xs font-medium rounded-t transition-colors whitespace-nowrap ${
+            className={`rounded-t px-3 py-1 text-xs font-medium whitespace-nowrap transition-colors ${
               activeTab === tab
-                ? 'bg-amber-600/30 text-amber-200 border-b-2 border-amber-400'
+                ? 'border-b-2 border-amber-400 bg-amber-600/30 text-amber-200'
                 : 'text-slate-400 hover:text-slate-200'
             }`}
           >
@@ -167,13 +169,31 @@ export const RTSUI: React.FC<RTSUIProps> = props => {
       </div>
 
       {/* Tab panels */}
-      <div className="p-2" role="tabpanel" id="panel-resources" aria-labelledby="tab-resources" hidden={activeTab !== 'resources'}>
+      <div
+        className="p-2"
+        role="tabpanel"
+        id="panel-resources"
+        aria-labelledby="tab-resources"
+        hidden={activeTab !== 'resources'}
+      >
         <SelectionPanel {...props} />
       </div>
-      <div className="p-2" role="tabpanel" id="panel-threat" aria-labelledby="tab-threat" hidden={activeTab !== 'threat'}>
+      <div
+        className="p-2"
+        role="tabpanel"
+        id="panel-threat"
+        aria-labelledby="tab-threat"
+        hidden={activeTab !== 'threat'}
+      >
         <CommandPanel {...props} />
       </div>
-      <div className="p-2" role="tabpanel" id="panel-status" aria-labelledby="tab-status" hidden={activeTab !== 'status'}>
+      <div
+        className="p-2"
+        role="tabpanel"
+        id="panel-status"
+        aria-labelledby="tab-status"
+        hidden={activeTab !== 'status'}
+      >
         <StatusPanel
           {...{
             enemyBarnHp,

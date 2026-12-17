@@ -97,7 +97,10 @@ const gameStyles = `
 `;
 
 // Inject styles once
-if (typeof document !== 'undefined' && !document.getElementById('rts-responsive-styles')) {
+if (
+  typeof document !== 'undefined' &&
+  !document.getElementById('rts-responsive-styles')
+) {
   const styleEl = document.createElement('style');
   styleEl.id = 'rts-responsive-styles';
   styleEl.textContent = gameStyles;
@@ -210,12 +213,16 @@ export const RTSGameRoot: React.FC = () => {
   // Orientation change handler - pause game on portrait, resume on landscape
   useEffect(() => {
     const handleOrientationChange = () => {
-      const portrait = window.innerHeight > window.innerWidth && window.innerHeight >= 768;
+      const portrait =
+        window.innerHeight > window.innerWidth && window.innerHeight >= 768;
       setIsPortrait(portrait);
       // Update container data-orientation for CSS
       const container = document.querySelector('.rts-game-container');
       if (container) {
-        container.setAttribute('data-orientation', portrait ? 'portrait' : 'landscape');
+        container.setAttribute(
+          'data-orientation',
+          portrait ? 'portrait' : 'landscape'
+        );
       }
     };
 
@@ -255,7 +262,10 @@ export const RTSGameRoot: React.FC = () => {
   // Running the game
   if (difficulty !== null) {
     return (
-      <div className="relative rts-game-container bg-black" data-orientation={isPortrait ? 'portrait' : 'landscape'}>
+      <div
+        className="rts-game-container relative bg-black"
+        data-orientation={isPortrait ? 'portrait' : 'landscape'}
+      >
         <RTSMap
           key={gameKey}
           onNewGame={handleNewGame}
@@ -264,7 +274,9 @@ export const RTSGameRoot: React.FC = () => {
         />
         {isPortrait && (
           <div className="rts-portrait-overlay" role="alert" aria-live="polite">
-            <span className="rotate-icon" aria-hidden="true">🔄</span>
+            <span className="rotate-icon" aria-hidden="true">
+              🔄
+            </span>
             <p className="rotate-text">
               Rotate your device to landscape to play
             </p>
