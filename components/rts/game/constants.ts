@@ -235,23 +235,17 @@ export const FROST_TOWER_DAMAGE = 5;
 export const FROST_TOWER_ATTACK_MS = 2500;
 export const FROST_TOWER_SLOW_DURATION = 3000;
 export const FROST_TOWER_SLOW_FACTOR = 0.5;
-export const FROST_TOWER_HP = 160;
-export const FROST_TOWER_GOLD_COST = 80;
-export const FROST_TOWER_LUMBER_COST = 40;
-export const FROST_TOWER_STONE_COST = 60;
 
 export const BALLISTA_RANGE = 6.5;
 export const BALLISTA_DAMAGE = 18;
 export const BALLISTA_PIERCE_RANGE = 1.5;
 export const BALLISTA_PIERCE_DAMAGE = 9;
 export const BALLISTA_ATTACK_MS = 4000;
-export const BALLISTA_HP = 150;
 export const POISON_TOWER_RANGE = 5.0;
 export const POISON_TOWER_DAMAGE = 8;
 export const POISON_TOWER_DPS = 3;
 export const POISON_TOWER_DURATION_MS = 4000;
 export const POISON_TOWER_ATTACK_MS = 3000;
-export const POISON_TOWER_HP = 130;
 
 export const LOOT_CRATE_POSITIONS = [
   // Near player base

@@ -18,17 +18,13 @@ export type {
   Upgrades,
 } from './types';
 
-// These constants are needed by BUILDING_COSTS — import them from constants.ts
-// to avoid circular dependency (they are in the "Player defensive towers" section
-// which stays in constants.ts).
-import {
-  FROST_TOWER_GOLD_COST,
-  FROST_TOWER_LUMBER_COST,
-  FROST_TOWER_STONE_COST,
-  FROST_TOWER_HP,
-  BALLISTA_HP,
-  POISON_TOWER_HP,
-} from './constants';
+// Tower stats used by BUILDING_COSTS / BUILDING_MAX_HP live here (not in constants.ts) to avoid a circular import.
+export const FROST_TOWER_HP = 160;
+export const FROST_TOWER_GOLD_COST = 80;
+export const FROST_TOWER_LUMBER_COST = 40;
+export const FROST_TOWER_STONE_COST = 60;
+export const BALLISTA_HP = 150;
+export const POISON_TOWER_HP = 130;
 
 // ---------- Buildings ----------
 export const BUILDING_COSTS: Record<
