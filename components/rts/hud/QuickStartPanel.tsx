@@ -51,7 +51,8 @@ export const QuickStartPanel: React.FC<QuickStartPanelProps> = ({
       'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])';
     const getFocusableElements = () =>
       Array.from(
-        dialogRef.current?.querySelectorAll<HTMLElement>(focusableSelectors) ?? []
+        dialogRef.current?.querySelectorAll<HTMLElement>(focusableSelectors) ??
+          []
       );
 
     const focusFirst = () => {
@@ -74,7 +75,7 @@ export const QuickStartPanel: React.FC<QuickStartPanelProps> = ({
         if (focusable.length === 0) return;
 
         const currentIndex = focusable.findIndex(
-          (el) => el === document.activeElement
+          el => el === document.activeElement
         );
         if (currentIndex === -1) {
           if (focusable[0]) {
@@ -123,7 +124,7 @@ export const QuickStartPanel: React.FC<QuickStartPanelProps> = ({
         onClick={() => setOpen(true)}
         aria-label="Open Quick Start"
         aria-haspopup="dialog"
-        className="fixed bottom-4 right-4 z-[200] rounded-lg bg-yellow-500 p-2 text-black hover:bg-yellow-400"
+        className="fixed right-4 bottom-4 z-[200] rounded-lg bg-yellow-500 p-2 text-black hover:bg-yellow-400"
       >
         ?
       </button>
@@ -149,7 +150,7 @@ export const QuickStartPanel: React.FC<QuickStartPanelProps> = ({
               aria-label="Quick start steps"
               className="mb-4 list-decimal space-y-2 pl-5 text-sm select-text"
             >
-              {STEPS.map((step) => (
+              {STEPS.map(step => (
                 <li key={step}>{step}</li>
               ))}
             </ol>
