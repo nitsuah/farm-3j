@@ -5,11 +5,11 @@ import React, { useEffect, useLayoutEffect, useRef, useState } from 'react';
 const SEEN_KEY = 'farm3j_quickstart_seen';
 
 const STEPS = [
-  'Goal: protect barn destroy the enemy barn.',
-  'Select farmer, then right-click resource harvest it.',
-  'Build Farmhouse, Barracks.',
-  'Train Swordsmen before first wave nightfall.',
-  'Controls: click select, right-click move or attack, WASD pan, scroll zoom, Space pause.',
+  'Goal: protect your barn and destroy the enemy barn.',
+  'Select a farmer, then right-click a resource to harvest it.',
+  'Build a Farmhouse, then a Barracks.',
+  'Train Swordsmen before the first wave or nightfall.',
+  'Controls: click to select, right-click to move or attack, WASD to pan, scroll to zoom, Space to pause.',
 ];
 
 interface QuickStartPanelProps {
@@ -42,10 +42,16 @@ export const QuickStartPanel: React.FC<QuickStartPanelProps> = ({
     if (!seen) setOpen(true);
   }, []);
 
+  // Capture return target and call onOpen when dialog opens
+  useEffect(() => {
+    if (!open) return;
+    previouslyFocusedRef.current = document.activeElement as HTMLElement | null;
+    onOpenRef.current();
+  }, [open]);
+
+  // Focus management and keyboard trap - runs after DOM mutations
   useLayoutEffect(() => {
     if (!open) return;
-    onOpenRef.current();
-    previouslyFocusedRef.current = document.activeElement as HTMLElement | null;
 
     const focusableSelectors =
       'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])';
@@ -122,9 +128,10 @@ export const QuickStartPanel: React.FC<QuickStartPanelProps> = ({
         ref={openerRef}
         type="button"
         onClick={() => setOpen(true)}
-        aria-label="Open Quick Start"
+        aria-label="Quick start help"
+        title="Quick start"
         aria-haspopup="dialog"
-        className="fixed right-4 bottom-4 z-[200] rounded-lg bg-yellow-500 p-2 text-black hover:bg-yellow-400"
+        className="fixed top-14 right-14 z-[150] h-9 w-9 rounded-lg border border-violet-600 bg-indigo-950 text-lg font-bold text-violet-200"
       >
         ?
       </button>
@@ -156,7 +163,6 @@ export const QuickStartPanel: React.FC<QuickStartPanelProps> = ({
             </ol>
             <button
               type="button"
-              autoFocus
               onClick={close}
               className="w-full rounded-lg bg-yellow-500 py-2 font-bold text-black"
             >
