@@ -24,19 +24,16 @@ export function usePanZoom() {
     maxY: GRID_SIZE * TILE_SIZE,
   };
 
-  const handlePan = useCallback(
-    (dx: number, dy: number) => {
-      setCamera((c) => ({
-        x: Math.max(bounds.minX, Math.min(bounds.maxX, c.x + dx)),
-        y: Math.max(bounds.minY, Math.min(bounds.maxY, c.y + dy)),
-      }));
-    },
-    []
-  );
+  const handlePan = useCallback((dx: number, dy: number) => {
+    setCamera(c => ({
+      x: Math.max(bounds.minX, Math.min(bounds.maxX, c.x + dx)),
+      y: Math.max(bounds.minY, Math.min(bounds.maxY, c.y + dy)),
+    }));
+  }, []);
 
   const handlePinch = useCallback(
     (scale: number, centerX: number, centerY: number) => {
-      setZoom((prev) => {
+      setZoom(prev => {
         const next = Math.max(ZOOM_MIN, Math.min(ZOOM_MAX, prev * scale));
         return next;
       });
