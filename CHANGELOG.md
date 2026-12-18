@@ -9,6 +9,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Accessibility: Quick Start dialog now has full keyboard focus management (focus placement, Tab/Shift+Tab containment, Escape handling, focus restoration) and ARIA attributes (aria-describedby, select-text instructions) (#518).
+
 - Refactor: split building/production/upgrade cost constants out of `components/rts/game/constants.ts` into `components/rts/game/constantsBuildings.ts` with no behavior change (#513).
 - Refactor: split enemy constants out of rts/game/constants.ts into constantsEnemy.ts, re-exported for no behavior change (#514).
 
