@@ -106,8 +106,8 @@ export const QuickStartPanel: React.FC<QuickStartPanelProps> = ({
 
       if (focusableElements.length === 0) return;
 
-      const first: HTMLElement = focusableElements[0];
-      const last: HTMLElement = focusableElements[focusableElements.length - 1];
+      const first = focusableElements[0];
+      const last = focusableElements[focusableElements.length - 1];
       const active: HTMLElement | null =
         document.activeElement as HTMLElement | null;
 
