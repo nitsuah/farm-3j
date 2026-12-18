@@ -1,7 +1,5 @@
 # Bugs
 
-> Generated from open `bot:journey` / `bot:review` issues in [nitsuah/farm-3j](https://github.com/nitsuah/farm-3j/issues). Don’t edit this file by hand: fix or close the issue. Updated 2026-12-17 by [the nightly journey run](https://github.com/nitsuah/farm-3j/actions/runs/50003453706).
+> Generated from open `bot:journey` / `bot:review` issues in [nitsuah/farm-3j](https://github.com/nitsuah/farm-3j/issues). Don’t edit this file by hand: fix or close the issue. Updated 2026-12-18 by [the nightly journey run](https://github.com/nitsuah/farm-3j/actions/runs/50250688054).
 
-## app
-
-- [#511](https://github.com/nitsuah/farm-3j/issues/511) journey run › (harness): infra _(journey · last seen 2026-12-15)_
+No open bot issues. 🎉
