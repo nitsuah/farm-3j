@@ -7,6 +7,7 @@ import {
   ZOOM_MIN,
   ZOOM_STEP,
 } from '../game/constants';
+import { useTouchInput } from './useTouchInput';
 
 // Pan, zoom, and screen-shake state + input handlers extracted from RTSMap.
 // Owns the SVG ref so the scroll-wheel effect can read getBoundingClientRect.
@@ -14,6 +15,7 @@ export function usePanZoom() {
   const [zoom, setZoom] = useState(1);
   const [camera, setCamera] = useState({ x: 0, y: 0 });
   const [screenShake, setScreenShake] = useState(0);
+  const [isTouch, setIsTouch] = useState(false);
   const screenShakeTimerRef = useRef<number | null>(null);
   const triggerShake = useCallback((magnitude = 1) => {
     setScreenShake(magnitude);
@@ -217,6 +219,16 @@ export function usePanZoom() {
     };
   }, []);
 
+  const touch = useTouchInput({
+    camera,
+    setCamera,
+    zoom,
+    setZoom,
+    zoomMin: ZOOM_MIN,
+    zoomMax: ZOOM_MAX,
+    onCancelGesture: () => setIsTouch(true),
+  });
+
   return {
     svgRef,
     zoom,
@@ -226,5 +238,10 @@ export function usePanZoom() {
     screenShake,
     triggerShake,
     triggerShakeRef,
+    isTouch: touch.isTouching || isTouch,
+    handleTouchStart: touch.handleTouchStart,
+    handleTouchMove: touch.handleTouchMove,
+    handleTouchEnd: touch.handleTouchEnd,
+    handleTouchCancel: touch.handleTouchCancel,
   };
 }
