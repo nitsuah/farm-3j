@@ -49,8 +49,8 @@ const gameStyles = `
   }
 }
 
-/* Portrait: <768px height - show rotate prompt or stacked HUD */
-@media (max-height: 767px) and (orientation: portrait) {
+/* Portrait: ≥768px height - show rotate prompt */
+@media (min-height: 768px) and (orientation: portrait) {
   .rts-game-container[data-orientation="portrait"] {
     height: 100vh;
     height: 100dvh;
