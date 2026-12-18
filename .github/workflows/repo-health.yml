@@ -3,7 +3,7 @@ name: Repo health
 # Copy to .github/workflows/repo-health.yml. Weekly, no model. See nitsuah/.github repo-health/README.md.
 on:
   schedule:
-    - cron: "0 15 * * 4" # Thu 15:00 UTC (old week-vuln slot)
+    - cron: '0 15 * * 4' # Thu 15:00 UTC (old week-vuln slot)
   workflow_dispatch:
 
 permissions:
