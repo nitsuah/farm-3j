@@ -31,7 +31,7 @@ exports[`RTSMap golden master > cancels placement and drags from the page and th
 
 exports[`RTSMap golden master > cancels placement and drags from the page and the map > modes 1`] = `
 [
-  "page#23afc2b795c2c7ac",
+  "page#4a69cfe4bcef238f",
   "- <span style="color: rgb(71, 85, 105); font-size: 10px; font-weight: 400;">WASD pan · scroll zoom · Ctrl+click sel · P patrol · A atk-move · H hold · C charge · S sprint · F farmer · Q sword · R cav · G garrison · E quake</span>",
   "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">svg#c9172a3a56c153a5 200282</div>",
   "+ <span style="color: rgb(248, 113, 113); background: rgba(239, 68, 68, 0.2); padding: 0px 8px; border-radius: 4px;">⚔️ Atk-Move · RClick dest · Esc</span>",
@@ -50,7 +50,7 @@ exports[`RTSMap golden master > cancels placement and drags from the page and th
 
 exports[`RTSMap golden master > cancels placement and drags from the page and the map > placing 1`] = `
 [
-  "page#1ca0dbbd4625ec46",
+  "page#2d5e85c785affcbc",
   "- <span style="color: rgb(71, 85, 105); font-size: 10px; font-weight: 400;">WASD pan · scroll zoom · Ctrl+click sel · P patrol · A atk-move · H hold · C charge · S sprint · F farmer · Q sword · R cav · G garrison · E quake</span>",
   "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">svg#c9172a3a56c153a5 200282</div>",
   "+ <span style="color: rgb(252, 211, 77); background: rgba(217, 119, 6, 0.3); padding: 0px 8px; border-radius: 4px;">Placing Palisade Wall · Click · Esc cancel</span>",
@@ -98,7 +98,7 @@ exports[`RTSMap golden master > ends the game once: defeat > overlay 1`] = `
 
 exports[`RTSMap golden master > ends the game once: defeat > page 1`] = `
 [
-  "page#d3f2f2e374cea6ec",
+  "page#d5888c1a98200d8f",
   "- <div style="position: absolute; top: 38%; left: 50%; transform: translateX(-50%); background: rgba(0, 0, 0, 0.75); color: rgb(253, 230, 138); font-size: 20px; font-weight: 800; padding: 12px 36px; border-radius: 14px; z-index: 35; pointer-events: none; border: 2px solid rgba(251, 191, 36, 0.5); letter-spacing: 1px; text-align: center;">⏸ PAUSED<br>",
   "- <span style="font-size: 12px; font-weight: 400; color: rgb(148, 163, 184);">Click ▶ Start to begin</span>",
   "- <div style="position: absolute; top: 0px; left: 0px; width: 100%; background: rgba(15, 23, 42, 0.97); color: rgb(255, 255, 255); z-index: 20; border-bottom: 2px solid rgb(217, 119, 6); font-weight: 700; padding: 4px 8px; display: flex; flex-direction: column; gap: 3px;">",
@@ -195,7 +195,7 @@ exports[`RTSMap golden master > ends the game once: victory > overlay 1`] = `
 
 exports[`RTSMap golden master > ends the game once: victory > page 1`] = `
 [
-  "page#4a670f030a79205e",
+  "page#3ae7fb1c4a81520b",
   "- <div style="position: absolute; top: 38%; left: 50%; transform: translateX(-50%); background: rgba(0, 0, 0, 0.75); color: rgb(253, 230, 138); font-size: 20px; font-weight: 800; padding: 12px 36px; border-radius: 14px; z-index: 35; pointer-events: none; border: 2px solid rgba(251, 191, 36, 0.5); letter-spacing: 1px; text-align: center;">⏸ PAUSED<br>",
   "- <span style="font-size: 12px; font-weight: 400; color: rgb(148, 163, 184);">Click ▶ Start to begin</span>",
   "- <div style="position: absolute; top: 0px; left: 0px; width: 100%; background: rgba(15, 23, 42, 0.97); color: rgb(255, 255, 255); z-index: 20; border-bottom: 2px solid rgb(217, 119, 6); font-weight: 700; padding: 4px 8px; display: flex; flex-direction: column; gap: 3px;">",
@@ -517,7 +517,7 @@ exports[`RTSMap golden master > first render: demo > calls 1`] = `
 
 exports[`RTSMap golden master > first render: demo > fetches 1`] = `[]`;
 
-exports[`RTSMap golden master > first render: demo > full markup 1`] = `"c0fc651c80742b54"`;
+exports[`RTSMap golden master > first render: demo > full markup 1`] = `"7a4069eec6b80bf1"`;
 
 exports[`RTSMap golden master > first render: demo > game context 1`] = `
 [
@@ -883,8 +883,8 @@ exports[`RTSMap golden master > first render: demo > page 1`] = `
 <div style="position: absolute; top: 52px; right: 8px; z-index: 30; background: rgba(10, 12, 24, 0.92); border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 6px; padding: 3px; box-shadow: rgba(0, 0, 0, 0.7) 0px 2px 12px; pointer-events: none;">svg#3f5a7186aec99dca 102375<div style="text-align: center; font-size: 9px; color: rgb(71, 85, 105); margin-top: 1px; letter-spacing: 1px;">MINIMAP</div>
 </div>
 <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">svg#c9172a3a56c153a5 200282</div>
-<div class="rts-ui-desktop absolute bottom-0 left-0 z-30 w-full border-t-4 border-amber-600 bg-slate-950/95 px-2 py-2 md:px-4 md:py-3" style="max-height: 40vh; overflow-y: auto; padding-bottom: calc(2rem + env(safe-area-inset-bottom)); padding-left: calc(0.5rem + env(safe-area-inset-left)); padding-right: calc(0.5rem + env(safe-area-inset-right));">
-<div class="grid h-full grid-cols-1 items-stretch gap-2 md:grid-cols-[200px_1fr_200px] md:gap-3">
+<div class="absolute bottom-0 left-0 z-30 w-full border-t-4 border-amber-600 bg-slate-950/95 px-2 py-2 md:px-4 md:py-3" style="max-height: 40vh; overflow-y: auto;">
+<div class="grid h-full grid-cols-1 items-stretch gap-2 md:grid-cols-[200px_1fr_200px] md:gap-3 landscape:grid-cols-[140px_1fr_140px]">
 <div class="rounded border border-amber-700/60 bg-slate-900/80 p-3 text-amber-100">
 <div class="text-xs tracking-wide text-amber-300/90 uppercase">Selection</div>
 <div class="mt-1 text-sm font-semibold">Farmer</div>
@@ -1217,7 +1217,7 @@ exports[`RTSMap golden master > first render: fresh > fetches 1`] = `
 ]
 `;
 
-exports[`RTSMap golden master > first render: fresh > full markup 1`] = `"6db0181d2331d5c3"`;
+exports[`RTSMap golden master > first render: fresh > full markup 1`] = `"0f5bfe6318b69f51"`;
 
 exports[`RTSMap golden master > first render: fresh > game context 1`] = `
 [
@@ -1583,8 +1583,8 @@ exports[`RTSMap golden master > first render: fresh > page 1`] = `
 <div style="position: absolute; top: 52px; right: 8px; z-index: 30; background: rgba(10, 12, 24, 0.92); border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 6px; padding: 3px; box-shadow: rgba(0, 0, 0, 0.7) 0px 2px 12px; pointer-events: none;">svg#3f5a7186aec99dca 102375<div style="text-align: center; font-size: 9px; color: rgb(71, 85, 105); margin-top: 1px; letter-spacing: 1px;">MINIMAP</div>
 </div>
 <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">svg#c9172a3a56c153a5 200282</div>
-<div class="rts-ui-desktop absolute bottom-0 left-0 z-30 w-full border-t-4 border-amber-600 bg-slate-950/95 px-2 py-2 md:px-4 md:py-3" style="max-height: 40vh; overflow-y: auto; padding-bottom: calc(2rem + env(safe-area-inset-bottom)); padding-left: calc(0.5rem + env(safe-area-inset-left)); padding-right: calc(0.5rem + env(safe-area-inset-right));">
-<div class="grid h-full grid-cols-1 items-stretch gap-2 md:grid-cols-[200px_1fr_200px] md:gap-3">
+<div class="absolute bottom-0 left-0 z-30 w-full border-t-4 border-amber-600 bg-slate-950/95 px-2 py-2 md:px-4 md:py-3" style="max-height: 40vh; overflow-y: auto;">
+<div class="grid h-full grid-cols-1 items-stretch gap-2 md:grid-cols-[200px_1fr_200px] md:gap-3 landscape:grid-cols-[140px_1fr_140px]">
 <div class="rounded border border-amber-700/60 bg-slate-900/80 p-3 text-amber-100">
 <div class="text-xs tracking-wide text-amber-300/90 uppercase">Selection</div>
 <div class="mt-1 text-sm font-semibold">Farmer</div>
@@ -1650,16 +1650,16 @@ exports[`RTSMap golden master > first render: fresh > page 1`] = `
 </div>
 </div>
 </div>
-<button type="button" aria-label="Quick start help" title="Quick start" class="fixed top-14 right-14 z-[150] h-9 w-9 rounded-lg border border-violet-600 bg-indigo-950 text-lg font-bold text-violet-200">?</button>
+<button type="button" aria-label="Quick start help" aria-haspopup="dialog" title="Quick start" class="fixed top-14 right-14 z-[150] h-9 w-9 rounded-lg border border-violet-600 bg-indigo-950 text-lg font-bold text-violet-200">?</button>
 <div class="fixed inset-0 z-[300] flex items-center justify-center overflow-y-auto bg-black/70 p-4">
-<div role="dialog" aria-modal="true" aria-labelledby="quickstart-title" class="w-full max-w-md rounded-xl border-2 border-yellow-500 bg-slate-900 p-5 text-slate-100">
+<div role="dialog" aria-modal="true" aria-labelledby="quickstart-title" aria-describedby="quickstart-steps" class="w-full max-w-md rounded-xl border-2 border-yellow-500 bg-slate-900 p-5 text-slate-100">
 <h2 id="quickstart-title" class="mb-3 text-xl font-bold text-yellow-200">Quick Start</h2>
-<ol class="mb-4 list-decimal space-y-2 pl-5 text-sm">
-<li>Goal: protect your barn and destroy the enemy barn.</li>
-<li>Select a farmer, then right-click a resource to harvest it.</li>
-<li>Build a Farmhouse, then a Barracks.</li>
-<li>Train Swordsmen before the first wave or nightfall.</li>
-<li>Controls: click to select, right-click to move or attack, WASD to pan, scroll to zoom, Space to pause.</li>
+<ol id="quickstart-steps" aria-label="Quick start steps" class="mb-4 list-decimal space-y-2 pl-5 text-sm select-text">
+<li>Goal: protect barn destroy the enemy barn.</li>
+<li>Select farmer, then right-click resource harvest it.</li>
+<li>Build Farmhouse, Barracks.</li>
+<li>Train Swordsmen before first wave nightfall.</li>
+<li>Controls: click select, right-click move or attack, WASD pan, scroll zoom, Space pause.</li>
 </ol>
 <button type="button" class="w-full rounded-lg bg-yellow-500 py-2 font-bold text-black">Got it</button>
 </div>
@@ -1930,7 +1930,7 @@ exports[`RTSMap golden master > first render: saved > fetches 1`] = `
 ]
 `;
 
-exports[`RTSMap golden master > first render: saved > full markup 1`] = `"afc0aeae3c2e82b5"`;
+exports[`RTSMap golden master > first render: saved > full markup 1`] = `"83551faa16aeeb19"`;
 
 exports[`RTSMap golden master > first render: saved > game context 1`] = `
 [
@@ -2298,8 +2298,8 @@ exports[`RTSMap golden master > first render: saved > page 1`] = `
 <div style="position: absolute; top: 52px; right: 8px; z-index: 30; background: rgba(10, 12, 24, 0.92); border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 6px; padding: 3px; box-shadow: rgba(0, 0, 0, 0.7) 0px 2px 12px; pointer-events: none;">svg#cb86670ffef1e5c7 102146<div style="text-align: center; font-size: 9px; color: rgb(71, 85, 105); margin-top: 1px; letter-spacing: 1px;">MINIMAP</div>
 </div>
 <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">svg#864c7a4609ff50a0 113695</div>
-<div class="rts-ui-desktop absolute bottom-0 left-0 z-30 w-full border-t-4 border-amber-600 bg-slate-950/95 px-2 py-2 md:px-4 md:py-3" style="max-height: 40vh; overflow-y: auto; padding-bottom: calc(2rem + env(safe-area-inset-bottom)); padding-left: calc(0.5rem + env(safe-area-inset-left)); padding-right: calc(0.5rem + env(safe-area-inset-right));">
-<div class="grid h-full grid-cols-1 items-stretch gap-2 md:grid-cols-[200px_1fr_200px] md:gap-3">
+<div class="absolute bottom-0 left-0 z-30 w-full border-t-4 border-amber-600 bg-slate-950/95 px-2 py-2 md:px-4 md:py-3" style="max-height: 40vh; overflow-y: auto;">
+<div class="grid h-full grid-cols-1 items-stretch gap-2 md:grid-cols-[200px_1fr_200px] md:gap-3 landscape:grid-cols-[140px_1fr_140px]">
 <div class="rounded border border-amber-700/60 bg-slate-900/80 p-3 text-amber-100">
 <div class="text-xs tracking-wide text-amber-300/90 uppercase">Selection</div>
 <div class="mt-2 text-xs text-slate-400">Nothing selected</div>
@@ -2338,16 +2338,16 @@ exports[`RTSMap golden master > first render: saved > page 1`] = `
 </div>
 </div>
 </div>
-<button type="button" aria-label="Quick start help" title="Quick start" class="fixed top-14 right-14 z-[150] h-9 w-9 rounded-lg border border-violet-600 bg-indigo-950 text-lg font-bold text-violet-200">?</button>
+<button type="button" aria-label="Quick start help" aria-haspopup="dialog" title="Quick start" class="fixed top-14 right-14 z-[150] h-9 w-9 rounded-lg border border-violet-600 bg-indigo-950 text-lg font-bold text-violet-200">?</button>
 <div class="fixed inset-0 z-[300] flex items-center justify-center overflow-y-auto bg-black/70 p-4">
-<div role="dialog" aria-modal="true" aria-labelledby="quickstart-title" class="w-full max-w-md rounded-xl border-2 border-yellow-500 bg-slate-900 p-5 text-slate-100">
+<div role="dialog" aria-modal="true" aria-labelledby="quickstart-title" aria-describedby="quickstart-steps" class="w-full max-w-md rounded-xl border-2 border-yellow-500 bg-slate-900 p-5 text-slate-100">
 <h2 id="quickstart-title" class="mb-3 text-xl font-bold text-yellow-200">Quick Start</h2>
-<ol class="mb-4 list-decimal space-y-2 pl-5 text-sm">
-<li>Goal: protect your barn and destroy the enemy barn.</li>
-<li>Select a farmer, then right-click a resource to harvest it.</li>
-<li>Build a Farmhouse, then a Barracks.</li>
-<li>Train Swordsmen before the first wave or nightfall.</li>
-<li>Controls: click to select, right-click to move or attack, WASD to pan, scroll to zoom, Space to pause.</li>
+<ol id="quickstart-steps" aria-label="Quick start steps" class="mb-4 list-decimal space-y-2 pl-5 text-sm select-text">
+<li>Goal: protect barn destroy the enemy barn.</li>
+<li>Select farmer, then right-click resource harvest it.</li>
+<li>Build Farmhouse, Barracks.</li>
+<li>Train Swordsmen before first wave nightfall.</li>
+<li>Controls: click select, right-click move or attack, WASD pan, scroll zoom, Space pause.</li>
 </ol>
 <button type="button" class="w-full rounded-lg bg-yellow-500 py-2 font-bold text-black">Got it</button>
 </div>
@@ -2358,7 +2358,7 @@ exports[`RTSMap golden master > first render: saved > page 1`] = `
 
 exports[`RTSMap golden master > handles the command card callbacks > patrol page 1`] = `
 [
-  "page#8dc32c5f3fc93a08",
+  "page#58be8ff245f3647d",
   "- <span style="color: rgb(71, 85, 105); font-size: 10px; font-weight: 400;">WASD pan · scroll zoom · Ctrl+click sel · P patrol · A atk-move · H hold · C charge · S sprint · F farmer · Q sword · R cav · G garrison · E quake</span>",
   "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">svg#c9172a3a56c153a5 200282</div>",
   "- <button type="button" class="rounded border py-2.5 text-xs hover:opacity-90 border-cyan-500/70 bg-cyan-500/15 text-cyan-100 hover:bg-cyan-500/30" title="Patrol [P]">🔄 Patrol</button>",
@@ -2419,7 +2419,7 @@ exports[`RTSMap golden master > keeps the last fifty damage entries > one 1`] = 
 
 exports[`RTSMap golden master > keeps the last fifty damage entries > open 1`] = `
 [
-  "page#0f63af4d4ba88ebf",
+  "page#a3c05e5d331184e1",
   "- <button type="button" style="position: fixed; bottom: 180px; right: 8px; background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(239, 68, 68, 0.5); color: rgb(252, 165, 165); font-size: 11px; padding: 3px 8px; border-radius: 6px; z-index: 30; cursor: pointer;">📋 Combat Log </button>",
   "- <span style="display: block; width: 100%; height: 100%; background: rgb(251, 191, 36); border-radius: 2px;">",
   "+ <button type="button" style="position: fixed; bottom: 180px; right: 8px; background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(239, 68, 68, 0.5); color: rgb(252, 165, 165); font-size: 11px; padding: 3px 8px; border-radius: 6px; z-index: 30; cursor: pointer;">📋 Combat Log (50)</button>",
@@ -2542,7 +2542,7 @@ exports[`RTSMap golden master > pauses behind the quick start panel 1`] = `
 
 exports[`RTSMap golden master > raises and expires the under-attack alert > alert 1`] = `
 [
-  "page#e1d256a6edcce064",
+  "page#89d8fe7239fbad12",
   "- <button type="button" style="position: absolute; top: 56px; left: 50%; transform: translateX(-50%); background: rgba(124, 45, 18, 0.92); color: rgb(254, 215, 170); font-size: 13px; font-weight: 700; padding: 5px 18px; border-radius: 8px; z-index: 24; border: 1.5px solid rgb(249, 115, 22); cursor: pointer; letter-spacing: 0.5px;">🧑‍🌾 1 idle worker — click to select</button>",
   "- </div>svg#284ef6fbdbbfb8bd 54896<div class="mt-0.5 flex flex-wrap gap-x-2 text-[10px] text-slate-500">",
   "+ <div style="position: absolute; top: 56px; left: 50%; transform: translateX(-50%); background: rgba(185, 28, 28, 0.92); color: rgb(254, 202, 202); font-size: 15px; font-weight: 800; padding: 6px 28px; border-radius: 8px; z-index: 26; pointer-events: none; border: 2px solid rgb(239, 68, 68); letter-spacing: 1px; animation: 0.6s infinite pulse;">⚠ UNDER ATTACK ⚠</div>",
@@ -2631,8 +2631,6 @@ exports[`RTSMap golden master > registers timers and listeners: demo 1`] = `
   "interval 2000",
   "interval 350",
   "listen farm3j:cloud-save",
-  "listen resize",
-  "listen orientationchange",
   "listen wheel",
   "listen keydown",
   "listen keydown",
@@ -2644,8 +2642,6 @@ exports[`RTSMap golden master > registers timers and listeners: demo 1`] = `
   "listen keydown",
   "listen keydown",
   "listen keydown",
-  "listen resize",
-  "listen orientationchange",
   "cleared during mount 0",
   "intervals on equal rerender 1",
   "cleared on unmount 19",
@@ -2660,11 +2656,7 @@ exports[`RTSMap golden master > registers timers and listeners: demo 1`] = `
   "unlisten keydown",
   "unlisten keydown",
   "unlisten keydown",
-  "unlisten resize",
-  "unlisten orientationchange",
   "unlisten farm3j:cloud-save",
-  "unlisten resize",
-  "unlisten orientationchange",
   "timers left 0",
 ]
 `;
@@ -2690,8 +2682,6 @@ exports[`RTSMap golden master > registers timers and listeners: fresh 1`] = `
   "interval 1000",
   "interval 2000",
   "listen farm3j:cloud-save",
-  "listen resize",
-  "listen orientationchange",
   "listen wheel",
   "listen keydown",
   "listen keydown",
@@ -2703,12 +2693,13 @@ exports[`RTSMap golden master > registers timers and listeners: fresh 1`] = `
   "listen keydown",
   "listen keydown",
   "listen keydown",
-  "listen resize",
-  "listen orientationchange",
+  "listen keydown",
   "listen keydown",
   "cleared during mount 0",
   "intervals on equal rerender 0",
   "cleared on unmount 18",
+  "unlisten keydown",
+  "unlisten keydown",
   "unlisten wheel",
   "unlisten keydown",
   "unlisten keydown",
@@ -2720,12 +2711,7 @@ exports[`RTSMap golden master > registers timers and listeners: fresh 1`] = `
   "unlisten keydown",
   "unlisten keydown",
   "unlisten keydown",
-  "unlisten resize",
-  "unlisten orientationchange",
   "unlisten farm3j:cloud-save",
-  "unlisten resize",
-  "unlisten orientationchange",
-  "unlisten keydown",
   "timers left 1",
 ]
 `;
@@ -2751,8 +2737,6 @@ exports[`RTSMap golden master > registers timers and listeners: saved 1`] = `
   "interval 1000",
   "interval 2000",
   "listen farm3j:cloud-save",
-  "listen resize",
-  "listen orientationchange",
   "listen wheel",
   "listen keydown",
   "listen keydown",
@@ -2764,12 +2748,13 @@ exports[`RTSMap golden master > registers timers and listeners: saved 1`] = `
   "listen keydown",
   "listen keydown",
   "listen keydown",
-  "listen resize",
-  "listen orientationchange",
+  "listen keydown",
   "listen keydown",
   "cleared during mount 0",
   "intervals on equal rerender 0",
   "cleared on unmount 18",
+  "unlisten keydown",
+  "unlisten keydown",
   "unlisten wheel",
   "unlisten keydown",
   "unlisten keydown",
@@ -2781,12 +2766,7 @@ exports[`RTSMap golden master > registers timers and listeners: saved 1`] = `
   "unlisten keydown",
   "unlisten keydown",
   "unlisten keydown",
-  "unlisten resize",
-  "unlisten orientationchange",
   "unlisten farm3j:cloud-save",
-  "unlisten resize",
-  "unlisten orientationchange",
-  "unlisten keydown",
   "timers left 1",
 ]
 `;
@@ -2827,7 +2807,7 @@ exports[`RTSMap golden master > saves on demand, on a timer and before unload > 
 
 exports[`RTSMap golden master > saves on demand, on a timer and before unload > saved page 1`] = `
 [
-  "page#cfa59260c71ba467",
+  "page#5072a67bde0be4b0",
   "- <button type="button" aria-label="Save game" title="Save game" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 2px 8px; font-size: 12px; white-space: nowrap; background: rgba(255, 255, 255, 0.08); color: rgb(148, 163, 184);">💾</button>",
   "+ <button type="button" aria-label="Save game" title="Save game" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 2px 8px; font-size: 12px; white-space: nowrap; background: rgba(74, 222, 128, 0.2); color: rgb(74, 222, 128);">✓</button>",
 ]
@@ -2843,7 +2823,7 @@ exports[`RTSMap golden master > saves on demand, on a timer and before unload > 
 
 exports[`RTSMap golden master > selects a building for the command card > page 1`] = `
 [
-  "page#4a77626cc86e91e1",
+  "page#dabb9ff863adc8ad",
   "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">svg#864c7a4609ff50a0 113695</div>",
   "- <div class="text-xs tracking-wide text-amber-300/90 uppercase">Selection</div>",
   "- <div class="mt-2 text-xs text-slate-400">Nothing selected</div>",
@@ -2904,7 +2884,7 @@ exports[`RTSMap golden master > turns a dead hero into a revive countdown and ba
 
 exports[`RTSMap golden master > unlocks achievements once and shows a toast > panel 1`] = `
 [
-  "page#6d766e27f8de7cb2",
+  "page#c6d36543c8bf2154",
   "- <span style="display: block; width: 100%; height: 100%; background: rgb(251, 191, 36); border-radius: 2px;">",
   "- <span style="color: rgb(71, 85, 105);">🕐0:00</span>",
   "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">svg#c9172a3a56c153a5 200282</div>",
@@ -3077,7 +3057,7 @@ exports[`RTSMap golden master > unlocks achievements once and shows a toast > so
 
 exports[`RTSMap golden master > unlocks achievements once and shows a toast > toast 1`] = `
 [
-  "page#098cd4b1f348cec8",
+  "page#fb0d57b4dae7d129",
   "+ <div style="position: fixed; bottom: 5.5rem; left: 50%; transform: translateX(-50%); z-index: 200; background: linear-gradient(135deg, rgb(30, 27, 75) 0%, rgb(76, 29, 149) 100%); border: 1.5px solid rgb(168, 85, 247); border-radius: 0.75rem; padding: 0.6rem 1.2rem; display: flex; align-items: center; gap: 0.6rem; box-shadow: rgba(168, 85, 247, 0.5) 0px 4px 24px; pointer-events: none; animation: 0.3s fadeInUp;">",
   "+ <span style="font-size: 1.4rem;">⚔️</span>",
   "+ <div>",
@@ -3091,7 +3071,7 @@ exports[`RTSMap golden master > unlocks achievements once and shows a toast > to
 
 exports[`RTSMap golden master > unlocks achievements once and shows a toast > tracked 1`] = `
 [
-  "page#d4d2f8fcc03be355",
+  "page#82f2fc56de6d5bdc",
   "- <span style="display: block; width: 100%; height: 100%; background: rgb(251, 191, 36); border-radius: 2px;">",
   "- <span style="color: rgb(71, 85, 105);">🕐0:00</span>",
   "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">svg#c9172a3a56c153a5 200282</div>",
