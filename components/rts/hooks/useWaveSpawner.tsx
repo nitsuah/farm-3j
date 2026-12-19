@@ -1,6 +1,5 @@
 import { useCallback, useEffect, useRef } from 'react';
 
-import { computeGruntHp, computeGruntCount } from './spawnHelpers';
 import { getWallTileSet } from '../game/mapSelectors';
 import { BARN_POS, GRUNT_SPAWN_MS } from '../game/constants';
 import { Snd } from '../game/sound';
