@@ -227,7 +227,7 @@ describe('useWaveSpawner spawn functions', () => {
       ctx.spawnTimerRef.current = null;
       ctx.nextWaveAtRef.current = null;
 
-      const { result } = renderHook(() => useWaveSpawner(ctx));
+      const { result: _result } = renderHook(() => useWaveSpawner(ctx));
       // Trigger first wave spawn
       await act(async () => {
         await vi.advanceTimersByTimeAsync(40000); // GRUNT_SPAWN_MS
