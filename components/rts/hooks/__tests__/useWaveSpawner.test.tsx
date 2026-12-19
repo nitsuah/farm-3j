@@ -214,7 +214,7 @@ describe('useWaveSpawner spawn functions', () => {
       const ctx = makeMockCtx();
       // Start at wave 0 so first wave is wave 1
       ctx.waveRef.current = 0;
-      ctx.gameOverRef.current = false;
+      ctx.gameOverRef.current = null;
       ctx.gameSpeed = 1;
       ctx.difficulty = undefined;
       ctx.setWave = vi.fn();
