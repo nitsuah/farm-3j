@@ -84,7 +84,7 @@ export function spawnTowers(ctx: RTSGameContext, wave: number): void {
 export function spawnWalls(ctx: RTSGameContext, wave: number): void {
   const wallPositions = ENEMY_WALL_SPAWN[wave];
   if (wallPositions) {
-    ctx.setEnemyTowers((ws: EnemyTower[]) => {
+    ctx.setEnemyWalls((ws: EnemyTower[]) => {
       const newWalls = wallPositions
         .filter(
           (pos: { x: number; y: number }) =>
