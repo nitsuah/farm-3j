@@ -64,7 +64,7 @@ exports[`RTSUI golden master > attack target: creep > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#5de5b213a40cc073"
+page#0407910ae2bb6c21"
 `;
 
 exports[`RTSUI golden master > attack target: creep > markup 2`] = `
@@ -105,7 +105,7 @@ exports[`RTSUI golden master > attack target: creep > markup 2`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#454c8855906b62b4"
+page#3dac46080be9a53f"
 `;
 
 exports[`RTSUI golden master > attack target: enemyBarn > clicks 1`] = `
@@ -172,7 +172,7 @@ exports[`RTSUI golden master > attack target: enemyBarn > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#14d11829377ebd1b"
+page#57fe1c71dbe515c9"
 `;
 
 exports[`RTSUI golden master > attack target: enemyBarn > markup 2`] = `
@@ -213,7 +213,7 @@ exports[`RTSUI golden master > attack target: enemyBarn > markup 2`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#454c8855906b62b4"
+page#3dac46080be9a53f"
 `;
 
 exports[`RTSUI golden master > attack target: enemyTower > clicks 1`] = `
@@ -280,7 +280,7 @@ exports[`RTSUI golden master > attack target: enemyTower > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#b38f8ce1a4f08726"
+page#a6c27c07d5957826"
 `;
 
 exports[`RTSUI golden master > attack target: enemyTower > markup 2`] = `
@@ -321,7 +321,7 @@ exports[`RTSUI golden master > attack target: enemyTower > markup 2`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#454c8855906b62b4"
+page#3dac46080be9a53f"
 `;
 
 exports[`RTSUI golden master > attack target: grunt > clicks 1`] = `
@@ -388,7 +388,7 @@ exports[`RTSUI golden master > attack target: grunt > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#4d99676788c09d74"
+page#c86794cfa735d260"
 `;
 
 exports[`RTSUI golden master > attack target: grunt > markup 2`] = `
@@ -429,7 +429,7 @@ exports[`RTSUI golden master > attack target: grunt > markup 2`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#454c8855906b62b4"
+page#3dac46080be9a53f"
 `;
 
 exports[`RTSUI golden master > attack target: sapper > clicks 1`] = `
@@ -496,7 +496,7 @@ exports[`RTSUI golden master > attack target: sapper > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#0686becf2d8e60b6"
+page#128ab9af0c29b1b1"
 `;
 
 exports[`RTSUI golden master > attack target: sapper > markup 2`] = `
@@ -537,7 +537,7 @@ exports[`RTSUI golden master > attack target: sapper > markup 2`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#454c8855906b62b4"
+page#3dac46080be9a53f"
 `;
 
 exports[`RTSUI golden master > attack target: shaman > clicks 1`] = `
@@ -604,7 +604,7 @@ exports[`RTSUI golden master > attack target: shaman > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#9ebe0c52b8fabda7"
+page#b0ff60580378fd73"
 `;
 
 exports[`RTSUI golden master > attack target: shaman > markup 2`] = `
@@ -645,7 +645,7 @@ exports[`RTSUI golden master > attack target: shaman > markup 2`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#454c8855906b62b4"
+page#3dac46080be9a53f"
 `;
 
 exports[`RTSUI golden master > attack target: siege > clicks 1`] = `
@@ -712,7 +712,7 @@ exports[`RTSUI golden master > attack target: siege > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#c8211dc9ab4fdc91"
+page#5417a00019b8f4da"
 `;
 
 exports[`RTSUI golden master > attack target: siege > markup 2`] = `
@@ -753,7 +753,7 @@ exports[`RTSUI golden master > attack target: siege > markup 2`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#454c8855906b62b4"
+page#3dac46080be9a53f"
 `;
 
 exports[`RTSUI golden master > attack target: troll > clicks 1`] = `
@@ -820,7 +820,7 @@ exports[`RTSUI golden master > attack target: troll > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#e6197347c28b8edb"
+page#4a981ec45ebc4846"
 `;
 
 exports[`RTSUI golden master > attack target: troll > markup 2`] = `
@@ -861,7 +861,7 @@ exports[`RTSUI golden master > attack target: troll > markup 2`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#454c8855906b62b4"
+page#3dac46080be9a53f"
 `;
 
 exports[`RTSUI golden master > attack target: warlord > clicks 1`] = `
@@ -928,7 +928,7 @@ exports[`RTSUI golden master > attack target: warlord > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#5de5b213a40cc073"
+page#0407910ae2bb6c21"
 `;
 
 exports[`RTSUI golden master > attack target: warlord > markup 2`] = `
@@ -969,7 +969,7 @@ exports[`RTSUI golden master > attack target: warlord > markup 2`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#454c8855906b62b4"
+page#3dac46080be9a53f"
 `;
 
 exports[`RTSUI golden master > barn beyond storage table, garrisoned > clicks 1`] = `
@@ -1025,7 +1025,7 @@ exports[`RTSUI golden master > barn beyond storage table, garrisoned > markup 1`
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#29f97477b38111b6"
+page#da7509e8346c4396"
 `;
 
 exports[`RTSUI golden master > barn built > clicks 1`] = `
@@ -1076,7 +1076,7 @@ exports[`RTSUI golden master > barn built > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#0f543db68e32f678"
+page#35693b8fdfa8c744"
 `;
 
 exports[`RTSUI golden master > barn unbuilt > clicks 1`] = `
@@ -1105,7 +1105,7 @@ exports[`RTSUI golden master > barn unbuilt > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#06e210ef704f56f9"
+page#7fd930404c09ec17"
 `;
 
 exports[`RTSUI golden master > build menu tab: ⚔️ Train > clicks 1`] = `
@@ -1189,7 +1189,7 @@ exports[`RTSUI golden master > build menu tab: ⚔️ Train > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#ad069eb43d9d93ec"
+page#7d463f67f50aeb48"
 `;
 
 exports[`RTSUI golden master > build menu tab: 🏗 Build > clicks 1`] = `
@@ -1319,7 +1319,7 @@ exports[`RTSUI golden master > build menu tab: 🏗 Build > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#a01c569a1fb5acf5"
+page#2be4d97a0eeb4425"
 `;
 
 exports[`RTSUI golden master > build menu tab: 🏚 Base > clicks 1`] = `
@@ -1377,7 +1377,7 @@ exports[`RTSUI golden master > build menu tab: 🏚 Base > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#fd8fff3b5e34d212"
+page#fb17a1b58e806da4"
 `;
 
 exports[`RTSUI golden master > build menu tab: 🔬 Tech > clicks 1`] = `
@@ -1450,7 +1450,7 @@ exports[`RTSUI golden master > build menu tab: 🔬 Tech > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#247f45aecada72b7"
+page#971b56e1df134263"
 `;
 
 exports[`RTSUI golden master > build mode: ballista > clicks 1`] = `[]`;
@@ -1469,7 +1469,7 @@ exports[`RTSUI golden master > build mode: ballista > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#fbea084ac515796f"
+page#8779f8df37604593"
 `;
 
 exports[`RTSUI golden master > build mode: barracks > clicks 1`] = `[]`;
@@ -1488,7 +1488,7 @@ exports[`RTSUI golden master > build mode: barracks > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#b9e2d99662a604e1"
+page#f57fe53364628475"
 `;
 
 exports[`RTSUI golden master > build mode: blacksmith > clicks 1`] = `[]`;
@@ -1507,7 +1507,7 @@ exports[`RTSUI golden master > build mode: blacksmith > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#2352ba7baad35f7f"
+page#4ef2e8df1dbfd711"
 `;
 
 exports[`RTSUI golden master > build mode: farmhouse > clicks 1`] = `[]`;
@@ -1526,7 +1526,7 @@ exports[`RTSUI golden master > build mode: farmhouse > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#7db06b40f43f1b1d"
+page#1188baed9c585c59"
 `;
 
 exports[`RTSUI golden master > build mode: frostTower > clicks 1`] = `[]`;
@@ -1545,7 +1545,7 @@ exports[`RTSUI golden master > build mode: frostTower > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#1bc6246381eea44c"
+page#1bc99f4ab3d826c7"
 `;
 
 exports[`RTSUI golden master > build mode: granary > clicks 1`] = `[]`;
@@ -1564,7 +1564,7 @@ exports[`RTSUI golden master > build mode: granary > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#c62ad05667b7c86b"
+page#e1ef15576690e75f"
 `;
 
 exports[`RTSUI golden master > build mode: lumberShed > clicks 1`] = `[]`;
@@ -1583,7 +1583,7 @@ exports[`RTSUI golden master > build mode: lumberShed > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#4e9ef4b1c1e78a71"
+page#04afba71957e30e3"
 `;
 
 exports[`RTSUI golden master > build mode: market > clicks 1`] = `[]`;
@@ -1602,7 +1602,7 @@ exports[`RTSUI golden master > build mode: market > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#e16104c72c52dc73"
+page#4ddd226a1c58f77f"
 `;
 
 exports[`RTSUI golden master > build mode: miningCamp > clicks 1`] = `[]`;
@@ -1621,7 +1621,7 @@ exports[`RTSUI golden master > build mode: miningCamp > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#271493e5dad8b580"
+page#930c4f8b66579797"
 `;
 
 exports[`RTSUI golden master > build mode: poisonTower > clicks 1`] = `[]`;
@@ -1640,7 +1640,7 @@ exports[`RTSUI golden master > build mode: poisonTower > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#7f440befb943237c"
+page#f4b82e308763db7a"
 `;
 
 exports[`RTSUI golden master > build mode: siegeWorkshop > clicks 1`] = `[]`;
@@ -1659,7 +1659,7 @@ exports[`RTSUI golden master > build mode: siegeWorkshop > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#f82889e92ba405f0"
+page#f562c51982cb03eb"
 `;
 
 exports[`RTSUI golden master > build mode: spikeTrap > clicks 1`] = `[]`;
@@ -1678,7 +1678,7 @@ exports[`RTSUI golden master > build mode: spikeTrap > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#cbd0ad310120f6ad"
+page#08735f5eebc43f5e"
 `;
 
 exports[`RTSUI golden master > build mode: stable > clicks 1`] = `[]`;
@@ -1697,7 +1697,7 @@ exports[`RTSUI golden master > build mode: stable > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#d868ddbf8c280a20"
+page#f520c33f4c8d10f3"
 `;
 
 exports[`RTSUI golden master > build mode: supplyStore > clicks 1`] = `[]`;
@@ -1716,7 +1716,7 @@ exports[`RTSUI golden master > build mode: supplyStore > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#cda7ecb6b168fb64"
+page#e4fd721ab7232030"
 `;
 
 exports[`RTSUI golden master > build mode: wall > clicks 1`] = `[]`;
@@ -1735,7 +1735,7 @@ exports[`RTSUI golden master > build mode: wall > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#faf9c23551da8788"
+page#e8beb1b3079cb995"
 `;
 
 exports[`RTSUI golden master > build mode: watchtower > clicks 1`] = `[]`;
@@ -1754,7 +1754,7 @@ exports[`RTSUI golden master > build mode: watchtower > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#2cbad044614cbfd0"
+page#41adf0aa1f68dbb0"
 `;
 
 exports[`RTSUI golden master > build mode: windmill > clicks 1`] = `[]`;
@@ -1773,7 +1773,7 @@ exports[`RTSUI golden master > build mode: windmill > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#824db1fe08455f97"
+page#7fc46e047f0f9c37"
 `;
 
 exports[`RTSUI golden master > building type without a building > clicks 1`] = `[]`;
@@ -1787,7 +1787,7 @@ exports[`RTSUI golden master > building type without a building > markup 1`] = `
 <div class="mb-1 text-xs tracking-wide text-amber-300/90 uppercase md:mb-2">Commands</div>
 </div>
 status#8b9de6060b4ecf92
-page#c61511b5beba26ae"
+page#ee90ab9a3607a95a"
 `;
 
 exports[`RTSUI golden master > building type without a building, placing > clicks 1`] = `[]`;
@@ -1806,7 +1806,7 @@ exports[`RTSUI golden master > building type without a building, placing > marku
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#dc0cc1a14e31d407"
+page#e406890ac43ec72c"
 `;
 
 exports[`RTSUI golden master > calls the callbacks of the latest rerender 1`] = `
@@ -1870,7 +1870,7 @@ exports[`RTSUI golden master > carrying 0 gold 0 lumber 0 stone > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#5a7d4dfae5660528"
+page#8658a548108955a8"
 `;
 
 exports[`RTSUI golden master > carrying 0 gold 0 lumber 7 stone > clicks 1`] = `
@@ -1922,7 +1922,7 @@ exports[`RTSUI golden master > carrying 0 gold 0 lumber 7 stone > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#f74e002d39628cab"
+page#e6eb7084f73e9bf0"
 `;
 
 exports[`RTSUI golden master > carrying 0 gold 6 lumber 0 stone > clicks 1`] = `
@@ -1974,7 +1974,7 @@ exports[`RTSUI golden master > carrying 0 gold 6 lumber 0 stone > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#6e3d7c052d103c8c"
+page#c9bd493fc64e67b1"
 `;
 
 exports[`RTSUI golden master > carrying 5 gold 0 lumber 0 stone > clicks 1`] = `
@@ -2026,7 +2026,7 @@ exports[`RTSUI golden master > carrying 5 gold 0 lumber 0 stone > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#f2ab769599eea6e1"
+page#eda68d0795f8b29f"
 `;
 
 exports[`RTSUI golden master > carrying 5 gold 6 lumber 7 stone > clicks 1`] = `
@@ -2078,7 +2078,7 @@ exports[`RTSUI golden master > carrying 5 gold 6 lumber 7 stone > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#b4989e6717517bee"
+page#10ce25c855459738"
 `;
 
 exports[`RTSUI golden master > catapult > clicks 1`] = `
@@ -2130,7 +2130,7 @@ exports[`RTSUI golden master > catapult > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#8fe79c32f1a4e6a7"
+page#b324f08a8a6bfd82"
 `;
 
 exports[`RTSUI golden master > cavalry cooling > clicks 1`] = `
@@ -2184,7 +2184,7 @@ exports[`RTSUI golden master > cavalry cooling > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#943e1422bf28f710"
+page#d5fcfa78a8e462de"
 `;
 
 exports[`RTSUI golden master > cavalry ready > clicks 1`] = `
@@ -2238,7 +2238,7 @@ exports[`RTSUI golden master > cavalry ready > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#b70b515822743127"
+page#61ac2ad3466a44c7"
 `;
 
 exports[`RTSUI golden master > cavalry sprinting > clicks 1`] = `
@@ -2281,7 +2281,7 @@ exports[`RTSUI golden master > cavalry sprinting > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#5a86d85d19c6fadb"
+page#4fd2916654c81019"
 `;
 
 exports[`RTSUI golden master > converts minimap clicks to tiles 1`] = `
@@ -2353,7 +2353,7 @@ exports[`RTSUI golden master > farmer idle > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#5a7d4dfae5660528"
+page#8658a548108955a8"
 `;
 
 exports[`RTSUI golden master > farmer in a group > clicks 1`] = `
@@ -2406,7 +2406,7 @@ exports[`RTSUI golden master > farmer in a group > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#0fc30f21ecc1e408"
+page#ca54e9218e9d91cb"
 `;
 
 exports[`RTSUI golden master > farmers > clicks 1`] = `
@@ -2447,7 +2447,7 @@ exports[`RTSUI golden master > farmers > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#e68e7af6084c50bc"
+page#0ed5e9f592c8fd03"
 `;
 
 exports[`RTSUI golden master > farmhouse while placing > clicks 1`] = `
@@ -2501,7 +2501,7 @@ exports[`RTSUI golden master > farmhouse while placing > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#9b56de3d6e115592"
+page#7036b1ef8053e304"
 `;
 
 exports[`RTSUI golden master > formation: box > clicks 1`] = `
@@ -2542,7 +2542,7 @@ exports[`RTSUI golden master > formation: box > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#97f3953a683a1a33"
+page#08741201d1575031"
 `;
 
 exports[`RTSUI golden master > formation: cluster > clicks 1`] = `
@@ -2583,7 +2583,7 @@ exports[`RTSUI golden master > formation: cluster > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#635acc825610cd3c"
+page#6266b55aa884fd66"
 `;
 
 exports[`RTSUI golden master > formation: line > clicks 1`] = `
@@ -2624,7 +2624,7 @@ exports[`RTSUI golden master > formation: line > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#119468407e63d7db"
+page#a62a610e949a20ee"
 `;
 
 exports[`RTSUI golden master > formation: wedge > clicks 1`] = `
@@ -2665,7 +2665,7 @@ exports[`RTSUI golden master > formation: wedge > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#2372bac3d1a35fbb"
+page#28f133d88cd36ce5"
 `;
 
 exports[`RTSUI golden master > hero > clicks 1`] = `
@@ -2723,7 +2723,7 @@ exports[`RTSUI golden master > hero > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#5f9c31171af9cbe9"
+page#8119b7af967ae5f9"
 `;
 
 exports[`RTSUI golden master > hero buffs active > clicks 1`] = `
@@ -2783,7 +2783,7 @@ exports[`RTSUI golden master > hero buffs active > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#ec6e4aa5f75ac0cd"
+page#c269a1d959496a5d"
 `;
 
 exports[`RTSUI golden master > hero cooling > clicks 1`] = `
@@ -2843,7 +2843,7 @@ exports[`RTSUI golden master > hero cooling > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#dfa44c0c366e728a"
+page#2fe22d45c0f8c74d"
 `;
 
 exports[`RTSUI golden master > hero leader of many > clicks 1`] = `
@@ -2894,7 +2894,7 @@ exports[`RTSUI golden master > hero leader of many > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#9c9c08101ead0598"
+page#c9f444353dd49321"
 `;
 
 exports[`RTSUI golden master > hero level two with items > clicks 1`] = `
@@ -2982,7 +2982,7 @@ Click to drop">
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#768f5f4d1d09a125"
+page#58be6d0774698c48"
 `;
 
 exports[`RTSUI golden master > keeps build menu state and DOM nodes across rerenders > back to barn 1`] = `"DIV<-0:DIV DIV<-1:DIV DIV<-2:DIV DIV<-3:DIV DIV<-new DIV<-new DIV<-new DIV<-new SPAN<-new DIV<-new DIV<-new DIV<-5:DIV DIV<-6:DIV DIV<-new DIV<-new BUTTON<-new BUTTON<-new BUTTON<-new BUTTON<-new DIV<-new BUTTON<-new SPAN<-new BUTTON<-new BUTTON<-new BUTTON<-new BUTTON<-new DIV<-8:DIV DIV<-9:DIV DIV<-10:DIV DIV<-11:DIV DIV<-12:DIV DIV<-13:DIV SPAN<-14:SPAN svg<-15:svg rect<-16:rect DIV<-17:DIV SPAN<-18:SPAN SPAN<-19:SPAN SPAN<-20:SPAN SPAN<-21:SPAN SPAN<-22:SPAN SPAN<-23:SPAN SPAN<-24:SPAN SPAN<-25:SPAN SPAN<-26:SPAN DIV<-27:DIV SPAN<-28:SPAN SPAN<-29:SPAN"`;
@@ -3079,7 +3079,7 @@ exports[`RTSUI golden master > mixed > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#f7397ad13ef5b257"
+page#a73c8565c609f67f"
 `;
 
 exports[`RTSUI golden master > nothing selected > clicks 1`] = `[]`;
@@ -3094,7 +3094,7 @@ exports[`RTSUI golden master > nothing selected > markup 1`] = `
 <div class="text-xs text-slate-500">Click a unit or barn · Ctrl+1-9: group · 1-9: recall · Right-click enemy barn to attack</div>
 </div>
 status#8b9de6060b4ecf92
-page#40fa8a56298aacf7"
+page#0061f0087edfeac4"
 `;
 
 exports[`RTSUI golden master > patrol mode, passive, garrison full > clicks 1`] = `
@@ -3146,7 +3146,7 @@ exports[`RTSUI golden master > patrol mode, passive, garrison full > markup 1`] 
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#d0d9ad43ef55747b"
+page#b369b05baa5a8c0f"
 `;
 
 exports[`RTSUI golden master > reads the clock only for attack pings 1`] = `2`;
@@ -3178,7 +3178,7 @@ exports[`RTSUI golden master > selected building: ballista > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#45a69f8b71df39a6"
+page#dc69dfc4644eebbb"
 `;
 
 exports[`RTSUI golden master > selected building: ballista > markup 2`] = `
@@ -3203,7 +3203,7 @@ exports[`RTSUI golden master > selected building: ballista > markup 2`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#233803a63f763815"
+page#165fedc057ad437d"
 `;
 
 exports[`RTSUI golden master > selected building: ballista > markup 3`] = `
@@ -3228,7 +3228,7 @@ exports[`RTSUI golden master > selected building: ballista > markup 3`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#4c54e3ab0d1126a1"
+page#09af8f47036d3a9b"
 `;
 
 exports[`RTSUI golden master > selected building: barracks > clicks 1`] = `[]`;
@@ -3257,7 +3257,7 @@ exports[`RTSUI golden master > selected building: barracks > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#c93d9fe029c2c6c2"
+page#cab67b4800958a83"
 `;
 
 exports[`RTSUI golden master > selected building: barracks > markup 2`] = `
@@ -3281,7 +3281,7 @@ exports[`RTSUI golden master > selected building: barracks > markup 2`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#fd19cc8fce0cb713"
+page#f13254ce2398bd09"
 `;
 
 exports[`RTSUI golden master > selected building: barracks > markup 3`] = `
@@ -3305,7 +3305,7 @@ exports[`RTSUI golden master > selected building: barracks > markup 3`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#099d6292cbb75a5c"
+page#72fa4b6a028bcb00"
 `;
 
 exports[`RTSUI golden master > selected building: blacksmith > clicks 1`] = `[]`;
@@ -3334,7 +3334,7 @@ exports[`RTSUI golden master > selected building: blacksmith > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#1b523512bce8b930"
+page#ff64bb98dd810fbb"
 `;
 
 exports[`RTSUI golden master > selected building: blacksmith > markup 2`] = `
@@ -3357,7 +3357,7 @@ exports[`RTSUI golden master > selected building: blacksmith > markup 2`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#662c685812fd7d5f"
+page#76b715185cf19af2"
 `;
 
 exports[`RTSUI golden master > selected building: blacksmith > markup 3`] = `
@@ -3380,7 +3380,7 @@ exports[`RTSUI golden master > selected building: blacksmith > markup 3`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#d04f8dfa3cbd5a29"
+page#dbc6dbffbe2308db"
 `;
 
 exports[`RTSUI golden master > selected building: farmhouse > clicks 1`] = `[]`;
@@ -3409,7 +3409,7 @@ exports[`RTSUI golden master > selected building: farmhouse > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#b33fea4a5e7a9317"
+page#29b2ecf2cfed59dc"
 `;
 
 exports[`RTSUI golden master > selected building: farmhouse > markup 2`] = `
@@ -3432,7 +3432,7 @@ exports[`RTSUI golden master > selected building: farmhouse > markup 2`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#159fa23a7b2b395b"
+page#8382cc3303d3299d"
 `;
 
 exports[`RTSUI golden master > selected building: farmhouse > markup 3`] = `
@@ -3455,7 +3455,7 @@ exports[`RTSUI golden master > selected building: farmhouse > markup 3`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#223e56ec02707c50"
+page#894ca30d156c21d0"
 `;
 
 exports[`RTSUI golden master > selected building: frostTower > clicks 1`] = `[]`;
@@ -3485,7 +3485,7 @@ exports[`RTSUI golden master > selected building: frostTower > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#4bd9189a9ea55441"
+page#988e79e05e08550d"
 `;
 
 exports[`RTSUI golden master > selected building: frostTower > markup 2`] = `
@@ -3510,7 +3510,7 @@ exports[`RTSUI golden master > selected building: frostTower > markup 2`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#9a83bf2b27c77c39"
+page#364063723a4a0da3"
 `;
 
 exports[`RTSUI golden master > selected building: frostTower > markup 3`] = `
@@ -3535,7 +3535,7 @@ exports[`RTSUI golden master > selected building: frostTower > markup 3`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#dfcd38475547cf7b"
+page#47c89d8e2674749c"
 `;
 
 exports[`RTSUI golden master > selected building: granary > clicks 1`] = `[]`;
@@ -3564,7 +3564,7 @@ exports[`RTSUI golden master > selected building: granary > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#b4c6b264cb717196"
+page#ace60620df1f4a0f"
 `;
 
 exports[`RTSUI golden master > selected building: granary > markup 2`] = `
@@ -3587,7 +3587,7 @@ exports[`RTSUI golden master > selected building: granary > markup 2`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#ce4333103d9d1859"
+page#ce68d6d9dc4523e0"
 `;
 
 exports[`RTSUI golden master > selected building: granary > markup 3`] = `
@@ -3610,7 +3610,7 @@ exports[`RTSUI golden master > selected building: granary > markup 3`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#bd5b174b5819ffa5"
+page#e307356e06ecc4e8"
 `;
 
 exports[`RTSUI golden master > selected building: lumberShed > clicks 1`] = `[]`;
@@ -3639,7 +3639,7 @@ exports[`RTSUI golden master > selected building: lumberShed > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#d280e16ba1ff28c5"
+page#31ff0754dd3f792e"
 `;
 
 exports[`RTSUI golden master > selected building: lumberShed > markup 2`] = `
@@ -3662,7 +3662,7 @@ exports[`RTSUI golden master > selected building: lumberShed > markup 2`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#e59db52bf7941de3"
+page#de8e18a7cec80eb5"
 `;
 
 exports[`RTSUI golden master > selected building: lumberShed > markup 3`] = `
@@ -3685,7 +3685,7 @@ exports[`RTSUI golden master > selected building: lumberShed > markup 3`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#02724af5473bdd0b"
+page#6d274e98c95b6657"
 `;
 
 exports[`RTSUI golden master > selected building: market > clicks 1`] = `[]`;
@@ -3714,7 +3714,7 @@ exports[`RTSUI golden master > selected building: market > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#d7729c1fdbf87d2b"
+page#bc8f3315d793e8a6"
 `;
 
 exports[`RTSUI golden master > selected building: market > markup 2`] = `
@@ -3737,7 +3737,7 @@ exports[`RTSUI golden master > selected building: market > markup 2`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#6a4f66114347888a"
+page#14d0c72ad3f4db23"
 `;
 
 exports[`RTSUI golden master > selected building: market > markup 3`] = `
@@ -3760,7 +3760,7 @@ exports[`RTSUI golden master > selected building: market > markup 3`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#7a6c60350989ff34"
+page#37c10c06ed58c1de"
 `;
 
 exports[`RTSUI golden master > selected building: miningCamp > clicks 1`] = `[]`;
@@ -3789,7 +3789,7 @@ exports[`RTSUI golden master > selected building: miningCamp > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#7c7b955fcaeebab8"
+page#523a1e9af197ba0c"
 `;
 
 exports[`RTSUI golden master > selected building: miningCamp > markup 2`] = `
@@ -3812,7 +3812,7 @@ exports[`RTSUI golden master > selected building: miningCamp > markup 2`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#b2a9bc8bd6447d68"
+page#07377ef04e5af53c"
 `;
 
 exports[`RTSUI golden master > selected building: miningCamp > markup 3`] = `
@@ -3835,7 +3835,7 @@ exports[`RTSUI golden master > selected building: miningCamp > markup 3`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#56418209021c07c5"
+page#ff635c6b27d6789e"
 `;
 
 exports[`RTSUI golden master > selected building: poisonTower > clicks 1`] = `[]`;
@@ -3865,7 +3865,7 @@ exports[`RTSUI golden master > selected building: poisonTower > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#d616a542446ade8b"
+page#bddfbe4891445134"
 `;
 
 exports[`RTSUI golden master > selected building: poisonTower > markup 2`] = `
@@ -3890,7 +3890,7 @@ exports[`RTSUI golden master > selected building: poisonTower > markup 2`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#8bf57f038c8207bb"
+page#777ac3d4f2f2836e"
 `;
 
 exports[`RTSUI golden master > selected building: poisonTower > markup 3`] = `
@@ -3915,7 +3915,7 @@ exports[`RTSUI golden master > selected building: poisonTower > markup 3`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#a1d9078294f78d97"
+page#db08aa9c8b3ed256"
 `;
 
 exports[`RTSUI golden master > selected building: siegeWorkshop > clicks 1`] = `[]`;
@@ -3944,7 +3944,7 @@ exports[`RTSUI golden master > selected building: siegeWorkshop > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#3be4d21e10dd7146"
+page#0ab860270ade8948"
 `;
 
 exports[`RTSUI golden master > selected building: siegeWorkshop > markup 2`] = `
@@ -3967,7 +3967,7 @@ exports[`RTSUI golden master > selected building: siegeWorkshop > markup 2`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#d22d0ba15a21d137"
+page#df9156d9b791b619"
 `;
 
 exports[`RTSUI golden master > selected building: siegeWorkshop > markup 3`] = `
@@ -3990,7 +3990,7 @@ exports[`RTSUI golden master > selected building: siegeWorkshop > markup 3`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#ce2ae8f9e4289495"
+page#600bcccd15b40a40"
 `;
 
 exports[`RTSUI golden master > selected building: spikeTrap > clicks 1`] = `[]`;
@@ -4019,7 +4019,7 @@ exports[`RTSUI golden master > selected building: spikeTrap > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#6a44ae9c1c092fcd"
+page#442f7cfa72d8ad4f"
 `;
 
 exports[`RTSUI golden master > selected building: spikeTrap > markup 2`] = `
@@ -4042,7 +4042,7 @@ exports[`RTSUI golden master > selected building: spikeTrap > markup 2`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#6aabec491465859e"
+page#120b1bf5bce19410"
 `;
 
 exports[`RTSUI golden master > selected building: spikeTrap > markup 3`] = `
@@ -4065,7 +4065,7 @@ exports[`RTSUI golden master > selected building: spikeTrap > markup 3`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#b8466179568aac45"
+page#4cd75d382f5182e5"
 `;
 
 exports[`RTSUI golden master > selected building: stable > clicks 1`] = `[]`;
@@ -4094,7 +4094,7 @@ exports[`RTSUI golden master > selected building: stable > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#93c4ef270dc64f7d"
+page#997f0920a3018a87"
 `;
 
 exports[`RTSUI golden master > selected building: stable > markup 2`] = `
@@ -4117,7 +4117,7 @@ exports[`RTSUI golden master > selected building: stable > markup 2`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#15f4ad4c67d49672"
+page#f7f1801728aaf995"
 `;
 
 exports[`RTSUI golden master > selected building: stable > markup 3`] = `
@@ -4140,7 +4140,7 @@ exports[`RTSUI golden master > selected building: stable > markup 3`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#8f08bf00e639afbb"
+page#acfa986e4be89437"
 `;
 
 exports[`RTSUI golden master > selected building: supplyStore > clicks 1`] = `
@@ -4198,7 +4198,7 @@ exports[`RTSUI golden master > selected building: supplyStore > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#8118412e2b0fa02e"
+page#f26400f5eb993c16"
 `;
 
 exports[`RTSUI golden master > selected building: supplyStore > markup 2`] = `
@@ -4236,7 +4236,7 @@ exports[`RTSUI golden master > selected building: supplyStore > markup 2`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#96411163aaef1aca"
+page#0ac7ff52e3312ec4"
 `;
 
 exports[`RTSUI golden master > selected building: supplyStore > markup 3`] = `
@@ -4274,7 +4274,7 @@ exports[`RTSUI golden master > selected building: supplyStore > markup 3`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#5591b4bb60c04c6d"
+page#dd0f813cdfb65ccb"
 `;
 
 exports[`RTSUI golden master > selected building: wall > clicks 1`] = `[]`;
@@ -4302,7 +4302,7 @@ exports[`RTSUI golden master > selected building: wall > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#90227c99ff81d776"
+page#186e5841d9a481d2"
 `;
 
 exports[`RTSUI golden master > selected building: wall > markup 2`] = `
@@ -4324,7 +4324,7 @@ exports[`RTSUI golden master > selected building: wall > markup 2`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#271acc0000915d49"
+page#6f64745dfefbc4fb"
 `;
 
 exports[`RTSUI golden master > selected building: wall > markup 3`] = `
@@ -4346,7 +4346,7 @@ exports[`RTSUI golden master > selected building: wall > markup 3`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#bece08d69d24c25a"
+page#b58a1c264d3b432b"
 `;
 
 exports[`RTSUI golden master > selected building: watchtower > clicks 1`] = `
@@ -4392,7 +4392,7 @@ exports[`RTSUI golden master > selected building: watchtower > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#34162f39f3ab9c58"
+page#c934a145948824fb"
 `;
 
 exports[`RTSUI golden master > selected building: watchtower > markup 2`] = `
@@ -4418,7 +4418,7 @@ exports[`RTSUI golden master > selected building: watchtower > markup 2`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#01451f42cc430934"
+page#89942e8e54ff08f0"
 `;
 
 exports[`RTSUI golden master > selected building: watchtower > markup 3`] = `
@@ -4444,7 +4444,7 @@ exports[`RTSUI golden master > selected building: watchtower > markup 3`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#0d83d5d44bd86fca"
+page#f78031e48403e4ff"
 `;
 
 exports[`RTSUI golden master > selected building: windmill > clicks 1`] = `[]`;
@@ -4473,7 +4473,7 @@ exports[`RTSUI golden master > selected building: windmill > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#e7ee68c3c1765f61"
+page#2f112ddb74a57199"
 `;
 
 exports[`RTSUI golden master > selected building: windmill > markup 2`] = `
@@ -4496,7 +4496,7 @@ exports[`RTSUI golden master > selected building: windmill > markup 2`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#7e353e0aca76401c"
+page#fd71054572e17808"
 `;
 
 exports[`RTSUI golden master > selected building: windmill > markup 3`] = `
@@ -4519,7 +4519,7 @@ exports[`RTSUI golden master > selected building: windmill > markup 3`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#ea57a64a063b8643"
+page#6b8caf641fd24181"
 `;
 
 exports[`RTSUI golden master > state label: attacking > clicks 1`] = `
@@ -4571,7 +4571,7 @@ exports[`RTSUI golden master > state label: attacking > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#27c4cf0601d0ad01"
+page#ab17e0046f616358"
 `;
 
 exports[`RTSUI golden master > state label: dancing > clicks 1`] = `
@@ -4623,7 +4623,7 @@ exports[`RTSUI golden master > state label: dancing > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#4030fd54acbd3ffa"
+page#6a65da59c671501d"
 `;
 
 exports[`RTSUI golden master > state label: gathering > clicks 1`] = `
@@ -4675,7 +4675,7 @@ exports[`RTSUI golden master > state label: gathering > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#72678b5afc867c6f"
+page#b1986e0d20411619"
 `;
 
 exports[`RTSUI golden master > state label: idle > clicks 1`] = `
@@ -4727,7 +4727,7 @@ exports[`RTSUI golden master > state label: idle > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#a98c5986e851c07c"
+page#cc271335f9375f12"
 `;
 
 exports[`RTSUI golden master > state label: moving > clicks 1`] = `
@@ -4779,7 +4779,7 @@ exports[`RTSUI golden master > state label: moving > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#e412085c63d2419d"
+page#ac524359dcc034c2"
 `;
 
 exports[`RTSUI golden master > state label: repairing > clicks 1`] = `
@@ -4831,7 +4831,7 @@ exports[`RTSUI golden master > state label: repairing > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#1b09b8f263032b73"
+page#6a9eb4c45e50e5aa"
 `;
 
 exports[`RTSUI golden master > state label: returning > clicks 1`] = `
@@ -4883,7 +4883,7 @@ exports[`RTSUI golden master > state label: returning > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#c3d51c88ae1da8ae"
+page#e22b867f409eca20"
 `;
 
 exports[`RTSUI golden master > status column with every minimap entity > clicks 1`] = `[]`;
@@ -4989,7 +4989,7 @@ exports[`RTSUI golden master > status column with every minimap entity > markup 
 <span class="text-green-400">✓ No upkeep</span>
 </div>
 </div>
-page#ebcbed587cfc306d"
+page#6459e48d68bdec5d"
 `;
 
 exports[`RTSUI golden master > status column with population 0 of 0 > clicks 1`] = `[]`;
@@ -5037,7 +5037,7 @@ exports[`RTSUI golden master > status column with population 0 of 0 > markup 1`]
 <span class="text-amber-400">⚠ Cap!</span>
 </div>
 </div>
-page#baff18f584f4db2f"
+page#b267d9b74f51fdac"
 `;
 
 exports[`RTSUI golden master > status column with population 0 of 10 > clicks 1`] = `[]`;
@@ -5085,7 +5085,7 @@ exports[`RTSUI golden master > status column with population 0 of 10 > markup 1`
 <span class="text-green-400">✓ No upkeep</span>
 </div>
 </div>
-page#5570f76959b6c5d4"
+page#cd3d1cdad3121437"
 `;
 
 exports[`RTSUI golden master > status column with population 5 of 10 > clicks 1`] = `[]`;
@@ -5133,7 +5133,7 @@ exports[`RTSUI golden master > status column with population 5 of 10 > markup 1`
 <span class="text-green-400">✓ No upkeep</span>
 </div>
 </div>
-page#e783740a968a46d3"
+page#131073d5b23d953a"
 `;
 
 exports[`RTSUI golden master > status column with population 6 of 10 > clicks 1`] = `[]`;
@@ -5181,7 +5181,7 @@ exports[`RTSUI golden master > status column with population 6 of 10 > markup 1`
 <span class="text-yellow-400">📉 Low upkeep (70%)</span>
 </div>
 </div>
-page#a53beb0cdc9a1c4e"
+page#1ef58c207ebfd3a5"
 `;
 
 exports[`RTSUI golden master > status column with population 8 of 10 > clicks 1`] = `[]`;
@@ -5229,7 +5229,7 @@ exports[`RTSUI golden master > status column with population 8 of 10 > markup 1`
 <span class="text-yellow-400">📉 Low upkeep (70%)</span>
 </div>
 </div>
-page#126964f086af9899"
+page#0102de6d2a34122c"
 `;
 
 exports[`RTSUI golden master > status column with population 9 of 10 > clicks 1`] = `[]`;
@@ -5277,7 +5277,7 @@ exports[`RTSUI golden master > status column with population 9 of 10 > markup 1`
 <span class="text-red-400">📉 Heavy upkeep (40%)</span>
 </div>
 </div>
-page#6593aa00c91f08a9"
+page#c5b7f712d5246e45"
 `;
 
 exports[`RTSUI golden master > status column with population 10 of 10 > clicks 1`] = `[]`;
@@ -5325,7 +5325,7 @@ exports[`RTSUI golden master > status column with population 10 of 10 > markup 1
 <span class="text-amber-400">⚠ Cap!</span>
 </div>
 </div>
-page#125e0a24520956aa"
+page#0dd40372c0d01475"
 `;
 
 exports[`RTSUI golden master > status column with population 11 of 10 > clicks 1`] = `[]`;
@@ -5373,7 +5373,7 @@ exports[`RTSUI golden master > status column with population 11 of 10 > markup 1
 <span class="text-amber-400">⚠ Cap!</span>
 </div>
 </div>
-page#4ca4dc100e378888"
+page#0701fa01870b2595"
 `;
 
 exports[`RTSUI golden master > supply store, full inventory > clicks 1`] = `
@@ -5418,7 +5418,7 @@ exports[`RTSUI golden master > supply store, full inventory > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#8beb68132065084f"
+page#cb3edc564bb3fa34"
 `;
 
 exports[`RTSUI golden master > supply store, poor > clicks 1`] = `
@@ -5463,7 +5463,7 @@ exports[`RTSUI golden master > supply store, poor > markup 1`] = `
 </div>
 </div>
 status#9a4f8d48ba67c1dc
-page#e8a1a32e82e9a94d"
+page#65196e64d05ef480"
 `;
 
 exports[`RTSUI golden master > swordsman charging > clicks 1`] = `
@@ -5517,7 +5517,7 @@ exports[`RTSUI golden master > swordsman charging > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#c0096132b9317f4a"
+page#9107e57b81ae8cbd"
 `;
 
 exports[`RTSUI golden master > swordsman ready > clicks 1`] = `
@@ -5571,7 +5571,7 @@ exports[`RTSUI golden master > swordsman ready > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#ae610e83a2d4c443"
+page#af59e8bc8b62134f"
 `;
 
 exports[`RTSUI golden master > swordsmen none ready > clicks 1`] = `
@@ -5614,7 +5614,7 @@ exports[`RTSUI golden master > swordsmen none ready > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#aad74b17a3718dc0"
+page#67d8fbd2f10b695e"
 `;
 
 exports[`RTSUI golden master > swordsmen one ready > clicks 1`] = `
@@ -5657,7 +5657,7 @@ exports[`RTSUI golden master > swordsmen one ready > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#49c4d718db132619"
+page#2f8a8270e0ddf882"
 `;
 
 exports[`RTSUI golden master > trebuchet > clicks 1`] = `
@@ -5698,7 +5698,7 @@ exports[`RTSUI golden master > trebuchet > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#a44f8b67126e5a79"
+page#70c093e1bc9e2712"
 `;
 
 exports[`RTSUI golden master > unit HP -10 of 100 > clicks 1`] = `
@@ -5750,7 +5750,7 @@ exports[`RTSUI golden master > unit HP -10 of 100 > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#2833d941ad493920"
+page#879c8019d020a3d7"
 `;
 
 exports[`RTSUI golden master > unit HP 0 of 100 > clicks 1`] = `
@@ -5802,7 +5802,7 @@ exports[`RTSUI golden master > unit HP 0 of 100 > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#fe63823b102d5a3e"
+page#ba84152318fb290b"
 `;
 
 exports[`RTSUI golden master > unit HP 25 of 100 > clicks 1`] = `
@@ -5854,7 +5854,7 @@ exports[`RTSUI golden master > unit HP 25 of 100 > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#d4f7439c4690fb0f"
+page#8cdfe8c7e3516102"
 `;
 
 exports[`RTSUI golden master > unit HP 26 of 100 > clicks 1`] = `
@@ -5906,7 +5906,7 @@ exports[`RTSUI golden master > unit HP 26 of 100 > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#00465abe12197820"
+page#58c4a8b0bf578c6f"
 `;
 
 exports[`RTSUI golden master > unit HP 50 of 100 > clicks 1`] = `
@@ -5958,7 +5958,7 @@ exports[`RTSUI golden master > unit HP 50 of 100 > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#f623370ced26be89"
+page#13680feb155cb590"
 `;
 
 exports[`RTSUI golden master > unit HP 51 of 100 > clicks 1`] = `
@@ -6010,7 +6010,7 @@ exports[`RTSUI golden master > unit HP 51 of 100 > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#5c0fa9946d2e48fe"
+page#d77befcd7a8ae2f9"
 `;
 
 exports[`RTSUI golden master > unit HP 100 of 100 > clicks 1`] = `
@@ -6062,7 +6062,7 @@ exports[`RTSUI golden master > unit HP 100 of 100 > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#16cd0d7e8f335227"
+page#4b1cc60c165ee967"
 `;
 
 exports[`RTSUI golden master > unknown building type > clicks 1`] = `[]`;
@@ -6086,7 +6086,7 @@ exports[`RTSUI golden master > unknown building type > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#524973714f81c389"
+page#e0dbbf86c719bf08"
 `;
 
 exports[`RTSUI golden master > veterancy level -1 xp 3 1`] = `"threw RangeError"`;
@@ -6140,7 +6140,7 @@ exports[`RTSUI golden master > veterancy level 0 xp 0 > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#5a7d4dfae5660528"
+page#8658a548108955a8"
 `;
 
 exports[`RTSUI golden master > veterancy level 0 xp 25 > clicks 1`] = `
@@ -6192,7 +6192,7 @@ exports[`RTSUI golden master > veterancy level 0 xp 25 > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#c2cf6f73b015ba4f"
+page#c79307e7818c66f2"
 `;
 
 exports[`RTSUI golden master > veterancy level 1 xp 70 > clicks 1`] = `
@@ -6244,7 +6244,7 @@ exports[`RTSUI golden master > veterancy level 1 xp 70 > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#28165be0bf041e59"
+page#c7c01b289f5c2e11"
 `;
 
 exports[`RTSUI golden master > veterancy level 2 xp 120 > clicks 1`] = `
@@ -6296,7 +6296,7 @@ exports[`RTSUI golden master > veterancy level 2 xp 120 > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#c17f29be827411d9"
+page#ba4a297117ff2f16"
 `;
 
 exports[`RTSUI golden master > veterancy level 3 xp 500 > clicks 1`] = `
@@ -6348,7 +6348,7 @@ exports[`RTSUI golden master > veterancy level 3 xp 500 > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#5b5cce49ae454f42"
+page#066e912d1e6982a6"
 `;
 
 exports[`RTSUI golden master > veterancy level 4 xp 500 > clicks 1`] = `
@@ -6400,7 +6400,7 @@ exports[`RTSUI golden master > veterancy level 4 xp 500 > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#ca08fee94b2a3cce"
+page#3bb5874e02488d0e"
 `;
 
 exports[`RTSUI golden master > veterancy level 7 xp 3 1`] = `
@@ -6439,7 +6439,7 @@ exports[`RTSUI golden master > veterancy level 7 xp 3 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#6b8c4035975c721c"
+page#8af49c1b91b87561"
 `;
 
 exports[`RTSUI golden master > worker type without workers > clicks 1`] = `[]`;
@@ -6453,7 +6453,7 @@ exports[`RTSUI golden master > worker type without workers > markup 1`] = `
 <div class="mb-1 text-xs tracking-wide text-amber-300/90 uppercase md:mb-2">Commands</div>
 </div>
 status#8b9de6060b4ecf92
-page#04ee482b805ecac4"
+page#79a11cbcda1af366"
 `;
 
 exports[`RTSUI golden master > worker while placing > clicks 1`] = `
@@ -6508,5 +6508,5 @@ exports[`RTSUI golden master > worker while placing > markup 1`] = `
 </div>
 </div>
 status#8b9de6060b4ecf92
-page#e62c22e8cb979540"
+page#06aedd4d6e32783f"
 `;

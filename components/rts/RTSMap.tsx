@@ -14,6 +14,8 @@ import { cameraForTile, readCameraView } from './game/camera';
 import { QuickStartPanel } from './hud/QuickStartPanel';
 import { useDayNight } from './hooks/useDayNight';
 import { useKeyboardControls } from './hooks/useKeyboardControls';
+import { usePortraitPause } from './hooks/usePortraitPause';
+import { useViewportMode } from './hooks/useViewportMode';
 import { getSoundMuted, setSoundMuted } from './game/sound';
 import { AchievementButton } from './hud/AchievementButton';
 import { AchievementPanel } from './hud/AchievementPanel';
@@ -361,6 +363,10 @@ const RTSMap: React.FC<{
   const selectedWorkers = workers.filter(w => w.selected);
   const anySelected = selectedWorkers.length > 0;
   const minimapData = useMinimapData(gameState, minimapPings);
+
+  // Portrait is unsupported: RTSGameRoot shows a rotate prompt, and the sim is
+  // really paused (not just the HUD) until the device is back in landscape.
+  usePortraitPause(useViewportMode() === 'portrait', gameSpeed, setGameSpeed);
 
   return (
     <div
