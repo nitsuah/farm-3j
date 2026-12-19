@@ -7,105 +7,7 @@ import {
   type SlotMeta,
 } from './game/persistence';
 import { DesktopNotice } from './hud/DesktopNotice';
-
-// CSS custom properties for responsive viewport handling
-// 100dvh = dynamic viewport height (browser UI visible)
-// 100svh = small viewport height (browser UI hidden)
-// 100lvh = large viewport height (browser UI fully visible)
-const gameStyles = `
-.rts-game-container {
-  width: 100%;
-  height: 100%;
-  height: 100dvh;
-  max-height: 100svh;
-  min-height: 100lvh;
-  overflow: clip;
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
-  box-sizing: border-box;
-}
-
-/* Desktop: ≥1024px width - standard layout */
-@media (min-width: 1024px) and (orientation: landscape) {
-  .rts-game-container[data-orientation="landscape"] {
-    height: 100vh;
-    height: 100dvh;
-    max-height: 100svh;
-    min-height: 100lvh;
-  }
-}
-
-/* Narrow landscape: <1024px width, landscape - compact HUD */
-@media (max-width: 1023px) and (orientation: landscape) {
-  .rts-game-container[data-orientation="landscape"] {
-    height: 100vh;
-    height: 100dvh;
-    max-height: 100svh;
-    min-height: 100lvh;
-  }
-}
-
-/* Portrait: ≥768px height - show rotate prompt */
-@media (min-height: 768px) and (orientation: portrait) {
-  .rts-game-container[data-orientation="portrait"] {
-    height: 100vh;
-    height: 100dvh;
-    max-height: 100svh;
-    min-height: 100lvh;
-  }
-}
-
-/* Portrait overlay - pause game and show rotate prompt */
-.rts-portrait-overlay {
-  position: fixed;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.95);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  z-index: 1000;
-  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
-  pointer-events: auto;
-}
-
-.rts-portrait-overlay.hidden {
-  display: none;
-}
-
-.rts-portrait-overlay .rotate-icon {
-  font-size: 4rem;
-  animation: rotate-pulse 2s infinite;
-}
-
-.rts-portrait-overlay .rotate-text {
-  margin-top: 1rem;
-  font-size: 1.25rem;
-  color: #fbbf24;
-  text-align: center;
-  max-width: 80%;
-}
-
-@keyframes rotate-pulse {
-  0%, 100% { transform: rotate(-90deg) scale(1); opacity: 0.8; }
-  50% { transform: rotate(-90deg) scale(1.1); opacity: 1; }
-}
-`;
-
-// Inject styles once
-if (
-  typeof document !== 'undefined' &&
-  !document.getElementById('rts-responsive-styles')
-) {
-  const styleEl = document.createElement('style');
-  styleEl.id = 'rts-responsive-styles';
-  styleEl.textContent = gameStyles;
-  document.head.appendChild(styleEl);
-}
+import { useViewportMode } from './hooks/useViewportMode';
 
 export type Difficulty = 'easy' | 'normal' | 'hard' | 'demo';
 
@@ -208,35 +110,7 @@ export const RTSGameRoot: React.FC = () => {
     null,
     null,
   ]);
-  const [isPortrait, setIsPortrait] = useState(false);
-
-  // Orientation change handler - pause game on portrait, resume on landscape
-  useEffect(() => {
-    const handleOrientationChange = () => {
-      const portrait =
-        window.innerHeight > window.innerWidth && window.innerHeight >= 768;
-      setIsPortrait(portrait);
-      // Update container data-orientation for CSS
-      const container = document.querySelector('.rts-game-container');
-      if (container) {
-        container.setAttribute(
-          'data-orientation',
-          portrait ? 'portrait' : 'landscape'
-        );
-      }
-    };
-
-    // Initial check
-    handleOrientationChange();
-
-    window.addEventListener('resize', handleOrientationChange);
-    window.addEventListener('orientationchange', handleOrientationChange);
-
-    return () => {
-      window.removeEventListener('resize', handleOrientationChange);
-      window.removeEventListener('orientationchange', handleOrientationChange);
-    };
-  }, []);
+  const isPortrait = useViewportMode() === 'portrait';
 
   useEffect(() => {
     setSlotMetas(([0, 1, 2] as SaveSlot[]).map(s => loadSlotMeta(s)));
@@ -263,8 +137,8 @@ export const RTSGameRoot: React.FC = () => {
   if (difficulty !== null) {
     return (
       <div
-        className="rts-game-container relative bg-black"
-        data-orientation={isPortrait ? 'portrait' : 'landscape'}
+        className="relative h-screen w-screen overflow-clip bg-black"
+        style={{ height: '100dvh' }}
       >
         <RTSMap
           key={gameKey}
@@ -273,11 +147,15 @@ export const RTSGameRoot: React.FC = () => {
           slot={slot}
         />
         {isPortrait && (
-          <div className="rts-portrait-overlay" role="alert" aria-live="polite">
-            <span className="rotate-icon" aria-hidden="true">
+          <div
+            className="fixed inset-0 z-[1000] flex flex-col items-center justify-center bg-black/95 p-6 text-center"
+            role="status"
+            aria-live="polite"
+          >
+            <span className="text-6xl" aria-hidden="true">
               🔄
             </span>
-            <p className="rotate-text">
+            <p className="mt-4 max-w-xs text-xl text-amber-400">
               Rotate your device to landscape to play
             </p>
           </div>

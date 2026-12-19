@@ -12,6 +12,7 @@ import { CommandPanel } from './ui/panel/CommandPanel';
 import { SelectionPanel } from './ui/panel/SelectionPanel';
 import { StatusPanel } from './ui/panel/StatusPanel';
 import type { RTSUIProps } from './ui/rtsUiTypes';
+import { useViewportMode } from './hooks/useViewportMode';
 
 // Re-export types from canonical locations for backward compatibility
 export type { Upgrades, WorkerState };
@@ -20,9 +21,6 @@ export type { BuildingType };
 export type { BuildingCost };
 export type { PlacedBuilding } from './ui/rtsUiTypes';
 export { UPGRADE_COSTS, UPGRADE_MAX };
-
-// Responsive HUD layout modes
-type HUDMode = 'desktop' | 'narrow-landscape' | 'portrait';
 
 export const RTSUI: React.FC<RTSUIProps> = props => {
   const {
@@ -33,36 +31,10 @@ export const RTSUI: React.FC<RTSUIProps> = props => {
     resources,
   } = props;
 
-  const [hudMode, setHudMode] = useState<HUDMode>('desktop');
-  const [activeTab, setActiveTab] = useState<'resources' | 'threat' | 'status'>(
-    'resources'
-  );
-
-  // Detect viewport and set HUD mode
-  React.useEffect(() => {
-    const updateHudMode = () => {
-      const width = window.innerWidth;
-      const height = window.innerHeight;
-      const isPortrait = height > width && height >= 768;
-      const isNarrowLandscape = width < 1024 && !isPortrait;
-
-      if (isPortrait) {
-        setHudMode('portrait');
-      } else if (isNarrowLandscape) {
-        setHudMode('narrow-landscape');
-      } else {
-        setHudMode('desktop');
-      }
-    };
-
-    updateHudMode();
-    window.addEventListener('resize', updateHudMode);
-    window.addEventListener('orientationchange', updateHudMode);
-    return () => {
-      window.removeEventListener('resize', updateHudMode);
-      window.removeEventListener('orientationchange', updateHudMode);
-    };
-  }, []);
+  const hudMode = useViewportMode();
+  const [activeTab, setActiveTab] = useState<
+    'selection' | 'commands' | 'status'
+  >('selection');
 
   // Desktop: ≥1024px - standard three-column grid
   if (hudMode === 'desktop') {
@@ -130,7 +102,8 @@ export const RTSUI: React.FC<RTSUIProps> = props => {
     );
   }
 
-  // Portrait: <768px height - stacked tabs with horizontal scroll
+  // Portrait: stacked tabs with horizontal scroll (the play screen also shows a
+  // rotate prompt over this HUD, which stays usable for the pre-match state)
   return (
     <div
       className="rts-ui-portrait absolute bottom-0 left-0 z-30 w-full border-t-4 border-amber-600 bg-slate-950/95"
@@ -145,11 +118,11 @@ export const RTSUI: React.FC<RTSUIProps> = props => {
       {/* Tab navigation */}
       <div
         className="flex gap-1 border-b border-amber-700/60 px-2 py-1.5"
-        style={{ overflowX: 'auto', WebkitOverflowScrolling: 'touch' }}
+        style={{ overflowX: 'auto' }}
         role="tablist"
         aria-label="HUD panels"
       >
-        {(['resources', 'threat', 'status'] as const).map(tab => (
+        {(['selection', 'commands', 'status'] as const).map(tab => (
           <button
             key={tab}
             role="tab"
@@ -172,18 +145,18 @@ export const RTSUI: React.FC<RTSUIProps> = props => {
       <div
         className="p-2"
         role="tabpanel"
-        id="panel-resources"
-        aria-labelledby="tab-resources"
-        hidden={activeTab !== 'resources'}
+        id="panel-selection"
+        aria-labelledby="tab-selection"
+        hidden={activeTab !== 'selection'}
       >
         <SelectionPanel {...props} />
       </div>
       <div
         className="p-2"
         role="tabpanel"
-        id="panel-threat"
-        aria-labelledby="tab-threat"
-        hidden={activeTab !== 'threat'}
+        id="panel-commands"
+        aria-labelledby="tab-commands"
+        hidden={activeTab !== 'commands'}
       >
         <CommandPanel {...props} />
       </div>

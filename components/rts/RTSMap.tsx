@@ -14,6 +14,8 @@ import { cameraForTile, readCameraView } from './game/camera';
 import { QuickStartPanel } from './hud/QuickStartPanel';
 import { useDayNight } from './hooks/useDayNight';
 import { useKeyboardControls } from './hooks/useKeyboardControls';
+import { usePortraitPause } from './hooks/usePortraitPause';
+import { useViewportMode } from './hooks/useViewportMode';
 import { getSoundMuted, setSoundMuted } from './game/sound';
 import { AchievementButton } from './hud/AchievementButton';
 import { AchievementPanel } from './hud/AchievementPanel';
@@ -362,25 +364,9 @@ const RTSMap: React.FC<{
   const anySelected = selectedWorkers.length > 0;
   const minimapData = useMinimapData(gameState, minimapPings);
 
-  // Listen for orientation to pause/resume game in portrait
-  const [isPortrait, setIsPortrait] = useState(false);
-  useEffect(() => {
-    const handleOrientationChange = () => {
-      const portrait =
-        window.innerHeight > window.innerWidth && window.innerHeight >= 768;
-      setIsPortrait(portrait);
-    };
-    handleOrientationChange();
-    window.addEventListener('resize', handleOrientationChange);
-    window.addEventListener('orientationchange', handleOrientationChange);
-    return () => {
-      window.removeEventListener('resize', handleOrientationChange);
-      window.removeEventListener('orientationchange', handleOrientationChange);
-    };
-  }, []);
-
-  // Pause game loop when in portrait mode
-  const effectiveGameSpeed = isPortrait ? 0 : gameSpeed;
+  // Portrait is unsupported: RTSGameRoot shows a rotate prompt, and the sim is
+  // really paused (not just the HUD) until the device is back in landscape.
+  usePortraitPause(useViewportMode() === 'portrait', gameSpeed, setGameSpeed);
 
   return (
     <div
@@ -420,7 +406,7 @@ const RTSMap: React.FC<{
       <AlertsOverlay
         {...{
           gameOver,
-          gameSpeed: effectiveGameSpeed,
+          gameSpeed,
           playerBarnHp,
           underAttack,
           waveAnnouncement,
@@ -460,7 +446,7 @@ const RTSMap: React.FC<{
           enemyTrolls,
           enemyWarchiefs,
           gameOver,
-          gameSpeed: effectiveGameSpeed,
+          gameSpeed,
           incomeRate,
           killCount,
           nextWaveAt,
