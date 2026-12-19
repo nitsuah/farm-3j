@@ -3,6 +3,7 @@ import { useCallback, useEffect, useRef } from 'react';
 import { computeGruntHp, computeGruntCount } from './spawnHelpers';
 import { getWallTileSet } from '../game/mapSelectors';
 import { BARN_POS, GRUNT_SPAWN_MS } from '../game/constants';
+import { Snd } from '../game/sound';
 import {
   spawnTowers,
   spawnWalls,
@@ -81,6 +82,7 @@ export function useWaveSpawner(ctx: RTSGameContext) {
     barnDmgThisWaveRef.current = 0;
     waveRef.current = newWave;
     setWave(newWave);
+    Snd.waveWarning();
 
     // Compute wall set once for all spawn functions
     const wallSet: Set<string> = getWallTileSet(placedBuildingsRef.current);
