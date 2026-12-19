@@ -11,7 +11,6 @@ import {
   ENEMY_WALL_MAX_HP,
   ENEMY_WALL_SPAWN,
   GRID_SIZE,
-  GRUNT_SPAWN_MS,
   LURKER_FIRST_WAVE,
   LURKER_MAX_HP,
   NECROMANCER_FIRST_WAVE,
@@ -43,6 +42,7 @@ import type {
   EnemySiege,
   EnemyTroll,
   EnemyWarchief,
+  EnemyTower,
   EnemyWarlord,
   EnemyWitchDoctor,
   PlacedBuilding,
@@ -59,7 +59,7 @@ export function spawnTowers(ctx: RTSGameContext, wave: number): void {
   if (towerIdx >= 0 && !isBossWave) {
     const pos = ENEMY_TOWER_POSITIONS[towerIdx];
     if (pos) {
-      ctx.setEnemyTowers(ts => [
+      ctx.setEnemyTowers((ts: EnemyTower[]) => [
         ...ts,
         {
           id: wave,
@@ -84,11 +84,11 @@ export function spawnTowers(ctx: RTSGameContext, wave: number): void {
 export function spawnWalls(ctx: RTSGameContext, wave: number): void {
   const wallPositions = ENEMY_WALL_SPAWN[wave];
   if (wallPositions) {
-    ctx.setEnemyWalls(ws => {
+    ctx.setEnemyTowers((ws: EnemyTower[]) => {
       const newWalls = wallPositions
         .filter(
           (pos: { x: number; y: number }) =>
-            !ws.some(w => w.x === pos.x && w.y === pos.y)
+            !ws.some((w: EnemyTower) => w.x === pos.x && w.y === pos.y)
         )
         .map((pos: { x: number; y: number }) => ({
           id: ctx.enemyWallIdRef.current++,
@@ -107,8 +107,8 @@ export function spawnGrunts(
   wave: number,
   wallSet: Set<string>
 ): void {
-  const diffHpMult: number = ctx.difficulty?.gruntHpMult ?? 1;
-  const gruntHp: number = computeGruntHp(wave, diffHpMult);
+  const diffHpMult = ctx.difficulty?.gruntHpMult ?? 1;
+  const gruntHp = computeGruntHp(wave, diffHpMult);
   const isBossWave = wave % 10 === 0;
 
   if (isBossWave) {
@@ -133,10 +133,10 @@ export function spawnGrunts(
       state: 'moving',
       isBoss: true,
     };
-    ctx.setEnemyGrunts(gs => [...gs, boss]);
+    ctx.setEnemyGrunts((gs: EnemyGrunt[]) => [...gs, boss]);
   }
 
-  const count: number = computeGruntCount(wave);
+  const count = computeGruntCount(wave);
   for (let i = 0; i < count; i++) {
     const ox = (i % 3) - 1;
     const oy = Math.floor(i / 3) % 2 === 0 ? 1 : -1;
@@ -159,7 +159,7 @@ export function spawnGrunts(
       path: path.slice(1),
       state: 'moving',
     };
-    ctx.setEnemyGrunts(gs => [...gs, grunt]);
+    ctx.setEnemyGrunts((gs: EnemyGrunt[]) => [...gs, grunt]);
   }
 
   if (wave >= 8 && wave % 4 === 0) {
@@ -175,7 +175,7 @@ export function spawnGrunts(
         path: fPath.slice(1),
         state: 'moving',
       };
-      ctx.setEnemyGrunts(gs => [...gs, flankGrunt]);
+      ctx.setEnemyGrunts((gs: EnemyGrunt[]) => [...gs, flankGrunt]);
     });
     ctx.addFloatingText(BARN_POS.x, BARN_POS.y, '⚠ FLANKING!', '#f97316');
   }
@@ -190,7 +190,7 @@ export function spawnSiegeUnits(
     const rx = Math.max(0, ENEMY_BARN_POS.x - 2);
     const ry = ENEMY_BARN_POS.y;
     const nearestBuilding = ctx.placedBuildingsRef.current
-      .filter(b => b.hp > 0)
+      .filter((b: PlacedBuilding) => b.hp > 0)
       .reduce<PlacedBuilding | null>(
         (best, b) =>
           !best || tileDist(rx, ry, b.x, b.y) < tileDist(rx, ry, best.x, best.y)
@@ -217,7 +217,7 @@ export function spawnSiegeUnits(
       state: 'moving',
       targetBuildingId: nearestBuilding?.id ?? -1,
     };
-    ctx.setEnemySiege(prev => [...prev, ram]);
+    ctx.setEnemySiege((prev: EnemySiege[]) => [...prev, ram]);
     ctx.setWaveAnnouncement(`🪵 Wave ${wave} — WAR RAM INCOMING!`);
     window.setTimeout(() => ctx.setWaveAnnouncement(null), 3000);
   }
@@ -226,7 +226,7 @@ export function spawnSiegeUnits(
     const dx = Math.max(0, ENEMY_BARN_POS.x - 2);
     const dy = ENEMY_BARN_POS.y + 1;
     const nearestBuilding2 = ctx.placedBuildingsRef.current
-      .filter(b => b.hp > 0)
+      .filter((b: PlacedBuilding) => b.hp > 0)
       .reduce<PlacedBuilding | null>(
         (best, b) =>
           !best || tileDist(dx, dy, b.x, b.y) < tileDist(dx, dy, best.x, best.y)
@@ -254,7 +254,7 @@ export function spawnSiegeUnits(
       targetBuildingId: nearestBuilding2?.id ?? -1,
       siegeType: 'demolisher',
     };
-    ctx.setEnemySiege(prev => [...prev, demolisher]);
+    ctx.setEnemySiege((prev: EnemySiege[]) => [...prev, demolisher]);
     ctx.setWaveAnnouncement(
       `💣 Wave ${wave} — DEMOLISHER! Protect your buildings!`
     );
@@ -287,7 +287,7 @@ export function spawnSupportUnits(
       path: shamanPath.slice(1),
       state: 'moving',
     };
-    ctx.setEnemyShamans(ss => [...ss, shaman]);
+    ctx.setEnemyShamans((ss: EnemyShaman[]) => [...ss, shaman]);
     ctx.setWaveAnnouncement(
       `🧙 Wave ${wave} — SHAMAN SPAWNS! Kill the healer!`
     );
@@ -309,7 +309,7 @@ export function spawnSupportUnits(
       targetType: 'barn',
       targetId: null,
     };
-    ctx.setEnemyTrolls(ts => [...ts, troll]);
+    ctx.setEnemyTrolls((ts: EnemyTroll[]) => [...ts, troll]);
     ctx.setWaveAnnouncement(
       `🏹 Wave ${wave} — TROLL ARCHER! Flank with cavalry!`
     );
@@ -321,7 +321,7 @@ export function spawnSupportUnits(
     const sy2 = ENEMY_BARN_POS.y;
     const wallSet2 = getWallTileSet(ctx.placedBuildingsRef.current);
     const nearestWall = ctx.placedBuildingsRef.current
-      .filter(b => b.type === 'wall' && b.hp > 0)
+      .filter((b: PlacedBuilding) => b.type === 'wall' && b.hp > 0)
       .sort(
         (a, b2) => tileDist(sx2, sy2, a.x, a.y) - tileDist(sx2, sy2, b2.x, b2.y)
       )[0];
@@ -345,7 +345,7 @@ export function spawnSupportUnits(
       targetY: sapperTarget.y,
       exploded: false,
     };
-    ctx.setEnemySappers(ss => [...ss, sapper]);
+    ctx.setEnemySappers((ss: EnemySapper[]) => [...ss, sapper]);
     ctx.setWaveAnnouncement(
       `💥 Wave ${wave} — GOBLIN SAPPER! Kill it before it reaches your walls!`
     );
@@ -378,7 +378,7 @@ export function spawnMagicUnits(
       path: nPath.slice(1),
       state: 'moving',
     };
-    ctx.setEnemyNecromancers(ns => [...ns, necro]);
+    ctx.setEnemyNecromancers((ns: EnemyNecromancer[]) => [...ns, necro]);
     ctx.setWaveAnnouncement(
       `💀 Wave ${wave} — NECROMANCER! Kill it before it raises the dead!`
     );
@@ -405,7 +405,7 @@ export function spawnMagicUnits(
       path: wdPath.slice(1),
       state: 'moving',
     };
-    ctx.setEnemyWitchDoctors(prev => [...prev, wd]);
+    ctx.setEnemyWitchDoctors((prev: EnemyWitchDoctor[]) => [...prev, wd]);
     ctx.setWaveAnnouncement(
       `🔮 Wave ${wave} — WITCH DOCTOR! Kill it or grunts go berserk!`
     );
@@ -433,7 +433,7 @@ export function spawnMagicUnits(
       state: 'moving',
       lastStompAt: 0,
     };
-    ctx.setEnemyWarchiefs(ws2 => [...ws2, warchief]);
+    ctx.setEnemyWarchiefs((ws2: EnemyWarchief[]) => [...ws2, warchief]);
     ctx.setWaveAnnouncement(
       `👑 Wave ${wave} — WARCHIEF! Dangerous — he stomps and stuns your units!`
     );
@@ -462,7 +462,7 @@ export function spawnMagicUnits(
       lastWarCryAt: 0,
       lastShieldBashAt: 0,
     };
-    ctx.setEnemyWarlords(wls => [...wls, warlord]);
+    ctx.setEnemyWarlords((wls: EnemyWarlord[]) => [...wls, warlord]);
     ctx.setWaveAnnouncement(
       `⚔ Wave ${wave} — WARLORD! A dread champion approaches — he War Cries and Shield Bashes!`
     );
@@ -494,7 +494,7 @@ export function spawnLurkers(
         path: lkPath.slice(1),
         state: 'moving',
       };
-      ctx.setEnemyLurkers(lks => [...lks, lurker]);
+      ctx.setEnemyLurkers((lks: EnemyLurker[]) => [...lks, lurker]);
     });
     if (wave >= LURKER_FIRST_WAVE + 10) {
       const lx = Math.max(0, ENEMY_BARN_POS.x - 1);
@@ -516,7 +516,7 @@ export function spawnLurkers(
         path: lPath.slice(1),
         state: 'moving',
       };
-      ctx.setEnemyLurkers(lks => [...lks, extraLurker]);
+      ctx.setEnemyLurkers((lks: EnemyLurker[]) => [...lks, extraLurker]);
     }
     Snd.lurkerShriek();
     ctx.setWaveAnnouncement(
