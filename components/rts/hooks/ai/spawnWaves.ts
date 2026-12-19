@@ -49,7 +49,6 @@ import type {
 } from '../../game/types';
 import type { RTSGameContext } from '../context';
 import { computeGruntHp, computeGruntCount } from '../spawnHelpers';
-import { getWallTileSet } from '../../game/mapSelectors';
 
 export function spawnTowers(ctx: RTSGameContext, wave: number): void {
   const towerIdx = ENEMY_TOWER_SPAWN_WAVES.indexOf(
@@ -319,7 +318,6 @@ export function spawnSupportUnits(
   if (wave >= SAPPER_FIRST_WAVE && wave % 6 === 0) {
     const sx2 = Math.max(0, ENEMY_BARN_POS.x - 2);
     const sy2 = ENEMY_BARN_POS.y;
-    const wallSet2 = getWallTileSet(ctx.placedBuildingsRef.current);
     const nearestWall = ctx.placedBuildingsRef.current
       .filter((b: PlacedBuilding) => b.type === 'wall' && b.hp > 0)
       .sort(
@@ -331,7 +329,7 @@ export function spawnSupportUnits(
       { x: sx2, y: sy2 },
       { x: sapperTarget.x, y: sapperTarget.y },
       true,
-      wallSet2
+      wallSet
     );
     const sapper: EnemySapper = {
       id: ctx.sapperIdRef.current++,

@@ -19,50 +19,36 @@ import type { RTSGameContext } from './context';
 export function useWaveSpawner(ctx: RTSGameContext) {
   const {
     difficulty,
-    onAchievement,
-    addFloatingText,
-    barnDmgThisWaveRef,
-    enemyWallIdRef,
     gameOver,
-    gameOverRef,
     gameSpeed,
-    gruntIdRef,
-    necromancerIdRef,
     nextWaveAtRef,
-    placedBuildingsRef,
-    previewTimerRef,
-    sapperIdRef,
-    setEnemyGrunts,
-    setEnemyLurkers,
-    setEnemyNecromancers,
-    setEnemySappers,
-    setEnemyShamans,
-    setEnemySiege,
-    setEnemyTowers,
-    setEnemyTrolls,
-    setEnemyWalls,
-    setEnemyWarchiefs,
-    setEnemyWarlords,
-    setEnemyWitchDoctors,
     setNextWaveAt,
-    setResources,
-    setWave,
-    setWaveAnnouncement,
-    setWavePreview,
-    shamanIdRef,
-    siegeIdRef,
     spawnTimerRef,
-    trollIdRef,
-    lurkerIdRef,
-    warchiefIdRef,
-    warlordIdRef,
-    waveRef,
     waveTimerRemainingRef,
-    witchDoctorIdRef,
   } = ctx;
+
+  // doSpawnWave must stay referentially stable (the timer effects below depend
+  // on it, and a new identity would reset the wave countdown). Read the latest
+  // context through a ref instead of listing every field as a dependency.
+  const ctxRef = useRef(ctx);
+  ctxRef.current = ctx;
 
   // Wave-based grunt spawner
   const doSpawnWave = useCallback(() => {
+    const ctx = ctxRef.current;
+    const {
+      onAchievement,
+      addFloatingText,
+      barnDmgThisWaveRef,
+      gameOverRef,
+      placedBuildingsRef,
+      setNextWaveAt,
+      setResources,
+      setWave,
+      spawnTimerRef,
+      waveRef,
+      difficulty,
+    } = ctx;
     if (gameOverRef.current) return;
     const newWave = waveRef.current + 1;
 
@@ -107,47 +93,7 @@ export function useWaveSpawner(ctx: RTSGameContext) {
 
     // Wave preview
     buildWavePreview(ctx, newWave, nextDelay);
-  }, [
-    difficulty,
-    onAchievement,
-    addFloatingText,
-    barnDmgThisWaveRef,
-    enemyWallIdRef,
-    gameOverRef,
-    gruntIdRef,
-    necromancerIdRef,
-    nextWaveAtRef,
-    placedBuildingsRef,
-    previewTimerRef,
-    sapperIdRef,
-    setEnemyGrunts,
-    setEnemyLurkers,
-    setEnemyNecromancers,
-    setEnemySappers,
-    setEnemyShamans,
-    setEnemySiege,
-    setEnemyTowers,
-    setEnemyTrolls,
-    setEnemyWalls,
-    setEnemyWarchiefs,
-    setEnemyWarlords,
-    setEnemyWitchDoctors,
-    setNextWaveAt,
-    setResources,
-    setWave,
-    setWaveAnnouncement,
-    setWavePreview,
-    shamanIdRef,
-    siegeIdRef,
-    spawnTimerRef,
-    trollIdRef,
-    lurkerIdRef,
-    warchiefIdRef,
-    warlordIdRef,
-    waveRef,
-    waveTimerRemainingRef,
-    witchDoctorIdRef,
-  ]);
+  }, []);
 
   useEffect(() => {
     if (gameOver) {

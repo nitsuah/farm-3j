@@ -11,7 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- Refactor: split `useWaveSpawner.tsx` (686 lines) into `useWaveSpawner.tsx` (207 lines) + `ai/spawnWaves.ts` (569 lines) with typed spawn functions for towers, walls, grunts, siege, support, magic, lurkers, and wave preview; no behavior change (#535).
+- Refactor: split `useWaveSpawner.tsx` (686 lines) into `useWaveSpawner.tsx` (151 lines) + `ai/spawnWaves.ts` (567 lines) with typed spawn functions for towers, walls, grunts, siege, support, magic, lurkers, and wave preview; no behavior change (#535).
 
 - Accessibility: Quick Start dialog now has full keyboard focus management (focus placement, Tab/Shift+Tab containment, Escape handling, focus restoration) and ARIA attributes (aria-describedby, select-text instructions) (#518).
 
