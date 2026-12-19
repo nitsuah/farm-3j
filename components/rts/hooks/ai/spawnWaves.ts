@@ -51,11 +51,10 @@ import type { RTSGameContext } from '../context';
 import { computeGruntHp, computeGruntCount } from '../spawnHelpers';
 import { getWallTileSet } from '../../game/mapSelectors';
 
-export function spawnTowers(
-  ctx: RTSGameContext,
-  wave: number
-): void {
-  const towerIdx = ENEMY_TOWER_SPAWN_WAVES.indexOf(wave as (typeof ENEMY_TOWER_SPAWN_WAVES)[number]);
+export function spawnTowers(ctx: RTSGameContext, wave: number): void {
+  const towerIdx = ENEMY_TOWER_SPAWN_WAVES.indexOf(
+    wave as (typeof ENEMY_TOWER_SPAWN_WAVES)[number]
+  );
   const isBossWave = wave % 10 === 0;
   if (towerIdx >= 0 && !isBossWave) {
     const pos = ENEMY_TOWER_POSITIONS[towerIdx];
@@ -75,20 +74,22 @@ export function spawnTowers(
   } else if (isBossWave) {
     ctx.setWaveAnnouncement(`💀 Wave ${wave} — WAR BULL INCOMING!`);
   } else {
-    ctx.setWaveAnnouncement(`⚔️ Wave ${wave}${wave % 3 === 0 ? ' — DOUBLE ASSAULT!' : '!'}`);
+    ctx.setWaveAnnouncement(
+      `⚔️ Wave ${wave}${wave % 3 === 0 ? ' — DOUBLE ASSAULT!' : '!'}`
+    );
   }
   window.setTimeout(() => ctx.setWaveAnnouncement(null), 3000);
 }
 
-export function spawnWalls(
-  ctx: RTSGameContext,
-  wave: number
-): void {
+export function spawnWalls(ctx: RTSGameContext, wave: number): void {
   const wallPositions = ENEMY_WALL_SPAWN[wave];
   if (wallPositions) {
     ctx.setEnemyWalls(ws => {
       const newWalls = wallPositions
-        .filter((pos: { x: number; y: number }) => !ws.some(w => w.x === pos.x && w.y === pos.y))
+        .filter(
+          (pos: { x: number; y: number }) =>
+            !ws.some(w => w.x === pos.x && w.y === pos.y)
+        )
         .map((pos: { x: number; y: number }) => ({
           id: ctx.enemyWallIdRef.current++,
           x: pos.x,
@@ -254,7 +255,9 @@ export function spawnSiegeUnits(
       siegeType: 'demolisher',
     };
     ctx.setEnemySiege(prev => [...prev, demolisher]);
-    ctx.setWaveAnnouncement(`💣 Wave ${wave} — DEMOLISHER! Protect your buildings!`);
+    ctx.setWaveAnnouncement(
+      `💣 Wave ${wave} — DEMOLISHER! Protect your buildings!`
+    );
     window.setTimeout(() => ctx.setWaveAnnouncement(null), 3500);
   }
 }
@@ -285,7 +288,9 @@ export function spawnSupportUnits(
       state: 'moving',
     };
     ctx.setEnemyShamans(ss => [...ss, shaman]);
-    ctx.setWaveAnnouncement(`🧙 Wave ${wave} — SHAMAN SPAWNS! Kill the healer!`);
+    ctx.setWaveAnnouncement(
+      `🧙 Wave ${wave} — SHAMAN SPAWNS! Kill the healer!`
+    );
     window.setTimeout(() => ctx.setWaveAnnouncement(null), 3000);
   }
 
@@ -305,7 +310,9 @@ export function spawnSupportUnits(
       targetId: null,
     };
     ctx.setEnemyTrolls(ts => [...ts, troll]);
-    ctx.setWaveAnnouncement(`🏹 Wave ${wave} — TROLL ARCHER! Flank with cavalry!`);
+    ctx.setWaveAnnouncement(
+      `🏹 Wave ${wave} — TROLL ARCHER! Flank with cavalry!`
+    );
     window.setTimeout(() => ctx.setWaveAnnouncement(null), 3000);
   }
 
@@ -315,7 +322,9 @@ export function spawnSupportUnits(
     const wallSet2 = getWallTileSet(ctx.placedBuildingsRef.current);
     const nearestWall = ctx.placedBuildingsRef.current
       .filter(b => b.type === 'wall' && b.hp > 0)
-      .sort((a, b2) => tileDist(sx2, sy2, a.x, a.y) - tileDist(sx2, sy2, b2.x, b2.y))[0];
+      .sort(
+        (a, b2) => tileDist(sx2, sy2, a.x, a.y) - tileDist(sx2, sy2, b2.x, b2.y)
+      )[0];
     const sapperTarget = nearestWall ?? BARN_POS;
     const sapperPath = aStar(
       INITIAL_TILES,
@@ -337,7 +346,9 @@ export function spawnSupportUnits(
       exploded: false,
     };
     ctx.setEnemySappers(ss => [...ss, sapper]);
-    ctx.setWaveAnnouncement(`💥 Wave ${wave} — GOBLIN SAPPER! Kill it before it reaches your walls!`);
+    ctx.setWaveAnnouncement(
+      `💥 Wave ${wave} — GOBLIN SAPPER! Kill it before it reaches your walls!`
+    );
     window.setTimeout(() => ctx.setWaveAnnouncement(null), 4000);
   }
 }
@@ -368,7 +379,9 @@ export function spawnMagicUnits(
       state: 'moving',
     };
     ctx.setEnemyNecromancers(ns => [...ns, necro]);
-    ctx.setWaveAnnouncement(`💀 Wave ${wave} — NECROMANCER! Kill it before it raises the dead!`);
+    ctx.setWaveAnnouncement(
+      `💀 Wave ${wave} — NECROMANCER! Kill it before it raises the dead!`
+    );
     window.setTimeout(() => ctx.setWaveAnnouncement(null), 4000);
   }
 
@@ -393,7 +406,9 @@ export function spawnMagicUnits(
       state: 'moving',
     };
     ctx.setEnemyWitchDoctors(prev => [...prev, wd]);
-    ctx.setWaveAnnouncement(`🔮 Wave ${wave} — WITCH DOCTOR! Kill it or grunts go berserk!`);
+    ctx.setWaveAnnouncement(
+      `🔮 Wave ${wave} — WITCH DOCTOR! Kill it or grunts go berserk!`
+    );
     window.setTimeout(() => ctx.setWaveAnnouncement(null), 4000);
   }
 
@@ -419,14 +434,13 @@ export function spawnMagicUnits(
       lastStompAt: 0,
     };
     ctx.setEnemyWarchiefs(ws2 => [...ws2, warchief]);
-    ctx.setWaveAnnouncement(`👑 Wave ${wave} — WARCHIEF! Dangerous — he stomps and stuns your units!`);
+    ctx.setWaveAnnouncement(
+      `👑 Wave ${wave} — WARCHIEF! Dangerous — he stomps and stuns your units!`
+    );
     window.setTimeout(() => ctx.setWaveAnnouncement(null), 5000);
   }
 
-  if (
-    wave >= WARLORD_FIRST_WAVE &&
-    (wave - WARLORD_FIRST_WAVE) % 10 === 0
-  ) {
+  if (wave >= WARLORD_FIRST_WAVE && (wave - WARLORD_FIRST_WAVE) % 10 === 0) {
     const wlx = Math.max(0, ENEMY_BARN_POS.x - 2);
     const wly = ENEMY_BARN_POS.y + 2;
     const wlPath = aStar(
@@ -449,7 +463,9 @@ export function spawnMagicUnits(
       lastShieldBashAt: 0,
     };
     ctx.setEnemyWarlords(wls => [...wls, warlord]);
-    ctx.setWaveAnnouncement(`⚔ Wave ${wave} — WARLORD! A dread champion approaches — he War Cries and Shield Bashes!`);
+    ctx.setWaveAnnouncement(
+      `⚔ Wave ${wave} — WARLORD! A dread champion approaches — he War Cries and Shield Bashes!`
+    );
     window.setTimeout(() => ctx.setWaveAnnouncement(null), 6000);
   }
 }
@@ -459,12 +475,13 @@ export function spawnLurkers(
   wave: number,
   wallSet: Set<string>
 ): void {
-  if (
-    wave >= LURKER_FIRST_WAVE &&
-    (wave - LURKER_FIRST_WAVE) % 2 === 0
-  ) {
-    const lurkerCount = 2 + Math.min(3, Math.floor((wave - LURKER_FIRST_WAVE) / 6));
-    const lurkerPositions = ENEMY_FLANK_POSITIONS.slice(0, Math.min(lurkerCount, ENEMY_FLANK_POSITIONS.length));
+  if (wave >= LURKER_FIRST_WAVE && (wave - LURKER_FIRST_WAVE) % 2 === 0) {
+    const lurkerCount =
+      2 + Math.min(3, Math.floor((wave - LURKER_FIRST_WAVE) / 6));
+    const lurkerPositions = ENEMY_FLANK_POSITIONS.slice(
+      0,
+      Math.min(lurkerCount, ENEMY_FLANK_POSITIONS.length)
+    );
     lurkerPositions.forEach((fp: { x: number; y: number }) => {
       const lkPath = aStar(INITIAL_TILES, fp, BARN_POS, true, wallSet);
       const lurker: EnemyLurker = {
@@ -502,7 +519,9 @@ export function spawnLurkers(
       ctx.setEnemyLurkers(lks => [...lks, extraLurker]);
     }
     Snd.lurkerShriek();
-    ctx.setWaveAnnouncement(`🦇 Wave ${wave} — NIGHT LURKERS! Fast flankers strike from the shadows!`);
+    ctx.setWaveAnnouncement(
+      `🦇 Wave ${wave} — NIGHT LURKERS! Fast flankers strike from the shadows!`
+    );
     window.setTimeout(() => ctx.setWaveAnnouncement(null), 4500);
   }
 }
@@ -519,18 +538,31 @@ export function buildWavePreview(
     if (ctx.gameOverRef.current) return;
     const gruntCount = computeGruntCount(previewWave);
     const parts: string[] = [`${gruntCount} Grunts`];
-    if (previewWave >= 8 && previewWave % 4 === 0) parts.push('2 Flanking Grunts');
+    if (previewWave >= 8 && previewWave % 4 === 0)
+      parts.push('2 Flanking Grunts');
     if (previewWave % 10 === 0) parts.push('1 WAR BULL 🐂');
     if (previewWave >= 8 && previewWave % 4 === 0) parts.push('1 Shaman 🧙');
-    if (previewWave >= 12 && previewWave % 3 === 2) parts.push('1 Witch Doctor 🔮');
+    if (previewWave >= 12 && previewWave % 3 === 2)
+      parts.push('1 Witch Doctor 🔮');
     if (previewWave >= 10 && previewWave % 5 === 0) parts.push('1 Troll 🏹');
     if (previewWave >= 12 && previewWave % 6 === 0) parts.push('1 Sapper 💥');
-    if (previewWave >= 14 && previewWave % 4 === 0) parts.push('1 Demolisher 💣');
-    if (previewWave >= 16 && previewWave % 5 === 0) parts.push('1 Necromancer 💀');
-    if (previewWave >= WARCHIEF_FIRST_WAVE && previewWave % 8 === 2) parts.push('1 WARCHIEF 👑');
-    if (previewWave >= WARLORD_FIRST_WAVE && (previewWave - WARLORD_FIRST_WAVE) % 10 === 0) parts.push('1 ⚔ WARLORD ⚔');
+    if (previewWave >= 14 && previewWave % 4 === 0)
+      parts.push('1 Demolisher 💣');
+    if (previewWave >= 16 && previewWave % 5 === 0)
+      parts.push('1 Necromancer 💀');
+    if (previewWave >= WARCHIEF_FIRST_WAVE && previewWave % 8 === 2)
+      parts.push('1 WARCHIEF 👑');
+    if (
+      previewWave >= WARLORD_FIRST_WAVE &&
+      (previewWave - WARLORD_FIRST_WAVE) % 10 === 0
+    )
+      parts.push('1 ⚔ WARLORD ⚔');
     if (previewWave >= 6 && previewWave % 3 === 0) parts.push('1 War Ram 🪵');
-    if (previewWave >= LURKER_FIRST_WAVE && (previewWave - LURKER_FIRST_WAVE) % 2 === 0) parts.push('2+ 🦇 Night Lurkers');
+    if (
+      previewWave >= LURKER_FIRST_WAVE &&
+      (previewWave - LURKER_FIRST_WAVE) % 2 === 0
+    )
+      parts.push('2+ 🦇 Night Lurkers');
     ctx.setWavePreview(`⚠ INCOMING Wave ${previewWave}: ${parts.join(', ')}`);
     window.setTimeout(() => ctx.setWavePreview(null), 5500);
   }, previewDelay);
