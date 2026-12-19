@@ -36,20 +36,33 @@ export const RTSUI: React.FC<RTSUIProps> = props => {
     'selection' | 'commands' | 'status'
   >('selection');
 
-  // Desktop: ≥1024px - standard three-column grid
-  if (hudMode === 'desktop') {
+  // Landscape (desktop and narrow). Both modes share one element tree so the
+  // panels are not remounted (losing e.g. the selected build tab) when a resize
+  // crosses the breakpoint; only classes and sizes differ.
+  if (hudMode !== 'portrait') {
+    const narrow = hudMode === 'narrow-landscape';
     return (
       <div
-        className="rts-ui-desktop absolute bottom-0 left-0 z-30 w-full border-t-4 border-amber-600 bg-slate-950/95 px-2 py-2 md:px-4 md:py-3"
+        className={
+          narrow
+            ? 'rts-ui-narrow-landscape absolute bottom-0 left-0 z-30 w-full border-t-4 border-amber-600 bg-slate-950/95 px-2 py-1.5'
+            : 'rts-ui-desktop absolute bottom-0 left-0 z-30 w-full border-t-4 border-amber-600 bg-slate-950/95 px-2 py-2 md:px-4 md:py-3'
+        }
         style={{
-          maxHeight: '40vh',
+          maxHeight: narrow ? '35vh' : '40vh',
           overflowY: 'auto',
-          paddingBottom: `calc(2rem + env(safe-area-inset-bottom))`,
+          paddingBottom: `calc(${narrow ? '1.5rem' : '2rem'} + env(safe-area-inset-bottom))`,
           paddingLeft: `calc(0.5rem + env(safe-area-inset-left))`,
           paddingRight: `calc(0.5rem + env(safe-area-inset-right))`,
         }}
       >
-        <div className="grid h-full grid-cols-1 items-stretch gap-2 md:grid-cols-[200px_1fr_200px] md:gap-3">
+        <div
+          className={
+            narrow
+              ? 'grid grid-cols-3 items-start gap-1.5 [&>*]:min-w-0'
+              : 'grid h-full grid-cols-1 items-stretch gap-2 md:grid-cols-[200px_1fr_200px] md:gap-3'
+          }
+        >
           <SelectionPanel {...props} />
           <CommandPanel {...props} />
           <StatusPanel
@@ -61,42 +74,6 @@ export const RTSUI: React.FC<RTSUIProps> = props => {
               resources,
             }}
           />
-        </div>
-      </div>
-    );
-  }
-
-  // Narrow landscape: <1024px - single compact row with collapsible panels
-  if (hudMode === 'narrow-landscape') {
-    return (
-      <div
-        className="rts-ui-narrow-landscape absolute bottom-0 left-0 z-30 w-full border-t-4 border-amber-600 bg-slate-950/95 px-2 py-1.5"
-        style={{
-          maxHeight: '35vh',
-          overflowY: 'auto',
-          paddingBottom: `calc(1.5rem + env(safe-area-inset-bottom))`,
-          paddingLeft: `calc(0.5rem + env(safe-area-inset-left))`,
-          paddingRight: `calc(0.5rem + env(safe-area-inset-right))`,
-        }}
-      >
-        <div className="grid grid-cols-3 items-start gap-1.5">
-          <div className="min-w-0">
-            <SelectionPanel {...props} />
-          </div>
-          <div className="min-w-0">
-            <CommandPanel {...props} />
-          </div>
-          <div className="min-w-0">
-            <StatusPanel
-              {...{
-                enemyBarnHp,
-                enemyBarnMaxHp,
-                minimapData,
-                onMinimapClick,
-                resources,
-              }}
-            />
-          </div>
         </div>
       </div>
     );

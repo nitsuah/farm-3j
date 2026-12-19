@@ -162,3 +162,19 @@ describe('usePortraitPause', () => {
     expect(setGameSpeed).not.toHaveBeenCalled();
   });
 });
+
+describe('RTSUI remount safety', () => {
+  it('keeps panel DOM nodes when a resize crosses the desktop/narrow breakpoint', () => {
+    setViewport(1024, 720);
+    const { getByTestId } = render(
+      <RTSUI {...({} as React.ComponentProps<typeof RTSUI>)} />
+    );
+    const before = getByTestId('command-panel');
+
+    act(() => {
+      setViewport(1023, 720);
+      window.dispatchEvent(new Event('resize'));
+    });
+    expect(getByTestId('command-panel')).toBe(before);
+  });
+});
