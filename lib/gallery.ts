@@ -15,6 +15,7 @@ export interface GalleryItem extends GalleryItemMetadata {
 }
 
 export function loadGalleryItems(galleryDir: string): GalleryItem[] {
+  // nosemgrep: javascript.lang.security.audit.path-traversal.path-join-resolve-traversal.path-join-resolve-traversal -- galleryDir is a content directory chosen by server code; no caller in this repo passes request input, and 'gallery.json' is a constant
   const filePath = path.join(galleryDir, 'gallery.json');
   if (!fs.existsSync(filePath)) {
     return [];

@@ -15,6 +15,7 @@ export interface Post extends PostMetadata {
 }
 
 export function loadPosts(postsDir: string): Post[] {
+  // nosemgrep: javascript.lang.security.audit.path-traversal.path-join-resolve-traversal.path-join-resolve-traversal -- postsDir is a content directory chosen by server code; no caller in this repo passes request input, and 'posts.json' is a constant
   const filePath = path.join(postsDir, 'posts.json');
   if (!fs.existsSync(filePath)) {
     return [];
