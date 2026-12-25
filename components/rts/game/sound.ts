@@ -70,7 +70,11 @@ export function playTone(
   if (freqEnd !== undefined)
     osc.frequency.linearRampToValueAtTime(freqEnd, ctx.currentTime + duration);
   gain.gain.setValueAtTime(vol, ctx.currentTime);
-  gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + duration);
+  // Quiet tones need a lower end level, or they would swell towards 0.001 instead of fading
+  gain.gain.exponentialRampToValueAtTime(
+    Math.min(0.001, vol * 0.05),
+    ctx.currentTime + duration
+  );
   osc.start(ctx.currentTime);
   osc.stop(ctx.currentTime + duration);
 }

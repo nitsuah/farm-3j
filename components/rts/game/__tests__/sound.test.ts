@@ -83,6 +83,19 @@ describe('playTone', () => {
     expect(Ctor).toHaveBeenCalledTimes(1);
     expect(ctx.createOscillator).toHaveBeenCalledTimes(1);
   });
+
+  it('always fades, even for a tone quieter than the normal end level', async () => {
+    const { ctx } = stubAudio();
+    const { playTone } = await load();
+    playTone(440, 0.1, 0.1);
+    playTone(440, 0.1, 0.0002);
+    const ends = ctx.createGain.mock.results.map(
+      r => r.value.gain.exponentialRampToValueAtTime.mock.calls[0]?.[0]
+    );
+    expect(ends[0]).toBe(0.001);
+    expect(ends[1]).toBeGreaterThan(0);
+    expect(ends[1]).toBeLessThan(0.0002);
+  });
 });
 
 describe('voice line tables', () => {
