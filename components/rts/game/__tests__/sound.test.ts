@@ -10,6 +10,7 @@ async function load(stored?: string) {
 beforeEach(() => {
   localStorage.clear();
 });
+
 afterEach(() => {
   vi.restoreAllMocks();
   vi.unstubAllGlobals();
@@ -77,7 +78,7 @@ describe('playTone', () => {
   });
 
   it('creates one AudioContext and an oscillator when unmuted', async () => {
-    const { Ctor, ctx } = stubAudio();
+    const { Ctor } = stubAudio();
     const { playTone } = await load();
     expect(() => playTone(440, 0.1)).not.toThrow();
     expect(Ctor).toHaveBeenCalledTimes(1);
@@ -117,5 +118,29 @@ describe('pickAck', () => {
   it('returns an empty string for no lines', async () => {
     const { pickAck } = await load();
     expect(pickAck([])).toBe('');
+  });
+});
+
+describe('ambient volume', () => {
+  it('defaults to 50 when no stored value', async () => {
+    const { getAmbientVolume } = await load();
+    expect(getAmbientVolume()).toBe(50);
+  });
+
+  it('clamps values to 0-100 range', async () => {
+    const { setAmbientVolume } = await load();
+    setAmbientVolume(-5);
+    setAmbientVolume(150);
+    const volume = await load().then(m => m.getAmbientVolume());
+    expect(volume).toBe(0);
+    expect(volume).toBe(100);
+  });
+
+  it('saves value to localStorage', async () => {
+    const { setAmbientVolume } = await load();
+    setAmbientVolume(75);
+    const { getAmbientVolume } = await load();
+    expect(getAmbientVolume()).toBe(75);
+    expect(localStorage.getItem('farm3j_ambient_volume')).toBe('75');
   });
 });
