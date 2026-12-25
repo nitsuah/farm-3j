@@ -1,5 +1,6 @@
 version: '3.8'
 services:
+  # nosemgrep: yaml.docker-compose.security.writable-filesystem-service.writable-filesystem-service -- local dev server only: start-dev.sh enables corepack and installs packages into the container at startup
   farm-app:
     image: node:22-alpine
     security_opt:

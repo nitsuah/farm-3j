@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- Dev: `scripts/find-port.js` starts Next directly instead of through a shell.
+
 - Sound: add an ambient volume (0-100, default 50, saved in the browser) that scales the wind, bird and cricket loop on its own. The slider comes in a later part (#563).
 - CI: the secret scan no longer reports browser storage key names (`farm3j_*`) as credentials.
 

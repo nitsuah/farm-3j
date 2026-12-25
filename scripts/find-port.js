@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-const detect = require('detect-port');
+const { detect } = require('detect-port');
 const { spawn } = require('child_process');
 
 const DEFAULT_PORT = process.env.PORT ? parseInt(process.env.PORT, 10) : 3000;
@@ -23,10 +23,11 @@ const DEFAULT_PORT = process.env.PORT ? parseInt(process.env.PORT, 10) : 3000;
   }
   process.env.PORT = port;
   console.log(`\n[Farm RTS] Starting on port ${port}...`);
-  const child = spawn('pnpm', ['run', 'dev'], {
+  // Run Next with this Node binary, so no shell is needed on any platform
+  const nextBin = require.resolve('next/dist/bin/next');
+  const child = spawn(process.execPath, [nextBin, 'dev'], {
     stdio: 'inherit',
     env: process.env,
-    shell: true,
   });
   child.on('exit', code => process.exit(code));
 })();
