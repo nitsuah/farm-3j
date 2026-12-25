@@ -26,7 +26,7 @@ const DEFAULT_PORT = process.env.PORT ? parseInt(process.env.PORT, 10) : 3000;
   const child = spawn('pnpm', ['run', 'dev'], {
     stdio: 'inherit',
     env: process.env,
-    shell: true,
+    shell: process.platform === 'win32',
   });
   child.on('exit', code => process.exit(code));
 })();
