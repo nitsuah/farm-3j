@@ -9,6 +9,17 @@ let _soundMuted = (() => {
     /* SSR/private mode */ return false;
   }
 })();
+// Ambient loop volume, 0-100. Separate from mute, so effects can stay on while the wind is off.
+const AMBIENT_DEFAULT = 50;
+let _ambientVolume = (() => {
+  try {
+    const stored = localStorage.getItem('farm3j_ambient_volume');
+    const v = stored?.trim() ? Number(stored) : NaN;
+    return v >= 0 && v <= 100 ? Math.round(v) : AMBIENT_DEFAULT;
+  } catch {
+    /* SSR/private mode */ return AMBIENT_DEFAULT;
+  }
+})();
 let _lastGoldSnd = 0;
 export function getSoundMuted() {
   return _soundMuted;
@@ -17,6 +28,18 @@ export function setSoundMuted(v: boolean) {
   _soundMuted = v;
   try {
     localStorage.setItem('farm3j_muted', v ? '1' : '0');
+  } catch {
+    /* ignore storage errors */
+  }
+}
+export function getAmbientVolume(): number {
+  return _ambientVolume;
+}
+export function setAmbientVolume(v: number): void {
+  if (Number.isNaN(v)) return;
+  _ambientVolume = Math.round(Math.min(100, Math.max(0, v)));
+  try {
+    localStorage.setItem('farm3j_ambient_volume', String(_ambientVolume));
   } catch {
     /* ignore storage errors */
   }
@@ -47,7 +70,11 @@ export function playTone(
   if (freqEnd !== undefined)
     osc.frequency.linearRampToValueAtTime(freqEnd, ctx.currentTime + duration);
   gain.gain.setValueAtTime(vol, ctx.currentTime);
-  gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + duration);
+  // Quiet tones need a lower end level, or they would swell towards 0.001 instead of fading
+  gain.gain.exponentialRampToValueAtTime(
+    Math.min(0.001, vol * 0.05),
+    ctx.currentTime + duration
+  );
   osc.start(ctx.currentTime);
   osc.stop(ctx.currentTime + duration);
 }
@@ -179,7 +206,7 @@ export function startAmbient(isNight: boolean): void {
   lpf.frequency.value = isNight ? 120 : 200;
   lpf.Q.value = 0.5;
   const windGain = ctx.createGain();
-  windGain.gain.value = isNight ? 0.03 : 0.045;
+  windGain.gain.value = (isNight ? 0.03 : 0.045) * (_ambientVolume / 100);
   noise.connect(lpf);
   lpf.connect(windGain);
   windGain.connect(ctx.destination);
@@ -189,19 +216,24 @@ export function startAmbient(isNight: boolean): void {
   // Periodic bird chirps (day) or cricket pulses (night)
   _ambientIntervalId = setInterval(
     () => {
-      if (_soundMuted) return;
+      // A tone cannot fade to its end level from 0, so silence means no tone at all
+      if (_soundMuted || _ambientVolume === 0) return;
+      const level = _ambientVolume / 100;
       const ctx2 = getAudioCtx();
       if (!ctx2) return;
       if (isNight) {
         // Cricket-like: rapid high-freq pulse burst
         const rate = 3800 + Math.random() * 400;
         for (let i = 0; i < 4; i++) {
-          window.setTimeout(() => playTone(rate, 0.04, 0.015, 'sine'), i * 55);
+          window.setTimeout(
+            () => playTone(rate, 0.04, 0.015 * level, 'sine'),
+            i * 55
+          );
         }
       } else {
         // Bird chirp: short ascending sweep
         const base = 1400 + Math.random() * 600;
-        playTone(base, 0.12, 0.022, 'sine', base * 1.5);
+        playTone(base, 0.12, 0.022 * level, 'sine', base * 1.5);
       }
     },
     isNight ? 800 : 3500 + Math.random() * 2000

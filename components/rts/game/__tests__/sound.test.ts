@@ -83,6 +83,19 @@ describe('playTone', () => {
     expect(Ctor).toHaveBeenCalledTimes(1);
     expect(ctx.createOscillator).toHaveBeenCalledTimes(1);
   });
+
+  it('always fades, even for a tone quieter than the normal end level', async () => {
+    const { ctx } = stubAudio();
+    const { playTone } = await load();
+    playTone(440, 0.1, 0.1);
+    playTone(440, 0.1, 0.0002);
+    const ends = ctx.createGain.mock.results.map(
+      r => r.value.gain.exponentialRampToValueAtTime.mock.calls[0]?.[0]
+    );
+    expect(ends[0]).toBe(0.001);
+    expect(ends[1]).toBeGreaterThan(0);
+    expect(ends[1]).toBeLessThan(0.0002);
+  });
 });
 
 describe('voice line tables', () => {
@@ -117,5 +130,42 @@ describe('pickAck', () => {
   it('returns an empty string for no lines', async () => {
     const { pickAck } = await load();
     expect(pickAck([])).toBe('');
+  });
+});
+
+describe('ambient volume', () => {
+  const KEY = 'farm3j_ambient_volume';
+  // load() clears storage, so reload the module on its own to read what is there
+  const reload = () => {
+    vi.resetModules();
+    return import('../sound');
+  };
+
+  it('defaults to 50, also for a stored value that is not 0-100', async () => {
+    expect((await load()).getAmbientVolume()).toBe(50);
+    for (const bad of ['', 'loud', '-1', '101']) {
+      localStorage.setItem(KEY, bad);
+      expect((await reload()).getAmbientVolume(), bad).toBe(50);
+    }
+  });
+
+  it('clamps and rounds what it is given', async () => {
+    const { setAmbientVolume, getAmbientVolume } = await load();
+    for (const [given, kept] of [
+      [-5, 0],
+      [150, 100],
+      [33.4, 33],
+    ] as const) {
+      setAmbientVolume(given);
+      expect(getAmbientVolume()).toBe(kept);
+    }
+    setAmbientVolume(NaN);
+    expect(getAmbientVolume()).toBe(33);
+  });
+
+  it('is saved, and read back on the next load', async () => {
+    (await load()).setAmbientVolume(75);
+    expect(localStorage.getItem(KEY)).toBe('75');
+    expect((await reload()).getAmbientVolume()).toBe(75);
   });
 });
