@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- Sound: add an ambient volume (0-100, default 50, saved in the browser) that scales the wind, bird and cricket loop on its own. The slider comes in a later part (#563).
+
 - CI: bump the Playwright image pin to v1.66.1 to match the lockfile so the journeys and crawl workflows can find their browsers.
 
 ### Added

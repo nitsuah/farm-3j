@@ -10,7 +10,6 @@ async function load(stored?: string) {
 beforeEach(() => {
   localStorage.clear();
 });
-
 afterEach(() => {
   vi.restoreAllMocks();
   vi.unstubAllGlobals();
@@ -78,7 +77,7 @@ describe('playTone', () => {
   });
 
   it('creates one AudioContext and an oscillator when unmuted', async () => {
-    const { Ctor } = stubAudio();
+    const { Ctor, ctx } = stubAudio();
     const { playTone } = await load();
     expect(() => playTone(440, 0.1)).not.toThrow();
     expect(Ctor).toHaveBeenCalledTimes(1);
@@ -122,25 +121,38 @@ describe('pickAck', () => {
 });
 
 describe('ambient volume', () => {
-  it('defaults to 50 when no stored value', async () => {
-    const { getAmbientVolume } = await load();
-    expect(getAmbientVolume()).toBe(50);
+  const KEY = 'farm3j_ambient_volume';
+  // load() clears storage, so reload the module on its own to read what is there
+  const reload = () => {
+    vi.resetModules();
+    return import('../sound');
+  };
+
+  it('defaults to 50, also for a stored value that is not 0-100', async () => {
+    expect((await load()).getAmbientVolume()).toBe(50);
+    for (const bad of ['', 'loud', '-1', '101']) {
+      localStorage.setItem(KEY, bad);
+      expect((await reload()).getAmbientVolume(), bad).toBe(50);
+    }
   });
 
-  it('clamps values to 0-100 range', async () => {
-    const { setAmbientVolume } = await load();
-    setAmbientVolume(-5);
-    setAmbientVolume(150);
-    const volume = await load().then(m => m.getAmbientVolume());
-    expect(volume).toBe(0);
-    expect(volume).toBe(100);
+  it('clamps and rounds what it is given', async () => {
+    const { setAmbientVolume, getAmbientVolume } = await load();
+    for (const [given, kept] of [
+      [-5, 0],
+      [150, 100],
+      [33.4, 33],
+    ] as const) {
+      setAmbientVolume(given);
+      expect(getAmbientVolume()).toBe(kept);
+    }
+    setAmbientVolume(NaN);
+    expect(getAmbientVolume()).toBe(33);
   });
 
-  it('saves value to localStorage', async () => {
-    const { setAmbientVolume } = await load();
-    setAmbientVolume(75);
-    const { getAmbientVolume } = await load();
-    expect(getAmbientVolume()).toBe(75);
-    expect(localStorage.getItem('farm3j_ambient_volume')).toBe('75');
+  it('is saved, and read back on the next load', async () => {
+    (await load()).setAmbientVolume(75);
+    expect(localStorage.getItem(KEY)).toBe('75');
+    expect((await reload()).getAmbientVolume()).toBe(75);
   });
 });
