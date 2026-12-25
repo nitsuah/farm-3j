@@ -1,0 +1,9 @@
+# The default gitleaks rules, minus one false positive: browser storage key names such as
+# `farm3j_achievements`, which the generic rule reads as API keys. They are labels, not credentials.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "farm-3j localStorage key names"
+regexTarget = "secret"
+regexes = ['''^farm3j_[a-z0-9_]{1,40}$''']
