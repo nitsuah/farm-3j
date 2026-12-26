@@ -12,7 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Dev: `scripts/find-port.js` starts Next directly instead of through a shell.
 
 - Sound: add an ambient volume (0-100, default 50, saved in the browser) that scales the wind, bird and cricket loop on its own. The slider comes in a later part (#563).
-- Sound: the ambient volume slider now shows in the farm's resource bar and saves what you pick (#574).
+- Sound: the ambient volume slider now shows in the farm's resource bar and saves what you pick. The wind follows it at once (#574).
 - CI: the secret scan no longer reports browser storage key names (`farm3j_*`) as credentials.
 
 - CI: bump the Playwright image pin to v1.66.1 to match the lockfile so the journeys and crawl workflows can find their browsers.

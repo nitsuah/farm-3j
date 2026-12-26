@@ -43,6 +43,7 @@ export function setAmbientVolume(v: number): void {
   } catch {
     /* ignore storage errors */
   }
+  if (_windGain) _windGain.gain.value = windLevel();
 }
 function getAudioCtx(): AudioContext | null {
   if (typeof window === 'undefined') return null;
@@ -174,6 +175,8 @@ export const Snd = {
 let _ambientNodes: AudioNode[] = [];
 let _ambientIntervalId: ReturnType<typeof setInterval> | null = null;
 let _ambientNight = false;
+let _windGain: GainNode | null = null;
+const windLevel = () => (_ambientNight ? 0.03 : 0.045) * (_ambientVolume / 100);
 
 function createNoiseSource(
   ctx: AudioContext,
@@ -206,7 +209,8 @@ export function startAmbient(isNight: boolean): void {
   lpf.frequency.value = isNight ? 120 : 200;
   lpf.Q.value = 0.5;
   const windGain = ctx.createGain();
-  windGain.gain.value = (isNight ? 0.03 : 0.045) * (_ambientVolume / 100);
+  windGain.gain.value = windLevel();
+  _windGain = windGain;
   noise.connect(lpf);
   lpf.connect(windGain);
   windGain.connect(ctx.destination);
@@ -254,6 +258,7 @@ export function stopAmbient(): void {
     }
   });
   _ambientNodes = [];
+  _windGain = null;
 }
 
 // Unit acknowledgement voice lines — WC3-style responses on command
