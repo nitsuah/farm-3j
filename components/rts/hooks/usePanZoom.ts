@@ -77,6 +77,81 @@ export function usePanZoom() {
     };
   }, []);
 
+  const zoomRef = useRef(zoom);
+  useEffect(() => {
+    zoomRef.current = zoom;
+  }, [zoom]);
+
+  // Touch: one finger drags the map, two fingers pinch to zoom.
+  useEffect(() => {
+    const svgEl = svgRef.current;
+    if (!svgEl) return;
+    const DRAG_SLOP = 8; // px a finger may wander and still count as a tap
+    let last: { x: number; y: number; dist: number } | null = null;
+    let gestured = false;
+
+    const read = (t: TouchList) => {
+      const a = t[0] as Touch;
+      const b = t[1] ?? a;
+      return {
+        x: (a.clientX + b.clientX) / 2,
+        y: (a.clientY + b.clientY) / 2,
+        dist: Math.hypot(b.clientX - a.clientX, b.clientY - a.clientY),
+      };
+    };
+    // A change in finger count restarts tracking so the map does not jump.
+    const onStart = (e: TouchEvent) => {
+      if (e.touches.length === 1) gestured = false;
+      else gestured = true;
+      last = read(e.touches);
+    };
+    const onMove = (e: TouchEvent) => {
+      e.preventDefault();
+      if (!last) return;
+      const now = read(e.touches);
+      const dx = now.x - last.x;
+      const dy = now.y - last.y;
+      if (!gestured && Math.hypot(dx, dy) < DRAG_SLOP) return;
+      gestured = true;
+      const prev = zoomRef.current;
+      const next =
+        last.dist > 0
+          ? Math.max(
+              ZOOM_MIN,
+              Math.min(ZOOM_MAX, (prev * now.dist) / last.dist)
+            )
+          : prev;
+      zoomRef.current = next;
+      setZoom(next);
+      const rect = svgEl.getBoundingClientRect();
+      const ax = now.x - (rect.left + rect.width / 2);
+      const ay = now.y - (rect.top + rect.height / 2);
+      const grow = 1 - next / prev;
+      const limit = GRID_SIZE * TILE_SIZE;
+      setCamera(c => ({
+        x: Math.max(-limit, Math.min(limit, c.x + dx + ax * grow)),
+        y: Math.max(-200, Math.min(limit, c.y + dy + ay * grow)),
+      }));
+      last = now;
+    };
+    const onEnd = (e: TouchEvent) => {
+      // Cancelling the end of a gesture stops the browser sending a click.
+      if (gestured && e.cancelable) e.preventDefault();
+      last = e.touches.length > 0 ? read(e.touches) : null;
+    };
+
+    svgEl.addEventListener('touchstart', onStart, { passive: true });
+    svgEl.addEventListener('touchmove', onMove, { passive: false });
+    svgEl.addEventListener('touchend', onEnd, { passive: false });
+    svgEl.addEventListener('touchcancel', onEnd);
+    return () => {
+      svgEl.removeEventListener('touchstart', onStart);
+      svgEl.removeEventListener('touchmove', onMove);
+      svgEl.removeEventListener('touchend', onEnd);
+      svgEl.removeEventListener('touchcancel', onEnd);
+    };
+  }, []);
+
   // Smooth WASD/Arrow camera pan using held-key tracking + RAF
   useEffect(() => {
     const bounds = {
