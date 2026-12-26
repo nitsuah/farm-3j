@@ -31,7 +31,7 @@ exports[`RTSMap golden master > cancels placement and drags from the page and th
 
 exports[`RTSMap golden master > cancels placement and drags from the page and the map > modes 1`] = `
 [
-  "page#be2c2ceb06018fae",
+  "page#e33eeebd518b2656",
   "- <span style="color: rgb(71, 85, 105); font-size: 10px; font-weight: 400;">WASD pan · scroll zoom · Ctrl+click sel · P patrol · A atk-move · H hold · C charge · S sprint · F farmer · Q sword · R cav · G garrison · E quake</span>",
   "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">svg#c9172a3a56c153a5 200282</div>",
   "+ <span style="color: rgb(248, 113, 113); background: rgba(239, 68, 68, 0.2); padding: 0px 8px; border-radius: 4px;">⚔️ Atk-Move · RClick dest · Esc</span>",
@@ -50,7 +50,7 @@ exports[`RTSMap golden master > cancels placement and drags from the page and th
 
 exports[`RTSMap golden master > cancels placement and drags from the page and the map > placing 1`] = `
 [
-  "page#b262e767f0604a11",
+  "page#c024491d8e58945d",
   "- <span style="color: rgb(71, 85, 105); font-size: 10px; font-weight: 400;">WASD pan · scroll zoom · Ctrl+click sel · P patrol · A atk-move · H hold · C charge · S sprint · F farmer · Q sword · R cav · G garrison · E quake</span>",
   "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">svg#c9172a3a56c153a5 200282</div>",
   "+ <span style="color: rgb(252, 211, 77); background: rgba(217, 119, 6, 0.3); padding: 0px 8px; border-radius: 4px;">Placing Palisade Wall · Click · Esc cancel</span>",
@@ -76,7 +76,7 @@ exports[`RTSMap golden master > ends the game once: defeat > mounts 1`] = `
 ]
 `;
 
-exports[`RTSMap golden master > ends the game once: defeat > nodes 1`] = `"41c3d5f1ea0f0d00"`;
+exports[`RTSMap golden master > ends the game once: defeat > nodes 1`] = `"d4648806d6f66946"`;
 
 exports[`RTSMap golden master > ends the game once: defeat > overlay 1`] = `
 [
@@ -98,7 +98,7 @@ exports[`RTSMap golden master > ends the game once: defeat > overlay 1`] = `
 
 exports[`RTSMap golden master > ends the game once: defeat > page 1`] = `
 [
-  "page#ca4224f9d4d72fcd",
+  "page#007af98677eba66b",
   "- <div style="position: absolute; top: 38%; left: 50%; transform: translateX(-50%); background: rgba(0, 0, 0, 0.75); color: rgb(253, 230, 138); font-size: 20px; font-weight: 800; padding: 12px 36px; border-radius: 14px; z-index: 35; pointer-events: none; border: 2px solid rgba(251, 191, 36, 0.5); letter-spacing: 1px; text-align: center;">⏸ PAUSED<br>",
   "- <span style="font-size: 12px; font-weight: 400; color: rgb(148, 163, 184);">Click ▶ Start to begin</span>",
   "- <div style="position: absolute; top: 0px; left: 0px; width: 100%; background: rgba(15, 23, 42, 0.97); color: rgb(255, 255, 255); z-index: 20; border-bottom: 2px solid rgb(217, 119, 6); font-weight: 700; padding: 4px 8px; display: flex; flex-direction: column; gap: 3px;">",
@@ -173,7 +173,7 @@ exports[`RTSMap golden master > ends the game once: victory > mounts 1`] = `
 ]
 `;
 
-exports[`RTSMap golden master > ends the game once: victory > nodes 1`] = `"41c3d5f1ea0f0d00"`;
+exports[`RTSMap golden master > ends the game once: victory > nodes 1`] = `"d4648806d6f66946"`;
 
 exports[`RTSMap golden master > ends the game once: victory > overlay 1`] = `
 [
@@ -195,7 +195,7 @@ exports[`RTSMap golden master > ends the game once: victory > overlay 1`] = `
 
 exports[`RTSMap golden master > ends the game once: victory > page 1`] = `
 [
-  "page#66c221dab822716f",
+  "page#46dacaac4ce9d241",
   "- <div style="position: absolute; top: 38%; left: 50%; transform: translateX(-50%); background: rgba(0, 0, 0, 0.75); color: rgb(253, 230, 138); font-size: 20px; font-weight: 800; padding: 12px 36px; border-radius: 14px; z-index: 35; pointer-events: none; border: 2px solid rgba(251, 191, 36, 0.5); letter-spacing: 1px; text-align: center;">⏸ PAUSED<br>",
   "- <span style="font-size: 12px; font-weight: 400; color: rgb(148, 163, 184);">Click ▶ Start to begin</span>",
   "- <div style="position: absolute; top: 0px; left: 0px; width: 100%; background: rgba(15, 23, 42, 0.97); color: rgb(255, 255, 255); z-index: 20; border-bottom: 2px solid rgb(217, 119, 6); font-weight: 700; padding: 4px 8px; display: flex; flex-direction: column; gap: 3px;">",
@@ -459,6 +459,7 @@ exports[`RTSMap golden master > first render: demo > RTSUI 1`] = `
 
 exports[`RTSMap golden master > first render: demo > ResourceBar 1`] = `
 [
+  "ambientVolume: 50",
   "attackMoveMode: false",
   "buildMode: null",
   "dayPhase: "day"",
@@ -476,6 +477,7 @@ exports[`RTSMap golden master > first render: demo > ResourceBar 1`] = `
   "incomeRate: { gold: 0, lumber: 0, stone: 0 }",
   "killCount: 0",
   "nextWaveAt: null",
+  "onAmbientVolumeChange: local fn",
   "onNewGame: "undefined"",
   "patrolMode: false",
   "resources: state.resources",
@@ -517,7 +519,7 @@ exports[`RTSMap golden master > first render: demo > calls 1`] = `
 
 exports[`RTSMap golden master > first render: demo > fetches 1`] = `[]`;
 
-exports[`RTSMap golden master > first render: demo > full markup 1`] = `"c0fc651c80742b54"`;
+exports[`RTSMap golden master > first render: demo > full markup 1`] = `"db35d10c177749d4"`;
 
 exports[`RTSMap golden master > first render: demo > game context 1`] = `
 [
@@ -871,6 +873,7 @@ exports[`RTSMap golden master > first render: demo > page 1`] = `
 <button type="button" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 0px 5px; font-size: 12px; white-space: nowrap; background: none; color: rgb(148, 163, 184); width: 18px; height: 18px;">+</button>
 </span>
 <button type="button" title="Mute" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 2px 8px; font-size: 12px; white-space: nowrap; background: rgba(255, 255, 255, 0.08); color: rgb(148, 163, 184);">🔊</button>
+<input min="0" max="100" step="5" aria-label="Ambient volume" title="Ambient volume 50%" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 2px 8px; font-size: 12px; white-space: nowrap; width: 64px; background: rgba(255, 255, 255, 0.08);" type="range" value="50">
 <button type="button" aria-label="Save game" title="Save game" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 2px 8px; font-size: 12px; white-space: nowrap; background: rgba(255, 255, 255, 0.08); color: rgb(148, 163, 184);">💾</button>
 <button type="button" aria-label="Delete this save and start over" title="Delete this save and start over" style="border: 1px solid rgba(239, 68, 68, 0.3); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 2px 8px; font-size: 12px; white-space: nowrap; background: rgba(239, 68, 68, 0.1); color: rgb(252, 165, 165);">🗑</button>
 </div>
@@ -1155,6 +1158,7 @@ exports[`RTSMap golden master > first render: fresh > RTSUI 1`] = `
 
 exports[`RTSMap golden master > first render: fresh > ResourceBar 1`] = `
 [
+  "ambientVolume: 50",
   "attackMoveMode: false",
   "buildMode: null",
   "dayPhase: "day"",
@@ -1172,6 +1176,7 @@ exports[`RTSMap golden master > first render: fresh > ResourceBar 1`] = `
   "incomeRate: { gold: 0, lumber: 0, stone: 0 }",
   "killCount: 0",
   "nextWaveAt: null",
+  "onAmbientVolumeChange: local fn",
   "onNewGame: "undefined"",
   "patrolMode: false",
   "resources: state.resources",
@@ -1217,7 +1222,7 @@ exports[`RTSMap golden master > first render: fresh > fetches 1`] = `
 ]
 `;
 
-exports[`RTSMap golden master > first render: fresh > full markup 1`] = `"3a63384f260c7d94"`;
+exports[`RTSMap golden master > first render: fresh > full markup 1`] = `"9f0b264dba5e47b9"`;
 
 exports[`RTSMap golden master > first render: fresh > game context 1`] = `
 [
@@ -1572,6 +1577,7 @@ exports[`RTSMap golden master > first render: fresh > page 1`] = `
 <button type="button" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 0px 5px; font-size: 12px; white-space: nowrap; background: none; color: rgb(148, 163, 184); width: 18px; height: 18px;">+</button>
 </span>
 <button type="button" title="Mute" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 2px 8px; font-size: 12px; white-space: nowrap; background: rgba(255, 255, 255, 0.08); color: rgb(148, 163, 184);">🔊</button>
+<input min="0" max="100" step="5" aria-label="Ambient volume" title="Ambient volume 50%" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 2px 8px; font-size: 12px; white-space: nowrap; width: 64px; background: rgba(255, 255, 255, 0.08);" type="range" value="50">
 <button type="button" aria-label="Save game" title="Save game" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 2px 8px; font-size: 12px; white-space: nowrap; background: rgba(255, 255, 255, 0.08); color: rgb(148, 163, 184);">💾</button>
 <button type="button" aria-label="Delete this save and start over" title="Delete this save and start over" style="border: 1px solid rgba(239, 68, 68, 0.3); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 2px 8px; font-size: 12px; white-space: nowrap; background: rgba(239, 68, 68, 0.1); color: rgb(252, 165, 165);">🗑</button>
 </div>
@@ -1868,6 +1874,7 @@ exports[`RTSMap golden master > first render: saved > RTSUI 1`] = `
 
 exports[`RTSMap golden master > first render: saved > ResourceBar 1`] = `
 [
+  "ambientVolume: 50",
   "attackMoveMode: false",
   "buildMode: null",
   "dayPhase: "day"",
@@ -1885,6 +1892,7 @@ exports[`RTSMap golden master > first render: saved > ResourceBar 1`] = `
   "incomeRate: { gold: 0, lumber: 0, stone: 0 }",
   "killCount: 0",
   "nextWaveAt: null",
+  "onAmbientVolumeChange: local fn",
   "onNewGame: "undefined"",
   "patrolMode: false",
   "resources: state.resources",
@@ -1930,7 +1938,7 @@ exports[`RTSMap golden master > first render: saved > fetches 1`] = `
 ]
 `;
 
-exports[`RTSMap golden master > first render: saved > full markup 1`] = `"1c2a3c4d1b57272a"`;
+exports[`RTSMap golden master > first render: saved > full markup 1`] = `"9b93df2db744a90b"`;
 
 exports[`RTSMap golden master > first render: saved > game context 1`] = `
 [
@@ -2285,6 +2293,7 @@ exports[`RTSMap golden master > first render: saved > page 1`] = `
 <button type="button" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 0px 5px; font-size: 12px; white-space: nowrap; background: none; color: rgb(148, 163, 184); width: 18px; height: 18px;">+</button>
 </span>
 <button type="button" title="Mute" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 2px 8px; font-size: 12px; white-space: nowrap; background: rgba(255, 255, 255, 0.08); color: rgb(148, 163, 184);">🔊</button>
+<input min="0" max="100" step="5" aria-label="Ambient volume" title="Ambient volume 50%" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 2px 8px; font-size: 12px; white-space: nowrap; width: 64px; background: rgba(255, 255, 255, 0.08);" type="range" value="50">
 <button type="button" aria-label="Save game" title="Save game" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 2px 8px; font-size: 12px; white-space: nowrap; background: rgba(255, 255, 255, 0.08); color: rgb(148, 163, 184);">💾</button>
 <button type="button" aria-label="Delete this save and start over" title="Delete this save and start over" style="border: 1px solid rgba(239, 68, 68, 0.3); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 2px 8px; font-size: 12px; white-space: nowrap; background: rgba(239, 68, 68, 0.1); color: rgb(252, 165, 165);">🗑</button>
 </div>
@@ -2358,7 +2367,7 @@ exports[`RTSMap golden master > first render: saved > page 1`] = `
 
 exports[`RTSMap golden master > handles the command card callbacks > patrol page 1`] = `
 [
-  "page#c8afc502dabcd012",
+  "page#93eaf0321d636656",
   "- <span style="color: rgb(71, 85, 105); font-size: 10px; font-weight: 400;">WASD pan · scroll zoom · Ctrl+click sel · P patrol · A atk-move · H hold · C charge · S sprint · F farmer · Q sword · R cav · G garrison · E quake</span>",
   "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">svg#c9172a3a56c153a5 200282</div>",
   "- <button type="button" class="rounded border py-2.5 text-xs hover:opacity-90 border-cyan-500/70 bg-cyan-500/15 text-cyan-100 hover:bg-cyan-500/30" title="Patrol [P]">🔄 Patrol</button>",
@@ -2419,7 +2428,7 @@ exports[`RTSMap golden master > keeps the last fifty damage entries > one 1`] = 
 
 exports[`RTSMap golden master > keeps the last fifty damage entries > open 1`] = `
 [
-  "page#f55bbca24892992b",
+  "page#11b206bffbc5f9d4",
   "- <button type="button" style="position: fixed; bottom: 180px; right: 8px; background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(239, 68, 68, 0.5); color: rgb(252, 165, 165); font-size: 11px; padding: 3px 8px; border-radius: 6px; z-index: 30; cursor: pointer;">📋 Combat Log </button>",
   "- <span style="display: block; width: 100%; height: 100%; background: rgb(251, 191, 36); border-radius: 2px;">",
   "+ <button type="button" style="position: fixed; bottom: 180px; right: 8px; background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(239, 68, 68, 0.5); color: rgb(252, 165, 165); font-size: 11px; padding: 3px 8px; border-radius: 6px; z-index: 30; cursor: pointer;">📋 Combat Log (50)</button>",
@@ -2542,7 +2551,7 @@ exports[`RTSMap golden master > pauses behind the quick start panel 1`] = `
 
 exports[`RTSMap golden master > raises and expires the under-attack alert > alert 1`] = `
 [
-  "page#ea48fd071750bb19",
+  "page#596414d91b53f94c",
   "- <button type="button" style="position: absolute; top: 56px; left: 50%; transform: translateX(-50%); background: rgba(124, 45, 18, 0.92); color: rgb(254, 215, 170); font-size: 13px; font-weight: 700; padding: 5px 18px; border-radius: 8px; z-index: 24; border: 1.5px solid rgb(249, 115, 22); cursor: pointer; letter-spacing: 0.5px;">🧑‍🌾 1 idle worker — click to select</button>",
   "- </div>svg#284ef6fbdbbfb8bd 54896<div class="mt-0.5 flex flex-wrap gap-x-2 text-[10px] text-slate-500">",
   "+ <div style="position: absolute; top: 56px; left: 50%; transform: translateX(-50%); background: rgba(185, 28, 28, 0.92); color: rgb(254, 202, 202); font-size: 15px; font-weight: 800; padding: 6px 28px; border-radius: 8px; z-index: 26; pointer-events: none; border: 2px solid rgb(239, 68, 68); letter-spacing: 1px; animation: 0.6s infinite pulse;">⚠ UNDER ATTACK ⚠</div>",
@@ -2831,7 +2840,7 @@ exports[`RTSMap golden master > saves on demand, on a timer and before unload > 
 
 exports[`RTSMap golden master > saves on demand, on a timer and before unload > saved page 1`] = `
 [
-  "page#be6d80eee9fc5c0e",
+  "page#bb648f89eb8d4cef",
   "- <button type="button" aria-label="Save game" title="Save game" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 2px 8px; font-size: 12px; white-space: nowrap; background: rgba(255, 255, 255, 0.08); color: rgb(148, 163, 184);">💾</button>",
   "+ <button type="button" aria-label="Save game" title="Save game" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 2px 8px; font-size: 12px; white-space: nowrap; background: rgba(74, 222, 128, 0.2); color: rgb(74, 222, 128);">✓</button>",
 ]
@@ -2847,7 +2856,7 @@ exports[`RTSMap golden master > saves on demand, on a timer and before unload > 
 
 exports[`RTSMap golden master > selects a building for the command card > page 1`] = `
 [
-  "page#52881db4948b2347",
+  "page#6bd62d84838dfc17",
   "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">svg#864c7a4609ff50a0 113695</div>",
   "- <div class="text-xs tracking-wide text-amber-300/90 uppercase">Selection</div>",
   "- <div class="mt-2 text-xs text-slate-400">Nothing selected</div>",
@@ -2908,7 +2917,7 @@ exports[`RTSMap golden master > turns a dead hero into a revive countdown and ba
 
 exports[`RTSMap golden master > unlocks achievements once and shows a toast > panel 1`] = `
 [
-  "page#82b134af06462f16",
+  "page#1f927e2b39ca2481",
   "- <span style="display: block; width: 100%; height: 100%; background: rgb(251, 191, 36); border-radius: 2px;">",
   "- <span style="color: rgb(71, 85, 105);">🕐0:00</span>",
   "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">svg#c9172a3a56c153a5 200282</div>",
@@ -3068,7 +3077,7 @@ exports[`RTSMap golden master > unlocks achievements once and shows a toast > pa
 ]
 `;
 
-exports[`RTSMap golden master > unlocks achievements once and shows a toast > panel nodes 1`] = `"4255b82436ad7718"`;
+exports[`RTSMap golden master > unlocks achievements once and shows a toast > panel nodes 1`] = `"e7142a4327e3be6e"`;
 
 exports[`RTSMap golden master > unlocks achievements once and shows a toast > sounds 1`] = `
 [
@@ -3081,7 +3090,7 @@ exports[`RTSMap golden master > unlocks achievements once and shows a toast > so
 
 exports[`RTSMap golden master > unlocks achievements once and shows a toast > toast 1`] = `
 [
-  "page#265c212191256ba8",
+  "page#d8c938dbb1cb26b0",
   "+ <div style="position: fixed; bottom: 5.5rem; left: 50%; transform: translateX(-50%); z-index: 200; background: linear-gradient(135deg, rgb(30, 27, 75) 0%, rgb(76, 29, 149) 100%); border: 1.5px solid rgb(168, 85, 247); border-radius: 0.75rem; padding: 0.6rem 1.2rem; display: flex; align-items: center; gap: 0.6rem; box-shadow: rgba(168, 85, 247, 0.5) 0px 4px 24px; pointer-events: none; animation: 0.3s fadeInUp;">",
   "+ <span style="font-size: 1.4rem;">⚔️</span>",
   "+ <div>",
@@ -3095,7 +3104,7 @@ exports[`RTSMap golden master > unlocks achievements once and shows a toast > to
 
 exports[`RTSMap golden master > unlocks achievements once and shows a toast > tracked 1`] = `
 [
-  "page#12e1befb621c6670",
+  "page#8f04cb540ed95093",
   "- <span style="display: block; width: 100%; height: 100%; background: rgb(251, 191, 36); border-radius: 2px;">",
   "- <span style="color: rgb(71, 85, 105);">🕐0:00</span>",
   "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">svg#c9172a3a56c153a5 200282</div>",
