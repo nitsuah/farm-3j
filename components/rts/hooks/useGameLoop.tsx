@@ -11,7 +11,7 @@ export function useGameLoop(ctx: RTSGameContext) {
   const tickResources = useResourceTick(ctx);
   const tickEnemyAI = useEnemyAI(ctx);
   const tickFog = usePathfinding(ctx);
-      const tickAnimalNeeds = useResourceTick(ctx);
+  const tickAnimalNeeds = useResourceTick(ctx);
 
   const {
     animationRef,
@@ -46,6 +46,7 @@ export function useGameLoop(ctx: RTSGameContext) {
         tickResources(dt);
         tickEnemyAI(dt);
         tickFog();
+        tickAnimalNeeds(dt);
       } catch (err) {
         reportError(err);
       } finally {
@@ -60,14 +61,10 @@ export function useGameLoop(ctx: RTSGameContext) {
       Object.values(attackTimeoutsRef.current).forEach(clearTimeout);
       Object.values(gruntAttackTimeoutsRef.current).forEach(clearTimeout);
       Object.values(repairTimeoutsRef.current).forEach(clearTimeout);
-      Object.values(creepAttackTimeoutsRef.current).forEach(clearTimeout);
-      Object.values(buildingRepairTimeoutsRef.current).forEach(clearTimeout);
       gatherTimeoutsRef.current = {};
       attackTimeoutsRef.current = {};
       gruntAttackTimeoutsRef.current = {};
       repairTimeoutsRef.current = {};
-      creepAttackTimeoutsRef.current = {};
-      buildingRepairTimeoutsRef.current = {};
     };
   }, []);
 }
