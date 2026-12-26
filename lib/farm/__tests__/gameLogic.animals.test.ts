@@ -1,5 +1,11 @@
 import { describe, it, expect } from 'vitest';
-import { updateAnimalNeeds, findNearestTrough, canFeedFromTrough, feedAnimal, gatherResources } from '../gameLogic';
+import {
+  updateAnimalNeeds,
+  findNearestTrough,
+  canFeedFromTrough,
+  feedAnimal,
+  gatherResources,
+} from '../gameLogic';
 
 describe('updateAnimalNeeds', () => {
   it('returns null for non-animal entities', () => {
