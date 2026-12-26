@@ -233,7 +233,7 @@ export function tickAnimalNeeds(entity: Entity, now: number, troughs: Entity[]):
   }
 
   // Calculate time elapsed since last need update
-  const timeSinceLastUpdate = now - (entity.lastNeedUpdate ?? now);
+  const timeSinceLastUpdate = now - (entity.lastNeedUpdate ?? 0);
   const deltaSeconds = timeSinceLastUpdate / 1000;
 
   // If not enough time has passed, return null
