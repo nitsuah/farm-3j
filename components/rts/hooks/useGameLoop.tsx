@@ -11,6 +11,7 @@ export function useGameLoop(ctx: RTSGameContext) {
   const tickResources = useResourceTick(ctx);
   const tickEnemyAI = useEnemyAI(ctx);
   const tickFog = usePathfinding(ctx);
+      const tickAnimalNeeds = useResourceTick(ctx);
 
   const {
     animationRef,
