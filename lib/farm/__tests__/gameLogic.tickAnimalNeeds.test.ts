@@ -15,7 +15,7 @@ const trough: Entity = { id: 't', type: 'trough', x: 0, y: 0, foodLevel: 10 };
 
 describe('tickAnimalNeeds', () => {
   it('lowers hunger when fed from a trough', () => {
-    // decay +5 then graze -20 over 10 seconds
+    // decay +5 then graze -20 over 20 seconds
     expect(tickAnimalNeeds(cow, 20000, [trough])?.hunger).toBe(35);
   });
 
