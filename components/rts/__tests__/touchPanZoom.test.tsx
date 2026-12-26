@@ -16,6 +16,27 @@ type Finger = { clientX: number; clientY: number; identifier: number };
 function setup() {
   const { container } = render(<MapStub />);
   const svg = container.querySelector('svg') as SVGSVGElement;
+  // Like the browser, the rect follows the map's translate() scale(): it is
+  // centred on the layout centre plus the camera. jsdom would report zeros.
+  const layout = { x: 0, y: 0 };
+  svg.getBoundingClientRect = () => {
+    const { x, y, zoom } = view();
+    const w = 844 * zoom;
+    const h = 390 * zoom;
+    return new DOMRect(layout.x + x - w / 2, layout.y + y - h / 2, w, h);
+  };
+  // The map point (in unzoomed px from the map centre) under a screen point.
+  const under = (sx: number, sy: number) => {
+    const { x, y, zoom } = view();
+    return { x: (sx - layout.x - x) / zoom, y: (sy - layout.y - y) / zoom };
+  };
+  const wheel = (clientX: number, clientY: number, deltaY: number) => {
+    act(() => {
+      window.dispatchEvent(
+        new WheelEvent('wheel', { clientX, clientY, deltaY, cancelable: true })
+      );
+    });
+  };
   // points are [x, y, identifier]: the fingers on the map after the event.
   // resting is a finger that started on the HUD, so the map never sees it start.
   const resting: Finger[] = [];
@@ -48,7 +69,7 @@ function setup() {
     y: Number(svg.dataset.y),
     zoom: Number(svg.dataset.zoom),
   });
-  return { touch, view, resting, svg };
+  return { touch, view, resting, layout, under, wheel };
 }
 
 describe('touch pan and pinch zoom', () => {
@@ -99,11 +120,47 @@ describe('touch pan and pinch zoom', () => {
   });
 
   it('counts the midpoint movement once while pinching', () => {
-    const { touch, view, svg } = setup();
+    const { touch, view, layout } = setup();
     // An 844x390 map, so its centre is (422, 195).
-    svg.getBoundingClientRect = () => new DOMRect(0, 0, 844, 390);
+    Object.assign(layout, { x: 422, y: 195 });
     touch('touchstart', [372, 195], [472, 195]);
     touch('touchmove', [382, 195], [582, 195]);
     expect(view()).toEqual({ x: 60, y: 0, zoom: 2 });
+  });
+});
+
+describe('zoom anchor on a panned map', () => {
+  const panned = () => {
+    const map = setup();
+    Object.assign(map.layout, { x: 422, y: 195 });
+    map.touch('touchstart', [100, 100]);
+    map.touch('touchmove', [220, 40]);
+    map.touch('touchend');
+    expect(map.view()).toEqual({ x: 120, y: -60, zoom: 1 });
+    return map;
+  };
+
+  it.each([
+    ['in', -100],
+    ['out', 100],
+  ])('keeps the point under the cursor when wheeling %s', (_, deltaY) => {
+    const { view, under, wheel } = panned();
+    const before = under(600, 300);
+    wheel(600, 300, deltaY);
+    wheel(600, 300, deltaY);
+    expect(view().zoom).not.toBe(1);
+    expect(under(600, 300).x).toBeCloseTo(before.x);
+    expect(under(600, 300).y).toBeCloseTo(before.y);
+  });
+
+  it('keeps the point between the fingers when pinching', () => {
+    const { view, under, touch } = panned();
+    const before = under(500, 200);
+    touch('touchstart', [450, 200], [550, 200]);
+    touch('touchmove', [425, 200], [575, 200]);
+    touch('touchmove', [400, 200], [600, 200]);
+    expect(view().zoom).toBeCloseTo(2);
+    expect(under(500, 200).x).toBeCloseTo(before.x);
+    expect(under(500, 200).y).toBeCloseTo(before.y);
   });
 });

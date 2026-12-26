@@ -8,6 +8,16 @@ import {
   ZOOM_STEP,
 } from '../game/constants';
 
+// How far the camera must move so the map point under (x, y) stays there when
+// zoom changes by ratio. rect is the transformed map, so its centre already
+// includes the camera translate.
+function zoomShift(rect: DOMRect, x: number, y: number, ratio: number) {
+  return {
+    x: (x - rect.left - rect.width / 2) * (1 - ratio),
+    y: (y - rect.top - rect.height / 2) * (1 - ratio),
+  };
+}
+
 // Pan, zoom, and screen-shake state + input handlers extracted from RTSMap.
 // Owns the SVG ref so the scroll-wheel effect can read getBoundingClientRect.
 export function usePanZoom() {
@@ -40,15 +50,8 @@ export function usePanZoom() {
         const next = Math.max(ZOOM_MIN, Math.min(ZOOM_MAX, prev + delta));
         if (!svgEl) return next;
         const rect = svgEl.getBoundingClientRect();
-        const svgCenterX = rect.left + rect.width / 2;
-        const svgCenterY = rect.top + rect.height / 2;
-        const ax = e.clientX - svgCenterX;
-        const ay = e.clientY - svgCenterY;
-        const ratio = next / prev;
-        setCamera(c => ({
-          x: ax + (c.x - ax) * ratio,
-          y: ay + (c.y - ay) * ratio,
-        }));
+        const shift = zoomShift(rect, e.clientX, e.clientY, next / prev);
+        setCamera(c => ({ x: c.x + shift.x, y: c.y + shift.y }));
         return next;
       });
     };
@@ -129,15 +132,13 @@ export function usePanZoom() {
           : prev;
       zoomRef.current = next;
       setZoom(next);
-      const rect = svgEl.getBoundingClientRect();
       // Scale about where the fingers were; dx/dy moves them to where they are.
-      const ax = last.x - (rect.left + rect.width / 2);
-      const ay = last.y - (rect.top + rect.height / 2);
-      const grow = 1 - next / prev;
+      const rect = svgEl.getBoundingClientRect();
+      const shift = zoomShift(rect, last.x, last.y, next / prev);
       const limit = GRID_SIZE * TILE_SIZE;
       setCamera(c => ({
-        x: Math.max(-limit, Math.min(limit, c.x + dx + ax * grow)),
-        y: Math.max(-200, Math.min(limit, c.y + dy + ay * grow)),
+        x: Math.max(-limit, Math.min(limit, c.x + dx + shift.x)),
+        y: Math.max(-200, Math.min(limit, c.y + dy + shift.y)),
       }));
       last = now;
     };
