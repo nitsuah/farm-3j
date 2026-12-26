@@ -16,7 +16,7 @@ export const AnimalHungerBar: React.FC<AnimalHungerBarProps> = ({ hunger }) => {
   }
   return (
     <div
-      className={`w-[calc(100% * ${percentage}%)] bg-[${bgClass}]`}
+      className={`w-[calc(100% * ${percentage}%)] bg-${bgClass}`}
       title={`Hunger: ${percentage}%`}
     />
   );
