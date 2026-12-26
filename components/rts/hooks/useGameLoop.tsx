@@ -5,6 +5,7 @@ import { useCombatResolution } from './useCombatResolution';
 import { useEnemyAI } from './useEnemyAI';
 import { usePathfinding } from './usePathfinding';
 import { useResourceTick } from './useResourceTick';
+import { tickAnimalNeeds } from '../../lib/farm/gameLogic';
 
 export function useGameLoop(ctx: RTSGameContext) {
   const tickCombat = useCombatResolution(ctx);
@@ -45,6 +46,7 @@ export function useGameLoop(ctx: RTSGameContext) {
         tickResources(dt);
         tickEnemyAI(dt);
         tickFog();
+        tickAnimalNeeds(dt);
       } catch (err) {
         reportError(err);
       } finally {
