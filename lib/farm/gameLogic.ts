@@ -218,7 +218,7 @@ export function updateAnimalNeeds(
   const newHappiness = Math.max(0, happiness - happinessDecay);
 
   return {
-    hunger: Number(newHunger.toFixed(1)),
+    hunger: newHunger,
     happiness: Number(newHappiness.toFixed(1)),
     lastNeedUpdate: currentTime,
   };
@@ -237,7 +237,7 @@ export function tickAnimalNeeds(
   }
 
   // Calculate time elapsed since last need update
-  const timeSinceLastUpdate = now - (entity.lastNeedUpdate ?? 0);
+  const timeSinceLastUpdate = now - (entity.lastNeedUpdate ?? now);
   const deltaSeconds = timeSinceLastUpdate / 1000;
 
   // If lastNeedUpdate is undefined, update immediately
@@ -266,14 +266,14 @@ export function tickAnimalNeeds(
 
     // Return updated entity with new hunger value
     return {
-      hunger: Number(finalHunger.toFixed(1)),
+      hunger: finalHunger,
       lastNeedUpdate: now,
     };
   }
 
   // If animal cannot feed, just return updated hunger
   return {
-    hunger: Number(newHunger.toFixed(1)),
+    hunger: newHunger,
     lastNeedUpdate: now,
   };
 }
@@ -332,7 +332,7 @@ export function feedAnimal(
 
   return {
     animal: {
-      hunger: Number(newHunger.toFixed(1)),
+      hunger: newHunger,
       happiness: Number(newHappiness.toFixed(1)),
       isFeeding: true,
     },
