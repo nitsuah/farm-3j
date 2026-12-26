@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- Animals: add a hunger bar component that fills and turns red as an animal gets hungrier. It is not shown in the game yet (#586).
 - Zoom: the mouse wheel now keeps the point under the cursor in place after the map has been panned.
 - Touch: drag the map with one finger and pinch to zoom; fingers resting on the HUD are ignored (#516).
 - Dev: `scripts/find-port.js` starts Next directly instead of through a shell.
