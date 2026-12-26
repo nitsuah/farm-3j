@@ -3,6 +3,7 @@ import React from 'react';
 import type { WorkerState } from '../game/types';
 import { HERO_SHOUT_RADIUS, TILE_SIZE } from '../game/constants';
 import { HpBar } from './HpBar';
+import { renderWorkerBody } from './units/renderWorkerBody';
 import { tileDist, tileToSvg } from '../game/map';
 import { Snd } from '../game/sound';
 import type { BuildingType } from '../game/types';
@@ -424,68 +425,7 @@ export const WorkersLayer: React.FC<WorkersLayerProps> = React.memo(
                   </text>
                 </g>
               ) : (
-                <>
-                  <circle
-                    cx={isoX + TILE_SIZE / 2}
-                    cy={isoY + 18}
-                    r={worker.unitType === 'hero' ? 22 : 18}
-                    fill={
-                      worker.unitType === 'hero'
-                        ? worker.state === 'attacking'
-                          ? '#92400e'
-                          : '#78350f'
-                        : worker.unitType === 'swordsman'
-                          ? worker.state === 'attacking'
-                            ? '#dc2626'
-                            : '#7f1d1d'
-                          : worker.state === 'attacking'
-                            ? '#fca5a5'
-                            : worker.state === 'gathering'
-                              ? '#fde68a'
-                              : '#fbbf24'
-                    }
-                    stroke={
-                      worker.unitType === 'hero'
-                        ? '#fbbf24'
-                        : worker.unitType === 'swordsman'
-                          ? '#450a0a'
-                          : '#78350f'
-                    }
-                    strokeWidth={worker.unitType === 'hero' ? 4 : 3}
-                  />
-                  {worker.unitType === 'hero' && (
-                    <g>
-                      <polygon
-                        points={`${isoX + TILE_SIZE / 2 - 10},${isoY - 6} ${isoX + TILE_SIZE / 2 - 4},${isoY - 16} ${isoX + TILE_SIZE / 2},${isoY - 10} ${isoX + TILE_SIZE / 2 + 4},${isoY - 16} ${isoX + TILE_SIZE / 2 + 10},${isoY - 6}`}
-                        fill="#fbbf24"
-                        stroke="#b45309"
-                        strokeWidth={1.5}
-                      />
-                      <text
-                        x={isoX + TILE_SIZE / 2}
-                        y={isoY + 44}
-                        textAnchor="middle"
-                        fontSize="8"
-                        fill="#fde68a"
-                        fontWeight="bold"
-                      >
-                        BARNABAS
-                      </text>
-                    </g>
-                  )}
-                  <text
-                    x={isoX + TILE_SIZE / 2}
-                    y={isoY + 26}
-                    textAnchor="middle"
-                    fontSize={worker.unitType === 'hero' ? 18 : 16}
-                  >
-                    {worker.unitType === 'hero'
-                      ? '🦸'
-                      : worker.unitType === 'swordsman'
-                        ? '⚔️'
-                        : '👨‍🌾'}
-                  </text>
-                </>
+                renderWorkerBody(worker, isoX, isoY)
               )}
               <HpBar
                 x={isoX + TILE_SIZE / 2 - 16}
