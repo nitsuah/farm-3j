@@ -3,6 +3,7 @@ import React from 'react';
 import type { WorkerState } from '../game/types';
 import { HERO_ITEM_DATA, TILE_SIZE } from '../game/constants';
 import { HpBar } from './HpBar';
+import { renderLurkerTorso } from './units/renderLurkerTorso';
 import { tileToSvg } from '../game/map';
 import type {
   DroppedItem,
@@ -263,54 +264,7 @@ export const EnemyGruntsLayer: React.FC<EnemyGruntsLayerProps> = ({
             style={{ cursor: anySelected ? 'crosshair' : 'default' }}
             onContextMenu={e => handleAttackLurker(lk.id, e)}
           >
-            {/* Shadow */}
-            <ellipse
-              cx={cx}
-              cy={cy + 8}
-              rx={14}
-              ry={5}
-              fill="#000"
-              opacity={0.25}
-            />
-            {/* Body — sleek dark teal teardrop */}
-            <ellipse
-              cx={cx}
-              cy={cy}
-              rx={11}
-              ry={14}
-              fill={isAttacking ? '#0f766e' : '#115e59'}
-              stroke="#042f2e"
-              strokeWidth={2}
-            />
-            {/* Wing-cape left */}
-            <path
-              d={`M${cx - 8},${cy - 2} Q${cx - 22},${cy - 12} ${cx - 16},${cy + 10}`}
-              fill="#134e4a"
-              stroke="#042f2e"
-              strokeWidth={1.5}
-            />
-            {/* Wing-cape right */}
-            <path
-              d={`M${cx + 8},${cy - 2} Q${cx + 22},${cy - 12} ${cx + 16},${cy + 10}`}
-              fill="#134e4a"
-              stroke="#042f2e"
-              strokeWidth={1.5}
-            />
-            {/* Glowing teal eyes */}
-            <circle
-              cx={cx - 4}
-              cy={cy - 4}
-              r={3}
-              fill="#2dd4bf"
-              opacity={0.9}
-            />
-            <circle
-              cx={cx + 4}
-              cy={cy - 4}
-              r={3}
-              fill="#2dd4bf"
-              opacity={0.9}
-            />
+            {renderLurkerTorso(cx, cy, isAttacking)}
             {/* Claw marks on attack */}
             {isAttacking && (
               <>
