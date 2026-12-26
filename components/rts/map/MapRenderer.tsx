@@ -27,6 +27,7 @@ import { OverlayRingsLayer } from './OverlayRingsLayer';
 import { PlayerBarnLayer } from './PlayerBarnLayer';
 import { ResourceNodesLayer } from './ResourceNodesLayer';
 import { TerrainLayer } from './TerrainLayer';
+import { UnitCanvasLayer } from './UnitCanvasLayer';
 import { WorkersLayer } from './WorkersLayer';
 import type { BuildingType } from '../game/types';
 
@@ -111,6 +112,7 @@ export const MapRenderer: React.FC<MapRendererProps> = ({
       <EnemyEliteLayer {...enemyEliteLayer} />
       <WorkersLayer {...workersLayer} />
       <EffectsLayer {...effectsLayer} />
+      <UnitCanvasLayer width={viewBoxW} height={viewBoxH} />
     </svg>
   </div>
 );
