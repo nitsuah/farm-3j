@@ -218,7 +218,7 @@ export function updateAnimalNeeds(
   const newHappiness = Math.max(0, happiness - happinessDecay);
 
   return {
-    hunger: newHunger,
+    hunger: Number(newHunger.toFixed(1)),
     happiness: Number(newHappiness.toFixed(1)),
     lastNeedUpdate: currentTime,
   };
@@ -332,7 +332,7 @@ export function feedAnimal(
 
   return {
     animal: {
-      hunger: newHunger,
+      hunger: Number(newHunger.toFixed(1)),
       happiness: Number(newHappiness.toFixed(1)),
       isFeeding: true,
     },
