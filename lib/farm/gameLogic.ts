@@ -225,7 +225,7 @@ export function updateAnimalNeeds(
 }
 
 // Tick animal needs including hunger decay and grazing restoration
-export function tickAnimalNeeds(entity: Entity, now: number): Partial<Entity> | null {
+export function tickAnimalNeeds(entity: Entity, now: number, troughs: Entity[]): Partial<Entity> | null {
   // Only process animals
   const animalTypes = ['cow', 'chicken', 'pig', 'sheep'];
   if (!animalTypes.includes(entity.type)) {
