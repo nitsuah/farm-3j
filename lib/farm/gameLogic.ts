@@ -1,5 +1,6 @@
 import { Entity } from './types';
 import { GAME_CONFIG } from './constants';
+import { foodDecayTick, grazeRestore } from './grazing';
 
 // Grid system constants
 export const GRID_SIZE = 20; // 20x20 grid
@@ -220,6 +221,48 @@ export function updateAnimalNeeds(
     hunger: Number(newHunger.toFixed(1)),
     happiness: Number(newHappiness.toFixed(1)),
     lastNeedUpdate: currentTime,
+  };
+}
+
+// Tick animal needs including hunger decay and grazing restoration
+export function tickAnimalNeeds(entity: Entity, now: number): Partial<Entity> | null {
+  // Only process animals
+  const animalTypes = ['cow', 'chicken', 'pig', 'sheep'];
+  if (!animalTypes.includes(entity.type)) {
+    return null;
+  }
+
+  // Calculate time elapsed since last need update
+  const timeSinceLastUpdate = now - (entity.lastNeedUpdate ?? now);
+  const deltaSeconds = timeSinceLastUpdate / 1000;
+
+  // If not enough time has passed, return null
+  if (deltaSeconds <= 0) {
+    return null;
+  }
+
+  // Apply food decay
+  const decayResult = foodDecayTick(entity, now);
+  const newHunger = decayResult.hunger;
+
+  // Check if animal can feed from a trough
+  const nearestTrough = findNearestTrough(entity, troughs);
+  if (nearestTrough && canFeedFromTrough(entity, nearestTrough)) {
+    // Apply grazing restoration
+    const grazeResult = grazeRestore(entity, deltaSeconds);
+    const finalHunger = Math.max(0, newHunger - grazeResult.hunger);
+
+    // Return updated entity with new hunger value
+    return {
+      hunger: Number(finalHunger.toFixed(1)),
+      lastNeedUpdate: now,
+    };
+  }
+
+  // If animal cannot feed, just return updated hunger
+  return {
+    hunger: Number(newHunger.toFixed(1)),
+    lastNeedUpdate: now,
   };
 }
 
