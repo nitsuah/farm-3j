@@ -16,7 +16,7 @@ import { useDayNight } from './hooks/useDayNight';
 import { useKeyboardControls } from './hooks/useKeyboardControls';
 import { usePortraitPause } from './hooks/usePortraitPause';
 import { useViewportMode } from './hooks/useViewportMode';
-import { getSoundMuted, setSoundMuted } from './game/sound';
+import { getSoundMuted, setSoundMuted, getAmbientVolume, setAmbientVolume } from './game/sound';
 import { AchievementButton } from './hud/AchievementButton';
 import { AchievementPanel } from './hud/AchievementPanel';
 import { AchievementToast } from './hud/AchievementToast';
@@ -177,6 +177,11 @@ const RTSMap: React.FC<{
     triggerShakeRef,
   } = usePanZoom();
   const [soundMuted, setSoundMutedState] = useState(getSoundMuted);
+  const [ambientVolume, setAmbientVolumeState] = useState(getAmbientVolume);
+  const setAmbientVolume = (volume: number) => {
+    setAmbientVolumeState(volume);
+    setAmbientVolume(volume);
+  };
   const toggleMute = () => {
     const next = !soundMuted;
     setSoundMuted(next);
@@ -452,7 +457,7 @@ const RTSMap: React.FC<{
           nextWaveAt,
           onNewGame,
           patrolMode,
-          resources,
+            resources,
           saveStatus,
           setGameSpeed,
           setZoom,
@@ -460,6 +465,8 @@ const RTSMap: React.FC<{
           soundMuted,
           startTimeRef,
           toggleMute,
+          ambientVolume,
+          setAmbientVolume,
           upkeepMult,
           wave,
           waveTimerRemainingRef,
