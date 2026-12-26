@@ -169,3 +169,41 @@ describe('ambient volume', () => {
     expect((await reload()).getAmbientVolume()).toBe(75);
   });
 });
+
+describe('wind loop volume', () => {
+  it('follows the slider while the loop runs', async () => {
+    const node = () => ({
+      connect: vi.fn(),
+      disconnect: vi.fn(),
+      start: vi.fn(),
+      stop: vi.fn(),
+      frequency: { value: 0 },
+      gain: { value: 0 },
+      Q: { value: 0 },
+    });
+    const wind = node();
+    vi.stubGlobal(
+      'AudioContext',
+      vi.fn(function () {
+        return {
+          state: 'running',
+          sampleRate: 10,
+          destination: {},
+          createBuffer: () => ({ getChannelData: () => new Float32Array(20) }),
+          createBufferSource: node,
+          createBiquadFilter: node,
+          createGain: () => wind,
+        };
+      })
+    );
+    const { setAmbientVolume, startAmbient, stopAmbient } = await load();
+    setAmbientVolume(100);
+    startAmbient(false);
+    expect(wind.gain.value).toBeCloseTo(0.045);
+    setAmbientVolume(20);
+    expect(wind.gain.value).toBeCloseTo(0.009);
+    stopAmbient();
+    setAmbientVolume(100);
+    expect(wind.gain.value).toBeCloseTo(0.009);
+  });
+});
