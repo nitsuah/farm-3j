@@ -90,7 +90,12 @@ export function usePanZoom() {
     let last: { x: number; y: number; dist: number } | null = null;
     let gestured = false;
 
-    const read = (t: TouchList) => {
+    // Only touches that began on the map count: a finger resting on the HUD is
+    // in e.touches too. (e.targetTouches would split a pinch across SVG nodes.)
+    const mapIds = new Set<number>();
+    const mapTouches = (list: TouchList) =>
+      Array.from(list).filter(t => mapIds.has(t.identifier));
+    const read = (t: Touch[]) => {
       const a = t[0] as Touch;
       const b = t[1] ?? a;
       return {
@@ -101,14 +106,15 @@ export function usePanZoom() {
     };
     // A change in finger count restarts tracking so the map does not jump.
     const onStart = (e: TouchEvent) => {
-      if (e.touches.length === 1) gestured = false;
-      else gestured = true;
-      last = read(e.touches);
+      for (const t of Array.from(e.changedTouches)) mapIds.add(t.identifier);
+      const active = mapTouches(e.touches);
+      gestured = active.length > 1;
+      last = read(active);
     };
     const onMove = (e: TouchEvent) => {
       e.preventDefault();
       if (!last) return;
-      const now = read(e.touches);
+      const now = read(mapTouches(e.touches));
       const dx = now.x - last.x;
       const dy = now.y - last.y;
       if (!gestured && Math.hypot(dx, dy) < DRAG_SLOP) return;
@@ -124,8 +130,9 @@ export function usePanZoom() {
       zoomRef.current = next;
       setZoom(next);
       const rect = svgEl.getBoundingClientRect();
-      const ax = now.x - (rect.left + rect.width / 2);
-      const ay = now.y - (rect.top + rect.height / 2);
+      // Scale about where the fingers were; dx/dy moves them to where they are.
+      const ax = last.x - (rect.left + rect.width / 2);
+      const ay = last.y - (rect.top + rect.height / 2);
       const grow = 1 - next / prev;
       const limit = GRID_SIZE * TILE_SIZE;
       setCamera(c => ({
@@ -137,7 +144,9 @@ export function usePanZoom() {
     const onEnd = (e: TouchEvent) => {
       // Cancelling the end of a gesture stops the browser sending a click.
       if (gestured && e.cancelable) e.preventDefault();
-      last = e.touches.length > 0 ? read(e.touches) : null;
+      for (const t of Array.from(e.changedTouches)) mapIds.delete(t.identifier);
+      const active = mapTouches(e.touches);
+      last = active.length > 0 ? read(active) : null;
     };
 
     svgEl.addEventListener('touchstart', onStart, { passive: true });
