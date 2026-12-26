@@ -225,7 +225,11 @@ export function updateAnimalNeeds(
 }
 
 // Tick animal needs including hunger decay and grazing restoration
-export function tickAnimalNeeds(entity: Entity, now: number, troughs: Entity[]): Partial<Entity> | null {
+export function tickAnimalNeeds(
+  entity: Entity,
+  now: number,
+  troughs: Entity[]
+): Partial<Entity> | null {
   // Only process animals
   const animalTypes = ['cow', 'chicken', 'pig', 'sheep'];
   if (!animalTypes.includes(entity.type)) {
@@ -235,6 +239,14 @@ export function tickAnimalNeeds(entity: Entity, now: number, troughs: Entity[]):
   // Calculate time elapsed since last need update
   const timeSinceLastUpdate = now - (entity.lastNeedUpdate ?? 0);
   const deltaSeconds = timeSinceLastUpdate / 1000;
+
+  // If lastNeedUpdate is undefined, update immediately
+  if (entity.lastNeedUpdate === undefined) {
+    return {
+      hunger: entity.hunger ?? 0,
+      lastNeedUpdate: now,
+    };
+  }
 
   // If not enough time has passed, return null
   if (deltaSeconds <= 0) {
@@ -249,8 +261,8 @@ export function tickAnimalNeeds(entity: Entity, now: number, troughs: Entity[]):
   const nearestTrough = findNearestTrough(entity, troughs);
   if (nearestTrough && canFeedFromTrough(entity, nearestTrough)) {
     // Apply grazing restoration
-    const grazeResult = grazeRestore(entity, deltaSeconds);
-    const finalHunger = Math.max(0, newHunger - grazeResult.hunger);
+    const grazeResult = grazeRestore({ hunger: newHunger }, deltaSeconds);
+    const finalHunger = grazeResult.hunger;
 
     // Return updated entity with new hunger value
     return {
