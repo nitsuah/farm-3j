@@ -29,6 +29,8 @@ import type {
 } from '../game/types';
 
 interface ResourceBarProps {
+  ambientVolume?: number;
+  onAmbientVolumeChange?: (volume: number) => void;
   attackMoveMode: boolean;
   buildMode: BuildingType | null;
   difficulty?: DifficultyConfig;
@@ -81,6 +83,8 @@ const btnBase: React.CSSProperties = {
 };
 
 export const ResourceBar: React.FC<ResourceBarProps> = ({
+  ambientVolume = 50,
+  onAmbientVolumeChange,
   attackMoveMode,
   buildMode,
   difficulty,
@@ -431,6 +435,25 @@ export const ResourceBar: React.FC<ResourceBarProps> = ({
         >
           {soundMuted ? '🔇' : '🔊'}
         </button>
+
+        {/* Ambient volume */}
+        {onAmbientVolumeChange && (
+          <input
+            type="range"
+            min={0}
+            max={100}
+            step={5}
+            value={ambientVolume}
+            onChange={e => onAmbientVolumeChange(Number(e.target.value))}
+            aria-label="Ambient volume"
+            title={`Ambient volume ${ambientVolume}%`}
+            style={{
+              ...btnBase,
+              width: 64,
+              background: 'rgba(255,255,255,0.08)',
+            }}
+          />
+        )}
 
         {/* Save */}
         <button
