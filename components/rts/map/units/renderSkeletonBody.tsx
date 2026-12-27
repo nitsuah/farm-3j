@@ -1,3 +1,4 @@
+import React from 'react';
 import { TILE_SIZE } from '../../game/constants';
 import type { EnemyGrunt } from '../../game/types';
 import { HpBar } from '../HpBar';
