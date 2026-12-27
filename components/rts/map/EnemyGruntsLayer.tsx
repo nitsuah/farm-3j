@@ -4,6 +4,7 @@ import type { WorkerState } from '../game/types';
 import { HERO_ITEM_DATA, TILE_SIZE } from '../game/constants';
 import { HpBar } from './HpBar';
 import { renderLurkerTorso } from './units/renderLurkerTorso';
+import { renderSkeletonBody } from './units/renderSkeletonBody';
 import { tileToSvg } from '../game/map';
 import type {
   DroppedItem,
@@ -123,44 +124,7 @@ export const EnemyGruntsLayer: React.FC<EnemyGruntsLayerProps> = ({
                 />
               </>
             ) : g.isSkeleton ? (
-              <>
-                {/* Skeleton grunt — purple-tinted risen dead */}
-                <circle
-                  cx={isoX + TILE_SIZE / 2}
-                  cy={isoY + 18}
-                  r={14}
-                  fill={g.state === 'attacking' ? '#4c1d95' : '#6d28d9'}
-                  stroke="#2e1065"
-                  strokeWidth={2}
-                />
-                <text
-                  x={isoX + TILE_SIZE / 2}
-                  y={isoY + 26}
-                  textAnchor="middle"
-                  fontSize="14"
-                >
-                  💀
-                </text>
-                <text
-                  x={isoX + TILE_SIZE / 2}
-                  y={isoY - 5}
-                  textAnchor="middle"
-                  fontSize="7"
-                  fill="#c4b5fd"
-                  fontWeight="bold"
-                >
-                  SKELETON
-                </text>
-                <HpBar
-                  x={isoX + TILE_SIZE / 2 - 12}
-                  y={isoY - 10}
-                  width={24}
-                  height={4}
-                  hpPct={hp}
-                  fill="#a855f7"
-                  rx={0}
-                />
-              </>
+              renderSkeletonBody(g, isoX, isoY)
             ) : (
               <>
                 {(g.enragedUntil ?? 0) > Date.now() && (
