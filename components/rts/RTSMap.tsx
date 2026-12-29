@@ -1,5 +1,5 @@
 'use client';
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect, useRef, useCallback } from 'react';
 
 import {
   type FormationMode,
@@ -350,6 +350,19 @@ const RTSMap: React.FC<{
     if (view) setCamera(cameraForTile(BARN_POS.x, BARN_POS.y, view));
   }, [setCamera, svgRef]);
 
+  // Touch screens can tap the minimap to move the camera.
+  const [coarsePointer, setCoarsePointer] = useState(false);
+  useEffect(() => {
+    setCoarsePointer(!!window.matchMedia?.('(pointer: coarse)').matches);
+  }, []);
+  const navigateTo = useCallback(
+    (tx: number, ty: number) => {
+      const view = readCameraView(svgRef.current);
+      if (view) setCamera(cameraForTile(tx, ty, view));
+    },
+    [setCamera, svgRef]
+  );
+
   // Keyboard controls (chicken wander, Escape/Space, Ctrl+A, hotkeys, control groups)
   useKeyboardControls(gameCtx, handlers, {
     svgRef,
@@ -496,6 +509,7 @@ const RTSMap: React.FC<{
             tiles,
             workers,
           }}
+          {...(coarsePointer && { onNavigate: navigateTo })}
         />
       )}
       {/* SVG map */}
