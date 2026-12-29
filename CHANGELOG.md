@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- Refactor: elite, siege, caster and sapper bodies now live in `components/rts/map/units/`. Nothing looks different (#551).
 - Refactor: every player unit, grunt and lurker body now lives in `components/rts/map/units/`; the two map layers keep the rings, bars and click handlers. Nothing looks different (#503, #596).
 
 - Animals: add a hunger bar component that fills and turns red as an animal gets hungrier. It is not shown in the game yet (#586).
