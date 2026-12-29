@@ -106,12 +106,16 @@ export async function load(page: Page, save: SaveData) {
 
 export const map = (page: Page) => page.locator('svg[viewBox].select-none');
 
+/**
+ * Click a top-bar button without moving the pointer there: the bar is in the
+ * edge-scroll zone, and hovering it would drift the camera.
+ */
+const clickHud = (page: Page, name: string) =>
+  page.getByRole('button', { name, exact: true }).dispatchEvent('click');
+
 /** Save the game and read it back. */
 export async function state(page: Page): Promise<SaveData> {
-  await page.getByRole('button', { name: 'Save game' }).click();
-  // The button sits in the edge-scroll zone: park the pointer mid-screen.
-  const view = page.viewportSize()!;
-  await page.mouse.move(view.width / 2, view.height / 2);
+  await clickHud(page, 'Save game');
   return page.evaluate(
     key => JSON.parse(localStorage.getItem(key)!) as SaveData,
     KEY
@@ -164,7 +168,5 @@ export async function selectBarn(page: Page) {
 
 /** Start or resume the simulation at 1x. */
 export async function play(page: Page) {
-  await page.getByRole('button', { name: '▶', exact: true }).click();
-  const view = page.viewportSize()!;
-  await page.mouse.move(view.width / 2, view.height / 2);
+  await clickHud(page, '▶');
 }
