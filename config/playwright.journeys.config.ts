@@ -37,8 +37,18 @@ export default defineConfig({
   workers: 1,
   retries: process.env.CI ? 1 : 0, // pass-on-retry = flaky, not an issue
   timeout: 90_000,
+  // CI's shared workflow uploads journeys-report/ and test-results/ as the
+  // `journeys-report` artifact, pass or fail, and keeps it for 14 days.
   reporter: [
     ['list'],
+    [
+      'html',
+      {
+        outputFolder: path.join(repoRoot, 'journeys-report', 'html'),
+        open: 'never',
+      },
+    ],
+    [path.join(repoRoot, 'tests', 'journeys', 'evidence-reporter.ts')],
     [
       'json',
       { outputFile: path.join(repoRoot, 'journeys-report', 'report.json') },
@@ -69,6 +79,11 @@ export default defineConfig({
     reducedMotion: 'reduce',
     trace: 'retain-on-failure',
     screenshot: 'only-on-failure',
+    // Every CI run keeps a recording for review; small frames bound its size.
+    video: {
+      mode: process.env.CI ? 'on' : 'retain-on-failure',
+      size: { width: 640, height: 400 },
+    },
   },
   // `chromium` runs the whole suite. The others run only the layout smoke test
   // that fits their orientation (tests/journeys/layout.spec.ts).

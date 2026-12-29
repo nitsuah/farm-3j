@@ -5,6 +5,7 @@ import {
   gesture,
   load,
   map,
+  milestone,
   play,
   scenario,
   tileAt,
@@ -40,6 +41,8 @@ test(
 
     await press(await unitAt(page, 5, 3));
     await expect(page.getByText('⚔️ Swordsman')).toBeVisible();
+
+    await milestone(page, 'hud');
 
     // Every command can be reached, scrolling the panel on short screens.
     for (const name of [/Stop/, /Hold/, /Charge/]) {
@@ -92,6 +95,7 @@ test(
     await page.getByRole('button', { name: /Easy/ }).tap();
     const prompt = page.getByRole('status').filter({ hasText: /rotate/i });
     await expect(prompt).toBeInViewport();
+    await milestone(page, 'rotate-prompt');
 
     const { width, height } = page.viewportSize()!;
     await page.setViewportSize({ width: height, height: width });

@@ -24,7 +24,7 @@ Not covered here:
 - **Deselect by clicking open ground:** the game has no such action; the
   journey deselects by selecting the barn.
 - **Minimap navigation:** the minimap has no desktop click action to drive.
-- **Unit death, waves, victory and defeat, research, heroes:** not part of the
+- **Unit death, waves, defeat, research, heroes:** not part of the
   core-loop issue (#521); tracked under #519.
 
 ## Device projects
@@ -40,6 +40,20 @@ smoke test that the HUD fits and the basic actions are reachable.
 | `phone-portrait-390`, `phone-portrait-360`   | 390×844, 360×640   | touch | rotate prompt, then the HUD after turning to landscape       |
 
 Safe-area insets are not covered: desktop Chromium does not emulate a notch.
+
+## Evidence bundle
+
+Each PR, nightly and manual run of the Journeys workflow uploads one artifact,
+`journeys-report`, kept for 14 days:
+
+| Path                            | Content                                                                                  |
+| ------------------------------- | ---------------------------------------------------------------------------------------- |
+| `journeys-report/summary.md`    | commit, branch, time, and each test's project and size                                   |
+| `journeys-report/report.json`   | Playwright's JSON results                                                                |
+| `journeys-report/html/`         | browsable report: open `index.html`                                                      |
+| `test-results/journeys/<test>/` | video of every test; milestone screenshots; on failure, the failure screenshot and trace |
+
+The journeys use seeded, synthetic saves, so the recordings hold no user data.
 
 ## Run locally
 
