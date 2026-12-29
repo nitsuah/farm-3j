@@ -3,8 +3,8 @@ import React from 'react';
 import type { WorkerState } from '../game/types';
 import { HERO_ITEM_DATA, TILE_SIZE } from '../game/constants';
 import { HpBar } from './HpBar';
-import { renderLurkerTorso } from './units/renderLurkerTorso';
-import { renderSkeletonBody } from './units/renderSkeletonBody';
+import { renderGruntBody } from './units/renderGruntBody';
+import { renderLurkerBody } from './units/renderLurkerBody';
 import { tileToSvg } from '../game/map';
 import type {
   DroppedItem,
@@ -49,152 +49,13 @@ export const EnemyGruntsLayer: React.FC<EnemyGruntsLayerProps> = ({
       {enemyGrunts.map(g => {
         if (!fogVisible[Math.round(g.x)]?.[Math.round(g.y)]) return null;
         const { isoX, isoY } = tileToSvg(g.x, g.y);
-        const hp = g.hp / g.maxHp;
         return (
           <g
             key={`grunt-${g.id}`}
             style={{ cursor: anySelected ? 'crosshair' : 'default' }}
             onContextMenu={e => handleAttackGrunt(g.id, e)}
           >
-            {g.isBoss ? (
-              <>
-                {/* Boss War Bull — larger, darker, horns */}
-                <ellipse
-                  cx={isoX + TILE_SIZE / 2}
-                  cy={isoY + 22}
-                  rx={26}
-                  ry={18}
-                  fill={g.state === 'attacking' ? '#7f1d1d' : '#991b1b'}
-                  stroke="#450a0a"
-                  strokeWidth={4}
-                />
-                {/* Horns */}
-                <path
-                  d={`M${isoX + TILE_SIZE / 2 - 18},${isoY + 8} Q${isoX + TILE_SIZE / 2 - 28},${isoY - 10} ${isoX + TILE_SIZE / 2 - 14},${isoY + 2}`}
-                  fill="none"
-                  stroke="#1c1917"
-                  strokeWidth={5}
-                  strokeLinecap="round"
-                />
-                <path
-                  d={`M${isoX + TILE_SIZE / 2 + 18},${isoY + 8} Q${isoX + TILE_SIZE / 2 + 28},${isoY - 10} ${isoX + TILE_SIZE / 2 + 14},${isoY + 2}`}
-                  fill="none"
-                  stroke="#1c1917"
-                  strokeWidth={5}
-                  strokeLinecap="round"
-                />
-                {/* Eyes */}
-                <circle
-                  cx={isoX + TILE_SIZE / 2 - 8}
-                  cy={isoY + 16}
-                  r={4}
-                  fill="#dc2626"
-                />
-                <circle
-                  cx={isoX + TILE_SIZE / 2 + 8}
-                  cy={isoY + 16}
-                  r={4}
-                  fill="#dc2626"
-                />
-                <text
-                  x={isoX + TILE_SIZE / 2}
-                  y={isoY + 32}
-                  textAnchor="middle"
-                  fontSize="16"
-                >
-                  🐂
-                </text>
-                <text
-                  x={isoX + TILE_SIZE / 2}
-                  y={isoY - 10}
-                  textAnchor="middle"
-                  fontSize="9"
-                  fill="#fca5a5"
-                  fontWeight="bold"
-                >
-                  WAR BULL
-                </text>
-                <HpBar
-                  x={isoX + TILE_SIZE / 2 - 20}
-                  y={isoY - 5}
-                  width={40}
-                  height={5}
-                  hpPct={hp}
-                  fill="#dc2626"
-                />
-              </>
-            ) : g.isSkeleton ? (
-              renderSkeletonBody(g, isoX, isoY)
-            ) : (
-              <>
-                {(g.enragedUntil ?? 0) > Date.now() && (
-                  <circle
-                    cx={isoX + TILE_SIZE / 2}
-                    cy={isoY + 18}
-                    r={20}
-                    fill="none"
-                    stroke="#dc2626"
-                    strokeWidth={3}
-                    opacity={0.7}
-                  />
-                )}
-                {(g.poisonedUntil ?? 0) > Date.now() && (
-                  <circle
-                    cx={isoX + TILE_SIZE / 2}
-                    cy={isoY + 18}
-                    r={19}
-                    fill="none"
-                    stroke="#4ade80"
-                    strokeWidth={2.5}
-                    opacity={0.65}
-                    strokeDasharray="4 3"
-                  />
-                )}
-                <circle
-                  cx={isoX + TILE_SIZE / 2}
-                  cy={isoY + 18}
-                  r={16}
-                  fill={
-                    (g.enragedUntil ?? 0) > Date.now()
-                      ? '#dc2626'
-                      : g.state === 'attacking'
-                        ? '#dc2626'
-                        : '#f97316'
-                  }
-                  stroke="#7f1d1d"
-                  strokeWidth={3}
-                />
-                <text
-                  x={isoX + TILE_SIZE / 2}
-                  y={isoY + 26}
-                  textAnchor="middle"
-                  fontSize="14"
-                >
-                  👹
-                </text>
-                {(g.enragedUntil ?? 0) > Date.now() && (
-                  <text
-                    x={isoX + TILE_SIZE / 2}
-                    y={isoY - 5}
-                    textAnchor="middle"
-                    fontSize="7"
-                    fill="#fca5a5"
-                    fontWeight="bold"
-                  >
-                    BERSERK!
-                  </text>
-                )}
-                <HpBar
-                  x={isoX + TILE_SIZE / 2 - 14}
-                  y={isoY - 4}
-                  width={28}
-                  height={4}
-                  hpPct={hp}
-                  fill="#ef4444"
-                  rx={0}
-                />
-              </>
-            )}
+            {renderGruntBody(g, isoX, isoY)}
             {(() => {
               const hit = gruntHitRef.current.get(g.id);
               const age = hit ? Date.now() - hit : 999;
@@ -218,66 +79,13 @@ export const EnemyGruntsLayer: React.FC<EnemyGruntsLayerProps> = ({
         if (lk.hp <= 0) return null;
         if (!fogVisible[Math.round(lk.x)]?.[Math.round(lk.y)]) return null;
         const { isoX, isoY } = tileToSvg(lk.x, lk.y);
-        const cx = isoX + TILE_SIZE / 2;
-        const cy = isoY + 20;
-        const hpPct = lk.hp / lk.maxHp;
-        const isAttacking = lk.state === 'attacking';
         return (
           <g
             key={`lurker-${lk.id}`}
             style={{ cursor: anySelected ? 'crosshair' : 'default' }}
             onContextMenu={e => handleAttackLurker(lk.id, e)}
           >
-            {renderLurkerTorso(cx, cy, isAttacking)}
-            {/* Claw marks on attack */}
-            {isAttacking && (
-              <>
-                <line
-                  x1={cx - 6}
-                  y1={cy + 6}
-                  x2={cx - 2}
-                  y2={cy + 12}
-                  stroke="#5eead4"
-                  strokeWidth={1.5}
-                />
-                <line
-                  x1={cx - 3}
-                  y1={cy + 5}
-                  x2={cx + 1}
-                  y2={cy + 11}
-                  stroke="#5eead4"
-                  strokeWidth={1.5}
-                />
-                <line
-                  x1={cx}
-                  y1={cy + 4}
-                  x2={cx + 4}
-                  y2={cy + 10}
-                  stroke="#5eead4"
-                  strokeWidth={1.5}
-                />
-              </>
-            )}
-            {/* Label */}
-            <text
-              x={cx}
-              y={isoY - 2}
-              textAnchor="middle"
-              fontSize="7"
-              fill="#5eead4"
-              fontWeight="bold"
-            >
-              LURKER
-            </text>
-            <HpBar
-              x={cx - 12}
-              y={isoY - 8}
-              width={24}
-              height={4}
-              hpPct={hpPct}
-              fill="#0d9488"
-              rx={0}
-            />
+            {renderLurkerBody(lk, isoX, isoY)}
           </g>
         );
       })}

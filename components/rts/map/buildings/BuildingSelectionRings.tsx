@@ -43,6 +43,7 @@ export const BuildingSelectionRings: React.FC<
             <polygon
               points={`${isoX},${isoY + TILE_SIZE / 2} ${isoX + TILE_SIZE},${isoY} ${isoX + 2 * TILE_SIZE},${isoY + TILE_SIZE / 2} ${isoX + TILE_SIZE},${isoY + TILE_SIZE}`}
               fill="transparent"
+              data-tap-select
               style={{ cursor: 'pointer' }}
               onClick={e => {
                 e.stopPropagation();
