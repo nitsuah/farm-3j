@@ -4,6 +4,7 @@ import { test, expect } from './farm3j';
 import {
   load,
   map,
+  milestone,
   orderTo,
   play,
   scenario,
@@ -32,10 +33,12 @@ test(
   async ({ page }) => {
     const save = scenario();
     await load(page, save);
+    await milestone(page, 'match-start');
     const [farmer, sword] = save.workers;
 
     await selectUnit(page, farmer!);
     await expect(page.getByText('Farmer', { exact: true })).toBeVisible();
+    await milestone(page, 'selection');
 
     await selectUnit(page, sword!, true);
     await expect(page.getByText(/Mixed/)).toBeVisible();
@@ -128,6 +131,7 @@ test(
     await expect(speed).toHaveText('⏸');
     await speed.click();
     await expect(speed).toHaveText('▶▶');
+    await milestone(page, 'pause-and-speed');
   }
 );
 
@@ -215,6 +219,7 @@ test('player trains a farmer at the barn', tag('train'), async ({ page }) => {
   expect(after.workers).toHaveLength(save.workers.length + 1);
   expect(after.resources.gold).toBeLessThan(save.resources.gold);
   expect(after.resources.food).toBe(save.resources.food + 1);
+  await milestone(page, 'train');
 });
 
 test(
@@ -238,6 +243,7 @@ test(
       { type: 'lumberShed', x: 5, y: 5, constructing: true },
     ]);
     expect(placed.resources.lumber).toBeLessThan(save.resources.lumber);
+    await milestone(page, 'build');
 
     await selectUnit(page, save.workers[0]!);
     await orderTo(page, 5, 5);
@@ -263,8 +269,26 @@ test('swordsman attacks the enemy barn', tag('combat'), async ({ page }) => {
   await expect
     .poll(async () => (await state(page)).enemyBarnHp, { timeout: 30_000 })
     .toBeLessThan(save.enemyBarnHp);
+  await milestone(page, 'combat');
   // The barn hits back.
   await expect
     .poll(async () => (await worker(page, 1)).hp, { timeout: 30_000 })
     .toBeLessThan(100);
 });
+
+test(
+  'player destroys the enemy barn and wins',
+  tag('victory'),
+  async ({ page }) => {
+    const save = scenario({
+      workers: [unit(1, 'swordsman', 21, 21)],
+      enemyBarnHp: 1,
+    });
+    await load(page, save);
+    await page.keyboard.press('Tab');
+    await orderTo(page, 22, 22);
+    await play(page);
+    await expect(page.getByText(/Victory/i).first()).toBeVisible();
+    await milestone(page, 'game-over');
+  }
+);
