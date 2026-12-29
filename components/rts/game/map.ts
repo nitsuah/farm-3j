@@ -49,6 +49,11 @@ export function svgToTile(svgX: number, svgY: number) {
   return { tx: Math.round((A + B) / 2), ty: Math.round((B - A) / 2) };
 }
 
+/** Tile whose diamond contains an SVG point (tileToSvg is its bounding box). */
+export function tileAtPoint(svgX: number, svgY: number) {
+  return svgToTile(svgX - TILE_SIZE, svgY - TILE_SIZE / 2);
+}
+
 export function tileDist(ax: number, ay: number, bx: number, by: number) {
   return Math.sqrt((ax - bx) ** 2 + (ay - by) ** 2);
 }

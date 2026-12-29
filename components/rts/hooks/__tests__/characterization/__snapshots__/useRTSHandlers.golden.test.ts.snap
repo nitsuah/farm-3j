@@ -266,7 +266,7 @@ exports[`useRTSHandlers golden master > closures after re-rendering blacksmithUp
 
 exports[`useRTSHandlers golden master > closures after re-rendering blacksmithUpgrades from rallyAndBuild 1`] = `"rich 41beb0c92b06 dragging 153aa394f8c5"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering buildMode from rallyAndBuild 1`] = `"rich fcd07d3bcc0b dragging 2ac0dfac4901"`;
+exports[`useRTSHandlers golden master > closures after re-rendering buildMode from rallyAndBuild 1`] = `"rich 310787f4c923 dragging b322e99cb659"`;
 
 exports[`useRTSHandlers golden master > closures after re-rendering earthquakeCooldown from cooldowns 1`] = `"rich 27d263a35b52 dragging 6071fb190a7e"`;
 
@@ -1595,10 +1595,10 @@ commandMove attack e84662da76a3
 commandQueueMove 4cf07f5aa255
 mouse down button 0 cd376b40cea5
 mouse down button 2 cd376b40cea5
-mouse move 57df99de7c83
-mouse down then move then up f934350e45ba
-mouse up 800,400 b0 d9c6464234e3
-mouse up 700,250 b0 fc07bd2f3898
+mouse move 2beebc6b65f8
+mouse down then move then up cffe8cb7c6c6
+mouse up 800,400 b0 e9fd31ba3237
+mouse up 700,250 b0 4d4406195eed
 mouse up 820,330 b2 5fcef80212f4
 mouse up -5000,-5000 b0 cd376b40cea5
 mouse up 2000,1500 b0 cd376b40cea5

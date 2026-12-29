@@ -2,7 +2,7 @@ import React from 'react';
 
 import type { WorkerState } from '../game/types';
 import { BARN_POS, PLAYER_BARN_MAX_HP, TILE_SIZE } from '../game/constants';
-import { svgToTile, tileDist, tileToSvg } from '../game/map';
+import { tileAtPoint, tileDist, tileToSvg } from '../game/map';
 import type { BuildingType, EnemyGrunt } from '../game/types';
 import { HpBar } from './HpBar';
 import { isoBox } from './isoBox';
@@ -245,7 +245,7 @@ export const PlayerBarnLayer: React.FC<PlayerBarnLayerProps> = React.memo(
                   if (selectedType === 'farmhouse') {
                     const coords = clientToSvg(e.clientX, e.clientY);
                     if (coords) {
-                      const { tx, ty } = svgToTile(coords.x, coords.y);
+                      const { tx, ty } = tileAtPoint(coords.x, coords.y);
                       setRallyPoint({ x: tx, y: ty });
                     }
                   }
