@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- Fix: patrol and attack-move orders now release a unit from hold position.
+- Fix: placing a building or setting a rally point now lands on the clicked tile, not the one beside it.
+- Test: desktop journeys cover the core gameplay loop (#521).
 - Animals: add a hunger bar component that fills and turns red as an animal gets hungrier. It is not shown in the game yet (#586).
 - Zoom: the mouse wheel now keeps the point under the cursor in place after the map has been panned.
 - Touch: drag the map with one finger and pinch to zoom; fingers resting on the HUD are ignored (#516).
