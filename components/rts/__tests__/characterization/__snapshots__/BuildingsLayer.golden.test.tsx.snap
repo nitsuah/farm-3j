@@ -25,7 +25,7 @@ exports[`BuildingsLayer golden master > HP thresholds at 1 > markup 1`] = `
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 <g pointer-events="none">
@@ -76,7 +76,7 @@ exports[`BuildingsLayer golden master > HP thresholds at 24 > markup 1`] = `
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 <g pointer-events="none">
@@ -127,7 +127,7 @@ exports[`BuildingsLayer golden master > HP thresholds at 25 > markup 1`] = `
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -158,7 +158,7 @@ exports[`BuildingsLayer golden master > HP thresholds at 26 > markup 1`] = `
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -189,7 +189,7 @@ exports[`BuildingsLayer golden master > HP thresholds at 50 > markup 1`] = `
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -220,7 +220,7 @@ exports[`BuildingsLayer golden master > HP thresholds at 51 > markup 1`] = `
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -244,7 +244,7 @@ exports[`BuildingsLayer golden master > HP thresholds at 100 > markup 1`] = `
 <text x="1056" y="370" text-anchor="middle" dominant-baseline="middle" font-size="22">🏠</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -1410,7 +1410,7 @@ exports[`BuildingsLayer golden master > critical: ballista > markup 1`] = `
 <g>
 <polygon points="992,384 1056,352 1120,384 1056,416" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 3" opacity="0.9" pointer-events="none">
 </polygon>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 <g pointer-events="none">
@@ -1464,7 +1464,7 @@ exports[`BuildingsLayer golden master > critical: barracks > markup 1`] = `
 <g>
 <polygon points="992,384 1056,352 1120,384 1056,416" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 3" opacity="0.9" pointer-events="none">
 </polygon>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 <g pointer-events="none">
@@ -1519,7 +1519,7 @@ exports[`BuildingsLayer golden master > critical: blacksmith > markup 1`] = `
 <g>
 <polygon points="992,384 1056,352 1120,384 1056,416" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 3" opacity="0.9" pointer-events="none">
 </polygon>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 <g pointer-events="none">
@@ -1572,7 +1572,7 @@ exports[`BuildingsLayer golden master > critical: farmhouse > markup 1`] = `
 <g>
 <polygon points="992,384 1056,352 1120,384 1056,416" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 3" opacity="0.9" pointer-events="none">
 </polygon>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 <g pointer-events="none">
@@ -1633,7 +1633,7 @@ exports[`BuildingsLayer golden master > critical: frostTower > markup 1`] = `
 <g>
 <polygon points="992,384 1056,352 1120,384 1056,416" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 3" opacity="0.9" pointer-events="none">
 </polygon>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 <g pointer-events="none">
@@ -1690,7 +1690,7 @@ exports[`BuildingsLayer golden master > critical: granary > markup 1`] = `
 <g>
 <polygon points="992,384 1056,352 1120,384 1056,416" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 3" opacity="0.9" pointer-events="none">
 </polygon>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 <g pointer-events="none">
@@ -1743,7 +1743,7 @@ exports[`BuildingsLayer golden master > critical: lumberShed > markup 1`] = `
 <g>
 <polygon points="992,384 1056,352 1120,384 1056,416" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 3" opacity="0.9" pointer-events="none">
 </polygon>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 <g pointer-events="none">
@@ -1797,7 +1797,7 @@ exports[`BuildingsLayer golden master > critical: market > markup 1`] = `
 <g>
 <polygon points="992,384 1056,352 1120,384 1056,416" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 3" opacity="0.9" pointer-events="none">
 </polygon>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 <g pointer-events="none">
@@ -1850,7 +1850,7 @@ exports[`BuildingsLayer golden master > critical: miningCamp > markup 1`] = `
 <g>
 <polygon points="992,384 1056,352 1120,384 1056,416" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 3" opacity="0.9" pointer-events="none">
 </polygon>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 <g pointer-events="none">
@@ -1912,7 +1912,7 @@ exports[`BuildingsLayer golden master > critical: poisonTower > markup 1`] = `
 <g>
 <polygon points="992,384 1056,352 1120,384 1056,416" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 3" opacity="0.9" pointer-events="none">
 </polygon>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 <g pointer-events="none">
@@ -1966,7 +1966,7 @@ exports[`BuildingsLayer golden master > critical: siegeWorkshop > markup 1`] = `
 <g>
 <polygon points="992,384 1056,352 1120,384 1056,416" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 3" opacity="0.9" pointer-events="none">
 </polygon>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 <g pointer-events="none">
@@ -2024,7 +2024,7 @@ exports[`BuildingsLayer golden master > critical: spikeTrap > markup 1`] = `
 <g>
 <polygon points="992,384 1056,352 1120,384 1056,416" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 3" opacity="0.9" pointer-events="none">
 </polygon>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 <g pointer-events="none">
@@ -2078,7 +2078,7 @@ exports[`BuildingsLayer golden master > critical: stable > markup 1`] = `
 <g>
 <polygon points="992,384 1056,352 1120,384 1056,416" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 3" opacity="0.9" pointer-events="none">
 </polygon>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 <g pointer-events="none">
@@ -2131,7 +2131,7 @@ exports[`BuildingsLayer golden master > critical: supplyStore > markup 1`] = `
 <g>
 <polygon points="992,384 1056,352 1120,384 1056,416" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 3" opacity="0.9" pointer-events="none">
 </polygon>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 <g pointer-events="none">
@@ -2240,7 +2240,7 @@ exports[`BuildingsLayer golden master > critical: watchtower > markup 1`] = `
 <g>
 <polygon points="992,384 1056,352 1120,384 1056,416" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 3" opacity="0.9" pointer-events="none">
 </polygon>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 <g pointer-events="none">
@@ -2310,7 +2310,7 @@ exports[`BuildingsLayer golden master > critical: windmill > markup 1`] = `
 <g>
 <polygon points="992,384 1056,352 1120,384 1056,416" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 3" opacity="0.9" pointer-events="none">
 </polygon>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 <g pointer-events="none">
@@ -2367,7 +2367,7 @@ exports[`BuildingsLayer golden master > damaged, units selected: ballista > mark
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -2399,7 +2399,7 @@ exports[`BuildingsLayer golden master > damaged, units selected: barracks > mark
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -2432,7 +2432,7 @@ exports[`BuildingsLayer golden master > damaged, units selected: blacksmith > ma
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -2469,7 +2469,7 @@ exports[`BuildingsLayer golden master > damaged, units selected: farmhouse > mar
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -2508,7 +2508,7 @@ exports[`BuildingsLayer golden master > damaged, units selected: frostTower > ma
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -2543,7 +2543,7 @@ exports[`BuildingsLayer golden master > damaged, units selected: granary > marku
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -2580,7 +2580,7 @@ exports[`BuildingsLayer golden master > damaged, units selected: lumberShed > ma
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -2612,7 +2612,7 @@ exports[`BuildingsLayer golden master > damaged, units selected: market > markup
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -2649,7 +2649,7 @@ exports[`BuildingsLayer golden master > damaged, units selected: miningCamp > ma
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -2689,7 +2689,7 @@ exports[`BuildingsLayer golden master > damaged, units selected: poisonTower > m
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -2721,7 +2721,7 @@ exports[`BuildingsLayer golden master > damaged, units selected: siegeWorkshop >
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -2757,7 +2757,7 @@ exports[`BuildingsLayer golden master > damaged, units selected: spikeTrap > mar
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -2789,7 +2789,7 @@ exports[`BuildingsLayer golden master > damaged, units selected: stable > markup
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -2826,7 +2826,7 @@ exports[`BuildingsLayer golden master > damaged, units selected: supplyStore > m
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -2899,7 +2899,7 @@ exports[`BuildingsLayer golden master > damaged, units selected: watchtower > ma
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -2947,7 +2947,7 @@ exports[`BuildingsLayer golden master > damaged, units selected: windmill > mark
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -2984,7 +2984,7 @@ exports[`BuildingsLayer golden master > damaged: ballista > markup 1`] = `
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -3016,7 +3016,7 @@ exports[`BuildingsLayer golden master > damaged: barracks > markup 1`] = `
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -3049,7 +3049,7 @@ exports[`BuildingsLayer golden master > damaged: blacksmith > markup 1`] = `
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -3080,7 +3080,7 @@ exports[`BuildingsLayer golden master > damaged: farmhouse > markup 1`] = `
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -3119,7 +3119,7 @@ exports[`BuildingsLayer golden master > damaged: frostTower > markup 1`] = `
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -3154,7 +3154,7 @@ exports[`BuildingsLayer golden master > damaged: granary > markup 1`] = `
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -3185,7 +3185,7 @@ exports[`BuildingsLayer golden master > damaged: lumberShed > markup 1`] = `
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -3217,7 +3217,7 @@ exports[`BuildingsLayer golden master > damaged: market > markup 1`] = `
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -3248,7 +3248,7 @@ exports[`BuildingsLayer golden master > damaged: miningCamp > markup 1`] = `
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -3288,7 +3288,7 @@ exports[`BuildingsLayer golden master > damaged: poisonTower > markup 1`] = `
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -3320,7 +3320,7 @@ exports[`BuildingsLayer golden master > damaged: siegeWorkshop > markup 1`] = `
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -3356,7 +3356,7 @@ exports[`BuildingsLayer golden master > damaged: spikeTrap > markup 1`] = `
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -3388,7 +3388,7 @@ exports[`BuildingsLayer golden master > damaged: stable > markup 1`] = `
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -3419,7 +3419,7 @@ exports[`BuildingsLayer golden master > damaged: supplyStore > markup 1`] = `
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -3486,7 +3486,7 @@ exports[`BuildingsLayer golden master > damaged: watchtower > markup 1`] = `
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -3534,7 +3534,7 @@ exports[`BuildingsLayer golden master > damaged: windmill > markup 1`] = `
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -3930,7 +3930,7 @@ exports[`BuildingsLayer golden master > healthy, units selected, building select
 <g>
 <polygon points="992,384 1056,352 1120,384 1056,416" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 3" opacity="0.9" pointer-events="none">
 </polygon>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -3957,7 +3957,7 @@ exports[`BuildingsLayer golden master > healthy, units selected, building select
 <g>
 <polygon points="992,384 1056,352 1120,384 1056,416" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 3" opacity="0.9" pointer-events="none">
 </polygon>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -3986,7 +3986,7 @@ exports[`BuildingsLayer golden master > healthy, units selected, building select
 <g>
 <polygon points="992,384 1056,352 1120,384 1056,416" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 3" opacity="0.9" pointer-events="none">
 </polygon>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -4012,7 +4012,7 @@ exports[`BuildingsLayer golden master > healthy, units selected, building select
 <g>
 <polygon points="992,384 1056,352 1120,384 1056,416" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 3" opacity="0.9" pointer-events="none">
 </polygon>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -4046,7 +4046,7 @@ exports[`BuildingsLayer golden master > healthy, units selected, building select
 <g>
 <polygon points="992,384 1056,352 1120,384 1056,416" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 3" opacity="0.9" pointer-events="none">
 </polygon>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -4077,7 +4077,7 @@ exports[`BuildingsLayer golden master > healthy, units selected, building select
 <g>
 <polygon points="992,384 1056,352 1120,384 1056,416" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 3" opacity="0.9" pointer-events="none">
 </polygon>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -4103,7 +4103,7 @@ exports[`BuildingsLayer golden master > healthy, units selected, building select
 <g>
 <polygon points="992,384 1056,352 1120,384 1056,416" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 3" opacity="0.9" pointer-events="none">
 </polygon>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -4130,7 +4130,7 @@ exports[`BuildingsLayer golden master > healthy, units selected, building select
 <g>
 <polygon points="992,384 1056,352 1120,384 1056,416" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 3" opacity="0.9" pointer-events="none">
 </polygon>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -4156,7 +4156,7 @@ exports[`BuildingsLayer golden master > healthy, units selected, building select
 <g>
 <polygon points="992,384 1056,352 1120,384 1056,416" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 3" opacity="0.9" pointer-events="none">
 </polygon>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -4192,7 +4192,7 @@ exports[`BuildingsLayer golden master > healthy, units selected, building select
 <g>
 <polygon points="992,384 1056,352 1120,384 1056,416" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 3" opacity="0.9" pointer-events="none">
 </polygon>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -4219,7 +4219,7 @@ exports[`BuildingsLayer golden master > healthy, units selected, building select
 <g>
 <polygon points="992,384 1056,352 1120,384 1056,416" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 3" opacity="0.9" pointer-events="none">
 </polygon>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -4251,7 +4251,7 @@ exports[`BuildingsLayer golden master > healthy, units selected, building select
 <g>
 <polygon points="992,384 1056,352 1120,384 1056,416" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 3" opacity="0.9" pointer-events="none">
 </polygon>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -4278,7 +4278,7 @@ exports[`BuildingsLayer golden master > healthy, units selected, building select
 <g>
 <polygon points="992,384 1056,352 1120,384 1056,416" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 3" opacity="0.9" pointer-events="none">
 </polygon>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -4304,7 +4304,7 @@ exports[`BuildingsLayer golden master > healthy, units selected, building select
 <g>
 <polygon points="992,384 1056,352 1120,384 1056,416" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 3" opacity="0.9" pointer-events="none">
 </polygon>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -4365,7 +4365,7 @@ exports[`BuildingsLayer golden master > healthy, units selected, building select
 <g>
 <polygon points="992,384 1056,352 1120,384 1056,416" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 3" opacity="0.9" pointer-events="none">
 </polygon>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -4408,7 +4408,7 @@ exports[`BuildingsLayer golden master > healthy, units selected, building select
 <g>
 <polygon points="992,384 1056,352 1120,384 1056,416" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 3" opacity="0.9" pointer-events="none">
 </polygon>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -4439,7 +4439,7 @@ exports[`BuildingsLayer golden master > healthy: ballista > markup 1`] = `
 <text x="1056" y="356" text-anchor="middle" font-size="7" fill="#94a3b8">6.5🎯 pierce</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -4464,7 +4464,7 @@ exports[`BuildingsLayer golden master > healthy: barracks > markup 1`] = `
 <text x="1056" y="318" text-anchor="middle" font-size="9" fill="#fca5a5" font-weight="bold">BARRACKS</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -4491,7 +4491,7 @@ exports[`BuildingsLayer golden master > healthy: blacksmith > markup 1`] = `
 <text x="1056" y="354" text-anchor="middle" font-size="9" fill="#fca5a5" font-weight="bold">BLACKSMITH</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -4515,7 +4515,7 @@ exports[`BuildingsLayer golden master > healthy: farmhouse > markup 1`] = `
 <text x="1056" y="370" text-anchor="middle" dominant-baseline="middle" font-size="22">🏠</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -4547,7 +4547,7 @@ exports[`BuildingsLayer golden master > healthy: frostTower > markup 1`] = `
 <text x="1056" y="314" text-anchor="middle" font-size="8" fill="#93c5fd" font-weight="bold">❄️ FROST</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -4576,7 +4576,7 @@ exports[`BuildingsLayer golden master > healthy: granary > markup 1`] = `
 <text x="1056" y="356" text-anchor="middle" font-size="8" fill="#92400e">+8 pop</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -4600,7 +4600,7 @@ exports[`BuildingsLayer golden master > healthy: lumberShed > markup 1`] = `
 <text x="1056" y="371" text-anchor="middle" dominant-baseline="middle" font-size="22">🪵</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -4625,7 +4625,7 @@ exports[`BuildingsLayer golden master > healthy: market > markup 1`] = `
 <text x="1056" y="322" text-anchor="middle" font-size="9" fill="#78350f" font-weight="bold">MARKET</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -4649,7 +4649,7 @@ exports[`BuildingsLayer golden master > healthy: miningCamp > markup 1`] = `
 <text x="1056" y="372" text-anchor="middle" dominant-baseline="middle" font-size="22">⛏️</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -4683,7 +4683,7 @@ exports[`BuildingsLayer golden master > healthy: poisonTower > markup 1`] = `
 <text x="1056" y="348" text-anchor="middle" font-size="9" fill="#4ade80" font-weight="bold">☠️ POISON</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -4708,7 +4708,7 @@ exports[`BuildingsLayer golden master > healthy: siegeWorkshop > markup 1`] = `
 <text x="1056" y="320" text-anchor="middle" font-size="8" fill="#fed7aa" font-weight="bold">SIEGE WORKSHOP</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -4738,7 +4738,7 @@ exports[`BuildingsLayer golden master > healthy: spikeTrap > markup 1`] = `
 <text x="1056" y="364" text-anchor="middle" font-size="8" fill="#fde68a" font-weight="bold">ARMED</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -4763,7 +4763,7 @@ exports[`BuildingsLayer golden master > healthy: stable > markup 1`] = `
 <text x="1056" y="320" text-anchor="middle" font-size="9" fill="#fde68a" font-weight="bold">STABLE</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -4787,7 +4787,7 @@ exports[`BuildingsLayer golden master > healthy: supplyStore > markup 1`] = `
 <text x="1056" y="372" text-anchor="middle" dominant-baseline="middle" font-size="22">🛒</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -4841,7 +4841,7 @@ exports[`BuildingsLayer golden master > healthy: watchtower > markup 1`] = `
 <text x="1056" y="362" text-anchor="middle" dominant-baseline="middle" font-size="22">🗼</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -4882,7 +4882,7 @@ exports[`BuildingsLayer golden master > healthy: windmill > markup 1`] = `
 <text x="1056" y="292" text-anchor="middle" font-size="8" fill="#fde68a" font-weight="bold">+2🪙/5s</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -5262,49 +5262,49 @@ exports[`BuildingsLayer golden master > renders a whole town in order > markup 1
 </rect>
 </g>
 <g>
-<polygon points="864,64 928,32 992,64 928,96" fill="transparent" style="cursor: pointer;">
+<polygon points="864,64 928,32 992,64 928,96" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 <g>
 <polygon points="864,128 928,96 992,128 928,160" fill="none" stroke="#60a5fa" stroke-width="2.5" stroke-dasharray="6 3" opacity="0.9" pointer-events="none">
 </polygon>
-<polygon points="864,128 928,96 992,128 928,160" fill="transparent" style="cursor: pointer;">
+<polygon points="864,128 928,96 992,128 928,160" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 <g>
-<polygon points="864,192 928,160 992,192 928,224" fill="transparent" style="cursor: pointer;">
+<polygon points="864,192 928,160 992,192 928,224" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 <g>
-<polygon points="864,320 928,288 992,320 928,352" fill="transparent" style="cursor: pointer;">
+<polygon points="864,320 928,288 992,320 928,352" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 <g>
-<polygon points="1184,224 1248,192 1312,224 1248,256" fill="transparent" style="cursor: pointer;">
+<polygon points="1184,224 1248,192 1312,224 1248,256" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 <g>
-<polygon points="1184,416 1248,384 1312,416 1248,448" fill="transparent" style="cursor: pointer;">
+<polygon points="1184,416 1248,384 1312,416 1248,448" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 <g>
-<polygon points="1184,480 1248,448 1312,480 1248,512" fill="transparent" style="cursor: pointer;">
+<polygon points="1184,480 1248,448 1312,480 1248,512" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 <g>
-<polygon points="1504,384 1568,352 1632,384 1568,416" fill="transparent" style="cursor: pointer;">
+<polygon points="1504,384 1568,352 1632,384 1568,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 <g>
-<polygon points="1504,512 1568,480 1632,512 1568,544" fill="transparent" style="cursor: pointer;">
+<polygon points="1504,512 1568,480 1632,512 1568,544" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 <g>
-<polygon points="1504,640 1568,608 1632,640 1568,672" fill="transparent" style="cursor: pointer;">
+<polygon points="1504,640 1568,608 1632,640 1568,672" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 <g>
-<polygon points="1824,608 1888,576 1952,608 1888,640" fill="transparent" style="cursor: pointer;">
+<polygon points="1824,608 1888,576 1952,608 1888,640" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 <g pointer-events="none">
@@ -5429,7 +5429,7 @@ exports[`BuildingsLayer golden master > spike trap: almost rearmed > markup 1`] 
 <text x="1056" y="376" text-anchor="middle" font-size="8" fill="#9ca3af">REARM</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -5459,7 +5459,7 @@ exports[`BuildingsLayer golden master > spike trap: just triggered > markup 1`] 
 <text x="1056" y="376" text-anchor="middle" font-size="8" fill="#9ca3af">REARM</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -5489,7 +5489,7 @@ exports[`BuildingsLayer golden master > spike trap: never triggered > markup 1`]
 <text x="1056" y="364" text-anchor="middle" font-size="8" fill="#fde68a" font-weight="bold">ARMED</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -5519,7 +5519,7 @@ exports[`BuildingsLayer golden master > spike trap: rearmed > markup 1`] = `
 <text x="1056" y="364" text-anchor="middle" font-size="8" fill="#fde68a" font-weight="bold">ARMED</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -5556,7 +5556,7 @@ exports[`BuildingsLayer golden master > upgraded and damaged, units selected: ba
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -5588,7 +5588,7 @@ exports[`BuildingsLayer golden master > upgraded and damaged, units selected: ba
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -5621,7 +5621,7 @@ exports[`BuildingsLayer golden master > upgraded and damaged, units selected: bl
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -5658,7 +5658,7 @@ exports[`BuildingsLayer golden master > upgraded and damaged, units selected: fa
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -5697,7 +5697,7 @@ exports[`BuildingsLayer golden master > upgraded and damaged, units selected: fr
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -5732,7 +5732,7 @@ exports[`BuildingsLayer golden master > upgraded and damaged, units selected: gr
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -5769,7 +5769,7 @@ exports[`BuildingsLayer golden master > upgraded and damaged, units selected: lu
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -5801,7 +5801,7 @@ exports[`BuildingsLayer golden master > upgraded and damaged, units selected: ma
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -5838,7 +5838,7 @@ exports[`BuildingsLayer golden master > upgraded and damaged, units selected: mi
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -5878,7 +5878,7 @@ exports[`BuildingsLayer golden master > upgraded and damaged, units selected: po
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -5910,7 +5910,7 @@ exports[`BuildingsLayer golden master > upgraded and damaged, units selected: si
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -5946,7 +5946,7 @@ exports[`BuildingsLayer golden master > upgraded and damaged, units selected: sp
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -5978,7 +5978,7 @@ exports[`BuildingsLayer golden master > upgraded and damaged, units selected: st
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -6015,7 +6015,7 @@ exports[`BuildingsLayer golden master > upgraded and damaged, units selected: su
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -6085,7 +6085,7 @@ exports[`BuildingsLayer golden master > upgraded and damaged, units selected: wa
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -6133,7 +6133,7 @@ exports[`BuildingsLayer golden master > upgraded and damaged, units selected: wi
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -6164,7 +6164,7 @@ exports[`BuildingsLayer golden master > upgraded: ballista > markup 1`] = `
 <text x="1056" y="356" text-anchor="middle" font-size="7" fill="#94a3b8">6.5🎯 pierce</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -6189,7 +6189,7 @@ exports[`BuildingsLayer golden master > upgraded: barracks > markup 1`] = `
 <text x="1056" y="318" text-anchor="middle" font-size="9" fill="#fca5a5" font-weight="bold">BARRACKS</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -6216,7 +6216,7 @@ exports[`BuildingsLayer golden master > upgraded: blacksmith > markup 1`] = `
 <text x="1056" y="354" text-anchor="middle" font-size="9" fill="#fca5a5" font-weight="bold">BLACKSMITH</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -6240,7 +6240,7 @@ exports[`BuildingsLayer golden master > upgraded: farmhouse > markup 1`] = `
 <text x="1056" y="370" text-anchor="middle" dominant-baseline="middle" font-size="22">🏠</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -6272,7 +6272,7 @@ exports[`BuildingsLayer golden master > upgraded: frostTower > markup 1`] = `
 <text x="1056" y="314" text-anchor="middle" font-size="8" fill="#93c5fd" font-weight="bold">❄️ FROST</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -6301,7 +6301,7 @@ exports[`BuildingsLayer golden master > upgraded: granary > markup 1`] = `
 <text x="1056" y="356" text-anchor="middle" font-size="8" fill="#92400e">+8 pop</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -6325,7 +6325,7 @@ exports[`BuildingsLayer golden master > upgraded: lumberShed > markup 1`] = `
 <text x="1056" y="371" text-anchor="middle" dominant-baseline="middle" font-size="22">🪵</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -6350,7 +6350,7 @@ exports[`BuildingsLayer golden master > upgraded: market > markup 1`] = `
 <text x="1056" y="322" text-anchor="middle" font-size="9" fill="#78350f" font-weight="bold">MARKET</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -6374,7 +6374,7 @@ exports[`BuildingsLayer golden master > upgraded: miningCamp > markup 1`] = `
 <text x="1056" y="372" text-anchor="middle" dominant-baseline="middle" font-size="22">⛏️</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -6408,7 +6408,7 @@ exports[`BuildingsLayer golden master > upgraded: poisonTower > markup 1`] = `
 <text x="1056" y="348" text-anchor="middle" font-size="9" fill="#4ade80" font-weight="bold">☠️ POISON</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -6433,7 +6433,7 @@ exports[`BuildingsLayer golden master > upgraded: siegeWorkshop > markup 1`] = `
 <text x="1056" y="320" text-anchor="middle" font-size="8" fill="#fed7aa" font-weight="bold">SIEGE WORKSHOP</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -6463,7 +6463,7 @@ exports[`BuildingsLayer golden master > upgraded: spikeTrap > markup 1`] = `
 <text x="1056" y="364" text-anchor="middle" font-size="8" fill="#fde68a" font-weight="bold">ARMED</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -6488,7 +6488,7 @@ exports[`BuildingsLayer golden master > upgraded: stable > markup 1`] = `
 <text x="1056" y="320" text-anchor="middle" font-size="9" fill="#fde68a" font-weight="bold">STABLE</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -6512,7 +6512,7 @@ exports[`BuildingsLayer golden master > upgraded: supplyStore > markup 1`] = `
 <text x="1056" y="372" text-anchor="middle" dominant-baseline="middle" font-size="22">🛒</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -6554,7 +6554,7 @@ exports[`BuildingsLayer golden master > upgraded: watchtower > markup 1`] = `
 <text x="1056" y="362" text-anchor="middle" dominant-baseline="middle" font-size="22">🗼</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -6595,7 +6595,7 @@ exports[`BuildingsLayer golden master > upgraded: windmill > markup 1`] = `
 <text x="1056" y="292" text-anchor="middle" font-size="8" fill="#fde68a" font-weight="bold">+2🪙/5s</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -7071,7 +7071,7 @@ exports[`BuildingsLayer golden master > watchtower with 0 garrisoned > markup 1`
 <text x="1056" y="362" text-anchor="middle" dominant-baseline="middle" font-size="22">🗼</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -7089,7 +7089,7 @@ exports[`BuildingsLayer golden master > watchtower with 0 garrisoned > markup 2`
 <text x="1056" y="362" text-anchor="middle" dominant-baseline="middle" font-size="22">🗼</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -7114,7 +7114,7 @@ exports[`BuildingsLayer golden master > watchtower with 0 garrisoned > markup 3`
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -7139,7 +7139,7 @@ exports[`BuildingsLayer golden master > watchtower with 0 garrisoned > markup 4`
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -7195,7 +7195,7 @@ exports[`BuildingsLayer golden master > watchtower with 1 garrisoned > markup 1`
 <text x="1056" y="304" text-anchor="middle" font-size="9" fill="#22d3ee" font-weight="bold">👥×1</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -7214,7 +7214,7 @@ exports[`BuildingsLayer golden master > watchtower with 1 garrisoned > markup 2`
 <text x="1056" y="304" text-anchor="middle" font-size="9" fill="#22d3ee" font-weight="bold">👥×1</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -7240,7 +7240,7 @@ exports[`BuildingsLayer golden master > watchtower with 1 garrisoned > markup 3`
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -7266,7 +7266,7 @@ exports[`BuildingsLayer golden master > watchtower with 1 garrisoned > markup 4`
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -7322,7 +7322,7 @@ exports[`BuildingsLayer golden master > watchtower with 2 garrisoned > markup 1`
 <text x="1056" y="304" text-anchor="middle" font-size="9" fill="#22d3ee" font-weight="bold">👥×2</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -7341,7 +7341,7 @@ exports[`BuildingsLayer golden master > watchtower with 2 garrisoned > markup 2`
 <text x="1056" y="304" text-anchor="middle" font-size="9" fill="#22d3ee" font-weight="bold">👥×2</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -7367,7 +7367,7 @@ exports[`BuildingsLayer golden master > watchtower with 2 garrisoned > markup 3`
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -7393,7 +7393,7 @@ exports[`BuildingsLayer golden master > watchtower with 2 garrisoned > markup 4`
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -7443,7 +7443,7 @@ exports[`BuildingsLayer golden master > watchtower with 3 garrisoned > markup 1`
 <text x="1056" y="304" text-anchor="middle" font-size="9" fill="#22d3ee" font-weight="bold">👥×3</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -7462,7 +7462,7 @@ exports[`BuildingsLayer golden master > watchtower with 3 garrisoned > markup 2`
 <text x="1056" y="304" text-anchor="middle" font-size="9" fill="#22d3ee" font-weight="bold">👥×3</text>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -7488,7 +7488,7 @@ exports[`BuildingsLayer golden master > watchtower with 3 garrisoned > markup 3`
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"
@@ -7514,7 +7514,7 @@ exports[`BuildingsLayer golden master > watchtower with 3 garrisoned > markup 4`
 </rect>
 </g>
 <g>
-<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" style="cursor: pointer;">
+<polygon points="992,384 1056,352 1120,384 1056,416" fill="transparent" data-tap-select="true" style="cursor: pointer;">
 </polygon>
 </g>
 </svg>"

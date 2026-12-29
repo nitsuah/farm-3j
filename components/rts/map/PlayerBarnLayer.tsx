@@ -228,6 +228,7 @@ export const PlayerBarnLayer: React.FC<PlayerBarnLayerProps> = React.memo(
                 points={`${lx},${ly} ${tx2},${ty2} ${rx2},${ry2} ${bx2},${by2}`}
                 fill="transparent"
                 pointerEvents="all"
+                data-tap-select
                 onClick={() => {
                   if (!buildMode) {
                     setSelectedType('farmhouse');

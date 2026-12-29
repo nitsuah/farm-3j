@@ -86,6 +86,7 @@ export const WorkersLayer: React.FC<WorkersLayerProps> = React.memo(
           return (
             <g
               key={`worker-${worker.id}`}
+              data-tap-select
               onClick={e => {
                 e.stopPropagation();
                 if (!isDraggingRef.current && !buildMode) {

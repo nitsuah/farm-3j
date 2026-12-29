@@ -85,13 +85,21 @@ export function usePanZoom() {
     zoomRef.current = zoom;
   }, [zoom]);
 
-  // Touch: one finger drags the map, two fingers pinch to zoom.
+  // Touch: one finger drags the map, two fingers pinch to zoom, and a tap on
+  // anything that is not a [data-tap-select] target issues the right-click order.
   useEffect(() => {
     const svgEl = svgRef.current;
     if (!svgEl) return;
     const DRAG_SLOP = 8; // px a finger may wander and still count as a tap
     let last: { x: number; y: number; dist: number } | null = null;
     let gestured = false;
+    let longPressed = false; // the browser already sent its own contextmenu
+
+    // A panned or zoomed-out map leaves black around it, which belongs to the
+    // screen behind the map; a finger there drives the camera too.
+    const screen = (svgEl.parentElement?.parentElement ?? svgEl) as HTMLElement;
+    const onMap = (target: EventTarget | null) =>
+      target === screen || svgEl.contains(target as Node);
 
     // Only touches that began on the map count: a finger resting on the HUD is
     // in e.touches too. (e.targetTouches would split a pinch across SVG nodes.)
@@ -109,14 +117,23 @@ export function usePanZoom() {
     };
     // A change in finger count restarts tracking so the map does not jump.
     const onStart = (e: TouchEvent) => {
-      for (const t of Array.from(e.changedTouches)) mapIds.add(t.identifier);
+      const began = Array.from(e.changedTouches).filter(t =>
+        onMap(t.target ?? e.target)
+      );
+      if (began.length === 0) return;
+      for (const t of began) mapIds.add(t.identifier);
       const active = mapTouches(e.touches);
       gestured = active.length > 1;
+      if (active.length === 1) longPressed = false;
       last = read(active);
     };
     const onMove = (e: TouchEvent) => {
+      // HUD scrolling also bubbles through here and must be left alone.
+      const ours = Array.from(e.changedTouches).some(t =>
+        mapIds.has(t.identifier)
+      );
+      if (!last || !ours) return;
       e.preventDefault();
-      if (!last) return;
       const now = read(mapTouches(e.touches));
       const dx = now.x - last.x;
       const dy = now.y - last.y;
@@ -143,22 +160,49 @@ export function usePanZoom() {
       last = now;
     };
     const onEnd = (e: TouchEvent) => {
+      const ours = Array.from(e.changedTouches).some(t =>
+        mapIds.has(t.identifier)
+      );
+      if (!ours) return;
       // Cancelling the end of a gesture stops the browser sending a click.
       if (gestured && e.cancelable) e.preventDefault();
       for (const t of Array.from(e.changedTouches)) mapIds.delete(t.identifier);
       const active = mapTouches(e.touches);
       last = active.length > 0 ? read(active) : null;
+      if (e.type !== 'touchend' || gestured || longPressed || last) return;
+      orderAt(e);
+    };
+    // There is no right button on a touch screen: a tap stands in for it.
+    const orderAt = (e: TouchEvent) => {
+      const t = e.changedTouches[0];
+      const target = t?.target;
+      if (!t || !(target instanceof Element) || !svgEl.contains(target)) return;
+      if (svgEl.dataset.building || target.closest('[data-tap-select]')) return;
+      if (e.cancelable) e.preventDefault(); // no compatibility mouse events
+      target.dispatchEvent(
+        new MouseEvent('contextmenu', {
+          bubbles: true,
+          cancelable: true,
+          clientX: t.clientX,
+          clientY: t.clientY,
+        })
+      );
+    };
+    const onContextMenu = (e: Event) => {
+      if (e.isTrusted && mapIds.size > 0) longPressed = true;
     };
 
-    svgEl.addEventListener('touchstart', onStart, { passive: true });
-    svgEl.addEventListener('touchmove', onMove, { passive: false });
-    svgEl.addEventListener('touchend', onEnd, { passive: false });
-    svgEl.addEventListener('touchcancel', onEnd);
+    screen.addEventListener('touchstart', onStart, { passive: true });
+    screen.addEventListener('touchmove', onMove, { passive: false });
+    screen.addEventListener('touchend', onEnd, { passive: false });
+    screen.addEventListener('touchcancel', onEnd);
+    svgEl.addEventListener('contextmenu', onContextMenu);
     return () => {
-      svgEl.removeEventListener('touchstart', onStart);
-      svgEl.removeEventListener('touchmove', onMove);
-      svgEl.removeEventListener('touchend', onEnd);
-      svgEl.removeEventListener('touchcancel', onEnd);
+      screen.removeEventListener('touchstart', onStart);
+      screen.removeEventListener('touchmove', onMove);
+      screen.removeEventListener('touchend', onEnd);
+      screen.removeEventListener('touchcancel', onEnd);
+      svgEl.removeEventListener('contextmenu', onContextMenu);
     };
   }, []);
 
@@ -258,7 +302,16 @@ export function usePanZoom() {
       rafId = 0,
       last = 0;
 
+    // A tap also sends a mousemove, which would leave the "cursor" parked at an
+    // edge and scroll the map until the next touch.
+    let touchedAt = -Infinity;
+    const onTouch = () => {
+      touchedAt = Date.now();
+      mx = -1;
+    };
+
     const onMouseMove = (e: MouseEvent) => {
+      if (Date.now() - touchedAt < 1000) return;
       mx = e.clientX;
       my = e.clientY;
     };
@@ -296,9 +349,13 @@ export function usePanZoom() {
     });
 
     window.addEventListener('mousemove', onMouseMove);
+    window.addEventListener('touchstart', onTouch, { passive: true });
+    window.addEventListener('touchend', onTouch, { passive: true });
     return () => {
       cancelAnimationFrame(rafId);
       window.removeEventListener('mousemove', onMouseMove);
+      window.removeEventListener('touchstart', onTouch);
+      window.removeEventListener('touchend', onTouch);
     };
   }, []);
 

@@ -29,6 +29,8 @@ interface MinimapPanelProps {
   placedBuildings: PlacedBuilding[];
   tiles: TileType[][];
   workers: WorkerState[];
+  /** Set on touch screens: tapping the minimap moves the camera there. */
+  onNavigate?: (tx: number, ty: number) => void;
 }
 
 const SIZE = 160;
@@ -57,6 +59,7 @@ export const MinimapPanel: React.FC<MinimapPanelProps> = React.memo(
     placedBuildings,
     tiles,
     workers,
+    onNavigate,
   }) => {
     // Build terrain path strings — only rebuilds if tiles change (never after init)
     const terrainRects = useMemo(() => {
@@ -91,10 +94,34 @@ export const MinimapPanel: React.FC<MinimapPanelProps> = React.memo(
           borderRadius: 6,
           padding: 3,
           boxShadow: '0 2px 12px rgba(0,0,0,0.7)',
-          pointerEvents: 'none',
+          pointerEvents: onNavigate ? 'auto' : 'none',
+          ...(onNavigate && { touchAction: 'none' }),
         }}
       >
-        <svg width={SIZE} height={SIZE} style={{ display: 'block' }}>
+        <svg
+          width={SIZE}
+          height={SIZE}
+          style={{ display: 'block' }}
+          aria-label={
+            onNavigate ? 'Minimap: tap to move the camera' : undefined
+          }
+          role={onNavigate ? 'button' : undefined}
+          onClick={
+            onNavigate &&
+            (e => {
+              const box = e.currentTarget.getBoundingClientRect();
+              const tile = (at: number, size: number) =>
+                Math.max(
+                  0,
+                  Math.min(GRID_SIZE - 1, Math.floor((at / size) * GRID_SIZE))
+                );
+              onNavigate(
+                tile(e.clientX - box.left, box.width),
+                tile(e.clientY - box.top, box.height)
+              );
+            })
+          }
+        >
           {/* Terrain base */}
           {terrainRects}
 
