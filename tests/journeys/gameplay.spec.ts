@@ -180,6 +180,8 @@ test('player attack-moves a unit', tag('attack-move'), async ({ page }) => {
   await selectUnit(page, save.workers[1]!);
   // The banner proves 'a' armed the order, and leaves once the order is given.
   const armed = page.getByText(/Atk-Move/);
+  // A held unit never walks, so arriving below proves the order released it.
+  await page.keyboard.press('h');
   await page.keyboard.press('a');
   await expect(armed).toBeVisible();
   await orderTo(page, 5, 7);
