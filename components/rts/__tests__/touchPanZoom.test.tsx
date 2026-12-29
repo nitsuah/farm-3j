@@ -119,6 +119,32 @@ describe('touch pan and pinch zoom', () => {
     expect(touch('touchend').defaultPrevented).toBe(true);
   });
 
+  it('leaves a swipe on a HUD control to the browser', () => {
+    const { container } = render(
+      <div>
+        <div>
+          <MapStub />
+        </div>
+        <button type="button">HUD</button>
+      </div>
+    );
+    const svg = container.querySelector('svg') as SVGSVGElement;
+    const button = container.querySelector('button') as HTMLButtonElement;
+    const send = (type: string, clientX: number) => {
+      const finger = { identifier: 1, clientX, clientY: 0, target: button };
+      const event = new Event(type, { bubbles: true, cancelable: true });
+      Object.defineProperty(event, 'touches', { value: [finger] });
+      Object.defineProperty(event, 'changedTouches', { value: [finger] });
+      act(() => {
+        button.dispatchEvent(event);
+      });
+      return event;
+    };
+    send('touchstart', 10);
+    expect(send('touchmove', 80).defaultPrevented).toBe(false);
+    expect(svg.dataset.x).toBe('0');
+  });
+
   it('counts the midpoint movement once while pinching', () => {
     const { touch, view, layout } = setup();
     // An 844x390 map, so its centre is (422, 195).
@@ -162,5 +188,61 @@ describe('zoom anchor on a panned map', () => {
     expect(view().zoom).toBeCloseTo(2);
     expect(under(500, 200).x).toBeCloseTo(before.x);
     expect(under(500, 200).y).toBeCloseTo(before.y);
+  });
+});
+
+describe('tap to order', () => {
+  const orders = (svg: SVGSVGElement) => {
+    const seen: string[] = [];
+    svg.addEventListener('contextmenu', e =>
+      seen.push((e.target as Element).id)
+    );
+    return seen;
+  };
+  const tap = (target: Element, building = false) => {
+    const svg = target.closest('svg') as SVGSVGElement;
+    if (building) svg.dataset.building = 'true';
+    const finger = { identifier: 1, clientX: 30, clientY: 40, target };
+    const send = (type: string, down: unknown[]) => {
+      const event = new Event(type, { bubbles: true, cancelable: true });
+      Object.defineProperty(event, 'touches', { value: down });
+      Object.defineProperty(event, 'changedTouches', { value: [finger] });
+      act(() => {
+        target.dispatchEvent(event);
+      });
+      return event;
+    };
+    send('touchstart', [finger]);
+    return send('touchend', []);
+  };
+  const map = () => {
+    const { container } = render(<MapStub />);
+    const svg = container.querySelector('svg') as SVGSVGElement;
+    svg.innerHTML =
+      '<polygon id="ground"/><g data-tap-select=""><circle id="unit"/></g>';
+    return svg;
+  };
+
+  it('right-clicks what was tapped', () => {
+    const svg = map();
+    const seen = orders(svg);
+    expect(tap(svg.querySelector('#ground')!).defaultPrevented).toBe(true);
+    expect(seen).toEqual(['ground']);
+  });
+
+  it('leaves a tap on a selectable target to its click handler', () => {
+    const svg = map();
+    const seen = orders(svg);
+    expect(tap(svg.querySelector('#unit')!).defaultPrevented).toBe(false);
+    expect(seen).toEqual([]);
+  });
+
+  it('leaves taps alone while placing a building', () => {
+    const svg = map();
+    const seen = orders(svg);
+    expect(tap(svg.querySelector('#ground')!, true).defaultPrevented).toBe(
+      false
+    );
+    expect(seen).toEqual([]);
   });
 });

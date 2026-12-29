@@ -10,10 +10,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 - Refactor: elite, siege, caster and sapper bodies now live in `components/rts/map/units/`. Nothing looks different (#551).
+- Refactor: every player unit, grunt and lurker body now lives in `components/rts/map/units/`; the two map layers keep the rings, bars and click handlers. Nothing looks different (#503, #596).
 
 - Animals: add a hunger bar component that fills and turns red as an animal gets hungrier. It is not shown in the game yet (#586).
 - Zoom: the mouse wheel now keeps the point under the cursor in place after the map has been panned.
 - Touch: drag the map with one finger and pinch to zoom; fingers resting on the HUD are ignored (#516).
+- Touch: tap a unit to select it and tap the map to move, gather or attack; tap the minimap to move the camera. Gestures also work on the black area around the map, and a tap near the screen edge no longer leaves the camera scrolling (#516).
 - Dev: `scripts/find-port.js` starts Next directly instead of through a shell.
 
 - Sound: add an ambient volume (0-100, default 50, saved in the browser) that scales the wind, bird and cricket loop on its own. The slider comes in a later part (#563).

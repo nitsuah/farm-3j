@@ -90,7 +90,8 @@ export const MapRenderer: React.FC<MapRendererProps> = ({
       width="100%"
       height="100%"
       preserveAspectRatio="xMidYMid meet"
-      className="pointer-events-auto block select-none"
+      className="pointer-events-auto block touch-none select-none"
+      data-building={buildMode ? true : undefined}
       style={{
         transform: `translate(${camera.x}px,${camera.y}px) scale(${zoom})`,
         cursor: buildMode ? 'crosshair' : 'default',
