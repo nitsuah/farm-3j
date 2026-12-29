@@ -25,14 +25,20 @@ export function trackDiagnostics(page: Page): string[] {
     if (m.type() === 'error' && !m.text().startsWith('Failed to load resource'))
       problems.push(`console: ${m.text()}`);
   });
+  page.on('response', r => {
+    // The fixture itself answers 404 for "no cloud save yet".
+    const noCloudSave =
+      r.status() === 404 && /\/api\/(saves|highscores)\?/.test(r.url());
+    if (r.status() >= 400 && !noCloudSave)
+      problems.push(`response: ${r.status()} ${r.url()}`);
+  });
   page.on('requestfailed', r => {
     const reason = r.failure()?.errorText ?? '';
-    // Fonts are blocked on purpose; navigations abort in-flight requests.
-    if (
-      /fonts\.(googleapis|gstatic)/.test(r.url()) ||
-      /ERR_ABORTED/.test(reason)
-    )
-      return;
+    // Fonts are blocked on purpose.
+    if (/fonts\.(googleapis|gstatic)/.test(r.url())) return;
+    // A reload drops the favicon and any navigation still in flight.
+    const dropped = r.isNavigationRequest() || /\/icon\.svg\?/.test(r.url());
+    if (dropped && /ERR_ABORTED/.test(reason)) return;
     problems.push(`request: ${r.url()} ${reason}`);
   });
   return problems;
