@@ -12,6 +12,20 @@ import { defineConfig, devices } from '@playwright/test';
 const repoRoot = path.resolve(__dirname, '..'); // this package is CommonJS;
 const PORT = 3100;
 
+function smoke(name: string, width: number, height: number, touch = false) {
+  return {
+    name,
+    testMatch: 'layout.spec.ts',
+    grep: height > width ? /@portrait/ : /@landscape/,
+    use: {
+      ...devices['Desktop Chrome'],
+      viewport: { width, height },
+      hasTouch: touch,
+      isMobile: touch,
+    },
+  };
+}
+
 export default defineConfig({
   testDir: path.join(repoRoot, 'tests', 'journeys'),
   outputDir: path.join(repoRoot, 'test-results', 'journeys'),
@@ -56,13 +70,22 @@ export default defineConfig({
     trace: 'retain-on-failure',
     screenshot: 'only-on-failure',
   },
+  // `chromium` runs the whole suite. The others run only the layout smoke test
+  // that fits their orientation (tests/journeys/layout.spec.ts).
   projects: [
     {
       name: 'chromium',
+      grepInvert: /@portrait/,
       use: {
         ...devices['Desktop Chrome'],
         viewport: { width: 1280, height: 800 },
       },
     },
+    smoke('desktop-1440', 1440, 900),
+    smoke('laptop-1024', 1024, 768),
+    smoke('phone-landscape-844', 844, 390, true),
+    smoke('phone-landscape-740', 740, 360, true),
+    smoke('phone-portrait-390', 390, 844, true),
+    smoke('phone-portrait-360', 360, 640, true),
   ],
 });

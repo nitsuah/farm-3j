@@ -24,9 +24,22 @@ Not covered here:
 - **Deselect by clicking open ground:** the game has no such action; the
   journey deselects by selecting the barn.
 - **Minimap navigation:** the minimap has no desktop click action to drive.
-- **Touch and small screens:** tracked in #522.
 - **Unit death, waves, victory and defeat, research, heroes:** not part of the
   core-loop issue (#521); tracked under #519.
+
+## Device projects
+
+`chromium` (1280×800) runs every journey above and `touch.spec.ts`, which drives
+a phone with real touch events. The other projects run only `layout.spec.ts`: a
+smoke test that the HUD fits and the basic actions are reachable.
+
+| Project                                      | Size               | Input | Checks                                                       |
+| -------------------------------------------- | ------------------ | ----- | ------------------------------------------------------------ |
+| `desktop-1440`, `laptop-1024`                | 1440×900, 1024×768 | mouse | HUD, select, order, every command reachable, pan, help panel |
+| `phone-landscape-844`, `phone-landscape-740` | 844×390, 740×360   | touch | the same, by tap and drag                                    |
+| `phone-portrait-390`, `phone-portrait-360`   | 390×844, 360×640   | touch | rotate prompt, then the HUD after turning to landscape       |
+
+Safe-area insets are not covered: desktop Chromium does not emulate a notch.
 
 ## Run locally
 
@@ -34,6 +47,7 @@ Not covered here:
 pnpm test:journeys                      # builds, then runs every journey
 pnpm test:journeys gameplay.spec.ts     # one file
 pnpm test:journeys --grep @feature:move # one feature
+pnpm test:journeys --project phone-landscape-740 # one size
 ```
 
 Run `pnpm exec playwright install chromium` once first. Visual baselines in

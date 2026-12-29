@@ -1,32 +1,11 @@
 // Touch-only play on a phone (#516): tap to select and order, drag to pan,
 // pinch to zoom, tap the minimap. The live map is asserted by behaviour only.
-import type { CDPSession, Page } from '@playwright/test';
+import type { Page } from '@playwright/test';
 
 import { test, expect, step, trackPageErrors } from './farm3j';
+import { gesture } from './scenario';
 
 test.use({ hasTouch: true, isMobile: true });
-
-type Point = { x: number; y: number };
-
-/** Move fingers from `from` to `to` through real browser touch events. */
-async function gesture(cdp: CDPSession, from: Point[], to: Point[]) {
-  const send = (type: string, points: Point[]) =>
-    cdp.send('Input.dispatchTouchEvent', {
-      type: type as 'touchStart',
-      touchPoints: points.map((p, id) => ({ ...p, id })),
-    });
-  await send('touchStart', from);
-  for (let i = 1; i <= 5; i++) {
-    await send(
-      'touchMove',
-      from.map((p, n) => ({
-        x: p.x + ((to[n]!.x - p.x) * i) / 5,
-        y: p.y + ((to[n]!.y - p.y) * i) / 5,
-      }))
-    );
-  }
-  await send('touchEnd', []);
-}
 
 const startGame = async (page: Page) => {
   await page.goto('/rtsfarm/play');
