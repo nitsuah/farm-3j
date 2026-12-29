@@ -22,7 +22,7 @@ files rather than a duplicated narrative here._
 
 #### Technical Cleanup
 
-- [ ] Continue SVG component extraction — worker body shapes, enemy unit torsos, and building base rects are next candidates
+- [x] Continue SVG component extraction — worker body shapes, enemy unit torsos (building bases already share `isoBox`)
   - Priority: P2
   - Type: Tech debt
 - [ ] Profile render loop at 30+ units on 25×25 map; investigate canvas/OffscreenCanvas fallback for mobile

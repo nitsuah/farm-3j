@@ -13,7 +13,7 @@ Last Updated: 2026-09-24
 
 ### Technical Health _(carried from 2026 Q3)_
 
-- [ ] Continue SVG component extraction — worker body shapes, enemy unit torsos, building base rects are next candidates for shared components (see iter109 pattern)
+- [x] Continue SVG component extraction — worker body shapes, enemy unit torsos, building base rects are next candidates for shared components (see iter109 pattern)
 - [ ] Profile render loop on 25×25 map with 30+ units; investigate canvas or OffscreenCanvas fallback if SVG drops below 30fps on mobile
 - [x] Add unit tests for remaining core helpers: `tileDist`, `tileToSvg`, A\* pathfinding (damage formulas and map selectors already covered) (covered by `coreHelpers.test.ts` and `pathfinding.test.ts`)
 
