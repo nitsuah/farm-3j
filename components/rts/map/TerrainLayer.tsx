@@ -116,6 +116,7 @@ export const TerrainLayer: React.FC<TerrainLayerProps> = ({
                         gathering: null,
                         attacking: null,
                         repairing: null,
+                        holdPosition: false,
                         state: 'moving',
                       };
                     })
@@ -146,6 +147,7 @@ export const TerrainLayer: React.FC<TerrainLayerProps> = ({
                         attacking: null,
                         repairing: null,
                         patrol: null,
+                        holdPosition: false,
                         state: 'moving',
                       };
                     })

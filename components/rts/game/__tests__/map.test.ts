@@ -1,10 +1,11 @@
 import { describe, it, expect } from 'vitest';
 
-import { GRID_SIZE } from '../constants';
+import { GRID_SIZE, TILE_SIZE } from '../constants';
 import {
   computeVisible,
   makeTiles,
   svgToTile,
+  tileAtPoint,
   tileDist,
   tileToSvg,
 } from '../map';
@@ -265,6 +266,23 @@ describe('makeTiles', () => {
       for (let j = 0; j < GRID_SIZE; j++) {
         expect(a[i]![j]).toBe(b[i]![j]);
       }
+    }
+  });
+});
+
+describe('tileAtPoint', () => {
+  it('returns the tile anywhere inside its diamond', () => {
+    const { isoX, isoY } = tileToSvg(5, 7);
+    const cx = isoX + TILE_SIZE;
+    const cy = isoY + TILE_SIZE / 2;
+    for (const [dx, dy] of [
+      [0, 0],
+      [TILE_SIZE * 0.8, 0],
+      [-TILE_SIZE * 0.8, 0],
+      [0, TILE_SIZE * 0.4],
+      [0, -TILE_SIZE * 0.4],
+    ]) {
+      expect(tileAtPoint(cx + dx!, cy + dy!)).toEqual({ tx: 5, ty: 7 });
     }
   });
 });

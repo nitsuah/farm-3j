@@ -8,7 +8,7 @@ import {
   BUILDING_MAX_HP,
   TILE_SIZE,
 } from '../../game/constants';
-import { svgToTile, tileToSvg } from '../../game/map';
+import { tileAtPoint, tileToSvg } from '../../game/map';
 import type { RTSGameContext } from '../context';
 import type { RTSHandlerContext } from './types';
 
@@ -54,7 +54,7 @@ export function useBuildingPlacement(
       if (buildMode) {
         const coords = clientToSvg(e.clientX, e.clientY);
         if (coords) {
-          const { tx, ty } = svgToTile(coords.x, coords.y);
+          const { tx, ty } = tileAtPoint(coords.x, coords.y);
           setGhostTile({ x: tx, y: ty });
         }
         return;
@@ -74,7 +74,7 @@ export function useBuildingPlacement(
       if (buildMode && e.button === 0) {
         const coords = clientToSvg(e.clientX, e.clientY);
         if (coords) {
-          const { tx, ty } = svgToTile(coords.x, coords.y);
+          const { tx, ty } = tileAtPoint(coords.x, coords.y);
           if (!isTileOccupied(tx, ty)) {
             const cost = BUILDING_COSTS[buildMode];
             if (
