@@ -1,6 +1,6 @@
 // Seeded matches for the gameplay journeys: write a save, Continue it, act on
 // the map by tile, and read the outcome back from the game's own save.
-import type { Page } from '@playwright/test';
+import type { CDPSession, Page } from '@playwright/test';
 
 import {
   BARN_POS,
@@ -102,7 +102,7 @@ export async function load(page: Page, save: SaveData) {
     [KEY, JSON.stringify(save)]
   );
   await page.reload();
-  await page.getByRole('button', { name: /Continue/ }).click();
+  await page.getByRole('button', { name: /Continue(?! anyway)/ }).click();
   const quickStart = page.getByRole('button', { name: 'Got it' });
   const saveButton = page.getByRole('button', { name: 'Save game' });
   await expect(quickStart.or(saveButton).first()).toBeVisible();
@@ -175,4 +175,26 @@ export async function selectBarn(page: Page) {
 /** Start or resume the simulation at 1x. */
 export async function play(page: Page) {
   await clickHud(page, '▶');
+}
+
+type Point = { x: number; y: number };
+
+/** Move fingers from `from` to `to` through real browser touch events. */
+export async function gesture(cdp: CDPSession, from: Point[], to: Point[]) {
+  const send = (type: string, points: Point[]) =>
+    cdp.send('Input.dispatchTouchEvent', {
+      type: type as 'touchStart',
+      touchPoints: points.map((p, id) => ({ ...p, id })),
+    });
+  await send('touchStart', from);
+  for (let i = 1; i <= 5; i++) {
+    await send(
+      'touchMove',
+      from.map((p, n) => ({
+        x: p.x + ((to[n]!.x - p.x) * i) / 5,
+        y: p.y + ((to[n]!.y - p.y) * i) / 5,
+      }))
+    );
+  }
+  await send('touchEnd', []);
 }
