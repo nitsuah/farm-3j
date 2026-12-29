@@ -164,8 +164,13 @@ test(
     // Patrol releases the hold, walks out and comes back.
     await page.keyboard.press('p');
     await orderTo(page, 5, 6);
-    await expect.poll(async () => (await worker(page, 2)).y).toBe(6);
-    await expect.poll(async () => (await worker(page, 2)).y).toBe(3);
+    // Ranges, not exact endpoints: the unit turns within a frame or two.
+    await expect
+      .poll(async () => (await worker(page, 2)).y)
+      .toBeGreaterThanOrEqual(5);
+    await expect
+      .poll(async () => (await worker(page, 2)).y)
+      .toBeLessThanOrEqual(4);
   }
 );
 
@@ -173,8 +178,12 @@ test('player attack-moves a unit', tag('attack-move'), async ({ page }) => {
   const save = scenario();
   await load(page, save);
   await selectUnit(page, save.workers[1]!);
+  // The banner proves 'a' armed the order, and leaves once the order is given.
+  const armed = page.getByText(/Atk-Move/);
   await page.keyboard.press('a');
+  await expect(armed).toBeVisible();
   await orderTo(page, 5, 7);
+  await expect(armed).toBeHidden();
   await play(page);
   await expect.poll(async () => (await worker(page, 2)).y).toBe(7);
 });
@@ -247,6 +256,8 @@ test(
 
     await selectUnit(page, save.workers[0]!);
     await orderTo(page, 5, 5);
+    // Only the assist handler says this; the building would finish on its own.
+    await expect(page.getByText('🔨 Assist!')).toBeVisible();
     await play(page);
     await expect
       .poll(
