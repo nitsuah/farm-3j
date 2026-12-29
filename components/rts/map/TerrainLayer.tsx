@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useCallback, useLayoutEffect, useRef } from 'react';
 
 import type { WorkerState } from '../game/types';
 import { GRID_SIZE, SHRINES, TILE_SIZE } from '../game/constants';
@@ -46,27 +46,21 @@ interface TerrainLayerProps {
   workers: WorkerState[];
 }
 
-export const TerrainLayer: React.FC<TerrainLayerProps> = ({
-  addFloatingText,
-  anySelected,
-  attackMoveMode,
-  attackMoveModeRef,
-  buildMode,
-  capturedShrines,
-  commandMove,
-  commandQueueMove,
-  lootCrates,
-  patrolMode,
-  patrolModeRef,
-  selectedType,
-  setAttackMoveMode,
-  setPatrolMode,
-  setRallyPoint,
-  setShrineCapturing,
-  setWorkers,
+interface TerrainTilesProps {
+  cursor: 'crosshair' | 'pointer' | undefined;
+  onTileContextMenu: (e: React.MouseEvent, i: number, j: number) => void;
+  tiles: TileType[][];
+}
+
+/**
+ * The tile polygons. Memoised: the map re-renders every game tick, and the
+ * terrain only changes with its tiles or the pointer cursor.
+ */
+const TerrainTiles = React.memo(function TerrainTiles({
+  cursor,
+  onTileContextMenu,
   tiles,
-  workers,
-}) => {
+}: TerrainTilesProps) {
   return (
     <>
       {/* Tiles */}
@@ -93,122 +87,161 @@ export const TerrainLayer: React.FC<TerrainLayerProps> = ({
               fill={fill}
               stroke="#1e293b"
               strokeWidth={1.5}
-              onContextMenu={e => {
-                e.preventDefault();
-                if (buildMode) return;
-                if (selectedType === 'farmhouse') {
-                  setRallyPoint({ x: i, y: j });
-                  return;
-                }
-                if (!anySelected) return;
-                if (patrolModeRef.current) {
-                  const dest = { x: i, y: j };
-                  setWorkers(ws =>
-                    ws.map(w => {
-                      if (!w.selected) return w;
-                      const a = { x: Math.round(w.x), y: Math.round(w.y) };
-                      const p = aStar(INITIAL_TILES, a, dest);
-                      return {
-                        ...w,
-                        patrol: { a, b: dest, heading: 'b' },
-                        movingTo: p[0] ?? dest,
-                        path: p.slice(1),
-                        gathering: null,
-                        attacking: null,
-                        repairing: null,
-                        holdPosition: false,
-                        state: 'moving',
-                      };
-                    })
-                  );
-                  setPatrolMode(false);
-                  return;
-                }
-                if (attackMoveModeRef.current) {
-                  const dest = { x: i, y: j };
-                  setWorkers(ws =>
-                    ws.map(w => {
-                      if (
-                        !w.selected ||
-                        w.unitType === 'farmer' ||
-                        w.unitType === 'catapult' ||
-                        w.unitType === 'trebuchet'
-                      )
-                        return w;
-                      const a = { x: Math.round(w.x), y: Math.round(w.y) };
-                      const p = aStar(INITIAL_TILES, a, dest);
-                      return {
-                        ...w,
-                        attackMove: true,
-                        attackMoveTarget: dest,
-                        movingTo: p[0] ?? dest,
-                        path: p.slice(1),
-                        gathering: null,
-                        attacking: null,
-                        repairing: null,
-                        patrol: null,
-                        holdPosition: false,
-                        state: 'moving',
-                      };
-                    })
-                  );
-                  setAttackMoveMode(false);
-                  return;
-                }
-                if (e.shiftKey && anySelected) {
-                  commandQueueMove(i, j);
-                  return;
-                }
-                // Loot crate: right-click to send farmers to collect
-                const crateOnTile = lootCrates.find(
-                  c => Math.round(c.x) === i && Math.round(c.y) === j
-                );
-                if (crateOnTile && anySelected) {
-                  commandMove(i, j);
-                  return;
-                }
-                // Shrine: right-click to send one worker to channel
-                const shrineOnTile = SHRINES.find(
-                  s => s.x === i && s.y === j && !capturedShrines.has(s.id)
-                );
-                if (shrineOnTile && anySelected) {
-                  const selectedWorkers = workers.filter(
-                    w =>
-                      w.selected &&
-                      w.hp > 0 &&
-                      (w.unitType === 'farmer' ||
-                        w.unitType === 'swordsman' ||
-                        w.unitType === 'hero')
-                  );
-                  if (selectedWorkers.length > 0) {
-                    const channeler = selectedWorkers[0]!;
-                    commandMove(i, j);
-                    setShrineCapturing({
-                      shrineId: shrineOnTile.id,
-                      workerId: channeler.id,
-                      startedAt: Date.now(),
-                    });
-                    addFloatingText(i, j, '⏳ Capturing...', '#a78bfa');
-                  }
-                  return;
-                }
-                commandMove(i, j);
-              }}
-              style={{
-                cursor: buildMode
-                  ? 'crosshair'
-                  : patrolMode
-                    ? 'crosshair'
-                    : attackMoveMode
-                      ? 'crosshair'
-                      : anySelected || selectedType === 'farmhouse'
-                        ? 'pointer'
-                        : undefined,
-              }}
+              onContextMenu={e => onTileContextMenu(e, i, j)}
+              style={{ cursor }}
             />
           );
         })
       )}
     </>
+  );
+});
+
+export const TerrainLayer: React.FC<TerrainLayerProps> = props => {
+  const { anySelected, attackMoveMode, buildMode, patrolMode, selectedType } =
+    props;
+  // The handler reads the latest props through a ref, so that its identity
+  // stays stable and the memoised tiles do not re-render with every tick.
+  const latest = useRef(props);
+  useLayoutEffect(() => {
+    latest.current = props;
+  });
+
+  const onTileContextMenu = useCallback(
+    (e: React.MouseEvent, i: number, j: number) => {
+      const {
+        addFloatingText,
+        anySelected,
+        attackMoveModeRef,
+        buildMode,
+        capturedShrines,
+        commandMove,
+        commandQueueMove,
+        lootCrates,
+        patrolModeRef,
+        selectedType,
+        setAttackMoveMode,
+        setPatrolMode,
+        setRallyPoint,
+        setShrineCapturing,
+        setWorkers,
+        workers,
+      } = latest.current;
+      e.preventDefault();
+      if (buildMode) return;
+      if (selectedType === 'farmhouse') {
+        setRallyPoint({ x: i, y: j });
+        return;
+      }
+      if (!anySelected) return;
+      if (patrolModeRef.current) {
+        const dest = { x: i, y: j };
+        setWorkers(ws =>
+          ws.map(w => {
+            if (!w.selected) return w;
+            const a = { x: Math.round(w.x), y: Math.round(w.y) };
+            const p = aStar(INITIAL_TILES, a, dest);
+            return {
+              ...w,
+              patrol: { a, b: dest, heading: 'b' },
+              movingTo: p[0] ?? dest,
+              path: p.slice(1),
+              gathering: null,
+              attacking: null,
+              repairing: null,
+              holdPosition: false,
+              state: 'moving',
+            };
+          })
+        );
+        setPatrolMode(false);
+        return;
+      }
+      if (attackMoveModeRef.current) {
+        const dest = { x: i, y: j };
+        setWorkers(ws =>
+          ws.map(w => {
+            if (
+              !w.selected ||
+              w.unitType === 'farmer' ||
+              w.unitType === 'catapult' ||
+              w.unitType === 'trebuchet'
+            )
+              return w;
+            const a = { x: Math.round(w.x), y: Math.round(w.y) };
+            const p = aStar(INITIAL_TILES, a, dest);
+            return {
+              ...w,
+              attackMove: true,
+              attackMoveTarget: dest,
+              movingTo: p[0] ?? dest,
+              path: p.slice(1),
+              gathering: null,
+              attacking: null,
+              repairing: null,
+              patrol: null,
+              holdPosition: false,
+              state: 'moving',
+            };
+          })
+        );
+        setAttackMoveMode(false);
+        return;
+      }
+      if (e.shiftKey && anySelected) {
+        commandQueueMove(i, j);
+        return;
+      }
+      // Loot crate: right-click to send farmers to collect
+      const crateOnTile = lootCrates.find(
+        c => Math.round(c.x) === i && Math.round(c.y) === j
+      );
+      if (crateOnTile && anySelected) {
+        commandMove(i, j);
+        return;
+      }
+      // Shrine: right-click to send one worker to channel
+      const shrineOnTile = SHRINES.find(
+        s => s.x === i && s.y === j && !capturedShrines.has(s.id)
+      );
+      if (shrineOnTile && anySelected) {
+        const selectedWorkers = workers.filter(
+          w =>
+            w.selected &&
+            w.hp > 0 &&
+            (w.unitType === 'farmer' ||
+              w.unitType === 'swordsman' ||
+              w.unitType === 'hero')
+        );
+        if (selectedWorkers.length > 0) {
+          const channeler = selectedWorkers[0]!;
+          commandMove(i, j);
+          setShrineCapturing({
+            shrineId: shrineOnTile.id,
+            workerId: channeler.id,
+            startedAt: Date.now(),
+          });
+          addFloatingText(i, j, '⏳ Capturing...', '#a78bfa');
+        }
+        return;
+      }
+      commandMove(i, j);
+    },
+    []
+  );
+
+  const cursor =
+    buildMode || patrolMode || attackMoveMode
+      ? 'crosshair'
+      : anySelected || selectedType === 'farmhouse'
+        ? 'pointer'
+        : undefined;
+
+  return (
+    <TerrainTiles
+      cursor={cursor}
+      onTileContextMenu={onTileContextMenu}
+      tiles={props.tiles}
+    />
   );
 };
