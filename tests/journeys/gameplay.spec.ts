@@ -142,6 +142,7 @@ test(
 
     // Stop cancels a queued move.
     await orderTo(page, 5, 8);
+    expect((await worker(page, 2)).state).toBe('moving');
     await page.keyboard.press('Delete');
     await play(page);
     await page.waitForTimeout(1500);
@@ -150,6 +151,7 @@ test(
 
     // Hold position cancels it too.
     await orderTo(page, 5, 8);
+    expect((await worker(page, 2)).state).toBe('moving');
     await page.keyboard.press('h');
     await play(page);
     await page.waitForTimeout(1500);
