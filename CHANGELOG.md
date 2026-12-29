@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 - Performance: the terrain tiles are drawn once instead of on every game tick (#552).
+- CI: every journey run uploads videos, screenshots and an HTML report (#520).
 - Test: layout smoke journeys run at laptop and phone sizes, including portrait (#522).
 - Fix: patrol and attack-move orders now release a unit from hold position.
 - Fix: placing a building or setting a rally point now lands on the clicked tile, not the one beside it.

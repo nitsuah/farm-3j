@@ -13,7 +13,7 @@ import type {
   SaveWorker,
   UnitType,
 } from '../../components/rts/game/types';
-import { expect, trackPageErrors } from './farm3j';
+import { expect, test, trackPageErrors } from './farm3j';
 
 const KEY = 'farm3j_rts_v2_slot0';
 
@@ -91,6 +91,13 @@ export function scenario(overrides: Partial<SaveData> = {}): SaveData {
     difficultyId: 'easy',
     ...overrides,
   };
+}
+
+/** Keep a screenshot of a key state in the run's evidence bundle. */
+export async function milestone(page: Page, name: string) {
+  const path = test.info().outputPath(`${name}.png`);
+  await page.screenshot({ path });
+  await test.info().attach(name, { path, contentType: 'image/png' });
 }
 
 /** Continue the scenario from slot 1. The match starts paused. */
