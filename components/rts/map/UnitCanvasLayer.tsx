@@ -18,19 +18,20 @@ interface UnitCanvasLayerProps {
 }
 
 /** Canvas for unit drawing, in map viewBox coordinates. */
-export const UnitCanvasLayer: React.FC<UnitCanvasLayerProps> = ({
+export const UnitCanvasLayer: React.FC<UnitCanvasLayerProps & { scale?: number }> = ({
   ref,
   width,
   height,
-}) => {
+  scale = 1,
+}: UnitCanvasLayerProps & { scale?: number }) => {
   if (!useCanvasSupport()) return null;
   return (
     <foreignObject width={width} height={height} pointerEvents="none">
       <canvas
         ref={ref}
-        width={width}
-        height={height}
-        style={{ display: 'block', pointerEvents: 'none' }}
+        width={width * scale}
+        height={height * scale}
+        style={{ width, height, display: 'block', pointerEvents: 'none' }}
       />
     </foreignObject>
   );

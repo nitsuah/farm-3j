@@ -3,12 +3,12 @@ import React from 'react';
 import type { WorkerState } from '../game/types';
 import { HERO_SHOUT_RADIUS, TILE_SIZE } from '../game/constants';
 import { HpBar } from './HpBar';
+import { selectWorker } from './selectWorker';
 import { renderWorkerBody } from './units/renderWorkerBody';
 import { tileDist, tileToSvg } from '../game/map';
-import { Snd } from '../game/sound';
 import type { BuildingType } from '../game/types';
 
-interface WorkersLayerProps {
+export interface WorkersLayerProps {
   battleShoutUntil: number;
   buildMode: BuildingType | null;
   deadWorkerPositions: { x: number; y: number; t: number; unitType: string }[];
@@ -86,25 +86,20 @@ export const WorkersLayer: React.FC<WorkersLayerProps> = React.memo(
           return (
             <g
               key={`worker-${worker.id}`}
-              onClick={e => {
-                e.stopPropagation();
-                if (!isDraggingRef.current && !buildMode) {
-                  Snd.select();
-                  setSelectedType('worker');
-                  setSelectedBuildingId(null);
-                  if (e.ctrlKey || e.metaKey) {
-                    setWorkers(ws =>
-                      ws.map(w =>
-                        w.id === worker.id ? { ...w, selected: !w.selected } : w
-                      )
-                    );
-                  } else {
-                    setWorkers(ws =>
-                      ws.map(w => ({ ...w, selected: w.id === worker.id }))
-                    );
-                  }
-                }
-              }}
+              onClick={e =>
+                selectWorker(e, worker, {
+                  battleShoutUntil,
+                  buildMode,
+                  deadWorkerPositions,
+                  fogVisible,
+                  isDraggingRef,
+                  setSelectedBuildingId,
+                  setSelectedType,
+                  setWorkers,
+                  workerHitRef,
+                  workers,
+                })
+              }
               style={{ cursor: 'pointer' }}
             >
               {hasMoraleAura && (
