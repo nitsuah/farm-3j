@@ -14,7 +14,7 @@ import {
 import { INITIAL_TILES, tileDist } from '../game/map';
 import { aStar } from '../game/pathfinding';
 import { Snd } from '../game/sound';
-import { makeUnit } from '../game/units';
+import { makeUnit, nextUnitId } from '../game/units';
 import type { RTSGameContext } from './context';
 
 export function useProduction(ctx: RTSGameContext) {
@@ -37,6 +37,7 @@ export function useProduction(ctx: RTSGameContext) {
     setWorkers,
     trainingElapsedRef,
     trainingQueueRef,
+    towerGarrisonRef,
     trapTriggeredRef,
     upkeepMultRef,
   } = ctx;
@@ -62,7 +63,11 @@ export function useProduction(ctx: RTSGameContext) {
       const type = first.type;
       setTrainingQueue(q => q.slice(1));
       setWorkers(ws => {
-        const newId = Math.max(...ws.map(w => w.id), 0) + 1;
+        const newId = nextUnitId(
+          ws,
+          garrisonedRef.current,
+          towerGarrisonRef.current
+        );
         const rp = rallyPointRef.current;
         const vetBonus = barracksTechRef.current.veteranTraining ? 20 : 0;
         const baseUnit = makeUnit(newId, BARN_POS.x, BARN_POS.y, type);

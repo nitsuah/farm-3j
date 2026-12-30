@@ -61,3 +61,13 @@ export function makeUnit(
 /** Time until a fallen hero returns: longer in later waves, at most a minute. */
 export const heroReviveDelayMs = (wave: number) =>
   Math.min(60000, 20000 + wave * 2000);
+
+// Garrisoned units are off the field but keep their ids.
+export function nextUnitId(
+  field: WorkerState[],
+  barn: WorkerState[],
+  towers: Record<number, WorkerState[]>
+): number {
+  const all = [...field, ...barn, ...Object.values(towers).flat()];
+  return Math.max(0, ...all.map(u => u.id)) + 1;
+}

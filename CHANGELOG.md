@@ -16,6 +16,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fix: placing a building or setting a rally point now lands on the clicked tile, not the one beside it.
 - Test: desktop journeys cover the core gameplay loop (#521).
 - Test: journeys cover enemy waves, defeat, research and the hero (#519).
+- Fix: a unit trained or revived while others are garrisoned no longer reuses one of their ids.
+- Fix: autosave runs every 30 s even while resources keep changing.
 - Fix: an older cloud save no longer overwrites newer progress on this device (#607).
 - Fix: the in-game buttons can be reached from the keyboard with Shift+Tab; Tab still cycles idle workers on the map (#607).
 - Test: journeys cover deleting a save, blocked storage, cloud errors and keyboard play (#607).

@@ -2,7 +2,7 @@
 import { useEffect } from 'react';
 
 import { BARN_POS, HERO_MAX_HP } from '../game/constants';
-import { heroReviveDelayMs, makeUnit } from '../game/units';
+import { heroReviveDelayMs, makeUnit, nextUnitId } from '../game/units';
 import type { useFloatingText } from './useFloatingText';
 import type { RTSGameStateReturn } from './useRTSGameState';
 
@@ -21,6 +21,8 @@ export function useHeroRevive(
     setHeroReviveAt,
     setHeroReviveCountdown,
     heroXpRef,
+    garrisonedRef,
+    towerGarrisonRef,
   }: RTSGameStateReturn,
   addFloatingText: ReturnType<typeof useFloatingText>['addFloatingText']
 ) {
@@ -40,7 +42,11 @@ export function useHeroRevive(
         clearInterval(id);
         setHeroReviveAt(null);
         setWorkers(ws => {
-          const newId = Math.max(...ws.map(w => w.id), 0) + 1;
+          const newId = nextUnitId(
+            ws,
+            garrisonedRef.current,
+            towerGarrisonRef.current
+          );
           const hero = makeUnit(newId, BARN_POS.x, BARN_POS.y, 'hero');
           const saved = heroXpRef.current;
           return [
@@ -86,7 +92,11 @@ export function useHeroRevive(
     setHeroReviveAt(null);
     const saved = heroXpRef.current;
     setWorkers(ws => {
-      const newId = Math.max(...ws.map(w => w.id), 0) + 1;
+      const newId = nextUnitId(
+        ws,
+        garrisonedRef.current,
+        towerGarrisonRef.current
+      );
       const hero = makeUnit(newId, BARN_POS.x, BARN_POS.y, 'hero');
       return [
         ...ws,

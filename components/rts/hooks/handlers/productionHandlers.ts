@@ -24,7 +24,7 @@ import {
 } from '../../game/constants';
 import { aStar } from '../../game/pathfinding';
 import { INITIAL_TILES } from '../../game/map';
-import { makeUnit } from '../../game/units';
+import { makeUnit, nextUnitId } from '../../game/units';
 import type { RTSGameContext } from '../context';
 import type { RTSHandlerContext } from './types';
 
@@ -41,6 +41,8 @@ export function createProductionHandlers(
     setPlacedBuildings,
     setResources,
     setWorkers,
+    garrisonedRef,
+    towerGarrisonRef,
   } = ctx;
   const {
     setBuildMode,
@@ -103,7 +105,11 @@ export function createProductionHandlers(
         food: r.food + 1,
       }));
       setWorkers(ws => {
-        const newId = Math.max(...ws.map(w => w.id), 0) + 1;
+        const newId = nextUnitId(
+          ws,
+          garrisonedRef.current,
+          towerGarrisonRef.current
+        );
         const rp = rallyPoint;
         if (rp) {
           const path = aStar(INITIAL_TILES, BARN_POS, rp);
@@ -133,7 +139,11 @@ export function createProductionHandlers(
         food: r.food + 1,
       }));
       setWorkers(ws => {
-        const newId = Math.max(...ws.map(w => w.id), 0) + 1;
+        const newId = nextUnitId(
+          ws,
+          garrisonedRef.current,
+          towerGarrisonRef.current
+        );
         const hero = makeUnit(newId, BARN_POS.x, BARN_POS.y, 'hero');
         const rp = rallyPoint;
         if (rp) {
@@ -190,7 +200,11 @@ export function createProductionHandlers(
         food: r.food + 1,
       }));
       setWorkers(ws => {
-        const newId = Math.max(...ws.map(w => w.id), 0) + 1;
+        const newId = nextUnitId(
+          ws,
+          garrisonedRef.current,
+          towerGarrisonRef.current
+        );
         const rp = rallyPoint;
         if (rp) {
           const path = aStar(INITIAL_TILES, BARN_POS, rp);
@@ -222,7 +236,11 @@ export function createProductionHandlers(
         food: r.food + 1,
       }));
       setWorkers(ws => {
-        const newId = Math.max(...ws.map(w => w.id), 0) + 1;
+        const newId = nextUnitId(
+          ws,
+          garrisonedRef.current,
+          towerGarrisonRef.current
+        );
         const rp = rallyPoint;
         if (rp) {
           const path = aStar(INITIAL_TILES, BARN_POS, rp);

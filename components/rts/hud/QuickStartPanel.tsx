@@ -10,6 +10,7 @@ const STEPS = [
   'Build Farmhouse, Barracks.',
   'Train Swordsmen before first wave nightfall.',
   'Controls: click select, right-click move or attack, WASD pan, scroll zoom, Space pause.',
+  'Keyboard: Tab next idle worker, Shift+Tab to the on-screen buttons, Esc back to the map.',
 ];
 
 interface QuickStartPanelProps {

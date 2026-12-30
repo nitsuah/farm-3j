@@ -589,9 +589,9 @@ export const ResourceBar: React.FC<ResourceBarProps> = ({
           </span>
         ) : (
           <span style={{ color: '#475569', fontSize: 10, fontWeight: 400 }}>
-            WASD pan · scroll zoom · Ctrl+click sel · P patrol · A atk-move · H
-            hold · C charge · S sprint · F farmer · Q sword · R cav · G garrison
-            · E quake
+            WASD pan · scroll zoom · Tab idle · Shift+Tab buttons · Esc map ·
+            Ctrl+click sel · P patrol · A atk-move · H hold · C charge · S
+            sprint · F farmer · Q sword · R cav · G garrison · E quake
           </span>
         )}
       </div>

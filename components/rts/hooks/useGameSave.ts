@@ -1,5 +1,5 @@
 'use client';
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 
 import { writeSave, type SaveSlot } from '../game/persistence';
 import type { DifficultyConfig } from '../RTSGameRoot';
@@ -100,12 +100,17 @@ export function useGameSave(
     heroRecruited,
   ]);
 
-  // Auto-save every 30 seconds
+  // Auto-save every 30 seconds. The ref keeps income, which replaces doSave
+  // constantly, from restarting the countdown.
+  const doSaveRef = useRef(doSave);
+  useEffect(() => {
+    doSaveRef.current = doSave;
+  }, [doSave]);
   useEffect(() => {
     if (gameOver) return;
-    const id = setInterval(doSave, 30000);
+    const id = setInterval(() => doSaveRef.current(), 30000);
     return () => clearInterval(id);
-  }, [gameOver, doSave]);
+  }, [gameOver]);
 
   return { saveStatus, doSave };
 }
