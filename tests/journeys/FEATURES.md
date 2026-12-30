@@ -1,7 +1,7 @@
 # Journey feature inventory
 
 Player-facing features and the journey that covers each (`@feature:<id>` tag in
-`gameplay.spec.ts` and `progression.spec.ts`). Each journey seeds a save through `scenario.ts`, continues
+`gameplay.spec.ts`, `progression.spec.ts` and `resilience.spec.ts`). Each journey seeds a save through `scenario.ts`, continues
 it, and asserts on the game's own saved state.
 
 | Player action                              | Covered by       |
@@ -25,13 +25,17 @@ it, and asserts on the game's own saved state.
 | Recruit the hero, once                     | `hero-recruit`   |
 | Fallen hero keeps reviving; buy them back  | `hero-revive`    |
 | Play by touch in portrait and landscape    | `touch.spec.ts`  |
+| Delete a save, or cancel                   | `delete-save`    |
+| Play on while the cloud save is failing    | `cloud-save-*`   |
+| Play with browser storage blocked          | `storage-*`      |
+| Start, save and continue by keyboard       | `keyboard`       |
 
 ## Not covered by a journey
 
 Follow-up: #607. Vitest covers some of the underlying rules; the gap is the
 player-visible path.
 
-- **Entry:** delete or reset a save, restart after game over.
+- **Entry:** restart after game over.
 - **Core loop:** formations, idle-worker button, repair.
 - **Economy and base:** farmhouse build and upgrades, population cap, upkeep,
   invalid building placement.
@@ -40,9 +44,9 @@ player-visible path.
 - **Military:** training each unit type, hero items and abilities, special enemy
   types, bosses, unit death.
 - **Game systems:** day and night, audio controls, achievements, buffs, damage
-  log, quick-start content, cloud-save errors.
-- **Accessibility and resilience:** keyboard-only play, focus, reduced motion,
-  background tab, storage unavailable.
+  log, quick-start content.
+- **Accessibility and resilience:** ordering units by keyboard (the game has
+  no way to), reduced motion, background tab.
 - **No action to drive:** deselect by clicking open ground (the game has none),
   and desktop clicks on the floating minimap (it takes taps only).
 

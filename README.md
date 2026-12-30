@@ -81,7 +81,7 @@ Farm 3J is a small farm-themed site built around an isometric **Real-Time Strate
 - **Tech Research** — Barracks (Veteran Training, War Drums), Blacksmith (Steel Edge, Iron Hide), Barn (Sharper Tools, Swift Harvest, Iron Will), Guard Tower upgrade
 - **Control Groups** — Ctrl+1-9 assign; double-tap to center camera; group bar in HUD
 - **Attack-Move [A]**, **Hold Position [H]**, **Patrol [P]**, **Sprint [S]**, **Charge [C]**
-- **Tab** cycles idle workers; **Ctrl+A** selects all; **Ctrl+click** add/remove unit from selection
+- **Tab** cycles idle workers (**Shift+Tab** moves into the on-screen buttons, **Escape** returns to the map); **Ctrl+A** selects all; **Ctrl+click** add/remove unit from selection
 - **Shift+right-click** queues waypoints; **Box selection** drag-lasso
 - **Garrison** — units in barn or watchtower for HP regen / tower buff
 - **Save/Load** — full game state auto-saved to localStorage every 30s

@@ -123,16 +123,19 @@ export function useKeyboardControls(
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
+        (document.activeElement as HTMLElement | null)?.blur();
         setBuildMode(null);
         setGhostTile(null);
         setPatrolMode(false);
         setAttackMoveMode(false);
       }
+      // A button only keeps focus if the keyboard put it there, and then Space
+      // presses it.
       if (
         e.key === ' ' &&
         !e.ctrlKey &&
         !e.metaKey &&
-        (e.target as HTMLElement).tagName !== 'INPUT'
+        !['INPUT', 'BUTTON'].includes((e.target as HTMLElement).tagName)
       ) {
         e.preventDefault();
         if (!gameOverRef.current) setGameSpeed(s => (s === 0 ? 1 : 0));
@@ -156,8 +159,18 @@ export function useKeyboardControls(
         }
       }
     };
+    // A clicked button would keep focus and take Space and Tab from the map.
+    // detail is 0 for a click made by the keyboard.
+    const releaseFocus = (e: MouseEvent) => {
+      if (e.detail > 0 && e.target instanceof Element)
+        e.target.closest('button')?.blur();
+    };
     window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
+    window.addEventListener('click', releaseFocus, true);
+    return () => {
+      window.removeEventListener('keydown', onKey);
+      window.removeEventListener('click', releaseFocus, true);
+    };
   }, [
     setBuildMode,
     setGhostTile,
@@ -272,7 +285,14 @@ export function useKeyboardControls(
           )
         );
       }
-      if (e.key === 'Tab') {
+      // Only from the map: Shift+Tab enters the HUD at its first button, then
+      // Tab walks the buttons.
+      if (e.key === 'Tab' && e.shiftKey && e.target === document.body) {
+        e.preventDefault();
+        document.querySelector<HTMLElement>('button:not(:disabled)')?.focus();
+        return;
+      }
+      if (e.key === 'Tab' && !e.shiftKey && e.target === document.body) {
         e.preventDefault();
         setWorkers(ws => {
           const idleWorkers = ws.filter(

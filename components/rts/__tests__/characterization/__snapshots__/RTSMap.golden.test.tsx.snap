@@ -31,8 +31,8 @@ exports[`RTSMap golden master > cancels placement and drags from the page and th
 
 exports[`RTSMap golden master > cancels placement and drags from the page and the map > modes 1`] = `
 [
-  "page#6dcc7f94d1377bac",
-  "- <span class="portrait:hidden" style="color: rgb(71, 85, 105); font-size: 10px; font-weight: 400;">WASD pan · scroll zoom · Ctrl+click sel · P patrol · A atk-move · H hold · C charge · S sprint · F farmer · Q sword · R cav · G garrison · E quake</span>",
+  "page#a8d6842421c3932e",
+  "- <span class="portrait:hidden" style="color: rgb(71, 85, 105); font-size: 10px; font-weight: 400;">WASD pan · scroll zoom · Tab idle · Shift+Tab buttons · Esc map · Ctrl+click sel · P patrol · A atk-move · H hold · C charge · S sprint · F farmer · Q sword · R cav · G garrison · E quake</span>",
   "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#d1afcc34928117d7 200504</div>",
   "+ <span style="color: rgb(248, 113, 113); background: rgba(239, 68, 68, 0.2); padding: 0px 8px; border-radius: 4px;">⚔️ Atk-Move · RClick dest · Esc</span>",
   "+ <div style="position: absolute; top: 56px; left: 8px; z-index: 15; display: flex; gap: 6px;">",
@@ -50,8 +50,8 @@ exports[`RTSMap golden master > cancels placement and drags from the page and th
 
 exports[`RTSMap golden master > cancels placement and drags from the page and the map > placing 1`] = `
 [
-  "page#1fd07d6afc73b496",
-  "- <span class="portrait:hidden" style="color: rgb(71, 85, 105); font-size: 10px; font-weight: 400;">WASD pan · scroll zoom · Ctrl+click sel · P patrol · A atk-move · H hold · C charge · S sprint · F farmer · Q sword · R cav · G garrison · E quake</span>",
+  "page#3d41f7b7c3bb47ee",
+  "- <span class="portrait:hidden" style="color: rgb(71, 85, 105); font-size: 10px; font-weight: 400;">WASD pan · scroll zoom · Tab idle · Shift+Tab buttons · Esc map · Ctrl+click sel · P patrol · A atk-move · H hold · C charge · S sprint · F farmer · Q sword · R cav · G garrison · E quake</span>",
   "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#d1afcc34928117d7 200504</div>",
   "+ <span style="color: rgb(252, 211, 77); background: rgba(217, 119, 6, 0.3); padding: 0px 8px; border-radius: 4px;">Placing Palisade Wall · Click · Esc cancel</span>",
   "+ <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#84dabbd76712bf07 202034</div>",
@@ -76,7 +76,7 @@ exports[`RTSMap golden master > ends the game once: defeat > mounts 1`] = `
 ]
 `;
 
-exports[`RTSMap golden master > ends the game once: defeat > nodes 1`] = `"d4648806d6f66946"`;
+exports[`RTSMap golden master > ends the game once: defeat > nodes 1`] = `"5b94b92970d0d721"`;
 
 exports[`RTSMap golden master > ends the game once: defeat > overlay 1`] = `
 [
@@ -98,7 +98,7 @@ exports[`RTSMap golden master > ends the game once: defeat > overlay 1`] = `
 
 exports[`RTSMap golden master > ends the game once: defeat > page 1`] = `
 [
-  "page#5a6897ffc46f6ca1",
+  "page#094f531d27f10110",
   "- <div style="position: absolute; top: 38%; left: 50%; transform: translateX(-50%); background: rgba(0, 0, 0, 0.75); color: rgb(253, 230, 138); font-size: 20px; font-weight: 800; padding: 12px 36px; border-radius: 14px; z-index: 35; pointer-events: none; border: 2px solid rgba(251, 191, 36, 0.5); letter-spacing: 1px; text-align: center;">⏸ PAUSED<br>",
   "- <span style="font-size: 12px; font-weight: 400; color: rgb(148, 163, 184);">Click ▶ Start to begin</span>",
   "- <div style="position: absolute; top: 0px; left: 0px; width: 100%; background: rgba(15, 23, 42, 0.97); color: rgb(255, 255, 255); z-index: 20; border-bottom: 2px solid rgb(217, 119, 6); font-weight: 700; padding: 4px 8px; display: flex; flex-direction: column; gap: 3px;">",
@@ -173,7 +173,7 @@ exports[`RTSMap golden master > ends the game once: victory > mounts 1`] = `
 ]
 `;
 
-exports[`RTSMap golden master > ends the game once: victory > nodes 1`] = `"d4648806d6f66946"`;
+exports[`RTSMap golden master > ends the game once: victory > nodes 1`] = `"5b94b92970d0d721"`;
 
 exports[`RTSMap golden master > ends the game once: victory > overlay 1`] = `
 [
@@ -195,7 +195,7 @@ exports[`RTSMap golden master > ends the game once: victory > overlay 1`] = `
 
 exports[`RTSMap golden master > ends the game once: victory > page 1`] = `
 [
-  "page#26eb78129f829fbc",
+  "page#96aafaac6b68d8a0",
   "- <div style="position: absolute; top: 38%; left: 50%; transform: translateX(-50%); background: rgba(0, 0, 0, 0.75); color: rgb(253, 230, 138); font-size: 20px; font-weight: 800; padding: 12px 36px; border-radius: 14px; z-index: 35; pointer-events: none; border: 2px solid rgba(251, 191, 36, 0.5); letter-spacing: 1px; text-align: center;">⏸ PAUSED<br>",
   "- <span style="font-size: 12px; font-weight: 400; color: rgb(148, 163, 184);">Click ▶ Start to begin</span>",
   "- <div style="position: absolute; top: 0px; left: 0px; width: 100%; background: rgba(15, 23, 42, 0.97); color: rgb(255, 255, 255); z-index: 20; border-bottom: 2px solid rgb(217, 119, 6); font-weight: 700; padding: 4px 8px; display: flex; flex-direction: column; gap: 3px;">",
@@ -519,7 +519,7 @@ exports[`RTSMap golden master > first render: demo > calls 1`] = `
 
 exports[`RTSMap golden master > first render: demo > fetches 1`] = `[]`;
 
-exports[`RTSMap golden master > first render: demo > full markup 1`] = `"c0c5a1eac46cf488"`;
+exports[`RTSMap golden master > first render: demo > full markup 1`] = `"9e9e7b7ea926885a"`;
 
 exports[`RTSMap golden master > first render: demo > game context 1`] = `
 [
@@ -880,7 +880,7 @@ exports[`RTSMap golden master > first render: demo > page 1`] = `
 <div style="display: flex; align-items: center; flex-wrap: wrap; gap: 6px; width: 100%; font-size: 11px;">
 <span style="font-size: 11px; padding: 0px 5px; border-radius: 4px; background: rgba(96, 165, 250, 0.12); color: rgb(96, 165, 250);">🤖 Demo</span>
 <span style="color: rgb(71, 85, 105);">🕐0:00</span>
-<span class="portrait:hidden" style="color: rgb(71, 85, 105); font-size: 10px; font-weight: 400;">WASD pan · scroll zoom · Ctrl+click sel · P patrol · A atk-move · H hold · C charge · S sprint · F farmer · Q sword · R cav · G garrison · E quake</span>
+<span class="portrait:hidden" style="color: rgb(71, 85, 105); font-size: 10px; font-weight: 400;">WASD pan · scroll zoom · Tab idle · Shift+Tab buttons · Esc map · Ctrl+click sel · P patrol · A atk-move · H hold · C charge · S sprint · F farmer · Q sword · R cav · G garrison · E quake</span>
 </div>
 </div>
 <div class="portrait:top-36! portrait:origin-top-right portrait:scale-[0.6]" style="position: absolute; top: 52px; right: 8px; z-index: 30; background: rgba(10, 12, 24, 0.92); border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 6px; padding: 3px; box-shadow: rgba(0, 0, 0, 0.7) 0px 2px 12px; pointer-events: none;">svg#3f5a7186aec99dca 102375<div style="text-align: center; font-size: 9px; color: rgb(71, 85, 105); margin-top: 1px; letter-spacing: 1px;">MINIMAP</div>
@@ -1222,7 +1222,7 @@ exports[`RTSMap golden master > first render: fresh > fetches 1`] = `
 ]
 `;
 
-exports[`RTSMap golden master > first render: fresh > full markup 1`] = `"513fc216aee19c17"`;
+exports[`RTSMap golden master > first render: fresh > full markup 1`] = `"a51a32fda06a574a"`;
 
 exports[`RTSMap golden master > first render: fresh > game context 1`] = `
 [
@@ -1583,7 +1583,7 @@ exports[`RTSMap golden master > first render: fresh > page 1`] = `
 </div>
 <div style="display: flex; align-items: center; flex-wrap: wrap; gap: 6px; width: 100%; font-size: 11px;">
 <span style="color: rgb(71, 85, 105);">🕐0:00</span>
-<span class="portrait:hidden" style="color: rgb(71, 85, 105); font-size: 10px; font-weight: 400;">WASD pan · scroll zoom · Ctrl+click sel · P patrol · A atk-move · H hold · C charge · S sprint · F farmer · Q sword · R cav · G garrison · E quake</span>
+<span class="portrait:hidden" style="color: rgb(71, 85, 105); font-size: 10px; font-weight: 400;">WASD pan · scroll zoom · Tab idle · Shift+Tab buttons · Esc map · Ctrl+click sel · P patrol · A atk-move · H hold · C charge · S sprint · F farmer · Q sword · R cav · G garrison · E quake</span>
 </div>
 </div>
 <div class="portrait:top-36! portrait:origin-top-right portrait:scale-[0.6]" style="position: absolute; top: 52px; right: 8px; z-index: 30; background: rgba(10, 12, 24, 0.92); border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 6px; padding: 3px; box-shadow: rgba(0, 0, 0, 0.7) 0px 2px 12px; pointer-events: none;">svg#3f5a7186aec99dca 102375<div style="text-align: center; font-size: 9px; color: rgb(71, 85, 105); margin-top: 1px; letter-spacing: 1px;">MINIMAP</div>
@@ -1666,6 +1666,7 @@ exports[`RTSMap golden master > first render: fresh > page 1`] = `
 <li>Build Farmhouse, Barracks.</li>
 <li>Train Swordsmen before first wave nightfall.</li>
 <li>Controls: click select, right-click move or attack, WASD pan, scroll zoom, Space pause.</li>
+<li>Keyboard: Tab next idle worker, Shift+Tab to the on-screen buttons, Esc back to the map.</li>
 </ol>
 <button type="button" class="w-full rounded-lg bg-yellow-500 py-2 font-bold text-black">Got it</button>
 </div>
@@ -1938,7 +1939,7 @@ exports[`RTSMap golden master > first render: saved > fetches 1`] = `
 ]
 `;
 
-exports[`RTSMap golden master > first render: saved > full markup 1`] = `"58e8878772b29a2d"`;
+exports[`RTSMap golden master > first render: saved > full markup 1`] = `"3804373a1f5ed5e9"`;
 
 exports[`RTSMap golden master > first render: saved > game context 1`] = `
 [
@@ -2301,7 +2302,7 @@ exports[`RTSMap golden master > first render: saved > page 1`] = `
 <span style="font-size: 11px; padding: 0px 5px; border-radius: 4px; background: rgba(248, 113, 113, 0.12); color: rgb(248, 113, 113);">💀 Hard</span>
 <span style="color: rgb(249, 115, 22); background: rgba(249, 115, 22, 0.15); padding: 0px 6px; border-radius: 4px;">Wave 4</span>
 <span style="color: rgb(71, 85, 105);">🕐0:00</span>
-<span class="portrait:hidden" style="color: rgb(71, 85, 105); font-size: 10px; font-weight: 400;">WASD pan · scroll zoom · Ctrl+click sel · P patrol · A atk-move · H hold · C charge · S sprint · F farmer · Q sword · R cav · G garrison · E quake</span>
+<span class="portrait:hidden" style="color: rgb(71, 85, 105); font-size: 10px; font-weight: 400;">WASD pan · scroll zoom · Tab idle · Shift+Tab buttons · Esc map · Ctrl+click sel · P patrol · A atk-move · H hold · C charge · S sprint · F farmer · Q sword · R cav · G garrison · E quake</span>
 </div>
 </div>
 <div class="portrait:top-36! portrait:origin-top-right portrait:scale-[0.6]" style="position: absolute; top: 52px; right: 8px; z-index: 30; background: rgba(10, 12, 24, 0.92); border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 6px; padding: 3px; box-shadow: rgba(0, 0, 0, 0.7) 0px 2px 12px; pointer-events: none;">svg#cb86670ffef1e5c7 102146<div style="text-align: center; font-size: 9px; color: rgb(71, 85, 105); margin-top: 1px; letter-spacing: 1px;">MINIMAP</div>
@@ -2357,6 +2358,7 @@ exports[`RTSMap golden master > first render: saved > page 1`] = `
 <li>Build Farmhouse, Barracks.</li>
 <li>Train Swordsmen before first wave nightfall.</li>
 <li>Controls: click select, right-click move or attack, WASD pan, scroll zoom, Space pause.</li>
+<li>Keyboard: Tab next idle worker, Shift+Tab to the on-screen buttons, Esc back to the map.</li>
 </ol>
 <button type="button" class="w-full rounded-lg bg-yellow-500 py-2 font-bold text-black">Got it</button>
 </div>
@@ -2367,8 +2369,8 @@ exports[`RTSMap golden master > first render: saved > page 1`] = `
 
 exports[`RTSMap golden master > handles the command card callbacks > patrol page 1`] = `
 [
-  "page#9d4bf8a876d8a2f7",
-  "- <span class="portrait:hidden" style="color: rgb(71, 85, 105); font-size: 10px; font-weight: 400;">WASD pan · scroll zoom · Ctrl+click sel · P patrol · A atk-move · H hold · C charge · S sprint · F farmer · Q sword · R cav · G garrison · E quake</span>",
+  "page#6f92c60554053dc7",
+  "- <span class="portrait:hidden" style="color: rgb(71, 85, 105); font-size: 10px; font-weight: 400;">WASD pan · scroll zoom · Tab idle · Shift+Tab buttons · Esc map · Ctrl+click sel · P patrol · A atk-move · H hold · C charge · S sprint · F farmer · Q sword · R cav · G garrison · E quake</span>",
   "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#d1afcc34928117d7 200504</div>",
   "- <button type="button" class="rounded border py-2.5 text-xs hover:opacity-90 border-cyan-500/70 bg-cyan-500/15 text-cyan-100 hover:bg-cyan-500/30" title="Patrol [P]">🔄 Patrol</button>",
   "+ <span style="color: rgb(34, 211, 238); background: rgba(6, 182, 212, 0.2); padding: 0px 8px; border-radius: 4px;">🔄 Patrol · RClick dest · Esc</span>",
@@ -2428,7 +2430,7 @@ exports[`RTSMap golden master > keeps the last fifty damage entries > one 1`] = 
 
 exports[`RTSMap golden master > keeps the last fifty damage entries > open 1`] = `
 [
-  "page#f519186550410fa1",
+  "page#026ccbbae009d253",
   "- <button type="button" class="portrait:bottom-[37dvh]!" style="position: fixed; bottom: 180px; right: 8px; background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(239, 68, 68, 0.5); color: rgb(252, 165, 165); font-size: 11px; padding: 3px 8px; border-radius: 6px; z-index: 30; cursor: pointer;">📋 Combat Log </button>",
   "- <span style="display: block; width: 100%; height: 100%; background: rgb(251, 191, 36); border-radius: 2px;">",
   "+ <button type="button" class="portrait:bottom-[37dvh]!" style="position: fixed; bottom: 180px; right: 8px; background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(239, 68, 68, 0.5); color: rgb(252, 165, 165); font-size: 11px; padding: 3px 8px; border-radius: 6px; z-index: 30; cursor: pointer;">📋 Combat Log (50)</button>",
@@ -2551,7 +2553,7 @@ exports[`RTSMap golden master > pauses behind the quick start panel 1`] = `
 
 exports[`RTSMap golden master > raises and expires the under-attack alert > alert 1`] = `
 [
-  "page#cf64adef2dc04ef2",
+  "page#7f2c2f420427ea5c",
   "- <button type="button" class="portrait:top-24! portrait:left-[40%]!" style="position: absolute; top: 56px; left: 50%; transform: translateX(-50%); background: rgba(124, 45, 18, 0.92); color: rgb(254, 215, 170); font-size: 13px; font-weight: 700; padding: 5px 18px; border-radius: 8px; z-index: 24; border: 1.5px solid rgb(249, 115, 22); cursor: pointer; letter-spacing: 0.5px;">🧑‍🌾 1 idle worker — click to select</button>",
   "- </div>svg#284ef6fbdbbfb8bd 54896<div class="mt-0.5 flex flex-wrap gap-x-2 text-[10px] text-slate-500">",
   "+ <div style="position: absolute; top: 56px; left: 50%; transform: translateX(-50%); background: rgba(185, 28, 28, 0.92); color: rgb(254, 202, 202); font-size: 15px; font-weight: 800; padding: 6px 28px; border-radius: 8px; z-index: 26; pointer-events: none; border: 2px solid rgb(239, 68, 68); letter-spacing: 1px; animation: 0.6s infinite pulse;">⚠ UNDER ATTACK ⚠</div>",
@@ -2653,6 +2655,7 @@ exports[`RTSMap golden master > registers timers and listeners: demo 1`] = `
   "listen touchend",
   "listen beforeunload",
   "listen keydown",
+  "listen click",
   "listen keydown",
   "listen keydown",
   "listen keydown",
@@ -2670,6 +2673,7 @@ exports[`RTSMap golden master > registers timers and listeners: demo 1`] = `
   "unlisten touchend",
   "unlisten beforeunload",
   "unlisten keydown",
+  "unlisten click",
   "unlisten keydown",
   "unlisten keydown",
   "unlisten keydown",
@@ -2714,6 +2718,7 @@ exports[`RTSMap golden master > registers timers and listeners: fresh 1`] = `
   "listen touchend",
   "listen beforeunload",
   "listen keydown",
+  "listen click",
   "listen keydown",
   "listen keydown",
   "listen keydown",
@@ -2735,6 +2740,7 @@ exports[`RTSMap golden master > registers timers and listeners: fresh 1`] = `
   "unlisten touchend",
   "unlisten beforeunload",
   "unlisten keydown",
+  "unlisten click",
   "unlisten keydown",
   "unlisten keydown",
   "unlisten keydown",
@@ -2779,6 +2785,7 @@ exports[`RTSMap golden master > registers timers and listeners: saved 1`] = `
   "listen touchend",
   "listen beforeunload",
   "listen keydown",
+  "listen click",
   "listen keydown",
   "listen keydown",
   "listen keydown",
@@ -2800,6 +2807,7 @@ exports[`RTSMap golden master > registers timers and listeners: saved 1`] = `
   "unlisten touchend",
   "unlisten beforeunload",
   "unlisten keydown",
+  "unlisten click",
   "unlisten keydown",
   "unlisten keydown",
   "unlisten keydown",
@@ -2826,9 +2834,9 @@ exports[`RTSMap golden master > saves on demand, on a timer and before unload > 
 ]
 `;
 
-exports[`RTSMap golden master > saves on demand, on a timer and before unload > autosave restarted 1`] = `
+exports[`RTSMap golden master > saves on demand, on a timer and before unload > autosave on time 1`] = `
 [
-  "writeSave slot=1 income={"gold":0,"lumber":0,"stone":0} {"version":1,"resources":{"gold":400,"lumber":300,"stone":200,"food":3,"foodCap":20},"workers":[{"id":1,"x":3,"y":4,"hp":20,"maxHp":40,"unitType":"farmer","group":1,"xp":10,"level":0,"gathering":null,"state":"idle"},{"id":2,"x":5,"y":5,"hp":90,"maxHp":120,"unitType":"swordsman","group":null,"xp":130,"level":2,"gathering":null,"state":"idle"}],"trees":[{"x":4,"y":2,"amount":10},{"x":5,"y":2,"amount":0}],"goldMines":[{"x":4,"y":5,"amount":0},{"x":9,"y":9,"amount":50}],"stoneNodes":[{"x":8,"y":2,"amount":30}],"placedBuildings":[{"id":1,"type":"barracks","x":6,"y":6,"hp":50,"maxHp":200},{"id":2,"type":"watchtower","x":7,"y":6,"hp":150,"maxHp":150},{"id":3,"type":"market","x":8,"y":6,"hp":100,"maxHp":100},{"id":4,"type":"blacksmith","x":9,"y":6,"hp":100,"maxHp":100}],"buildingNextId":5,"farmhouse":{"built":true,"level":2},"upgrades":{"sharperTools":1,"swiftHarvest":0,"ironWill":0},"wave":4,"killCount":0,"totalGold":77,"totalLumber":20,"totalStone":30,"playerBarnHp":200,"enemyBarnHp":350,"rallyPoint":{"x":6,"y":8},"fogExplored":"fog","guardTowerResearched":false,"barracksTech":{"veteranTraining":false,"warDrums":false},"blacksmithUpgrades":{"steelEdge":1,"ironHide":0},"heroRecruited":false,"heroXp":null,"savedAt":1768478480000,"difficultyId":"hard"}",
+  "writeSave slot=1 income={"gold":0,"lumber":0,"stone":0} {"version":1,"resources":{"gold":400,"lumber":300,"stone":200,"food":3,"foodCap":20},"workers":[{"id":1,"x":3,"y":4,"hp":20,"maxHp":40,"unitType":"farmer","group":1,"xp":10,"level":0,"gathering":null,"state":"idle"},{"id":2,"x":5,"y":5,"hp":90,"maxHp":120,"unitType":"swordsman","group":null,"xp":130,"level":2,"gathering":null,"state":"idle"}],"trees":[{"x":4,"y":2,"amount":10},{"x":5,"y":2,"amount":0}],"goldMines":[{"x":4,"y":5,"amount":0},{"x":9,"y":9,"amount":50}],"stoneNodes":[{"x":8,"y":2,"amount":30}],"placedBuildings":[{"id":1,"type":"barracks","x":6,"y":6,"hp":50,"maxHp":200},{"id":2,"type":"watchtower","x":7,"y":6,"hp":150,"maxHp":150},{"id":3,"type":"market","x":8,"y":6,"hp":100,"maxHp":100},{"id":4,"type":"blacksmith","x":9,"y":6,"hp":100,"maxHp":100}],"buildingNextId":5,"farmhouse":{"built":true,"level":2},"upgrades":{"sharperTools":1,"swiftHarvest":0,"ironWill":0},"wave":4,"killCount":0,"totalGold":77,"totalLumber":20,"totalStone":30,"playerBarnHp":200,"enemyBarnHp":350,"rallyPoint":{"x":6,"y":8},"fogExplored":"fog","guardTowerResearched":false,"barracksTech":{"veteranTraining":false,"warDrums":false},"blacksmithUpgrades":{"steelEdge":1,"ironHide":0},"heroRecruited":false,"heroXp":null,"savedAt":1768478460000,"difficultyId":"hard"}",
 ]
 `;
 
@@ -2846,7 +2854,7 @@ exports[`RTSMap golden master > saves on demand, on a timer and before unload > 
 
 exports[`RTSMap golden master > saves on demand, on a timer and before unload > saved page 1`] = `
 [
-  "page#f7fa5dd9444c913b",
+  "page#a7268f0504470bb1",
   "- <button type="button" aria-label="Save game" title="Save game" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 2px 8px; font-size: 12px; white-space: nowrap; background: rgba(255, 255, 255, 0.08); color: rgb(148, 163, 184);">💾</button>",
   "+ <button type="button" aria-label="Save game" title="Save game" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 2px 8px; font-size: 12px; white-space: nowrap; background: rgba(74, 222, 128, 0.2); color: rgb(74, 222, 128);">✓</button>",
 ]
@@ -2856,13 +2864,13 @@ exports[`RTSMap golden master > saves on demand, on a timer and before unload > 
 
 exports[`RTSMap golden master > saves on demand, on a timer and before unload > unload 1`] = `
 [
-  "writeSave slot=1 income={"gold":0,"lumber":0,"stone":0} {"version":1,"resources":{"gold":400,"lumber":300,"stone":200,"food":3,"foodCap":20},"workers":[{"id":50,"x":2,"y":2,"hp":150,"maxHp":150,"unitType":"hero","group":null,"xp":0,"level":0,"gathering":null,"state":"idle"}],"trees":[{"x":4,"y":2,"amount":10},{"x":5,"y":2,"amount":0}],"goldMines":[{"x":4,"y":5,"amount":0},{"x":9,"y":9,"amount":50}],"stoneNodes":[{"x":8,"y":2,"amount":30}],"placedBuildings":[{"id":1,"type":"barracks","x":6,"y":6,"hp":50,"maxHp":200},{"id":2,"type":"watchtower","x":7,"y":6,"hp":150,"maxHp":150},{"id":3,"type":"market","x":8,"y":6,"hp":100,"maxHp":100},{"id":4,"type":"blacksmith","x":9,"y":6,"hp":100,"maxHp":100}],"buildingNextId":5,"farmhouse":{"built":true,"level":2},"upgrades":{"sharperTools":1,"swiftHarvest":0,"ironWill":0},"wave":4,"killCount":0,"totalGold":77,"totalLumber":20,"totalStone":30,"playerBarnHp":200,"enemyBarnHp":350,"rallyPoint":{"x":6,"y":8},"fogExplored":"fog","guardTowerResearched":false,"barracksTech":{"veteranTraining":false,"warDrums":false},"blacksmithUpgrades":{"steelEdge":1,"ironHide":0},"heroRecruited":false,"heroXp":null,"savedAt":1768478480000,"difficultyId":"hard"}",
+  "writeSave slot=1 income={"gold":0,"lumber":0,"stone":0} {"version":1,"resources":{"gold":400,"lumber":300,"stone":200,"food":3,"foodCap":20},"workers":[{"id":50,"x":2,"y":2,"hp":150,"maxHp":150,"unitType":"hero","group":null,"xp":0,"level":0,"gathering":null,"state":"idle"}],"trees":[{"x":4,"y":2,"amount":10},{"x":5,"y":2,"amount":0}],"goldMines":[{"x":4,"y":5,"amount":0},{"x":9,"y":9,"amount":50}],"stoneNodes":[{"x":8,"y":2,"amount":30}],"placedBuildings":[{"id":1,"type":"barracks","x":6,"y":6,"hp":50,"maxHp":200},{"id":2,"type":"watchtower","x":7,"y":6,"hp":150,"maxHp":150},{"id":3,"type":"market","x":8,"y":6,"hp":100,"maxHp":100},{"id":4,"type":"blacksmith","x":9,"y":6,"hp":100,"maxHp":100}],"buildingNextId":5,"farmhouse":{"built":true,"level":2},"upgrades":{"sharperTools":1,"swiftHarvest":0,"ironWill":0},"wave":4,"killCount":0,"totalGold":77,"totalLumber":20,"totalStone":30,"playerBarnHp":200,"enemyBarnHp":350,"rallyPoint":{"x":6,"y":8},"fogExplored":"fog","guardTowerResearched":false,"barracksTech":{"veteranTraining":false,"warDrums":false},"blacksmithUpgrades":{"steelEdge":1,"ironHide":0},"heroRecruited":false,"heroXp":null,"savedAt":1768478460000,"difficultyId":"hard"}",
 ]
 `;
 
 exports[`RTSMap golden master > selects a building for the command card > page 1`] = `
 [
-  "page#d7d80758f41be149",
+  "page#ea5f1ed85c3e8bad",
   "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#e3857641751b6ecc 113940</div>",
   "- <div class="text-xs tracking-wide text-amber-300/90 uppercase">Selection</div>",
   "- <div class="mt-2 text-xs text-slate-400">Nothing selected</div>",
@@ -2923,7 +2931,7 @@ exports[`RTSMap golden master > turns a dead hero into a revive countdown and ba
 
 exports[`RTSMap golden master > unlocks achievements once and shows a toast > panel 1`] = `
 [
-  "page#bdbbf8840ac72399",
+  "page#ddf19555fa418cca",
   "- <span style="display: block; width: 100%; height: 100%; background: rgb(251, 191, 36); border-radius: 2px;">",
   "- <span style="color: rgb(71, 85, 105);">🕐0:00</span>",
   "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#d1afcc34928117d7 200504</div>",
@@ -3083,7 +3091,7 @@ exports[`RTSMap golden master > unlocks achievements once and shows a toast > pa
 ]
 `;
 
-exports[`RTSMap golden master > unlocks achievements once and shows a toast > panel nodes 1`] = `"e7142a4327e3be6e"`;
+exports[`RTSMap golden master > unlocks achievements once and shows a toast > panel nodes 1`] = `"6f500de84590204f"`;
 
 exports[`RTSMap golden master > unlocks achievements once and shows a toast > sounds 1`] = `
 [
@@ -3096,7 +3104,7 @@ exports[`RTSMap golden master > unlocks achievements once and shows a toast > so
 
 exports[`RTSMap golden master > unlocks achievements once and shows a toast > toast 1`] = `
 [
-  "page#dbe2ab19598b8fec",
+  "page#9bfa67f6cad68089",
   "+ <div style="position: fixed; bottom: 5.5rem; left: 50%; transform: translateX(-50%); z-index: 200; background: linear-gradient(135deg, rgb(30, 27, 75) 0%, rgb(76, 29, 149) 100%); border: 1.5px solid rgb(168, 85, 247); border-radius: 0.75rem; padding: 0.6rem 1.2rem; display: flex; align-items: center; gap: 0.6rem; box-shadow: rgba(168, 85, 247, 0.5) 0px 4px 24px; pointer-events: none; animation: 0.3s fadeInUp;">",
   "+ <span style="font-size: 1.4rem;">⚔️</span>",
   "+ <div>",
@@ -3110,7 +3118,7 @@ exports[`RTSMap golden master > unlocks achievements once and shows a toast > to
 
 exports[`RTSMap golden master > unlocks achievements once and shows a toast > tracked 1`] = `
 [
-  "page#f344c05ee511d6df",
+  "page#98e90608637bd9a0",
   "- <span style="display: block; width: 100%; height: 100%; background: rgb(251, 191, 36); border-radius: 2px;">",
   "- <span style="color: rgb(71, 85, 105);">🕐0:00</span>",
   "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#d1afcc34928117d7 200504</div>",

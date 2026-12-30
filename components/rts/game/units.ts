@@ -62,6 +62,16 @@ export function makeUnit(
 export const heroReviveDelayMs = (wave: number) =>
   Math.min(60000, 20000 + wave * 2000);
 
+// Garrisoned units are off the field but keep their ids.
+export function nextUnitId(
+  field: WorkerState[],
+  barn: WorkerState[],
+  towers: Record<number, WorkerState[]>
+): number {
+  const all = [...field, ...barn, ...Object.values(towers).flat()];
+  return Math.max(0, ...all.map(u => u.id)) + 1;
+}
+
 // What a save keeps of a unit, and the unit it loads back as.
 export function toSaveWorker(w: WorkerState): SaveWorker {
   return {

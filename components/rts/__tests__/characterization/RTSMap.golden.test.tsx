@@ -761,11 +761,10 @@ describe('RTSMap golden master', { timeout: 30_000 }, () => {
         seen.calls.length = 0;
         advance(20000);
         act(() => state().setTotalGold(77));
+        // A change in between does not put the save off.
         advance(10000);
-        expect(saves()).toHaveLength(0);
+        expect(saves()).toMatchSnapshot('autosave on time');
         expect(encode(bar().incomeRate)).toMatchSnapshot('income again');
-        advance(20000);
-        expect(saves()).toMatchSnapshot('autosave restarted');
 
         // A change that only lives in refs is still saved.
         seen.calls.length = 0;

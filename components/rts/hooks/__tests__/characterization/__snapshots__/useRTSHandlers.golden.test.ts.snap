@@ -1371,12 +1371,12 @@ drop item 9 5545759cb844
 use potion 43346a5c7cf8
 farmhouse build 554fdf6e1e53
 farmhouse upgrade 554fdf6e1e53
-farmhouse train dadc0f2a954d
-farmhouse recruitHero 904aee4c53bd
+farmhouse train 3fc90fc20d13
+farmhouse recruitHero 324fbb9cc62b
 farmhouse trainSwordsman 8926c1c5505c
 farmhouse trainCavalry 243b3a505a1d
-farmhouse trainCatapult 55a2acab004a
-farmhouse trainTrebuchet b4449e63f7b2
+farmhouse trainCatapult e03b830fdc48
+farmhouse trainTrebuchet 87f9d479aa0c
 farmhouse trade:lumberToGold 4d91e2178be1
 farmhouse trade:stoneToGold 5a968b71b48c
 farmhouse trade:stoneToLumber 198222b2cc26
