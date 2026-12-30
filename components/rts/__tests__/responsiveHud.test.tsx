@@ -7,7 +7,6 @@ import { act, fireEvent, render, renderHook } from '@testing-library/react';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 
 import { RTSUI } from '../RTSUI';
-import { usePortraitPause } from '../hooks/usePortraitPause';
 import {
   getViewportMode,
   useViewportMode,
@@ -121,45 +120,6 @@ describe('RTSUI HUD layout', () => {
     fireEvent.click(getByRole('tab', { name: 'Commands' }));
     expect(panel('command-panel')).not.toHaveAttribute('hidden');
     expect(panel('selection-panel')).toHaveAttribute('hidden');
-  });
-});
-
-describe('usePortraitPause', () => {
-  const setup = (initial: { portrait: boolean; speed: number }) => {
-    const setGameSpeed = vi.fn();
-    const hook = renderHook(
-      (p: { portrait: boolean; speed: number }) =>
-        usePortraitPause(p.portrait, p.speed, setGameSpeed),
-      { initialProps: initial }
-    );
-    return { setGameSpeed, ...hook };
-  };
-
-  it('does nothing in landscape', () => {
-    const { setGameSpeed } = setup({ portrait: false, speed: 2 });
-    expect(setGameSpeed).not.toHaveBeenCalled();
-  });
-
-  it('pauses on portrait and restores the previous speed on landscape', () => {
-    const { setGameSpeed, rerender } = setup({ portrait: false, speed: 2 });
-    rerender({ portrait: true, speed: 2 });
-    expect(setGameSpeed).toHaveBeenLastCalledWith(0);
-    rerender({ portrait: true, speed: 0 });
-    rerender({ portrait: false, speed: 0 });
-    expect(setGameSpeed).toHaveBeenLastCalledWith(2);
-  });
-
-  it('pushes speed back to 0 if something raises it while in portrait', () => {
-    const { setGameSpeed, rerender } = setup({ portrait: true, speed: 0 });
-    expect(setGameSpeed).not.toHaveBeenCalled();
-    rerender({ portrait: true, speed: 1 });
-    expect(setGameSpeed).toHaveBeenLastCalledWith(0);
-  });
-
-  it('leaves a game that was already paused alone after rotating back', () => {
-    const { setGameSpeed, rerender } = setup({ portrait: true, speed: 0 });
-    rerender({ portrait: false, speed: 0 });
-    expect(setGameSpeed).not.toHaveBeenCalled();
   });
 });
 

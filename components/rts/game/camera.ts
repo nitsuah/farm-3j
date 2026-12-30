@@ -32,11 +32,13 @@ export function readCameraView(svg: SVGSVGElement | null): CameraView | null {
   const box = svg?.viewBox?.baseVal;
   const parent = svg?.parentElement;
   if (!svg || !box || !parent?.clientWidth || !parent.clientHeight) return null;
+  // In portrait the map is wider than its container, so measure the map.
+  const width = svg.clientWidth || parent.clientWidth;
   return {
-    width: parent.clientWidth,
-    height: parent.clientHeight,
+    width,
+    height: svg.clientHeight || parent.clientHeight,
     viewBoxWidth: box.width,
     viewBoxHeight: box.height,
-    zoom: svg.getBoundingClientRect().width / parent.clientWidth || 1,
+    zoom: svg.getBoundingClientRect().width / width || 1,
   };
 }

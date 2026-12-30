@@ -84,6 +84,7 @@ export const MinimapPanel: React.FC<MinimapPanelProps> = React.memo(
 
     return (
       <div
+        className="portrait:top-36! portrait:origin-top-right portrait:scale-[0.6]"
         style={{
           position: 'absolute',
           top: 52,

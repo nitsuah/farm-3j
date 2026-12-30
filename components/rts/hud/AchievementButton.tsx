@@ -6,6 +6,7 @@ export const AchievementButton: React.FC<{
 }> = ({ achievementPanelOpen, setAchievementPanelOpen }) => (
   <button
     onClick={() => setAchievementPanelOpen(o => !o)}
+    className="portrait:top-24!"
     style={{
       position: 'fixed',
       top: '3.5rem',

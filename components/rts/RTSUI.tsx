@@ -79,13 +79,12 @@ export const RTSUI: React.FC<RTSUIProps> = props => {
     );
   }
 
-  // Portrait: stacked tabs with horizontal scroll (the play screen also shows a
-  // rotate prompt over this HUD, which stays usable for the pre-match state)
+  // Portrait: stacked tabs with horizontal scroll, under the map
   return (
     <div
       className="rts-ui-portrait absolute bottom-0 left-0 z-30 w-full border-t-4 border-amber-600 bg-slate-950/95"
       style={{
-        maxHeight: '50vh',
+        maxHeight: '36dvh',
         overflowY: 'auto',
         paddingBottom: `calc(3rem + env(safe-area-inset-bottom))`,
         paddingLeft: `calc(0.5rem + env(safe-area-inset-left))`,

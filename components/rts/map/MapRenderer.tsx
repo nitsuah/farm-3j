@@ -83,16 +83,19 @@ export const MapRenderer: React.FC<MapRendererProps> = ({
   workersLayer,
   effectsLayer,
 }) => (
-  <div className="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center">
+  // Portrait: the map sits above the tabbed HUD (36dvh) and is wider than the
+  // screen, so tiles stay tappable; drag to see the rest.
+  <div className="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">
     <svg
       ref={svgRef}
       viewBox={`0 0 ${viewBoxW} ${viewBoxH}`}
       width="100%"
       height="100%"
       preserveAspectRatio="xMidYMid meet"
-      className="pointer-events-auto block touch-none select-none"
+      className="pointer-events-auto block shrink-0 touch-none select-none portrait:w-(--portrait-w)!"
       data-building={buildMode ? true : undefined}
       style={{
+        ['--portrait-w' as string]: `${(64 * viewBoxW) / viewBoxH}dvh`,
         transform: `translate(${camera.x}px,${camera.y}px) scale(${zoom})`,
         cursor: buildMode ? 'crosshair' : 'default',
       }}

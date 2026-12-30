@@ -1,6 +1,6 @@
 import React from 'react';
 import { act, render } from '@testing-library/react';
-import { describe, expect, it } from 'vitest';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 
 import { usePanZoom } from '../hooks/usePanZoom';
 
@@ -244,5 +244,47 @@ describe('tap to order', () => {
       false
     );
     expect(seen).toEqual([]);
+  });
+});
+
+describe('hold to box select', () => {
+  const held = () => {
+    vi.useFakeTimers();
+    const map = setup();
+    const seen: string[] = [];
+    const svg = document.querySelector('svg') as SVGSVGElement;
+    for (const type of ['mousedown', 'mousemove', 'mouseup', 'mouseout'])
+      svg.addEventListener(type, () => seen.push(type));
+    const start = () => {
+      const finger = { identifier: 0, clientX: 10, clientY: 10, target: svg };
+      const event = new Event('touchstart', { bubbles: true });
+      Object.defineProperty(event, 'touches', { value: [finger] });
+      Object.defineProperty(event, 'changedTouches', { value: [finger] });
+      act(() => {
+        svg.dispatchEvent(event);
+        vi.advanceTimersByTime(400);
+      });
+    };
+    start();
+    return { ...map, seen };
+  };
+  afterEach(() => {
+    vi.useRealTimers();
+  });
+
+  it('draws a box instead of panning', () => {
+    const { touch, view, seen } = held();
+    touch('touchmove', [90, 70]);
+    expect(touch('touchend').defaultPrevented).toBe(true);
+    expect(seen).toEqual(['mousedown', 'mousemove', 'mouseup']);
+    expect(view()).toEqual({ x: 0, y: 0, zoom: 1 });
+  });
+
+  it('drops the box when a second finger starts a pinch', () => {
+    const { touch, view, seen } = held();
+    touch('touchstart', [10, 10], [110, 10]);
+    touch('touchmove', [0, 10], [120, 10]);
+    expect(seen).toEqual(['mousedown', 'mouseout']);
+    expect(view().zoom).toBeCloseTo(1.2);
   });
 });
