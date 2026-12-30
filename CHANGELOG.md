@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- Security: minimatch is at least 11.0.25 (GHSA-p9q2-3w37-w9wr, a lint-time dependency).
 - Performance: the terrain tiles no longer re-render on every game tick, only when the tiles or cursor change (#552).
 - CI: every journey run uploads videos, screenshots and an HTML report (#520).
 - Test: layout smoke journeys run at laptop and phone sizes, including portrait (#522).
