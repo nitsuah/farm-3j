@@ -1,5 +1,5 @@
 // Layout smoke test run at every device size (#522): the HUD fits, the basic
-// actions are reachable, and portrait says to rotate.
+// actions are reachable, in landscape and in portrait.
 import { test, expect } from './farm3j';
 import {
   gesture,
@@ -83,26 +83,34 @@ test(
 );
 
 test(
-  'phone player in portrait is told to rotate, then plays in landscape',
+  'phone player in portrait reads the HUD, selects, orders and turns sideways',
   { tag: ['@feature:layout', '@portrait'] },
   async ({ page }) => {
     const errors = trackDiagnostics(page);
-    await page.goto('/rtsfarm/play');
-    await page
-      .getByRole('button', { name: /New Game/ })
-      .first()
-      .tap();
-    await page.getByRole('button', { name: /Easy/ }).tap();
-    const prompt = page.getByRole('status').filter({ hasText: /rotate/i });
-    await expect(prompt).toBeInViewport();
-    await milestone(page, 'rotate-prompt');
+    await load(page, scenario());
+
+    const saveButton = page.getByRole('button', { name: 'Save game' });
+    await expect(saveButton).toBeInViewport({ ratio: 1 });
+    const tabs = page.getByRole('tablist', { name: 'HUD panels' });
+    await expect(tabs).toBeInViewport({ ratio: 1 });
+
+    const body = await unitAt(page, 5, 3);
+    await page.touchscreen.tap(body.x, body.y);
+    await expect(page.getByText('⚔️ Swordsman')).toBeVisible();
+    await page.getByRole('tab', { name: 'Commands' }).tap();
+    const hold = page.getByRole('button', { name: /Hold/ }).first();
+    await hold.scrollIntoViewIfNeeded();
+    await expect(hold).toBeInViewport({ ratio: 1 });
+
+    const goal = await tileAt(page, 5, 5);
+    await page.touchscreen.tap(goal.x, goal.y);
+    await play(page);
+    await expect.poll(async () => (await worker(page, 2)).y).toBe(5);
+    await milestone(page, 'portrait-play');
 
     const { width, height } = page.viewportSize()!;
     await page.setViewportSize({ width: height, height: width });
-    await expect(prompt).toBeHidden();
-    await expect(
-      page.getByRole('button', { name: 'Save game' })
-    ).toBeInViewport({ ratio: 1 });
+    await expect(saveButton).toBeInViewport({ ratio: 1 });
 
     expect(errors, 'page, console and request errors').toEqual([]);
   }

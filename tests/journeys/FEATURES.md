@@ -56,7 +56,7 @@ smoke test that the HUD fits and the basic actions are reachable.
 | -------------------------------------------- | ------------------ | ----- | ------------------------------------------------------------ |
 | `desktop-1440`, `laptop-1024`                | 1440×900, 1024×768 | mouse | HUD, select, order, every command reachable, pan, help panel |
 | `phone-landscape-844`, `phone-landscape-740` | 844×390, 740×360   | touch | the same, by tap and drag                                    |
-| `phone-portrait-390`, `phone-portrait-360`   | 390×844, 360×640   | touch | rotate prompt, then the HUD after turning to landscape       |
+| `phone-portrait-390`, `phone-portrait-360`   | 390×844, 360×640   | touch | HUD tabs, select, order, then turning to landscape           |
 
 Safe-area insets are not covered: desktop Chromium does not emulate a notch.
 

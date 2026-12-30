@@ -85,15 +85,19 @@ export function usePanZoom() {
     zoomRef.current = zoom;
   }, [zoom]);
 
-  // Touch: one finger drags the map, two fingers pinch to zoom, and a tap on
-  // anything that is not a [data-tap-select] target issues the right-click order.
+  // Touch: one finger drags the map, two fingers pinch to zoom, a tap on
+  // anything that is not a [data-tap-select] target issues the right-click order,
+  // and holding a finger still on open ground then dragging boxes units.
   useEffect(() => {
     const svgEl = svgRef.current;
     if (!svgEl) return;
     const DRAG_SLOP = 8; // px a finger may wander and still count as a tap
+    const HOLD_MS = 350; // held still this long, a finger starts a box
     let last: { x: number; y: number; dist: number } | null = null;
     let gestured = false;
     let longPressed = false; // the browser already sent its own contextmenu
+    let holdTimer = 0;
+    let boxing = false; // a held finger is drawing a selection box
 
     // A panned or zoomed-out map leaves black around it, which belongs to the
     // screen behind the map; a finger there drives the camera too.
@@ -115,6 +119,28 @@ export function usePanZoom() {
         dist: Math.hypot(b.clientX - a.clientX, b.clientY - a.clientY),
       };
     };
+    // The box reuses the mouse drag-select handlers on the map.
+    const mouse = (type: string, at: { x: number; y: number }) =>
+      svgEl.dispatchEvent(
+        new MouseEvent(type, {
+          bubbles: true,
+          clientX: at.x,
+          clientY: at.y,
+          button: 0,
+        })
+      );
+    const stopHold = () => window.clearTimeout(holdTimer);
+    const startHold = (e: TouchEvent) => {
+      const target = e.changedTouches[0]?.target ?? e.target;
+      if (!(target instanceof Element) || !svgEl.contains(target)) return;
+      if (svgEl.dataset.building || target.closest('[data-tap-select]')) return;
+      holdTimer = window.setTimeout(() => {
+        if (!last) return;
+        boxing = true;
+        navigator.vibrate?.(15);
+        mouse('mousedown', last);
+      }, HOLD_MS);
+    };
     // A change in finger count restarts tracking so the map does not jump.
     const onStart = (e: TouchEvent) => {
       const began = Array.from(e.changedTouches).filter(t =>
@@ -124,7 +150,14 @@ export function usePanZoom() {
       for (const t of began) mapIds.add(t.identifier);
       const active = mapTouches(e.touches);
       gestured = active.length > 1;
-      if (active.length === 1) longPressed = false;
+      stopHold();
+      // A second finger turns a box into a pinch; mouseout drops the box.
+      if (boxing) mouse('mouseout', read(active));
+      boxing = false;
+      if (active.length === 1) {
+        longPressed = false;
+        startHold(e);
+      }
       last = read(active);
     };
     const onMove = (e: TouchEvent) => {
@@ -137,8 +170,14 @@ export function usePanZoom() {
       const now = read(mapTouches(e.touches));
       const dx = now.x - last.x;
       const dy = now.y - last.y;
+      if (boxing) {
+        last = now;
+        mouse('mousemove', now);
+        return;
+      }
       if (!gestured && Math.hypot(dx, dy) < DRAG_SLOP) return;
       gestured = true;
+      stopHold();
       const prev = zoomRef.current;
       const next =
         last.dist > 0
@@ -155,7 +194,7 @@ export function usePanZoom() {
       const limit = GRID_SIZE * TILE_SIZE;
       setCamera(c => ({
         x: Math.max(-limit, Math.min(limit, c.x + dx + shift.x)),
-        y: Math.max(-200, Math.min(limit, c.y + dy + shift.y)),
+        y: Math.max(-limit, Math.min(limit, c.y + dy + shift.y)),
       }));
       last = now;
     };
@@ -169,6 +208,17 @@ export function usePanZoom() {
       for (const t of Array.from(e.changedTouches)) mapIds.delete(t.identifier);
       const active = mapTouches(e.touches);
       last = active.length > 0 ? read(active) : null;
+      stopHold();
+      if (boxing) {
+        boxing = false;
+        if (e.cancelable) e.preventDefault(); // neither a click nor an order
+        const t = e.changedTouches[0];
+        // A mouse can start build mode mid-box; that release must not build.
+        if (t && e.type === 'touchend' && !svgEl.dataset.building)
+          mouse('mouseup', { x: t.clientX, y: t.clientY });
+        else mouse('mouseout', { x: 0, y: 0 });
+        return;
+      }
       if (e.type !== 'touchend' || gestured || longPressed || last) return;
       orderAt(e);
     };
@@ -188,8 +238,18 @@ export function usePanZoom() {
         })
       );
     };
+    // The browser's long-press contextmenu keeps its right-click meaning on
+    // units and buildings; on open ground it would fight the selection box.
     const onContextMenu = (e: Event) => {
-      if (e.isTrusted && mapIds.size > 0) longPressed = true;
+      if (!e.isTrusted || mapIds.size === 0) return;
+      const onTarget =
+        e.target instanceof Element && e.target.closest('[data-tap-select]');
+      if (onTarget || svgEl.dataset.building) {
+        longPressed = true;
+        return;
+      }
+      e.preventDefault();
+      e.stopPropagation();
     };
 
     screen.addEventListener('touchstart', onStart, { passive: true });
@@ -198,6 +258,7 @@ export function usePanZoom() {
     screen.addEventListener('touchcancel', onEnd);
     svgEl.addEventListener('contextmenu', onContextMenu);
     return () => {
+      stopHold();
       screen.removeEventListener('touchstart', onStart);
       screen.removeEventListener('touchmove', onMove);
       screen.removeEventListener('touchend', onEnd);
@@ -350,11 +411,13 @@ export function usePanZoom() {
 
     window.addEventListener('mousemove', onMouseMove);
     window.addEventListener('touchstart', onTouch, { passive: true });
+    window.addEventListener('touchmove', onTouch, { passive: true });
     window.addEventListener('touchend', onTouch, { passive: true });
     return () => {
       cancelAnimationFrame(rafId);
       window.removeEventListener('mousemove', onMouseMove);
       window.removeEventListener('touchstart', onTouch);
+      window.removeEventListener('touchmove', onTouch);
       window.removeEventListener('touchend', onTouch);
     };
   }, []);

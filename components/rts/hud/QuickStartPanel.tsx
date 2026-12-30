@@ -158,7 +158,7 @@ export const QuickStartPanel: React.FC<QuickStartPanelProps> = ({
         aria-label="Quick start help"
         aria-haspopup="dialog"
         title="Quick start"
-        className="fixed top-14 right-14 z-[150] h-9 w-9 rounded-lg border border-violet-600 bg-indigo-950 text-lg font-bold text-violet-200"
+        className="fixed top-14 right-14 z-[150] h-9 w-9 rounded-lg border border-violet-600 bg-indigo-950 text-lg font-bold text-violet-200 portrait:top-24"
       >
         ?
       </button>

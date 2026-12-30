@@ -1,9 +1,22 @@
 // Touch-only play on a phone (#516): tap to select and order, drag to pan,
-// pinch to zoom, tap the minimap. The live map is asserted by behaviour only.
+// pinch to zoom, hold and drag to box units, tap the minimap. The live map is asserted by behaviour only.
 import type { Page } from '@playwright/test';
 
 import { test, expect, step, trackPageErrors } from './farm3j';
-import { gesture } from './scenario';
+import {
+  gesture,
+  load,
+  map,
+  milestone,
+  play,
+  scenario,
+  state,
+  tileAt,
+  trackDiagnostics,
+  unit,
+  unitAt,
+  worker,
+} from './scenario';
 
 test.use({ hasTouch: true, isMobile: true });
 
@@ -115,21 +128,90 @@ test(
   }
 );
 
-test(
-  'phone player in portrait is asked to rotate',
-  { tag: ['@feature:touch-controls'] },
-  async ({ page }) => {
-    await page.setViewportSize({ width: 360, height: 800 });
-    await step(
-      page,
-      'start a game and see the rotate prompt',
-      async () => {
-        await startGame(page);
-        await expect(
-          page.getByRole('status').filter({ hasText: /rotate/i })
-        ).toBeVisible();
-      },
-      { screenshot: false }
-    );
-  }
-);
+for (const [name, width, height] of [
+  ['portrait', 360, 800],
+  ['landscape', 844, 390],
+] as const) {
+  test(
+    `phone player in ${name} boxes units, pans, zooms, moves and gathers`,
+    { tag: ['@feature:touch-controls'] },
+    async ({ page }) => {
+      await page.setViewportSize({ width, height });
+      const errors = trackDiagnostics(page);
+      await load(
+        page,
+        scenario({
+          workers: [
+            unit(1, 'farmer', 3, 4),
+            unit(2, 'farmer', 4, 4),
+            unit(3, 'swordsman', 5, 3),
+          ],
+        })
+      );
+      await play(page);
+      const cdp = await page.context().newCDPSession(page);
+      const at = () => map(page).evaluate(svg => svg.style.transform);
+
+      // Hold a finger on open ground, then drag over all three units.
+      const units = await Promise.all([
+        unitAt(page, 3, 4),
+        unitAt(page, 4, 4),
+        unitAt(page, 5, 3),
+      ]);
+      const from = {
+        x: Math.min(...units.map(u => u.x)) - 20,
+        y: Math.min(...units.map(u => u.y)) - 25,
+      };
+      const to = {
+        x: Math.max(...units.map(u => u.x)) + 20,
+        y: Math.max(...units.map(u => u.y)) + 20,
+      };
+      const still = await at();
+      await gesture(cdp, [from], [to], 600);
+      expect(await at(), 'a held drag does not pan').toBe(still);
+      await milestone(page, `boxed-${name}`);
+
+      // One tap moves everything in the box.
+      const goal = await tileAt(page, 5, 6);
+      await page.touchscreen.tap(goal.x, goal.y);
+      await expect
+        .poll(async () =>
+          (await state(page)).workers.filter(w => w.y > 4.5).map(w => w.id)
+        )
+        .toEqual([1, 2, 3]);
+
+      // Tap one farmer, then the tree, to gather.
+      const farmer = await worker(page, 1);
+      const body = await unitAt(page, farmer.x, farmer.y);
+      await page.touchscreen.tap(body.x, body.y);
+      const tree = await tileAt(page, 6, 4);
+      await page.touchscreen.tap(tree.x, tree.y);
+      await expect
+        .poll(async () => (await worker(page, 1)).gathering?.type)
+        .toBe('tree');
+
+      // A drag without the hold still pans, and two fingers still zoom.
+      const mid = { x: width / 2, y: height * 0.35 };
+      const before = await at();
+      await gesture(cdp, [mid], [{ x: mid.x + 60, y: mid.y + 20 }]);
+      await expect.poll(at).not.toBe(before);
+      const scale = async () =>
+        Number(/scale\(([\d.]+)\)/.exec(await at())![1]);
+      const zoomed = await scale();
+      await gesture(
+        cdp,
+        [
+          { x: mid.x - 30, y: mid.y },
+          { x: mid.x + 30, y: mid.y },
+        ],
+        [
+          { x: mid.x - 60, y: mid.y },
+          { x: mid.x + 60, y: mid.y },
+        ]
+      );
+      await expect.poll(scale).toBeGreaterThan(zoomed);
+
+      expect(errors, 'page, console and request errors').toEqual([]);
+    }
+  );
+}

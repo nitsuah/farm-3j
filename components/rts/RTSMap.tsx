@@ -14,7 +14,6 @@ import { cameraForTile, readCameraView } from './game/camera';
 import { QuickStartPanel } from './hud/QuickStartPanel';
 import { useDayNight } from './hooks/useDayNight';
 import { useKeyboardControls } from './hooks/useKeyboardControls';
-import { usePortraitPause } from './hooks/usePortraitPause';
 import { useViewportMode } from './hooks/useViewportMode';
 import {
   getSoundMuted,
@@ -62,6 +61,9 @@ import type { RTSGameContext } from './hooks/context';
 export { BUILDING_REQUIRES } from './game/constants';
 
 import type { DifficultyConfig } from './RTSGameRoot';
+
+// Starting zoom on a portrait screen.
+const PORTRAIT_ZOOM = 1.4;
 
 const RTSMap: React.FC<{
   onNewGame?: () => void;
@@ -347,8 +349,14 @@ const RTSMap: React.FC<{
   // Start the view on the player's barn instead of the map corner.
   useEffect(() => {
     const view = readCameraView(svgRef.current);
-    if (view) setCamera(cameraForTile(BARN_POS.x, BARN_POS.y, view));
-  }, [setCamera, svgRef]);
+    if (!view) return;
+    // A portrait phone is narrow: start closer so units are big enough to tap.
+    if (window.innerHeight > window.innerWidth) {
+      view.zoom = PORTRAIT_ZOOM;
+      setZoom(PORTRAIT_ZOOM);
+    }
+    setCamera(cameraForTile(BARN_POS.x, BARN_POS.y, view));
+  }, [setCamera, setZoom, svgRef]);
 
   // Touch screens can tap the minimap to move the camera.
   const [coarsePointer, setCoarsePointer] = useState(false);
@@ -386,10 +394,6 @@ const RTSMap: React.FC<{
   const selectedWorkers = workers.filter(w => w.selected);
   const anySelected = selectedWorkers.length > 0;
   const minimapData = useMinimapData(gameState, minimapPings);
-
-  // Portrait is unsupported: RTSGameRoot shows a rotate prompt, and the sim is
-  // really paused (not just the HUD) until the device is back in landscape.
-  usePortraitPause(useViewportMode() === 'portrait', gameSpeed, setGameSpeed);
 
   return (
     <div

@@ -198,14 +198,23 @@ export async function play(page: Page) {
 
 type Point = { x: number; y: number };
 
-/** Move fingers from `from` to `to` through real browser touch events. */
-export async function gesture(cdp: CDPSession, from: Point[], to: Point[]) {
+/**
+ * Move fingers from `from` to `to` through real browser touch events, resting
+ * them for `holdMs` first.
+ */
+export async function gesture(
+  cdp: CDPSession,
+  from: Point[],
+  to: Point[],
+  holdMs = 0
+) {
   const send = (type: string, points: Point[]) =>
     cdp.send('Input.dispatchTouchEvent', {
       type: type as 'touchStart',
       touchPoints: points.map((p, id) => ({ ...p, id })),
     });
   await send('touchStart', from);
+  if (holdMs) await new Promise(done => setTimeout(done, holdMs));
   for (let i = 1; i <= 5; i++) {
     await send(
       'touchMove',
