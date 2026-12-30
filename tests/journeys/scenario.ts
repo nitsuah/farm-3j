@@ -4,11 +4,14 @@ import type { CDPSession, Page } from '@playwright/test';
 
 import {
   BARN_POS,
+  BUILDING_MAX_HP,
   GRID_SIZE,
   TILE_SIZE,
 } from '../../components/rts/game/constants';
 import { tileToSvg } from '../../components/rts/game/map';
 import type {
+  BuildingType,
+  PlacedBuilding,
   SaveData,
   SaveWorker,
   UnitType,
@@ -37,7 +40,11 @@ export function trackDiagnostics(page: Page): string[] {
     // Fonts are blocked on purpose.
     if (/fonts\.(googleapis|gstatic)/.test(r.url())) return;
     // A reload drops the favicon and any navigation still in flight.
-    const dropped = r.isNavigationRequest() || /\/icon\.svg\?/.test(r.url());
+    const dropped =
+      r.isNavigationRequest() ||
+      /\/icon\.svg\?/.test(r.url()) ||
+      // A cloud save still being sent; the local copy is already written.
+      (r.method() === 'POST' && /\/api\/saves$/.test(r.url()));
     if (dropped && /ERR_ABORTED/.test(reason)) return;
     problems.push(`request: ${r.url()} ${reason}`);
   });
@@ -108,6 +115,11 @@ export async function load(page: Page, save: SaveData) {
     ([key, value]) => localStorage.setItem(key!, value!),
     [KEY, JSON.stringify(save)]
   );
+  await resume(page);
+}
+
+/** Reload the page and Continue from what is in slot 1. */
+export async function resume(page: Page) {
   await page.reload();
   await page.getByRole('button', { name: /Continue(?! anyway)/ }).click();
   const quickStart = page.getByRole('button', { name: 'Got it' });
@@ -213,4 +225,15 @@ export async function gesture(
     );
   }
   await send('touchEnd', []);
+}
+
+/** A finished building on the map, ready to seed. */
+export function building(
+  id: number,
+  type: BuildingType,
+  x: number,
+  y: number
+): PlacedBuilding {
+  const maxHp = BUILDING_MAX_HP[type];
+  return { id, type, x, y, hp: maxHp, maxHp, constructing: false };
 }

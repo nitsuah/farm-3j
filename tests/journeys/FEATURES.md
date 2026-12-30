@@ -1,7 +1,7 @@
 # Journey feature inventory
 
-Core desktop actions and the journey that covers each (`@feature:<id>` tag in
-`gameplay.spec.ts`). Each journey seeds a save through `scenario.ts`, continues
+Player-facing features and the journey that covers each (`@feature:<id>` tag in
+`gameplay.spec.ts` and `progression.spec.ts`). Each journey seeds a save through `scenario.ts`, continues
 it, and asserts on the game's own saved state.
 
 | Player action                              | Covered by       |
@@ -18,14 +18,33 @@ it, and asserts on the game's own saved state.
 | Train a unit and pay for it                | `train`          |
 | Place a building, pay, have it built       | `construction`   |
 | Attack the enemy barn and take damage back | `combat`         |
+| Destroy the enemy barn and win             | `victory`        |
+| Meet an enemy wave                         | `waves`          |
+| Lose when the barn falls                   | `defeat`         |
+| Research an upgrade, kept across a reload  | `research`       |
+| Recruit the hero, once                     | `hero-recruit`   |
+| Fallen hero keeps reviving; buy them back  | `hero-revive`    |
+| Play by touch in portrait and landscape    | `touch.spec.ts`  |
 
-Not covered here:
+## Not covered by a journey
 
-- **Deselect by clicking open ground:** the game has no such action; the
-  journey deselects by selecting the barn.
-- **Minimap navigation:** the minimap has no desktop click action to drive.
-- **Unit death, waves, defeat, research, heroes:** not part of the
-  core-loop issue (#521); tracked under #519.
+Follow-up: #607. Vitest covers some of the underlying rules; the gap is the
+player-visible path.
+
+- **Entry:** delete or reset a save, restart after game over.
+- **Core loop:** formations, idle-worker button, repair.
+- **Economy and base:** farmhouse build and upgrades, population cap, upkeep,
+  invalid building placement.
+- **Construction and technology:** every building type, build prerequisites,
+  blacksmith, barracks and guard-tower upgrades, garrison and deploy.
+- **Military:** training each unit type, hero items and abilities, special enemy
+  types, bosses, unit death.
+- **Game systems:** day and night, audio controls, achievements, buffs, damage
+  log, quick-start content, cloud-save errors.
+- **Accessibility and resilience:** keyboard-only play, focus, reduced motion,
+  background tab, storage unavailable.
+- **No action to drive:** deselect by clicking open ground (the game has none),
+  and desktop clicks on the floating minimap (it takes taps only).
 
 ## Device projects
 
@@ -63,6 +82,9 @@ pnpm test:journeys gameplay.spec.ts     # one file
 pnpm test:journeys --grep @feature:move # one feature
 pnpm test:journeys --project phone-landscape-740 # one size
 ```
+
+To get CI's evidence, open the Journeys run in GitHub Actions and download the
+`journeys-report` artifact, or run `gh run download <run-id> -n journeys-report`.
 
 Run `pnpm exec playwright install chromium` once first. Visual baselines in
 `__screenshots__/` are made on CI's Linux image, so `rts.spec.ts` can differ on

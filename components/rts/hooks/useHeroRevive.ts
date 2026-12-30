@@ -2,7 +2,7 @@
 import { useEffect } from 'react';
 
 import { BARN_POS, HERO_MAX_HP } from '../game/constants';
-import { makeUnit } from '../game/units';
+import { heroReviveDelayMs, makeUnit } from '../game/units';
 import type { useFloatingText } from './useFloatingText';
 import type { RTSGameStateReturn } from './useRTSGameState';
 
@@ -73,7 +73,7 @@ export function useHeroRevive(
     const hero = workers.find(w => w.unitType === 'hero');
     if (!hero || hero.hp > 0) return;
     heroXpRef.current = { xp: hero.xp, level: hero.level };
-    const reviveDelay = Math.min(60000, 20000 + waveRef.current * 2000);
+    const reviveDelay = heroReviveDelayMs(waveRef.current);
     setHeroReviveAt(Date.now() + reviveDelay);
     setWorkers(ws => ws.filter(w => w.unitType !== 'hero'));
     addFloatingText(hero.x, hero.y, '🦸 Barnabas Fallen!', '#f97316');

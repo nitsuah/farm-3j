@@ -387,6 +387,9 @@ export interface SaveData {
   guardTowerResearched?: boolean;
   barracksTech?: { veteranTraining: boolean; warDrums: boolean };
   blacksmithUpgrades?: { steelEdge: number; ironHide: number };
+  heroRecruited?: boolean;
+  /** A fallen hero's progress, kept until they return. */
+  heroXp?: { xp: number; level: number } | null;
   savedAt?: number;
   difficultyId?: string;
   slotName?: string;
