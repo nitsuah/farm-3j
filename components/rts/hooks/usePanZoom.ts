@@ -213,7 +213,8 @@ export function usePanZoom() {
         boxing = false;
         if (e.cancelable) e.preventDefault(); // neither a click nor an order
         const t = e.changedTouches[0];
-        if (t && e.type === 'touchend')
+        // A mouse can start build mode mid-box; that release must not build.
+        if (t && e.type === 'touchend' && !svgEl.dataset.building)
           mouse('mouseup', { x: t.clientX, y: t.clientY });
         else mouse('mouseout', { x: 0, y: 0 });
         return;

@@ -63,7 +63,7 @@ export const DamageLogPanel: React.FC<DamageLogPanelProps> = ({
       </button>
       {damageLogOpen && (
         <div
-          className="portrait:bottom-[41dvh]!"
+          className="portrait:bottom-[41dvh]! portrait:z-40!"
           style={{
             position: 'fixed',
             bottom: 210,

@@ -195,7 +195,9 @@ for (const [name, width, height] of [
       const before = await at();
       await gesture(cdp, [mid], [{ x: mid.x + 60, y: mid.y + 20 }]);
       await expect.poll(at).not.toBe(before);
-      const panned = await at();
+      const scale = async () =>
+        Number(/scale\(([\d.]+)\)/.exec(await at())![1]);
+      const zoomed = await scale();
       await gesture(
         cdp,
         [
@@ -207,7 +209,7 @@ for (const [name, width, height] of [
           { x: mid.x + 60, y: mid.y },
         ]
       );
-      await expect.poll(at).not.toBe(panned);
+      await expect.poll(scale).toBeGreaterThan(zoomed);
 
       expect(errors, 'page, console and request errors').toEqual([]);
     }

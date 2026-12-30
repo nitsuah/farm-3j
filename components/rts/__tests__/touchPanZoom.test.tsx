@@ -280,6 +280,14 @@ describe('hold to box select', () => {
     expect(view()).toEqual({ x: 0, y: 0, zoom: 1 });
   });
 
+  it('does not release a box into build mode', () => {
+    const { touch, seen } = held();
+    touch('touchmove', [90, 70]);
+    document.querySelector('svg')!.dataset.building = 'true';
+    touch('touchend');
+    expect(seen).toEqual(['mousedown', 'mousemove', 'mouseout']);
+  });
+
   it('drops the box when a second finger starts a pinch', () => {
     const { touch, view, seen } = held();
     touch('touchstart', [10, 10], [110, 10]);
