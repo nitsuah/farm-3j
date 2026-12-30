@@ -2171,7 +2171,7 @@ garrisonedRef ref []
 towerGarrison = {}
 setTowerGarrison fn/1
 towerGarrisonRef ref {}
-heroRecruited = false
+heroRecruited = true
 setHeroRecruited fn/1
 heroReviveAt = null
 setHeroReviveAt fn/1

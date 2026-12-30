@@ -57,3 +57,7 @@ export function makeUnit(
     level: 0,
   };
 }
+
+/** Time until a fallen hero returns: longer in later waves, at most a minute. */
+export const heroReviveDelayMs = (wave: number) =>
+  Math.min(60000, 20000 + wave * 2000);
