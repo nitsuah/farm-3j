@@ -1,9 +1,9 @@
 import { useState, useEffect, useRef } from 'react';
 
-import type { Resources } from '../../game/types';
+import type { Resources, SaveData } from '../../game/types';
 
 // Upkeep derived from population, and the training queue.
-export function useEconomyState(resources: Resources) {
+export function useEconomyState(resources: Resources, save: SaveData | null) {
   // ---- Upkeep ----
   const upkeepPct =
     resources.foodCap > 0 ? resources.food / resources.foodCap : 0;
@@ -16,9 +16,10 @@ export function useEconomyState(resources: Resources) {
   // ---- Training queue ----
   const [trainingQueue, setTrainingQueue] = useState<
     { type: 'swordsman' | 'cavalry' }[]
-  >([]);
+  >(() => save?.trainingQueue ?? []);
   const [trainingProgress, setTrainingProgress] = useState(0);
-  const trainingQueueRef = useRef<{ type: 'swordsman' | 'cavalry' }[]>([]);
+  const trainingQueueRef =
+    useRef<{ type: 'swordsman' | 'cavalry' }[]>(trainingQueue);
   const trainingElapsedRef = useRef(0);
   useEffect(() => {
     trainingQueueRef.current = trainingQueue;

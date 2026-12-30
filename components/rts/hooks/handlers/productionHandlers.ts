@@ -70,7 +70,7 @@ export function createProductionHandlers(
     { gold: 100, lumber: 100 },
     { gold: 200, lumber: 200 },
   ];
-  const maxFarmhouseLevel = farmhouseUpgradeCosts.length - 1;
+  const maxFarmhouseLevel = farmhouseUpgradeCosts.length;
 
   const handleFarmhouseAction = (action: FarmhouseAction) => {
     if (action === 'build' || action === 'upgrade') {

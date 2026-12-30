@@ -393,6 +393,8 @@ export interface SaveData {
   /** Units inside the barn and in each watchtower (by building id). */
   garrisoned?: SaveWorker[];
   towerGarrison?: Record<number, SaveWorker[]>;
+  /** Units paid for and still in training. */
+  trainingQueue?: { type: 'swordsman' | 'cavalry' }[];
   savedAt?: number;
   difficultyId?: string;
   slotName?: string;

@@ -29,18 +29,20 @@ it, and asserts on the game's own saved state.
 | Play on while the cloud save is failing    | `cloud-save-*`   |
 | Play with browser storage blocked          | `storage-*`      |
 | Start, save and continue by keyboard       | `keyboard`       |
+| Keep units in training across a reload     | `training-queue` |
+| Upgrade the barn to its last level         | `barn-upgrade`   |
+| Shelter a unit in the barn and deploy it   | `garrison`       |
+| Start over after a match ends              | `play-again`     |
 
 ## Not covered by a journey
 
-Follow-up: #607. Vitest covers some of the underlying rules; the gap is the
-player-visible path.
+These have no journey on purpose: each repeats a path covered above with other
+numbers, or is display and sound that Vitest covers.
 
-- **Entry:** restart after game over.
 - **Core loop:** formations, idle-worker button, repair.
-- **Economy and base:** farmhouse build and upgrades, population cap, upkeep,
-  invalid building placement.
+- **Economy and base:** population cap, upkeep, invalid building placement.
 - **Construction and technology:** every building type, build prerequisites,
-  blacksmith, barracks and guard-tower upgrades, garrison and deploy.
+  blacksmith, barracks and guard-tower upgrades, watchtower garrison.
 - **Military:** training each unit type, hero items and abilities, special enemy
   types, bosses, unit death.
 - **Game systems:** day and night, audio controls, achievements, buffs, damage
