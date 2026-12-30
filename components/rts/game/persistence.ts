@@ -174,7 +174,9 @@ export async function loadSave(slot: SaveSlot): Promise<SaveData | null> {
     const r = await fetch(`/api/saves?deviceId=${getDeviceId()}&slot=${slot}`);
     if (r.ok) {
       const d = (await r.json()) as SaveData | null;
-      if (d && isValidSave(d)) {
+      // Offline play leaves this device ahead of the cloud.
+      const local = d && loadSaveSync(slot);
+      if (d && isValidSave(d) && (d.savedAt ?? 0) >= (local?.savedAt ?? 0)) {
         // Mirror to localStorage so the game can access it synchronously
         try {
           localStorage.setItem(SLOT_KEYS[slot], JSON.stringify(d));
@@ -261,6 +263,7 @@ export function clearSave(slot: SaveSlot): void {
   try {
     void fetch(`/api/saves?deviceId=${getDeviceId()}&slot=${slot}`, {
       method: 'DELETE',
+      keepalive: true, // still sent if the player leaves the page
     });
   } catch {
     /* ignore */

@@ -46,7 +46,7 @@ export function trackDiagnostics(page: Page): string[] {
       // A cloud save still being sent; the local copy is already written.
       (r.method() === 'POST' && /\/api\/saves$/.test(r.url()));
     if (dropped && /ERR_ABORTED/.test(reason)) return;
-    problems.push(`request: ${r.url()} ${reason}`);
+    problems.push(`request: ${r.method()} ${r.url()} ${reason}`);
   });
   return problems;
 }

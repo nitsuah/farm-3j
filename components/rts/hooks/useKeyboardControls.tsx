@@ -123,6 +123,7 @@ export function useKeyboardControls(
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') {
+        (document.activeElement as HTMLElement | null)?.blur();
         setBuildMode(null);
         setGhostTile(null);
         setPatrolMode(false);
@@ -272,7 +273,14 @@ export function useKeyboardControls(
           )
         );
       }
-      if (e.key === 'Tab') {
+      // Only from the map: Shift+Tab enters the HUD at its first button, then
+      // Tab walks the buttons.
+      if (e.key === 'Tab' && e.shiftKey && e.target === document.body) {
+        e.preventDefault();
+        document.querySelector<HTMLElement>('button:not(:disabled)')?.focus();
+        return;
+      }
+      if (e.key === 'Tab' && !e.shiftKey && e.target === document.body) {
         e.preventDefault();
         setWorkers(ws => {
           const idleWorkers = ws.filter(
