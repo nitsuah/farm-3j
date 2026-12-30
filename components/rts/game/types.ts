@@ -390,6 +390,9 @@ export interface SaveData {
   heroRecruited?: boolean;
   /** A fallen hero's progress, kept until they return. */
   heroXp?: { xp: number; level: number } | null;
+  /** Units inside the barn and in each watchtower (by building id). */
+  garrisoned?: SaveWorker[];
+  towerGarrison?: Record<number, SaveWorker[]>;
   savedAt?: number;
   difficultyId?: string;
   slotName?: string;
