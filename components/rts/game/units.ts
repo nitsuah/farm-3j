@@ -1,6 +1,6 @@
 // Unit factory shared by initial spawn, training, and save restore.
 
-import type { WorkerState } from './types';
+import type { SaveWorker, WorkerState } from './types';
 import {
   CATAPULT_MAX_HP,
   CAVALRY_MAX_HP,
@@ -70,4 +70,37 @@ export function nextUnitId(
 ): number {
   const all = [...field, ...barn, ...Object.values(towers).flat()];
   return Math.max(0, ...all.map(u => u.id)) + 1;
+}
+
+// What a save keeps of a unit, and the unit it loads back as.
+export function toSaveWorker(w: WorkerState): SaveWorker {
+  return {
+    id: w.id,
+    x: Math.round(w.x),
+    y: Math.round(w.y),
+    hp: w.hp,
+    maxHp: w.maxHp,
+    unitType: w.unitType,
+    group: w.group,
+    xp: w.xp,
+    level: w.level,
+    gathering: w.gathering,
+    state: w.state,
+  };
+}
+
+export function fromSaveWorker(w: SaveWorker): WorkerState {
+  return {
+    ...makeUnit(w.id, w.x, w.y, w.unitType),
+    hp: w.hp,
+    maxHp: w.maxHp,
+    group: w.group,
+    xp: w.xp ?? 0,
+    level: w.level ?? 0,
+    gathering: w.gathering ?? null,
+    state:
+      w.state === 'gathering' || w.state === 'moving' || w.state === 'returning'
+        ? (w.state as WorkerState['state'])
+        : 'idle',
+  };
 }

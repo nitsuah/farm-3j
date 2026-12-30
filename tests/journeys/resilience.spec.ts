@@ -119,10 +119,24 @@ test(
     await expect(hud(page, 'Save game')).toBeVisible();
     // Tab is the idle-worker key on the map; Shift+Tab goes into the HUD.
     await page.keyboard.press('Shift+Tab');
-    await press('Save game');
+    // Space presses the focused button.
+    const save = hud(page, 'Save game');
+    for (let i = 0; i < 80; i++) {
+      if (await save.evaluate(el => el === document.activeElement)) break;
+      await page.keyboard.press('Tab');
+    }
+    await expect(save).toBeFocused();
+    await page.keyboard.press('Space');
+    await expect.poll(() => saved(page)).toBeTruthy();
+    // Escape goes back to the map, where Tab stays put.
+    const onMap = () => page.evaluate(() => document.activeElement?.tagName);
     await page.keyboard.press('Escape');
+    expect(await onMap()).toBe('BODY');
     await page.keyboard.press('Tab');
-    await expect(hud(page, 'Save game')).not.toBeFocused();
+    expect(await onMap()).toBe('BODY');
+    // A clicked button lets go of focus, so Tab is still the map's key.
+    await save.click();
+    expect(await onMap()).toBe('BODY');
     const first = JSON.parse((await saved(page))!);
     expect(first.difficultyId).toBe('easy');
     await page.reload();

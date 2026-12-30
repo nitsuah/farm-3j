@@ -129,11 +129,13 @@ export function useKeyboardControls(
         setPatrolMode(false);
         setAttackMoveMode(false);
       }
+      // A button only keeps focus if the keyboard put it there, and then Space
+      // presses it.
       if (
         e.key === ' ' &&
         !e.ctrlKey &&
         !e.metaKey &&
-        (e.target as HTMLElement).tagName !== 'INPUT'
+        !['INPUT', 'BUTTON'].includes((e.target as HTMLElement).tagName)
       ) {
         e.preventDefault();
         if (!gameOverRef.current) setGameSpeed(s => (s === 0 ? 1 : 0));
@@ -157,8 +159,18 @@ export function useKeyboardControls(
         }
       }
     };
+    // A clicked button would keep focus and take Space and Tab from the map.
+    // detail is 0 for a click made by the keyboard.
+    const releaseFocus = (e: MouseEvent) => {
+      if (e.detail > 0 && e.target instanceof Element)
+        e.target.closest('button')?.blur();
+    };
     window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
+    window.addEventListener('click', releaseFocus, true);
+    return () => {
+      window.removeEventListener('keydown', onKey);
+      window.removeEventListener('click', releaseFocus, true);
+    };
   }, [
     setBuildMode,
     setGhostTile,

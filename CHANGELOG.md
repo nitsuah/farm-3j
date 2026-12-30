@@ -21,6 +21,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fix: an older cloud save no longer overwrites newer progress on this device (#607).
 - Fix: the in-game buttons can be reached from the keyboard with Shift+Tab; Tab still cycles idle workers on the map (#607).
 - Test: journeys cover deleting a save, blocked storage, cloud errors and keyboard play (#607).
+- Fix: units garrisoned in the barn or a watchtower are now saved and come back on reload.
 - Fix: a recruited hero is remembered after a reload, so you cannot recruit a second one and a fallen hero still returns (#519).
 - Refactor: elite, siege, caster and sapper bodies now live in `components/rts/map/units/`. Nothing looks different (#551).
 - Refactor: every player unit, grunt and lurker body now lives in `components/rts/map/units/`; the two map layers keep the rings, bars and click handlers. Nothing looks different (#503, #596).

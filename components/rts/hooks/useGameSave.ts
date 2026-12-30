@@ -2,6 +2,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 
 import { writeSave, type SaveSlot } from '../game/persistence';
+import { toSaveWorker } from '../game/units';
 import type { DifficultyConfig } from '../RTSGameRoot';
 import type { RTSGameStateReturn } from './useRTSGameState';
 
@@ -22,6 +23,8 @@ export function useGameSave(
     blacksmithUpgrades,
     heroRecruited,
     heroXpRef,
+    garrisonedRef,
+    towerGarrisonRef,
     gameOver,
     workersRef,
     treesRef,
@@ -39,23 +42,25 @@ export function useGameSave(
   const [saveStatus, setSaveStatus] = useState<'idle' | 'saved'>('idle');
 
   const doSave = useCallback(() => {
+    // Refs: the heal tick replaces these, which would keep resetting the timer.
+    const garrisoned = garrisonedRef.current;
+    const towerGarrison = towerGarrisonRef.current;
     writeSave(
       {
         version: 1,
         resources,
-        workers: workersRef.current.map(w => ({
-          id: w.id,
-          x: Math.round(w.x),
-          y: Math.round(w.y),
-          hp: w.hp,
-          maxHp: w.maxHp,
-          unitType: w.unitType,
-          group: w.group,
-          xp: w.xp,
-          level: w.level,
-          gathering: w.gathering,
-          state: w.state,
-        })),
+        workers: workersRef.current.map(toSaveWorker),
+        ...(garrisoned.length && {
+          garrisoned: garrisoned.map(toSaveWorker),
+        }),
+        ...(Object.keys(towerGarrison).length && {
+          towerGarrison: Object.fromEntries(
+            Object.entries(towerGarrison).map(([id, units]) => [
+              id,
+              units.map(toSaveWorker),
+            ])
+          ),
+        }),
         trees: treesRef.current,
         goldMines: goldMinesRef.current,
         stoneNodes: stoneNodesRef.current,

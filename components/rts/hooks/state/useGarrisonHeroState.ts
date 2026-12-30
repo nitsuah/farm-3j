@@ -1,14 +1,28 @@
 import { useState, useEffect, useRef } from 'react';
 
-import { heroReviveDelayMs } from '../../game/units';
+import { fromSaveWorker, heroReviveDelayMs } from '../../game/units';
 import type { SaveData } from '../../game/types';
 import type { WorkerState } from '../../RTSUI';
 import { useSecondCountdown } from './useSecondCountdown';
 
 // Barn and tower garrisons, the hero and hero abilities.
+// Tower garrisons from a save, without towers that are no longer there.
+function savedTowerGarrison(save: SaveData | null) {
+  const towers = new Set(
+    save?.placedBuildings?.filter(b => b.type === 'watchtower').map(b => b.id)
+  );
+  return Object.fromEntries(
+    Object.entries(save?.towerGarrison ?? {})
+      .filter(([id]) => towers.has(Number(id)))
+      .map(([id, units]) => [Number(id), units.map(fromSaveWorker)])
+  ) as Record<number, WorkerState[]>;
+}
+
 export function useGarrisonHeroState(INITIAL_SAVE: SaveData | null = null) {
   // ---- Garrison ----
-  const [garrisoned, setGarrisoned] = useState<WorkerState[]>([]);
+  const [garrisoned, setGarrisoned] = useState<WorkerState[]>(
+    () => INITIAL_SAVE?.garrisoned?.map(fromSaveWorker) ?? []
+  );
   const garrisonedRef = useRef(garrisoned);
   useEffect(() => {
     garrisonedRef.current = garrisoned;
@@ -17,7 +31,7 @@ export function useGarrisonHeroState(INITIAL_SAVE: SaveData | null = null) {
   // Tower garrison: maps tower building id → garrisoned units (max 3)
   const [towerGarrison, setTowerGarrison] = useState<
     Record<number, WorkerState[]>
-  >({});
+  >(() => savedTowerGarrison(INITIAL_SAVE));
   const towerGarrisonRef = useRef(towerGarrison);
   useEffect(() => {
     towerGarrisonRef.current = towerGarrison;
@@ -25,7 +39,11 @@ export function useGarrisonHeroState(INITIAL_SAVE: SaveData | null = null) {
 
   // ---- Hero state ----
   // Saves from before the flag was written still have the hero on the field.
-  const hasHero = !!INITIAL_SAVE?.workers.some(w => w.unitType === 'hero');
+  const hasHero = [
+    ...(INITIAL_SAVE?.workers ?? []),
+    ...garrisoned,
+    ...Object.values(towerGarrison).flat(),
+  ].some(w => w.unitType === 'hero');
   const [heroRecruited, setHeroRecruited] = useState(
     INITIAL_SAVE?.heroRecruited ?? hasHero
   );

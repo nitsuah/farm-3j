@@ -2,28 +2,19 @@ import { useState, useEffect, useRef } from 'react';
 
 import type { WorkerState } from '../../RTSUI';
 import type { SaveData } from '../../game/types';
-import { makeUnit } from '../../game/units';
+import { makeUnit, fromSaveWorker } from '../../game/units';
 
 // Player units and their per-second ability cooldowns.
 export function useUnitState(INITIAL_SAVE: SaveData | null) {
   // ---- Workers ----
   const [workers, setWorkers] = useState<WorkerState[]>(() => {
-    if (INITIAL_SAVE?.workers?.length) {
-      return INITIAL_SAVE.workers.map(w => ({
-        ...makeUnit(w.id, w.x, w.y, w.unitType),
-        hp: w.hp,
-        maxHp: w.maxHp,
-        group: w.group,
-        xp: w.xp ?? 0,
-        level: w.level ?? 0,
-        gathering: w.gathering ?? null,
-        state:
-          w.state === 'gathering' ||
-          w.state === 'moving' ||
-          w.state === 'returning'
-            ? (w.state as WorkerState['state'])
-            : 'idle',
-      }));
+    // A save with everyone garrisoned has no units on the field.
+    if (
+      INITIAL_SAVE?.workers?.length ||
+      INITIAL_SAVE?.garrisoned?.length ||
+      Object.keys(INITIAL_SAVE?.towerGarrison ?? {}).length
+    ) {
+      return INITIAL_SAVE!.workers.map(fromSaveWorker);
     }
     const goldMine = { x: 4, y: 5 };
     const tree0 = { x: 4, y: 2 };
