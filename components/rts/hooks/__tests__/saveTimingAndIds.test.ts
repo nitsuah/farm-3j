@@ -28,6 +28,7 @@ describe('autosave', () => {
       workersRef: ref([]),
       garrisonedRef: ref([]),
       towerGarrisonRef: ref({}),
+      trainingQueueRef: ref([]),
       placedBuildingsRef: ref([]),
       treesRef: ref([]),
       goldMinesRef: ref([]),

@@ -8,10 +8,12 @@ import {
   building,
   load,
   milestone,
+  orderTo,
   play,
   resume,
   scenario,
   selectBarn,
+  selectUnit,
   state,
   trackDiagnostics,
   unit,
@@ -143,5 +145,88 @@ test(
     const after = await state(page);
     expect(after.workers.filter(w => w.unitType === 'hero')).toHaveLength(1);
     expect(after.resources.gold).toBeLessThan(save.resources.gold);
+  }
+);
+
+test(
+  'a unit still in training survives a reload',
+  tag('training-queue'),
+  async ({ page }) => {
+    const save = scenario({
+      placedBuildings: [building(1, 'barracks', 14, 14)],
+      buildingNextId: 2,
+    });
+    await load(page, save);
+    await barnTab(page, /Train/);
+    await page.getByRole('button', { name: /Swordsman/ }).click();
+    const queued = await state(page);
+    expect(queued.trainingQueue).toEqual([{ type: 'swordsman' }]);
+
+    await resume(page);
+    await expect
+      .poll(async () => (await state(page)).workers.length, { timeout: 20_000 })
+      .toBe(save.workers.length + 1);
+    const done = await state(page);
+    expect(done.trainingQueue).toBeUndefined();
+    expect(done.resources).toEqual(queued.resources);
+  }
+);
+
+test(
+  'player upgrades the barn to its last level',
+  tag('barn-upgrade'),
+  async ({ page }) => {
+    await load(page, scenario({ farmhouse: { built: true, level: 2 } }));
+    await barnTab(page, /Base/);
+    const upgrade = page.getByRole('button', { name: /Upgrade Barn/ });
+    await upgrade.click();
+    await expect(upgrade).toHaveCount(0);
+    await resume(page);
+    expect((await state(page)).farmhouse.level).toBe(3);
+  }
+);
+
+test(
+  'player shelters a unit in the barn and deploys it after a reload',
+  tag('garrison'),
+  async ({ page }) => {
+    const save = scenario();
+    await load(page, save);
+    await selectUnit(page, save.workers[0]!);
+    await page.getByRole('button', { name: /Garrison \(/ }).click();
+    expect((await state(page)).workers.map(w => w.id)).toEqual([2]);
+
+    await resume(page);
+    await selectBarn(page);
+    await page.getByRole('button', { name: '🚪 Deploy', exact: true }).click();
+    expect((await state(page)).workers.map(w => w.id).sort()).toEqual([1, 2]);
+  }
+);
+
+test(
+  'player starts over after a match ends',
+  tag('play-again'),
+  async ({ page }) => {
+    await load(
+      page,
+      scenario({ workers: [unit(1, 'swordsman', 21, 21)], enemyBarnHp: 1 })
+    );
+    await page.keyboard.press('Tab');
+    await orderTo(page, 22, 22);
+    await play(page);
+    await page.getByRole('button', { name: 'Play Again' }).click();
+    await expect(page.getByText('Empty slot')).toHaveCount(3);
+
+    await page
+      .getByRole('button', { name: /New Game/ })
+      .first()
+      .click();
+    await page.getByRole('button', { name: /Easy/ }).click();
+    // Deleting the old save holds off writes for half a second.
+    await expect.poll(() => state(page)).not.toBeNull();
+    const fresh = await state(page);
+    expect(fresh.killCount).toBe(0);
+    expect(fresh.wave).toBe(0);
+    expect(fresh.enemyBarnHp).toBeGreaterThan(1);
   }
 );

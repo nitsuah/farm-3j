@@ -25,6 +25,7 @@ export function useGameSave(
     heroXpRef,
     garrisonedRef,
     towerGarrisonRef,
+    trainingQueueRef,
     gameOver,
     workersRef,
     treesRef,
@@ -45,6 +46,7 @@ export function useGameSave(
     // Refs: the heal tick replaces these, which would keep resetting the timer.
     const garrisoned = garrisonedRef.current;
     const towerGarrison = towerGarrisonRef.current;
+    const trainingQueue = trainingQueueRef.current;
     writeSave(
       {
         version: 1,
@@ -61,6 +63,7 @@ export function useGameSave(
             ])
           ),
         }),
+        ...(trainingQueue.length && { trainingQueue }),
         trees: treesRef.current,
         goldMines: goldMinesRef.current,
         stoneNodes: stoneNodesRef.current,

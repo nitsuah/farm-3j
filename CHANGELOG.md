@@ -16,6 +16,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Fix: placing a building or setting a rally point now lands on the clicked tile, not the one beside it.
 - Test: desktop journeys cover the core gameplay loop (#521).
 - Test: journeys cover enemy waves, defeat, research and the hero (#519).
+- Fix: swordsmen and cavalry still in training are saved, so a reload no longer loses them and what they cost (#607).
+- Fix: the barn can be upgraded to level 3; the button did nothing at level 2 (#607).
+- Test: journeys cover the training queue, barn upgrades, the barn garrison and Play Again (#607).
 - Fix: a unit trained or revived while others are garrisoned no longer reuses one of their ids.
 - Fix: autosave runs every 30 s even while resources keep changing.
 - Fix: an older cloud save no longer overwrites newer progress on this device (#607).

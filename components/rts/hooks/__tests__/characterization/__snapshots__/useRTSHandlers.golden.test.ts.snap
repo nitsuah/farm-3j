@@ -272,7 +272,7 @@ exports[`useRTSHandlers golden master > closures after re-rendering earthquakeCo
 
 exports[`useRTSHandlers golden master > closures after re-rendering enemyBarnHp from poor 1`] = `"rich 1691753fa24f dragging 060f72b1627e"`;
 
-exports[`useRTSHandlers golden master > closures after re-rendering farmhouse from cooldowns 1`] = `"rich e8fadbff2046 dragging 3d9225188f3f"`;
+exports[`useRTSHandlers golden master > closures after re-rendering farmhouse from cooldowns 1`] = `"rich e6f2d3f471c1 dragging d369a16b57c2"`;
 
 exports[`useRTSHandlers golden master > closures after re-rendering farmhouse from poor 1`] = `"rich e6892e78b829 dragging 230f02f4887a"`;
 
@@ -714,8 +714,8 @@ drop item 1 5545759cb844
 drop item 2 5545759cb844
 drop item 9 5545759cb844
 use potion 5545759cb844
-farmhouse build 5545759cb844
-farmhouse upgrade 5545759cb844
+farmhouse build 63a9cba4c5c4
+farmhouse upgrade 63a9cba4c5c4
 farmhouse train dadc0f2a954d
 farmhouse recruitHero 5545759cb844
 farmhouse trainSwordsman 5545759cb844

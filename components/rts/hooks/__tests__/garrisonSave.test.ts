@@ -36,6 +36,7 @@ function reload(
         playerBarnHpRef: ref(100),
         garrisonedRef: ref(garrisoned),
         towerGarrisonRef: ref(towerGarrison),
+        trainingQueueRef: ref([]),
         heroRecruited: !!garrisons.heroRecruited,
       } as unknown as RTSGameStateReturn,
       undefined,
