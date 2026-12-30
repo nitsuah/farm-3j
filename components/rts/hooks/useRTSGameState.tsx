@@ -31,7 +31,7 @@ export function useRTSGameState(
   const enemies = useEnemyState(INITIAL_SAVE);
   const loot = useLootState();
   const match = useMatchState(INITIAL_SAVE);
-  const garrisonHero = useGarrisonHeroState();
+  const garrisonHero = useGarrisonHeroState(INITIAL_SAVE);
   const progression = useProgressionState(INITIAL_SAVE);
   const economy = useEconomyState(stockpile.resources);
   const runtime = useRuntimeRefs();

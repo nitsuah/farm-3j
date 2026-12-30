@@ -1,10 +1,12 @@
 import { useState, useEffect, useRef } from 'react';
 
+import { heroReviveDelayMs } from '../../game/units';
+import type { SaveData } from '../../game/types';
 import type { WorkerState } from '../../RTSUI';
 import { useSecondCountdown } from './useSecondCountdown';
 
 // Barn and tower garrisons, the hero and hero abilities.
-export function useGarrisonHeroState() {
+export function useGarrisonHeroState(INITIAL_SAVE: SaveData | null = null) {
   // ---- Garrison ----
   const [garrisoned, setGarrisoned] = useState<WorkerState[]>([]);
   const garrisonedRef = useRef(garrisoned);
@@ -22,10 +24,21 @@ export function useGarrisonHeroState() {
   }, [towerGarrison]);
 
   // ---- Hero state ----
-  const [heroRecruited, setHeroRecruited] = useState(false);
-  const [heroReviveAt, setHeroReviveAt] = useState<number | null>(null);
+  // Saves from before the flag was written still have the hero on the field.
+  const hasHero = !!INITIAL_SAVE?.workers.some(w => w.unitType === 'hero');
+  const [heroRecruited, setHeroRecruited] = useState(
+    INITIAL_SAVE?.heroRecruited ?? hasHero
+  );
+  // Saved while the hero was down: start the revival countdown again.
+  const [heroReviveAt, setHeroReviveAt] = useState<number | null>(() =>
+    INITIAL_SAVE?.heroRecruited && !hasHero
+      ? Date.now() + heroReviveDelayMs(INITIAL_SAVE.wave)
+      : null
+  );
   const [heroReviveCountdown, setHeroReviveCountdown] = useState(0);
-  const heroXpRef = useRef<{ xp: number; level: number } | null>(null);
+  const heroXpRef = useRef<{ xp: number; level: number } | null>(
+    INITIAL_SAVE?.heroXp ?? null
+  );
   const [heroAbilityCooldown, setHeroAbilityCooldown] = useState(0);
   useSecondCountdown(heroAbilityCooldown > 0, setHeroAbilityCooldown);
   const [heroShoutCooldown, setHeroShoutCooldown] = useState(0);

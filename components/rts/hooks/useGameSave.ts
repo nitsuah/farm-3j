@@ -20,6 +20,8 @@ export function useGameSave(
     guardTowerResearched,
     barracksTech,
     blacksmithUpgrades,
+    heroRecruited,
+    heroXpRef,
     gameOver,
     workersRef,
     treesRef,
@@ -73,6 +75,8 @@ export function useGameSave(
         guardTowerResearched,
         barracksTech,
         blacksmithUpgrades,
+        heroRecruited,
+        heroXp: heroXpRef.current,
         savedAt: Date.now(),
         difficultyId: difficulty?.id,
       },
@@ -93,6 +97,7 @@ export function useGameSave(
     guardTowerResearched,
     barracksTech,
     blacksmithUpgrades,
+    heroRecruited,
   ]);
 
   // Auto-save every 30 seconds
