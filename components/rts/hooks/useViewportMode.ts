@@ -7,7 +7,7 @@ export const DESKTOP_MIN_WIDTH = 1024;
 
 /**
  * Single source of truth for the responsive play layout.
- * - portrait: taller than wide (the play screen asks the player to rotate)
+ * - portrait: taller than wide (tabbed HUD under the map)
  * - narrow-landscape: landscape below DESKTOP_MIN_WIDTH (compact HUD)
  * - desktop: everything else
  */

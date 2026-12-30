@@ -44,6 +44,7 @@ export const DamageLogPanel: React.FC<DamageLogPanelProps> = ({
       <button
         type="button"
         onClick={() => setDamageLogOpen(o => !o)}
+        className="portrait:bottom-[37dvh]!"
         style={{
           position: 'fixed',
           bottom: 180,
@@ -62,6 +63,7 @@ export const DamageLogPanel: React.FC<DamageLogPanelProps> = ({
       </button>
       {damageLogOpen && (
         <div
+          className="portrait:bottom-[41dvh]! portrait:z-40!"
           style={{
             position: 'fixed',
             bottom: 210,
@@ -172,6 +174,7 @@ export const DamageLogPanel: React.FC<DamageLogPanelProps> = ({
               });
               setSelectedType('worker');
             }}
+            className="portrait:top-24! portrait:left-[40%]!"
             style={{
               position: 'absolute',
               top: underAttack ? 90 : 56,

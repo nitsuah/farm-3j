@@ -7,7 +7,6 @@ import {
   type SlotMeta,
 } from './game/persistence';
 import { DesktopNotice } from './hud/DesktopNotice';
-import { useViewportMode } from './hooks/useViewportMode';
 
 export type Difficulty = 'easy' | 'normal' | 'hard' | 'demo';
 
@@ -110,7 +109,6 @@ export const RTSGameRoot: React.FC = () => {
     null,
     null,
   ]);
-  const isPortrait = useViewportMode() === 'portrait';
 
   useEffect(() => {
     setSlotMetas(([0, 1, 2] as SaveSlot[]).map(s => loadSlotMeta(s)));
@@ -146,20 +144,6 @@ export const RTSGameRoot: React.FC = () => {
           difficulty={DIFFICULTY_CONFIGS[difficulty]}
           slot={slot}
         />
-        {isPortrait && (
-          <div
-            className="fixed inset-0 z-[1000] flex flex-col items-center justify-center bg-black/95 p-6 text-center"
-            role="status"
-            aria-live="polite"
-          >
-            <span className="text-6xl" aria-hidden="true">
-              🔄
-            </span>
-            <p className="mt-4 max-w-xs text-xl text-amber-400">
-              Rotate your device to landscape to play
-            </p>
-          </div>
-        )}
       </div>
     );
   }
