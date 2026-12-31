@@ -6,7 +6,6 @@ import { tileToSvg } from '../game/map';
 import type { FloatingText, Projectile } from '../game/types';
 
 interface EffectsLayerProps {
-  chickens: { id: number; x: number; y: number; facing: 1 | -1 }[];
   dayPhase: 'day' | 'night';
   dragBox: {
     start: { x: number; y: number };
@@ -163,7 +162,6 @@ function ProjectileShape({ p }: { p: Projectile }) {
 
 export const EffectsLayer: React.FC<EffectsLayerProps> = React.memo(
   ({
-    chickens,
     dayPhase,
     dragBox,
     earthquakeEffect,
@@ -313,45 +311,6 @@ export const EffectsLayer: React.FC<EffectsLayerProps> = React.memo(
             pointerEvents="none"
           />
         )}
-
-        {/* Ambient chickens */}
-        {chickens.map(c => {
-          if (!fogExplored[c.x]?.[c.y]) return null;
-          const { isoX, isoY } = tileToSvg(c.x, c.y);
-          const cx = isoX + TILE_SIZE / 2,
-            cy = isoY + TILE_SIZE * 0.65;
-          const f = c.facing;
-          return (
-            <g
-              key={`chicken-${c.id}`}
-              transform={`translate(${cx},${cy}) scale(${f},1)`}
-              pointerEvents="none"
-            >
-              <ellipse cx={0} cy={0} rx={7} ry={5} fill="#f5f5dc" />
-              <circle cx={8} cy={-4} r={4} fill="#f5f5dc" />
-              <polygon points="12,-4 14,-3 12,-2" fill="#f59e0b" />
-              <polygon points="8,-8 7,-6 9,-6 8,-8" fill="#ef4444" />
-              <circle cx={9} cy={-5} r={1} fill="#1e293b" />
-              <polygon points="-7,-1 -11,-4 -9,0" fill="#e2e8f0" />
-              <line
-                x1={-2}
-                y1={4}
-                x2={-2}
-                y2={8}
-                stroke="#f59e0b"
-                strokeWidth={1.5}
-              />
-              <line
-                x1={3}
-                y1={4}
-                x2={3}
-                y2={8}
-                stroke="#f59e0b"
-                strokeWidth={1.5}
-              />
-            </g>
-          );
-        })}
 
         {/* Floating damage / heal texts */}
         {floatingTexts.map(ft => {

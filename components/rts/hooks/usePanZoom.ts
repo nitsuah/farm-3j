@@ -227,7 +227,9 @@ export function usePanZoom() {
       const t = e.changedTouches[0];
       const target = t?.target;
       if (!t || !(target instanceof Element) || !svgEl.contains(target)) return;
-      if (svgEl.dataset.building || target.closest('[data-tap-select]')) return;
+      if (svgEl.dataset.building) return;
+      // A chicken takes the tap itself, to show its hunger.
+      if (target.closest('[data-tap-select], [data-animal]')) return;
       if (e.cancelable) e.preventDefault(); // no compatibility mouse events
       target.dispatchEvent(
         new MouseEvent('contextmenu', {

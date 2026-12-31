@@ -22,6 +22,8 @@ export interface PlacedBuilding {
 
 export interface RTSUIProps {
   selectedType: 'worker' | 'farmhouse' | 'building' | null;
+  /** Set while a chicken is selected. */
+  selectedAnimalHunger?: number | null;
   selectedBuilding: PlacedBuilding | null;
   onTowerGarrison: (towerId: number, tx: number, ty: number) => void;
   selectedWorkers: WorkerState[];

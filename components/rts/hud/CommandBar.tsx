@@ -27,6 +27,7 @@ interface CommandBarProps {
   selectedType: 'worker' | 'farmhouse' | 'building' | null;
   selectedWorkers: WorkerState[];
   selectedBuildingId: number | null;
+  selectedAnimalHunger: number | null;
   buildMode: BuildingType | null;
   patrolMode: boolean;
   setPatrolMode: React.Dispatch<React.SetStateAction<boolean>>;
@@ -46,6 +47,7 @@ export const CommandBar: React.FC<CommandBarProps> = ({
   selectedType,
   selectedWorkers,
   selectedBuildingId,
+  selectedAnimalHunger,
   buildMode,
   patrolMode,
   setPatrolMode,
@@ -99,6 +101,7 @@ export const CommandBar: React.FC<CommandBarProps> = ({
   return (
     <RTSUI
       selectedType={selectedType}
+      selectedAnimalHunger={selectedAnimalHunger}
       selectedWorkers={selectedWorkers}
       farmhouse={farmhouse}
       farmhouseUpgradeCosts={farmhouseUpgradeCosts}

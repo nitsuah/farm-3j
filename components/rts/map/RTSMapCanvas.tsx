@@ -22,13 +22,9 @@ type CanvasProps = Pick<Layers, 'svgRef' | 'camera' | 'zoom' | 'buildMode'> &
   > &
   Pick<
     Layers['effectsLayer'],
-    | 'chickens'
-    | 'dayPhase'
-    | 'dragBox'
-    | 'floatingTexts'
-    | 'moveRing'
-    | 'projectiles'
+    'dayPhase' | 'dragBox' | 'floatingTexts' | 'moveRing' | 'projectiles'
   > &
+  Pick<Layers['animalsLayer'], 'chickens' | 'selectedAnimalId'> &
   Pick<Layers['overlayRingsLayer'], 'ghostTile'> &
   Pick<
     Layers['buildingsLayer'],
@@ -39,6 +35,7 @@ type CanvasProps = Pick<Layers, 'svgRef' | 'camera' | 'zoom' | 'buildMode'> &
     handlers: ReturnType<typeof useRTSHandlers>;
     setDragBox: (box: null) => void;
     setGhostTile: (tile: null) => void;
+    setSelectedAnimalId: (id: number | null) => void;
     setSelectedType: React.Dispatch<
       React.SetStateAction<'worker' | 'farmhouse' | 'building' | null>
     >;
@@ -55,6 +52,8 @@ export const RTSMapCanvas: React.FC<CanvasProps> = ({
   buildMode,
   camera,
   chickens,
+  selectedAnimalId,
+  setSelectedAnimalId,
   dayPhase,
   dragBox,
   floatingTexts,
@@ -131,7 +130,11 @@ export const RTSMapCanvas: React.FC<CanvasProps> = ({
       camera={camera}
       zoom={zoom}
       buildMode={buildMode}
-      onSvgMouseDown={handlers.handleSvgMouseDown}
+      onSvgMouseDown={e => {
+        // A click anywhere drops the chicken; clicking one picks it again.
+        if (e.button === 0) setSelectedAnimalId(null);
+        handlers.handleSvgMouseDown(e);
+      }}
       onSvgMouseMove={handlers.handleSvgMouseMove}
       onSvgMouseUp={handlers.handleSvgMouseUp}
       onSvgMouseLeave={() => {
@@ -267,6 +270,18 @@ export const RTSMapCanvas: React.FC<CanvasProps> = ({
         handleAttackWarchief: handlers.handleAttackWarchief,
         handleAttackWarlord: handlers.handleAttackWarlord,
       }}
+      animalsLayer={{
+        chickens,
+        fogExplored,
+        selectable: !buildMode && !patrolMode && !attackMoveMode,
+        selectedAnimalId,
+        onSelectAnimal: id => {
+          setSelectedType(null);
+          setSelectedBuildingId(null);
+          setWorkers(ws => ws.map(w => ({ ...w, selected: false })));
+          setSelectedAnimalId(id);
+        },
+      }}
       workersLayer={{
         battleShoutUntil,
         buildMode,
@@ -280,7 +295,6 @@ export const RTSMapCanvas: React.FC<CanvasProps> = ({
         workers,
       }}
       effectsLayer={{
-        chickens,
         dayPhase,
         dragBox,
         earthquakeEffect,

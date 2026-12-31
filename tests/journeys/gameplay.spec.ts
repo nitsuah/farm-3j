@@ -305,3 +305,29 @@ test(
     await milestone(page, 'game-over');
   }
 );
+
+test(
+  'player checks a hungry chicken and sees it graze',
+  tag('animal-hunger'),
+  async ({ page }) => {
+    const save = scenario();
+    await load(page, save);
+    const meter = page.getByRole('meter', { name: 'Hunger' });
+    const hunger = async () =>
+      Number(await meter.getAttribute('aria-valuenow'));
+    await expect(page.getByTestId('feed-trough')).toBeVisible();
+    await expect(meter).toHaveCount(0);
+
+    await page.getByTestId('chicken-0').click();
+    await expect(meter).toHaveAttribute('title', 'Hunger: 0%');
+    await expect(page.getByText('Chicken · Hunger: 0%')).toBeVisible();
+    await milestone(page, 'chicken-selected');
+
+    // Paused: no decay. Running: it gets hungrier.
+    await play(page);
+    await expect.poll(hunger, { timeout: 30_000 }).toBeGreaterThan(2);
+
+    await selectUnit(page, save.workers[0]!);
+    await expect(meter).toHaveCount(0);
+  }
+);

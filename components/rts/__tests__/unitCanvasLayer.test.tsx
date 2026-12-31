@@ -5,6 +5,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import { MapRenderer } from '../map/MapRenderer';
 import { UnitCanvasLayer } from '../map/UnitCanvasLayer';
 
+vi.mock('../map/AnimalsLayer', () => ({ AnimalsLayer: () => null }));
 vi.mock('../map/BuildingsLayer', () => ({ BuildingsLayer: () => null }));
 vi.mock('../map/EffectsLayer', () => ({ EffectsLayer: () => null }));
 vi.mock('../map/EnemyBaseLayer', () => ({ EnemyBaseLayer: () => null }));

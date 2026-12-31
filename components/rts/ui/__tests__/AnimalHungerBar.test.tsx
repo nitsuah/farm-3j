@@ -9,6 +9,10 @@ describe('AnimalHungerBar', () => {
     [10, '10%', 'bg-green-500'],
     [50, '50%', 'bg-yellow-500'],
     [90, '90%', 'bg-red-500'],
+    [29, '29%', 'bg-green-500'],
+    [30, '30%', 'bg-yellow-500'],
+    [69, '69%', 'bg-yellow-500'],
+    [70, '70%', 'bg-red-500'],
     [-5, '0%', 'bg-green-500'],
     [140, '100%', 'bg-red-500'],
   ])('shows hunger %d as %s wide', (hunger, width, color) => {

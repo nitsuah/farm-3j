@@ -28,6 +28,7 @@ it, and asserts on the game's own saved state.
 | Delete a save, or cancel                   | `delete-save`    |
 | Play on while the cloud save is failing    | `cloud-save-*`   |
 | Play with browser storage blocked          | `storage-*`      |
+| Check a chicken's hunger, mouse and touch  | `animal-hunger`  |
 | Start, save and continue by keyboard       | `keyboard`       |
 | Keep units in training across a reload     | `training-queue` |
 | Upgrade the barn to its last level         | `barn-upgrade`   |

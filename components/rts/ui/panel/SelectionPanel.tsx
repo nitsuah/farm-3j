@@ -15,6 +15,7 @@ export const SelectionPanel: React.FC<RTSUIProps> = props => {
     towerGarrison,
     buildMode,
     buildingCosts,
+    selectedAnimalHunger,
   } = props;
   const firstWorker = selectedWorkers[0] ?? null;
 
@@ -33,6 +34,14 @@ export const SelectionPanel: React.FC<RTSUIProps> = props => {
         renderBarnSelection(props)
       ) : selectedType === 'building' && selectedBuilding ? (
         renderBuildingSelection(selectedBuilding, towerGarrison)
+      ) : selectedAnimalHunger != null ? (
+        <div className="mt-2 text-xs">
+          <div>🐔 Chicken</div>
+          <div className="text-slate-400">
+            Hunger {selectedAnimalHunger}% (0 = full, 100 = starving)
+          </div>
+          <div className="text-slate-400">Grazes at the feed trough.</div>
+        </div>
       ) : buildMode ? (
         renderBuildModeSelection(buildMode, buildingCosts)
       ) : (
