@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useRef } from 'react';
 
 import { TROUGH_POS } from '../game/animals';
 import { TILE_SIZE } from '../game/constants';
@@ -19,10 +19,34 @@ const centre = (tx: number, ty: number) => {
   return { cx: isoX + TILE_SIZE / 2, cy: isoY + TILE_SIZE * 0.65 };
 };
 
+/** Moved further than this, in map units, a press was a box drag. */
+const DRAG_UNITS = 8;
+
+const dragged = (e: React.MouseEvent, from: { x: number; y: number }) => {
+  const svg = (e.currentTarget as SVGElement).ownerSVGElement;
+  const scale = svg?.getScreenCTM?.()?.a || 1;
+  return (
+    Math.max(Math.abs(e.clientX - from.x), Math.abs(e.clientY - from.y)) /
+      scale >
+    DRAG_UNITS
+  );
+};
+
+// A right-click is an order for whatever the chicken is standing on.
+const passOn = (e: React.MouseEvent) => {
+  e.preventDefault();
+  e.stopPropagation();
+  const under = document
+    .elementsFromPoint(e.clientX, e.clientY)
+    .find(el => !el.closest('[data-animal]'));
+  under?.dispatchEvent(new MouseEvent('contextmenu', e.nativeEvent));
+};
+
 // The feed trough and the barn chickens, drawn under the units.
 export const AnimalsLayer: React.FC<AnimalsLayerProps> = React.memo(
   ({ chickens, fogExplored, selectable, selectedAnimalId, onSelectAnimal }) => {
     const trough = centre(TROUGH_POS.x, TROUGH_POS.y);
+    const pressedAt = useRef<{ x: number; y: number } | null>(null);
     return (
       <g>
         <g
@@ -48,8 +72,14 @@ export const AnimalsLayer: React.FC<AnimalsLayerProps> = React.memo(
               style={{ cursor: 'pointer' }}
               // A tap selects it; unlike data-tap-select, holding it still boxes.
               data-animal
+              onContextMenu={passOn}
+              onMouseDown={e => {
+                pressedAt.current = { x: e.clientX, y: e.clientY };
+              }}
               onClick={e => {
                 e.stopPropagation();
+                const from = pressedAt.current;
+                if (from && dragged(e, from)) return;
                 Snd.select();
                 onSelectAnimal(c.id);
               }}

@@ -331,3 +331,22 @@ test(
     await expect(meter).toHaveCount(0);
   }
 );
+
+test(
+  'player right-clicks a chicken and the unit still gets the order',
+  tag('animal-hunger'),
+  async ({ page }) => {
+    const save = scenario();
+    await load(page, save);
+    const farmer = save.workers[0]!;
+    await selectUnit(page, farmer);
+    await page.getByTestId('chicken-0').click({ button: 'right' });
+    await play(page);
+    await expect
+      .poll(async () => {
+        const w = await worker(page, farmer.id);
+        return w.x !== farmer.x || w.y !== farmer.y;
+      })
+      .toBe(true);
+  }
+);
