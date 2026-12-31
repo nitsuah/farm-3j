@@ -16,6 +16,7 @@
 
 import React from 'react';
 
+import { AnimalsLayer } from './AnimalsLayer';
 import { BuildingsLayer } from './BuildingsLayer';
 import { EffectsLayer } from './EffectsLayer';
 import { EnemyBaseLayer } from './EnemyBaseLayer';
@@ -54,6 +55,7 @@ export interface MapRendererProps {
   enemyGruntsLayer: React.ComponentProps<typeof EnemyGruntsLayer>;
   enemySiegeCastersLayer: React.ComponentProps<typeof EnemySiegeCastersLayer>;
   enemyEliteLayer: React.ComponentProps<typeof EnemyEliteLayer>;
+  animalsLayer: React.ComponentProps<typeof AnimalsLayer>;
   workersLayer: React.ComponentProps<typeof WorkersLayer>;
   effectsLayer: React.ComponentProps<typeof EffectsLayer>;
 }
@@ -80,6 +82,7 @@ export const MapRenderer: React.FC<MapRendererProps> = ({
   enemyGruntsLayer,
   enemySiegeCastersLayer,
   enemyEliteLayer,
+  animalsLayer,
   workersLayer,
   effectsLayer,
 }) => (
@@ -114,6 +117,7 @@ export const MapRenderer: React.FC<MapRendererProps> = ({
       <EnemyGruntsLayer {...enemyGruntsLayer} />
       <EnemySiegeCastersLayer {...enemySiegeCastersLayer} />
       <EnemyEliteLayer {...enemyEliteLayer} />
+      <AnimalsLayer {...animalsLayer} />
       <WorkersLayer {...workersLayer} />
       <EffectsLayer {...effectsLayer} />
       <UnitCanvasLayer width={viewBoxW} height={viewBoxH} />

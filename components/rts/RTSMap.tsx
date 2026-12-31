@@ -40,6 +40,7 @@ import { useCampRespawn } from './hooks/useCampRespawn';
 import { useDamageLog } from './hooks/useDamageLog';
 import { useDemoMode } from './hooks/useDemoMode';
 import { useGameEndTracking } from './hooks/useGameEndTracking';
+import { useAnimalNeeds } from './hooks/useAnimalNeeds';
 import { useGameLoop } from './hooks/useGameLoop';
 import { useGameSave } from './hooks/useGameSave';
 import { useHeroRevive } from './hooks/useHeroRevive';
@@ -214,7 +215,7 @@ const RTSMap: React.FC<{
   }, [formationMode]);
   const idleWorkerIndexRef = useRef(0);
   const lastGroupKeyRef = useRef<{ num: number; t: number } | null>(null);
-  // Ambient chickens — decorative only, wander near barn
+  // Barn chickens: wander near the barn and graze at the feed trough
   const [chickens, setChickens] = useState<
     { id: number; x: number; y: number; facing: 1 | -1 }[]
   >(() =>
@@ -225,6 +226,12 @@ const RTSMap: React.FC<{
       facing: 1 as const,
     }))
   );
+  const {
+    hunger: animalHunger,
+    needsRef: animalNeedsRef,
+    tickAnimals,
+  } = useAnimalNeeds(chickens);
+  const [selectedAnimalId, setSelectedAnimalId] = useState<number | null>(null);
   const {
     damageLog,
     setDamageLog,
@@ -383,16 +390,33 @@ const RTSMap: React.FC<{
     setSelectedType,
     setControlGroups,
     setChickens,
+    animalNeedsRef,
     idleWorkerIndexRef,
     lastGroupKeyRef,
   });
 
-  useGameLoop(gameCtx);
+  useGameLoop(gameCtx, tickAnimals);
 
   const isDemo = useDemoMode(gameState, gameCtx, difficulty, onNewGame);
 
   const selectedWorkers = workers.filter(w => w.selected);
   const anySelected = selectedWorkers.length > 0;
+
+  // Selecting anything else, or Escape, drops the chicken.
+  const otherSelection = selectedType !== null || anySelected;
+  useEffect(() => {
+    if (otherSelection) setSelectedAnimalId(null);
+  }, [otherSelection]);
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setSelectedAnimalId(null);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, []);
+  const selectedAnimalHunger = otherSelection
+    ? null
+    : (animalHunger[selectedAnimalId ?? -1] ?? null);
   const minimapData = useMinimapData(gameState, minimapPings);
 
   return (
@@ -528,6 +552,8 @@ const RTSMap: React.FC<{
           buildMode,
           camera,
           chickens,
+          selectedAnimalId: otherSelection ? null : selectedAnimalId,
+          setSelectedAnimalId,
           dayPhase,
           dragBox,
           floatingTexts,
@@ -558,6 +584,7 @@ const RTSMap: React.FC<{
           selectedType,
           selectedWorkers,
           selectedBuildingId,
+          selectedAnimalHunger,
           buildMode,
           patrolMode,
           setPatrolMode,

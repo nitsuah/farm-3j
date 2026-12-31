@@ -31,13 +31,13 @@ exports[`RTSMap golden master > cancels placement and drags from the page and th
 
 exports[`RTSMap golden master > cancels placement and drags from the page and the map > modes 1`] = `
 [
-  "page#a8d6842421c3932e",
+  "page#cb5a242d1586dc70",
   "- <span class="portrait:hidden" style="color: rgb(71, 85, 105); font-size: 10px; font-weight: 400;">WASD pan · scroll zoom · Tab idle · Shift+Tab buttons · Esc map · Ctrl+click sel · P patrol · A atk-move · H hold · C charge · S sprint · F farmer · Q sword · R cav · G garrison · E quake</span>",
-  "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#d1afcc34928117d7 200504</div>",
+  "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#0d6d2630c5dcb1c6 201370</div>",
   "+ <span style="color: rgb(248, 113, 113); background: rgba(239, 68, 68, 0.2); padding: 0px 8px; border-radius: 4px;">⚔️ Atk-Move · RClick dest · Esc</span>",
   "+ <div style="position: absolute; top: 56px; left: 8px; z-index: 15; display: flex; gap: 6px;">",
   "+ <button type="button" style="background: rgba(15, 23, 42, 0.9); border: 1px solid rgb(217, 119, 6); color: rgb(253, 230, 138); padding: 2px 10px; border-radius: 4px; font-size: 13px; cursor: pointer;">[1] ×2</button>",
-  "+ <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#2f788a44b82200b7 199427</div>",
+  "+ <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#5930c9393555f746 199849</div>",
   "+ <div style="position: absolute; top: 44px; left: 50%; transform: translateX(-50%); display: flex; gap: 4px; z-index: 30; pointer-events: none;">",
   "+ <div style="background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(99, 102, 241, 0.5); border-radius: 5px; padding: 2px 6px; display: flex; flex-direction: column; align-items: center; min-width: 32px;">",
   "+ <span style="color: rgb(165, 180, 252); font-size: 11px; font-weight: 700;">1</span>",
@@ -50,11 +50,11 @@ exports[`RTSMap golden master > cancels placement and drags from the page and th
 
 exports[`RTSMap golden master > cancels placement and drags from the page and the map > placing 1`] = `
 [
-  "page#3d41f7b7c3bb47ee",
+  "page#f4862548e3ebb412",
   "- <span class="portrait:hidden" style="color: rgb(71, 85, 105); font-size: 10px; font-weight: 400;">WASD pan · scroll zoom · Tab idle · Shift+Tab buttons · Esc map · Ctrl+click sel · P patrol · A atk-move · H hold · C charge · S sprint · F farmer · Q sword · R cav · G garrison · E quake</span>",
-  "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#d1afcc34928117d7 200504</div>",
+  "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#0d6d2630c5dcb1c6 201370</div>",
   "+ <span style="color: rgb(252, 211, 77); background: rgba(217, 119, 6, 0.3); padding: 0px 8px; border-radius: 4px;">Placing Palisade Wall · Click · Esc cancel</span>",
-  "+ <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#84dabbd76712bf07 202034</div>",
+  "+ <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#4cb5f3d76d471710 202900</div>",
   "+ <div class="flex items-center gap-3">",
   "+ <span class="text-sm text-amber-300">Placing Palisade Wall — click map to place, Esc to cancel</span>",
   "+ </div>",
@@ -76,7 +76,7 @@ exports[`RTSMap golden master > ends the game once: defeat > mounts 1`] = `
 ]
 `;
 
-exports[`RTSMap golden master > ends the game once: defeat > nodes 1`] = `"5b94b92970d0d721"`;
+exports[`RTSMap golden master > ends the game once: defeat > nodes 1`] = `"7faa1c435d0f045b"`;
 
 exports[`RTSMap golden master > ends the game once: defeat > overlay 1`] = `
 [
@@ -98,7 +98,7 @@ exports[`RTSMap golden master > ends the game once: defeat > overlay 1`] = `
 
 exports[`RTSMap golden master > ends the game once: defeat > page 1`] = `
 [
-  "page#094f531d27f10110",
+  "page#7d337c904b831560",
   "- <div style="position: absolute; top: 38%; left: 50%; transform: translateX(-50%); background: rgba(0, 0, 0, 0.75); color: rgb(253, 230, 138); font-size: 20px; font-weight: 800; padding: 12px 36px; border-radius: 14px; z-index: 35; pointer-events: none; border: 2px solid rgba(251, 191, 36, 0.5); letter-spacing: 1px; text-align: center;">⏸ PAUSED<br>",
   "- <span style="font-size: 12px; font-weight: 400; color: rgb(148, 163, 184);">Click ▶ Start to begin</span>",
   "- <div style="position: absolute; top: 0px; left: 0px; width: 100%; background: rgba(15, 23, 42, 0.97); color: rgb(255, 255, 255); z-index: 20; border-bottom: 2px solid rgb(217, 119, 6); font-weight: 700; padding: 4px 8px; display: flex; flex-direction: column; gap: 3px;">",
@@ -106,7 +106,7 @@ exports[`RTSMap golden master > ends the game once: defeat > page 1`] = `
   "- <span style="display: block; width: 100%; height: 100%; background: rgb(251, 191, 36); border-radius: 2px;">",
   "- <span style="color: rgb(71, 85, 105);">🕐0:00</span>",
   "- <div class="portrait:top-36! portrait:origin-top-right portrait:scale-[0.6]" style="position: absolute; top: 52px; right: 8px; z-index: 30; background: rgba(10, 12, 24, 0.92); border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 6px; padding: 3px; box-shadow: rgba(0, 0, 0, 0.7) 0px 2px 12px; pointer-events: none;">svg#3f5a7186aec99dca 102375<div style="text-align: center; font-size: 9px; color: rgb(71, 85, 105); margin-top: 1px; letter-spacing: 1px;">MINIMAP</div>",
-  "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#d1afcc34928117d7 200504</div>",
+  "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#0d6d2630c5dcb1c6 201370</div>",
   "- </div>svg#284ef6fbdbbfb8bd 54896<div class="mt-0.5 flex flex-wrap gap-x-2 text-[10px] text-slate-500">",
   "+ <div class="absolute inset-0 z-50 flex flex-col items-center justify-center" style="background: rgba(0, 0, 0, 0.88);">",
   "+ <div class="mb-3 text-7xl">💀</div>",
@@ -144,7 +144,7 @@ exports[`RTSMap golden master > ends the game once: defeat > page 1`] = `
   "+ <span style="color: rgb(165, 180, 252); background: rgba(30, 20, 80, 0.7); padding: 0px 6px; border-radius: 5px; font-size: 13px; display: flex; align-items: center; gap: 3px;">🌙<span style="display: inline-block; width: 28px; height: 3px; background: rgb(30, 41, 59); border-radius: 2px; vertical-align: middle;">",
   "+ <span style="display: block; width: 88.3333%; height: 100%; background: rgb(99, 102, 241); border-radius: 2px;">",
   "+ <span style="color: rgb(249, 115, 22); background: rgba(249, 115, 22, 0.15); padding: 0px 6px; border-radius: 4px;">Wave 6</span>",
-  "+ <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#d2285f933a31b66d 201356</div>",
+  "+ <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#7f8648df423cd669 202222</div>",
   "+ </div>",
   "+ </div>svg#0a6dae4fb27d56f5 54990<div class="mt-0.5 flex flex-wrap gap-x-2 text-[10px] text-slate-500">",
   "+ </div>",
@@ -173,7 +173,7 @@ exports[`RTSMap golden master > ends the game once: victory > mounts 1`] = `
 ]
 `;
 
-exports[`RTSMap golden master > ends the game once: victory > nodes 1`] = `"5b94b92970d0d721"`;
+exports[`RTSMap golden master > ends the game once: victory > nodes 1`] = `"7faa1c435d0f045b"`;
 
 exports[`RTSMap golden master > ends the game once: victory > overlay 1`] = `
 [
@@ -195,7 +195,7 @@ exports[`RTSMap golden master > ends the game once: victory > overlay 1`] = `
 
 exports[`RTSMap golden master > ends the game once: victory > page 1`] = `
 [
-  "page#96aafaac6b68d8a0",
+  "page#7d60608bdffe4249",
   "- <div style="position: absolute; top: 38%; left: 50%; transform: translateX(-50%); background: rgba(0, 0, 0, 0.75); color: rgb(253, 230, 138); font-size: 20px; font-weight: 800; padding: 12px 36px; border-radius: 14px; z-index: 35; pointer-events: none; border: 2px solid rgba(251, 191, 36, 0.5); letter-spacing: 1px; text-align: center;">⏸ PAUSED<br>",
   "- <span style="font-size: 12px; font-weight: 400; color: rgb(148, 163, 184);">Click ▶ Start to begin</span>",
   "- <div style="position: absolute; top: 0px; left: 0px; width: 100%; background: rgba(15, 23, 42, 0.97); color: rgb(255, 255, 255); z-index: 20; border-bottom: 2px solid rgb(217, 119, 6); font-weight: 700; padding: 4px 8px; display: flex; flex-direction: column; gap: 3px;">",
@@ -203,7 +203,7 @@ exports[`RTSMap golden master > ends the game once: victory > page 1`] = `
   "- <span style="display: block; width: 100%; height: 100%; background: rgb(251, 191, 36); border-radius: 2px;">",
   "- <span style="color: rgb(71, 85, 105);">🕐0:00</span>",
   "- <div class="portrait:top-36! portrait:origin-top-right portrait:scale-[0.6]" style="position: absolute; top: 52px; right: 8px; z-index: 30; background: rgba(10, 12, 24, 0.92); border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 6px; padding: 3px; box-shadow: rgba(0, 0, 0, 0.7) 0px 2px 12px; pointer-events: none;">svg#3f5a7186aec99dca 102375<div style="text-align: center; font-size: 9px; color: rgb(71, 85, 105); margin-top: 1px; letter-spacing: 1px;">MINIMAP</div>",
-  "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#d1afcc34928117d7 200504</div>",
+  "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#0d6d2630c5dcb1c6 201370</div>",
   "- </div>svg#284ef6fbdbbfb8bd 54896<div class="mt-0.5 flex flex-wrap gap-x-2 text-[10px] text-slate-500">",
   "+ <div class="absolute inset-0 z-50 flex flex-col items-center justify-center" style="background: rgba(0, 0, 0, 0.88);">",
   "+ <div class="mb-3 text-7xl">🏆</div>",
@@ -241,7 +241,7 @@ exports[`RTSMap golden master > ends the game once: victory > page 1`] = `
   "+ <span style="color: rgb(165, 180, 252); background: rgba(30, 20, 80, 0.7); padding: 0px 6px; border-radius: 5px; font-size: 13px; display: flex; align-items: center; gap: 3px;">🌙<span style="display: inline-block; width: 28px; height: 3px; background: rgb(30, 41, 59); border-radius: 2px; vertical-align: middle;">",
   "+ <span style="display: block; width: 88.3333%; height: 100%; background: rgb(99, 102, 241); border-radius: 2px;">",
   "+ <span style="color: rgb(249, 115, 22); background: rgba(249, 115, 22, 0.15); padding: 0px 6px; border-radius: 4px;">Wave 6</span>",
-  "+ <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#d2285f933a31b66d 201356</div>",
+  "+ <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#7f8648df423cd669 202222</div>",
   "+ </div>",
   "+ </div>svg#0a6dae4fb27d56f5 54990<div class="mt-0.5 flex flex-wrap gap-x-2 text-[10px] text-slate-500">",
   "+ </div>",
@@ -335,16 +335,17 @@ exports[`RTSMap golden master > first render: demo > GameOverOverlay 1`] = `
 
 exports[`RTSMap golden master > first render: demo > MapRenderer 1`] = `
 [
+  "animalsLayer: { chickens: #3c78a272f035749b (161 chars), fogExplored: state.fogExplored, onSelectAnimal: local fn, selectable: true, selectedAnimalId: null }",
   "buildMode: null",
   "buildingsLayer: { anySelected: true, handleAssistConstruction: handlers.handleAssistConstruction, handleFarmhouseAction: handlers.handleFarmhouseAction, handleRepairBuilding: handlers.handleRepairBuilding, handleTowerGarrison: handlers.handleTowerGarrison, placedBuildings: state.placedBuildings, resources: state.resources, selectedBuildingId: null, setSelectedBuildingId: local fn, setSelectedType: local fn, setWorkers: state.setWorkers, towerGarrison: state.towerGarrison, trapTriggeredRef: state.trapTriggeredRef, workers: state.workers }",
   "camera: { x: 0, y: 0 }",
-  "effectsLayer: { chickens: #3c78a272f035749b (161 chars), dayPhase: "day", dragBox: null, earthquakeEffect: null, floatingTexts: [], fogExplored: state.fogExplored, fogVisible: state.fogVisible, moveRing: null, projectiles: [], viewBoxH: 1800, viewBoxW: 3400, workers: state.workers }",
+  "effectsLayer: { dayPhase: "day", dragBox: null, earthquakeEffect: null, floatingTexts: [], fogExplored: state.fogExplored, fogVisible: state.fogVisible, moveRing: null, projectiles: [], viewBoxH: 1800, viewBoxW: 3400, workers: state.workers }",
   "enemyBaseLayer: { anySelected: true, enemyBarnHp: 200, enemyTowers: state.enemyTowers, enemyWalls: state.enemyWalls, fogVisible: state.fogVisible, handleAttackEnemyBarn: handlers.handleAttackEnemyBarn, handleAttackEnemyTower: handlers.handleAttackEnemyTower, handleAttackEnemyWall: handlers.handleAttackEnemyWall }",
   "enemyEliteLayer: { anySelected: true, enemyTrolls: state.enemyTrolls, enemyWarchiefs: state.enemyWarchiefs, enemyWarlords: state.enemyWarlords, fogVisible: state.fogVisible, handleAttackTroll: handlers.handleAttackTroll, handleAttackWarchief: handlers.handleAttackWarchief, handleAttackWarlord: handlers.handleAttackWarlord }",
   "enemyGruntsLayer: { anySelected: true, commandMove: handlers.commandMove, droppedItems: state.droppedItems, enemyGrunts: state.enemyGrunts, enemyLurkers: state.enemyLurkers, fogVisible: state.fogVisible, gruntHitRef: state.gruntHitRef, handleAttackGrunt: handlers.handleAttackGrunt, handleAttackLurker: handlers.handleAttackLurker, lootCrates: state.lootCrates }",
   "enemySiegeCastersLayer: { anySelected: true, enemyNecromancers: state.enemyNecromancers, enemySappers: state.enemySappers, enemyShamans: state.enemyShamans, enemySiege: state.enemySiege, enemyWitchDoctors: state.enemyWitchDoctors, fogVisible: state.fogVisible, handleAttackNecromancer: handlers.handleAttackNecromancer, handleAttackSapper: handlers.handleAttackSapper, handleAttackShaman: handlers.handleAttackShaman, handleAttackSiege: handlers.handleAttackSiege, handleAttackWitchDoctor: handlers.handleAttackWitchDoctor }",
   "neutralLayer: { anySelected: true, capturedShrines: state.capturedShrines, clearedCamps: state.clearedCamps, deadGruntPositions: state.deadGruntPositions, fogVisible: state.fogVisible, handleAttackCreep: handlers.handleAttackCreep, neutralCreeps: state.neutralCreeps, shrineCapturing: null }",
-  "onSvgMouseDown: handlers.handleSvgMouseDown",
+  "onSvgMouseDown: local fn",
   "onSvgMouseLeave: local fn",
   "onSvgMouseMove: handlers.handleSvgMouseMove",
   "onSvgMouseUp: handlers.handleSvgMouseUp",
@@ -444,6 +445,7 @@ exports[`RTSMap golden master > first render: demo > RTSUI 1`] = `
   "playerBarnHp: 300",
   "playerBarnMaxHp: 300",
   "resources: state.resources",
+  "selectedAnimalHunger: null",
   "selectedBuilding: null",
   "selectedType: "worker"",
   "selectedWorkers: #9d13b6398e7df4dd (391 chars)",
@@ -519,7 +521,7 @@ exports[`RTSMap golden master > first render: demo > calls 1`] = `
 
 exports[`RTSMap golden master > first render: demo > fetches 1`] = `[]`;
 
-exports[`RTSMap golden master > first render: demo > full markup 1`] = `"9e9e7b7ea926885a"`;
+exports[`RTSMap golden master > first render: demo > full markup 1`] = `"5e59d48926f85b6c"`;
 
 exports[`RTSMap golden master > first render: demo > game context 1`] = `
 [
@@ -816,6 +818,7 @@ exports[`RTSMap golden master > first render: demo > is demo 1`] = `true`;
 
 exports[`RTSMap golden master > first render: demo > keyboard params 1`] = `
 [
+  "animalNeedsRef: { current: #7c615faff535df05 (161 chars) }",
   "idleWorkerIndexRef: { current: 0 }",
   "lastGroupKeyRef: { current: null }",
   "setAttackMoveMode: local fn",
@@ -885,7 +888,7 @@ exports[`RTSMap golden master > first render: demo > page 1`] = `
 </div>
 <div class="portrait:top-36! portrait:origin-top-right portrait:scale-[0.6]" style="position: absolute; top: 52px; right: 8px; z-index: 30; background: rgba(10, 12, 24, 0.92); border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 6px; padding: 3px; box-shadow: rgba(0, 0, 0, 0.7) 0px 2px 12px; pointer-events: none;">svg#3f5a7186aec99dca 102375<div style="text-align: center; font-size: 9px; color: rgb(71, 85, 105); margin-top: 1px; letter-spacing: 1px;">MINIMAP</div>
 </div>
-<div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#d1afcc34928117d7 200504</div>
+<div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#0d6d2630c5dcb1c6 201370</div>
 <div class="rts-ui-desktop absolute bottom-0 left-0 z-30 w-full border-t-4 border-amber-600 bg-slate-950/95 px-2 py-2 md:px-4 md:py-3" style="max-height: 40vh; overflow-y: auto; padding-bottom: calc(2rem + env(safe-area-inset-bottom)); padding-left: calc(0.5rem + env(safe-area-inset-left)); padding-right: calc(0.5rem + env(safe-area-inset-right));">
 <div class="grid h-full grid-cols-1 items-stretch gap-2 md:grid-cols-[200px_1fr_200px] md:gap-3">
 <div class="rounded border border-amber-700/60 bg-slate-900/80 p-3 text-amber-100">
@@ -1029,16 +1032,17 @@ exports[`RTSMap golden master > first render: fresh > GameOverOverlay 1`] = `
 
 exports[`RTSMap golden master > first render: fresh > MapRenderer 1`] = `
 [
+  "animalsLayer: { chickens: #3c78a272f035749b (161 chars), fogExplored: state.fogExplored, onSelectAnimal: local fn, selectable: true, selectedAnimalId: null }",
   "buildMode: null",
   "buildingsLayer: { anySelected: true, handleAssistConstruction: handlers.handleAssistConstruction, handleFarmhouseAction: handlers.handleFarmhouseAction, handleRepairBuilding: handlers.handleRepairBuilding, handleTowerGarrison: handlers.handleTowerGarrison, placedBuildings: state.placedBuildings, resources: state.resources, selectedBuildingId: null, setSelectedBuildingId: local fn, setSelectedType: local fn, setWorkers: state.setWorkers, towerGarrison: state.towerGarrison, trapTriggeredRef: state.trapTriggeredRef, workers: state.workers }",
   "camera: { x: 0, y: 0 }",
-  "effectsLayer: { chickens: #3c78a272f035749b (161 chars), dayPhase: "day", dragBox: null, earthquakeEffect: null, floatingTexts: [], fogExplored: state.fogExplored, fogVisible: state.fogVisible, moveRing: null, projectiles: [], viewBoxH: 1800, viewBoxW: 3400, workers: state.workers }",
+  "effectsLayer: { dayPhase: "day", dragBox: null, earthquakeEffect: null, floatingTexts: [], fogExplored: state.fogExplored, fogVisible: state.fogVisible, moveRing: null, projectiles: [], viewBoxH: 1800, viewBoxW: 3400, workers: state.workers }",
   "enemyBaseLayer: { anySelected: true, enemyBarnHp: 200, enemyTowers: state.enemyTowers, enemyWalls: state.enemyWalls, fogVisible: state.fogVisible, handleAttackEnemyBarn: handlers.handleAttackEnemyBarn, handleAttackEnemyTower: handlers.handleAttackEnemyTower, handleAttackEnemyWall: handlers.handleAttackEnemyWall }",
   "enemyEliteLayer: { anySelected: true, enemyTrolls: state.enemyTrolls, enemyWarchiefs: state.enemyWarchiefs, enemyWarlords: state.enemyWarlords, fogVisible: state.fogVisible, handleAttackTroll: handlers.handleAttackTroll, handleAttackWarchief: handlers.handleAttackWarchief, handleAttackWarlord: handlers.handleAttackWarlord }",
   "enemyGruntsLayer: { anySelected: true, commandMove: handlers.commandMove, droppedItems: state.droppedItems, enemyGrunts: state.enemyGrunts, enemyLurkers: state.enemyLurkers, fogVisible: state.fogVisible, gruntHitRef: state.gruntHitRef, handleAttackGrunt: handlers.handleAttackGrunt, handleAttackLurker: handlers.handleAttackLurker, lootCrates: state.lootCrates }",
   "enemySiegeCastersLayer: { anySelected: true, enemyNecromancers: state.enemyNecromancers, enemySappers: state.enemySappers, enemyShamans: state.enemyShamans, enemySiege: state.enemySiege, enemyWitchDoctors: state.enemyWitchDoctors, fogVisible: state.fogVisible, handleAttackNecromancer: handlers.handleAttackNecromancer, handleAttackSapper: handlers.handleAttackSapper, handleAttackShaman: handlers.handleAttackShaman, handleAttackSiege: handlers.handleAttackSiege, handleAttackWitchDoctor: handlers.handleAttackWitchDoctor }",
   "neutralLayer: { anySelected: true, capturedShrines: state.capturedShrines, clearedCamps: state.clearedCamps, deadGruntPositions: state.deadGruntPositions, fogVisible: state.fogVisible, handleAttackCreep: handlers.handleAttackCreep, neutralCreeps: state.neutralCreeps, shrineCapturing: null }",
-  "onSvgMouseDown: handlers.handleSvgMouseDown",
+  "onSvgMouseDown: local fn",
   "onSvgMouseLeave: local fn",
   "onSvgMouseMove: handlers.handleSvgMouseMove",
   "onSvgMouseUp: handlers.handleSvgMouseUp",
@@ -1143,6 +1147,7 @@ exports[`RTSMap golden master > first render: fresh > RTSUI 1`] = `
   "playerBarnHp: 300",
   "playerBarnMaxHp: 300",
   "resources: state.resources",
+  "selectedAnimalHunger: null",
   "selectedBuilding: null",
   "selectedType: "worker"",
   "selectedWorkers: #9d13b6398e7df4dd (391 chars)",
@@ -1222,7 +1227,7 @@ exports[`RTSMap golden master > first render: fresh > fetches 1`] = `
 ]
 `;
 
-exports[`RTSMap golden master > first render: fresh > full markup 1`] = `"a51a32fda06a574a"`;
+exports[`RTSMap golden master > first render: fresh > full markup 1`] = `"c420974840e927cc"`;
 
 exports[`RTSMap golden master > first render: fresh > game context 1`] = `
 [
@@ -1519,6 +1524,7 @@ exports[`RTSMap golden master > first render: fresh > is demo 1`] = `false`;
 
 exports[`RTSMap golden master > first render: fresh > keyboard params 1`] = `
 [
+  "animalNeedsRef: { current: #7c615faff535df05 (161 chars) }",
   "idleWorkerIndexRef: { current: 0 }",
   "lastGroupKeyRef: { current: null }",
   "setAttackMoveMode: local fn",
@@ -1588,7 +1594,7 @@ exports[`RTSMap golden master > first render: fresh > page 1`] = `
 </div>
 <div class="portrait:top-36! portrait:origin-top-right portrait:scale-[0.6]" style="position: absolute; top: 52px; right: 8px; z-index: 30; background: rgba(10, 12, 24, 0.92); border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 6px; padding: 3px; box-shadow: rgba(0, 0, 0, 0.7) 0px 2px 12px; pointer-events: none;">svg#3f5a7186aec99dca 102375<div style="text-align: center; font-size: 9px; color: rgb(71, 85, 105); margin-top: 1px; letter-spacing: 1px;">MINIMAP</div>
 </div>
-<div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#d1afcc34928117d7 200504</div>
+<div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#0d6d2630c5dcb1c6 201370</div>
 <div class="rts-ui-desktop absolute bottom-0 left-0 z-30 w-full border-t-4 border-amber-600 bg-slate-950/95 px-2 py-2 md:px-4 md:py-3" style="max-height: 40vh; overflow-y: auto; padding-bottom: calc(2rem + env(safe-area-inset-bottom)); padding-left: calc(0.5rem + env(safe-area-inset-left)); padding-right: calc(0.5rem + env(safe-area-inset-right));">
 <div class="grid h-full grid-cols-1 items-stretch gap-2 md:grid-cols-[200px_1fr_200px] md:gap-3">
 <div class="rounded border border-amber-700/60 bg-slate-900/80 p-3 text-amber-100">
@@ -1746,16 +1752,17 @@ exports[`RTSMap golden master > first render: saved > GameOverOverlay 1`] = `
 
 exports[`RTSMap golden master > first render: saved > MapRenderer 1`] = `
 [
+  "animalsLayer: { chickens: #3c78a272f035749b (161 chars), fogExplored: state.fogExplored, onSelectAnimal: local fn, selectable: true, selectedAnimalId: null }",
   "buildMode: null",
   "buildingsLayer: { anySelected: false, handleAssistConstruction: handlers.handleAssistConstruction, handleFarmhouseAction: handlers.handleFarmhouseAction, handleRepairBuilding: handlers.handleRepairBuilding, handleTowerGarrison: handlers.handleTowerGarrison, placedBuildings: state.placedBuildings, resources: state.resources, selectedBuildingId: null, setSelectedBuildingId: local fn, setSelectedType: local fn, setWorkers: state.setWorkers, towerGarrison: state.towerGarrison, trapTriggeredRef: state.trapTriggeredRef, workers: state.workers }",
   "camera: { x: 0, y: 0 }",
-  "effectsLayer: { chickens: #3c78a272f035749b (161 chars), dayPhase: "day", dragBox: null, earthquakeEffect: null, floatingTexts: [], fogExplored: state.fogExplored, fogVisible: state.fogVisible, moveRing: null, projectiles: [], viewBoxH: 1800, viewBoxW: 3400, workers: state.workers }",
+  "effectsLayer: { dayPhase: "day", dragBox: null, earthquakeEffect: null, floatingTexts: [], fogExplored: state.fogExplored, fogVisible: state.fogVisible, moveRing: null, projectiles: [], viewBoxH: 1800, viewBoxW: 3400, workers: state.workers }",
   "enemyBaseLayer: { anySelected: false, enemyBarnHp: 350, enemyTowers: state.enemyTowers, enemyWalls: state.enemyWalls, fogVisible: state.fogVisible, handleAttackEnemyBarn: handlers.handleAttackEnemyBarn, handleAttackEnemyTower: handlers.handleAttackEnemyTower, handleAttackEnemyWall: handlers.handleAttackEnemyWall }",
   "enemyEliteLayer: { anySelected: false, enemyTrolls: state.enemyTrolls, enemyWarchiefs: state.enemyWarchiefs, enemyWarlords: state.enemyWarlords, fogVisible: state.fogVisible, handleAttackTroll: handlers.handleAttackTroll, handleAttackWarchief: handlers.handleAttackWarchief, handleAttackWarlord: handlers.handleAttackWarlord }",
   "enemyGruntsLayer: { anySelected: false, commandMove: handlers.commandMove, droppedItems: state.droppedItems, enemyGrunts: state.enemyGrunts, enemyLurkers: state.enemyLurkers, fogVisible: state.fogVisible, gruntHitRef: state.gruntHitRef, handleAttackGrunt: handlers.handleAttackGrunt, handleAttackLurker: handlers.handleAttackLurker, lootCrates: state.lootCrates }",
   "enemySiegeCastersLayer: { anySelected: false, enemyNecromancers: state.enemyNecromancers, enemySappers: state.enemySappers, enemyShamans: state.enemyShamans, enemySiege: state.enemySiege, enemyWitchDoctors: state.enemyWitchDoctors, fogVisible: state.fogVisible, handleAttackNecromancer: handlers.handleAttackNecromancer, handleAttackSapper: handlers.handleAttackSapper, handleAttackShaman: handlers.handleAttackShaman, handleAttackSiege: handlers.handleAttackSiege, handleAttackWitchDoctor: handlers.handleAttackWitchDoctor }",
   "neutralLayer: { anySelected: false, capturedShrines: state.capturedShrines, clearedCamps: state.clearedCamps, deadGruntPositions: state.deadGruntPositions, fogVisible: state.fogVisible, handleAttackCreep: handlers.handleAttackCreep, neutralCreeps: state.neutralCreeps, shrineCapturing: null }",
-  "onSvgMouseDown: handlers.handleSvgMouseDown",
+  "onSvgMouseDown: local fn",
   "onSvgMouseLeave: local fn",
   "onSvgMouseMove: handlers.handleSvgMouseMove",
   "onSvgMouseUp: handlers.handleSvgMouseUp",
@@ -1860,6 +1867,7 @@ exports[`RTSMap golden master > first render: saved > RTSUI 1`] = `
   "playerBarnHp: 200",
   "playerBarnMaxHp: 300",
   "resources: state.resources",
+  "selectedAnimalHunger: null",
   "selectedBuilding: null",
   "selectedType: "worker"",
   "selectedWorkers: []",
@@ -1939,7 +1947,7 @@ exports[`RTSMap golden master > first render: saved > fetches 1`] = `
 ]
 `;
 
-exports[`RTSMap golden master > first render: saved > full markup 1`] = `"3804373a1f5ed5e9"`;
+exports[`RTSMap golden master > first render: saved > full markup 1`] = `"d618fd642471c5ed"`;
 
 exports[`RTSMap golden master > first render: saved > game context 1`] = `
 [
@@ -2236,6 +2244,7 @@ exports[`RTSMap golden master > first render: saved > is demo 1`] = `false`;
 
 exports[`RTSMap golden master > first render: saved > keyboard params 1`] = `
 [
+  "animalNeedsRef: { current: #7c615faff535df05 (161 chars) }",
   "idleWorkerIndexRef: { current: 0 }",
   "lastGroupKeyRef: { current: null }",
   "setAttackMoveMode: local fn",
@@ -2307,7 +2316,7 @@ exports[`RTSMap golden master > first render: saved > page 1`] = `
 </div>
 <div class="portrait:top-36! portrait:origin-top-right portrait:scale-[0.6]" style="position: absolute; top: 52px; right: 8px; z-index: 30; background: rgba(10, 12, 24, 0.92); border: 1px solid rgba(255, 255, 255, 0.15); border-radius: 6px; padding: 3px; box-shadow: rgba(0, 0, 0, 0.7) 0px 2px 12px; pointer-events: none;">svg#cb86670ffef1e5c7 102146<div style="text-align: center; font-size: 9px; color: rgb(71, 85, 105); margin-top: 1px; letter-spacing: 1px;">MINIMAP</div>
 </div>
-<div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#e3857641751b6ecc 113940</div>
+<div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#7d314ae40102defa 114806</div>
 <div class="rts-ui-desktop absolute bottom-0 left-0 z-30 w-full border-t-4 border-amber-600 bg-slate-950/95 px-2 py-2 md:px-4 md:py-3" style="max-height: 40vh; overflow-y: auto; padding-bottom: calc(2rem + env(safe-area-inset-bottom)); padding-left: calc(0.5rem + env(safe-area-inset-left)); padding-right: calc(0.5rem + env(safe-area-inset-right));">
 <div class="grid h-full grid-cols-1 items-stretch gap-2 md:grid-cols-[200px_1fr_200px] md:gap-3">
 <div class="rounded border border-amber-700/60 bg-slate-900/80 p-3 text-amber-100">
@@ -2369,12 +2378,12 @@ exports[`RTSMap golden master > first render: saved > page 1`] = `
 
 exports[`RTSMap golden master > handles the command card callbacks > patrol page 1`] = `
 [
-  "page#6f92c60554053dc7",
+  "page#74f876df50ef01cb",
   "- <span class="portrait:hidden" style="color: rgb(71, 85, 105); font-size: 10px; font-weight: 400;">WASD pan · scroll zoom · Tab idle · Shift+Tab buttons · Esc map · Ctrl+click sel · P patrol · A atk-move · H hold · C charge · S sprint · F farmer · Q sword · R cav · G garrison · E quake</span>",
-  "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#d1afcc34928117d7 200504</div>",
+  "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#0d6d2630c5dcb1c6 201370</div>",
   "- <button type="button" class="rounded border py-2.5 text-xs hover:opacity-90 border-cyan-500/70 bg-cyan-500/15 text-cyan-100 hover:bg-cyan-500/30" title="Patrol [P]">🔄 Patrol</button>",
   "+ <span style="color: rgb(34, 211, 238); background: rgba(6, 182, 212, 0.2); padding: 0px 8px; border-radius: 4px;">🔄 Patrol · RClick dest · Esc</span>",
-  "+ <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#07448cea8d6fcfe4 201754</div>",
+  "+ <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#f714f9442c60248c 202620</div>",
   "+ <button type="button" class="rounded border py-2.5 text-xs hover:opacity-90 border-cyan-400 bg-cyan-500/30 text-cyan-100" title="Patrol [P]">🔄 Set Route…</button>",
 ]
 `;
@@ -2430,7 +2439,7 @@ exports[`RTSMap golden master > keeps the last fifty damage entries > one 1`] = 
 
 exports[`RTSMap golden master > keeps the last fifty damage entries > open 1`] = `
 [
-  "page#026ccbbae009d253",
+  "page#339e52b2f2b8babf",
   "- <button type="button" class="portrait:bottom-[37dvh]!" style="position: fixed; bottom: 180px; right: 8px; background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(239, 68, 68, 0.5); color: rgb(252, 165, 165); font-size: 11px; padding: 3px 8px; border-radius: 6px; z-index: 30; cursor: pointer;">📋 Combat Log </button>",
   "- <span style="display: block; width: 100%; height: 100%; background: rgb(251, 191, 36); border-radius: 2px;">",
   "+ <button type="button" class="portrait:bottom-[37dvh]!" style="position: fixed; bottom: 180px; right: 8px; background: rgba(15, 23, 42, 0.9); border: 1px solid rgba(239, 68, 68, 0.5); color: rgb(252, 165, 165); font-size: 11px; padding: 3px 8px; border-radius: 6px; z-index: 30; cursor: pointer;">📋 Combat Log (50)</button>",
@@ -2553,7 +2562,7 @@ exports[`RTSMap golden master > pauses behind the quick start panel 1`] = `
 
 exports[`RTSMap golden master > raises and expires the under-attack alert > alert 1`] = `
 [
-  "page#7f2c2f420427ea5c",
+  "page#7184e2f94c04263c",
   "- <button type="button" class="portrait:top-24! portrait:left-[40%]!" style="position: absolute; top: 56px; left: 50%; transform: translateX(-50%); background: rgba(124, 45, 18, 0.92); color: rgb(254, 215, 170); font-size: 13px; font-weight: 700; padding: 5px 18px; border-radius: 8px; z-index: 24; border: 1.5px solid rgb(249, 115, 22); cursor: pointer; letter-spacing: 0.5px;">🧑‍🌾 1 idle worker — click to select</button>",
   "- </div>svg#284ef6fbdbbfb8bd 54896<div class="mt-0.5 flex flex-wrap gap-x-2 text-[10px] text-slate-500">",
   "+ <div style="position: absolute; top: 56px; left: 50%; transform: translateX(-50%); background: rgba(185, 28, 28, 0.92); color: rgb(254, 202, 202); font-size: 15px; font-weight: 800; padding: 6px 28px; border-radius: 8px; z-index: 26; pointer-events: none; border: 2px solid rgb(239, 68, 68); letter-spacing: 1px; animation: 0.6s infinite pulse;">⚠ UNDER ATTACK ⚠</div>",
@@ -2659,6 +2668,7 @@ exports[`RTSMap golden master > registers timers and listeners: demo 1`] = `
   "listen keydown",
   "listen keydown",
   "listen keydown",
+  "listen keydown",
   "cleared during mount 0",
   "intervals on equal rerender 1",
   "cleared on unmount 19",
@@ -2674,6 +2684,7 @@ exports[`RTSMap golden master > registers timers and listeners: demo 1`] = `
   "unlisten beforeunload",
   "unlisten keydown",
   "unlisten click",
+  "unlisten keydown",
   "unlisten keydown",
   "unlisten keydown",
   "unlisten keydown",
@@ -2724,6 +2735,7 @@ exports[`RTSMap golden master > registers timers and listeners: fresh 1`] = `
   "listen keydown",
   "listen keydown",
   "listen keydown",
+  "listen keydown",
   "cleared during mount 0",
   "intervals on equal rerender 0",
   "cleared on unmount 18",
@@ -2741,6 +2753,7 @@ exports[`RTSMap golden master > registers timers and listeners: fresh 1`] = `
   "unlisten beforeunload",
   "unlisten keydown",
   "unlisten click",
+  "unlisten keydown",
   "unlisten keydown",
   "unlisten keydown",
   "unlisten keydown",
@@ -2791,6 +2804,7 @@ exports[`RTSMap golden master > registers timers and listeners: saved 1`] = `
   "listen keydown",
   "listen keydown",
   "listen keydown",
+  "listen keydown",
   "cleared during mount 0",
   "intervals on equal rerender 0",
   "cleared on unmount 18",
@@ -2808,6 +2822,7 @@ exports[`RTSMap golden master > registers timers and listeners: saved 1`] = `
   "unlisten beforeunload",
   "unlisten keydown",
   "unlisten click",
+  "unlisten keydown",
   "unlisten keydown",
   "unlisten keydown",
   "unlisten keydown",
@@ -2854,7 +2869,7 @@ exports[`RTSMap golden master > saves on demand, on a timer and before unload > 
 
 exports[`RTSMap golden master > saves on demand, on a timer and before unload > saved page 1`] = `
 [
-  "page#a7268f0504470bb1",
+  "page#eafbf681b7fff965",
   "- <button type="button" aria-label="Save game" title="Save game" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 2px 8px; font-size: 12px; white-space: nowrap; background: rgba(255, 255, 255, 0.08); color: rgb(148, 163, 184);">💾</button>",
   "+ <button type="button" aria-label="Save game" title="Save game" style="border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 6px; cursor: pointer; font-weight: 700; padding: 2px 8px; font-size: 12px; white-space: nowrap; background: rgba(74, 222, 128, 0.2); color: rgb(74, 222, 128);">✓</button>",
 ]
@@ -2870,11 +2885,11 @@ exports[`RTSMap golden master > saves on demand, on a timer and before unload > 
 
 exports[`RTSMap golden master > selects a building for the command card > page 1`] = `
 [
-  "page#ea5f1ed85c3e8bad",
-  "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#e3857641751b6ecc 113940</div>",
+  "page#a509ef9ba06334f8",
+  "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#7d314ae40102defa 114806</div>",
   "- <div class="text-xs tracking-wide text-amber-300/90 uppercase">Selection</div>",
   "- <div class="mt-2 text-xs text-slate-400">Nothing selected</div>",
-  "+ <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#dd647139a2002031 114108</div>",
+  "+ <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#b76ecd585efbc609 114974</div>",
   "+ <div class="text-xs tracking-wide text-amber-300/90 uppercase">Structure</div>",
   "+ <div class="mt-1 text-sm font-semibold">🗼 Watchtower</div>",
   "+ <div class="mt-1 flex items-center gap-2">",
@@ -2931,15 +2946,15 @@ exports[`RTSMap golden master > turns a dead hero into a revive countdown and ba
 
 exports[`RTSMap golden master > unlocks achievements once and shows a toast > panel 1`] = `
 [
-  "page#ddf19555fa418cca",
+  "page#94cf18ac1320ced2",
   "- <span style="display: block; width: 100%; height: 100%; background: rgb(251, 191, 36); border-radius: 2px;">",
   "- <span style="color: rgb(71, 85, 105);">🕐0:00</span>",
-  "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#d1afcc34928117d7 200504</div>",
+  "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#0d6d2630c5dcb1c6 201370</div>",
   "- <button class="portrait:top-24!" style="position: fixed; top: 3.5rem; right: 0.5rem; z-index: 150; background: rgba(30, 27, 75, 0.85); border: 1.5px solid rgb(124, 58, 237); border-radius: 0.5rem; color: rgb(196, 181, 253); font-size: 1.1rem; padding: 0.3rem 0.5rem; cursor: pointer; line-height: 1;" title="Achievements" aria-label="Achievements">🏆</button>",
   "+ <span style="display: block; width: 84.1667%; height: 100%; background: rgb(251, 191, 36); border-radius: 2px;">",
   "+ <span style="color: rgb(74, 222, 128);">☠100</span>",
   "+ <span style="color: rgb(71, 85, 105);">🕐0:09</span>",
-  "+ <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#1e80df190ece7cd1 200506</div>",
+  "+ <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#4b8f3a76c6a1881c 201372</div>",
   "+ <button class="portrait:top-24!" style="position: fixed; top: 3.5rem; right: 0.5rem; z-index: 150; background: rgba(109, 40, 217, 0.9); border: 1.5px solid rgb(124, 58, 237); border-radius: 0.5rem; color: rgb(196, 181, 253); font-size: 1.1rem; padding: 0.3rem 0.5rem; cursor: pointer; line-height: 1;" title="Achievements" aria-label="Achievements">🏆</button>",
   "+ <div style="position: fixed; top: 5.5rem; right: 0.5rem; z-index: 160; background: rgba(15, 12, 40, 0.97); border: 1.5px solid rgb(124, 58, 237); border-radius: 0.75rem; padding: 0.75rem; width: 17rem; max-height: 70vh; overflow-y: auto; box-shadow: rgba(109, 40, 217, 0.4) 0px 8px 32px;">",
   "+ <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">",
@@ -3091,7 +3106,7 @@ exports[`RTSMap golden master > unlocks achievements once and shows a toast > pa
 ]
 `;
 
-exports[`RTSMap golden master > unlocks achievements once and shows a toast > panel nodes 1`] = `"6f500de84590204f"`;
+exports[`RTSMap golden master > unlocks achievements once and shows a toast > panel nodes 1`] = `"1c99182a2889e246"`;
 
 exports[`RTSMap golden master > unlocks achievements once and shows a toast > sounds 1`] = `
 [
@@ -3104,7 +3119,7 @@ exports[`RTSMap golden master > unlocks achievements once and shows a toast > so
 
 exports[`RTSMap golden master > unlocks achievements once and shows a toast > toast 1`] = `
 [
-  "page#9bfa67f6cad68089",
+  "page#62fe893aa83fb3fa",
   "+ <div style="position: fixed; bottom: 5.5rem; left: 50%; transform: translateX(-50%); z-index: 200; background: linear-gradient(135deg, rgb(30, 27, 75) 0%, rgb(76, 29, 149) 100%); border: 1.5px solid rgb(168, 85, 247); border-radius: 0.75rem; padding: 0.6rem 1.2rem; display: flex; align-items: center; gap: 0.6rem; box-shadow: rgba(168, 85, 247, 0.5) 0px 4px 24px; pointer-events: none; animation: 0.3s fadeInUp;">",
   "+ <span style="font-size: 1.4rem;">⚔️</span>",
   "+ <div>",
@@ -3118,14 +3133,14 @@ exports[`RTSMap golden master > unlocks achievements once and shows a toast > to
 
 exports[`RTSMap golden master > unlocks achievements once and shows a toast > tracked 1`] = `
 [
-  "page#98e90608637bd9a0",
+  "page#136338da3fe941c4",
   "- <span style="display: block; width: 100%; height: 100%; background: rgb(251, 191, 36); border-radius: 2px;">",
   "- <span style="color: rgb(71, 85, 105);">🕐0:00</span>",
-  "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#d1afcc34928117d7 200504</div>",
+  "- <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#0d6d2630c5dcb1c6 201370</div>",
   "+ <span style="display: block; width: 92.5%; height: 100%; background: rgb(251, 191, 36); border-radius: 2px;">",
   "+ <span style="color: rgb(74, 222, 128);">☠100</span>",
   "+ <span style="color: rgb(71, 85, 105);">🕐0:04</span>",
-  "+ <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#e5a6df323b3adf0a 200505</div>",
+  "+ <div class="pointer-events-none absolute inset-0 z-[1] flex items-center justify-center portrait:bottom-[36dvh]">svg#7c7bba20638e46df 201371</div>",
   "+ <div style="position: fixed; bottom: 5.5rem; left: 50%; transform: translateX(-50%); z-index: 200; background: linear-gradient(135deg, rgb(30, 27, 75) 0%, rgb(76, 29, 149) 100%); border: 1.5px solid rgb(168, 85, 247); border-radius: 0.75rem; padding: 0.6rem 1.2rem; display: flex; align-items: center; gap: 0.6rem; box-shadow: rgba(168, 85, 247, 0.5) 0px 4px 24px; pointer-events: none; animation: 0.3s fadeInUp;">",
   "+ <span style="font-size: 1.4rem;">💀</span>",
   "+ <div>",

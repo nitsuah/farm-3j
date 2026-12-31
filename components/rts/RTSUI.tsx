@@ -29,6 +29,7 @@ export const RTSUI: React.FC<RTSUIProps> = props => {
     minimapData,
     onMinimapClick,
     resources,
+    selectedAnimalHunger,
   } = props;
 
   const hudMode = useViewportMode();
@@ -72,6 +73,7 @@ export const RTSUI: React.FC<RTSUIProps> = props => {
               minimapData,
               onMinimapClick,
               resources,
+              selectedAnimalHunger,
             }}
           />
         </div>
@@ -150,6 +152,7 @@ export const RTSUI: React.FC<RTSUIProps> = props => {
             minimapData,
             onMinimapClick,
             resources,
+            selectedAnimalHunger,
           }}
         />
       </div>

@@ -215,3 +215,21 @@ for (const [name, width, height] of [
     }
   );
 }
+
+test(
+  'phone player in portrait taps a chicken and reads its hunger',
+  { tag: ['@feature:animal-hunger'] },
+  async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    const errors = trackPageErrors(page);
+    await load(page, scenario());
+
+    await page.getByTestId('chicken-0').tap();
+    await expect(page.getByText('🐔 Chicken')).toBeVisible();
+    await page.getByRole('tab', { name: 'Status' }).tap();
+    await expect(page.getByRole('meter', { name: 'Hunger' })).toBeVisible();
+    await expect(page.getByText('Chicken · Hunger: 0%')).toBeVisible();
+    await milestone(page, 'chicken-hunger-phone');
+    expect(errors).toEqual([]);
+  }
+);

@@ -70,7 +70,7 @@ files rather than a duplicated narrative here._
   - Done (found already shipped, 2026-12-03): `RTSUI.tsx` draws loot crates and dropped hero items on the minimap.
   - Priority: P3
   - Type: Feature
-- [ ] Implement grazing logic and food meter for animal units
+- [x] Implement grazing logic and food meter for animal units
   - Priority: P2
   - Type: Feature
 - [ ] Add buttons to train animal units from Barn

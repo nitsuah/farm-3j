@@ -6,7 +6,10 @@ import { useEnemyAI } from './useEnemyAI';
 import { usePathfinding } from './usePathfinding';
 import { useResourceTick } from './useResourceTick';
 
-export function useGameLoop(ctx: RTSGameContext) {
+export function useGameLoop(
+  ctx: RTSGameContext,
+  tickAnimals: (dt: number) => void
+) {
   const tickCombat = useCombatResolution(ctx);
   const tickResources = useResourceTick(ctx);
   const tickEnemyAI = useEnemyAI(ctx);
@@ -45,6 +48,7 @@ export function useGameLoop(ctx: RTSGameContext) {
         tickResources(dt);
         tickEnemyAI(dt);
         tickFog();
+        tickAnimals(dt);
       } catch (err) {
         reportError(err);
       } finally {

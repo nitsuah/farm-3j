@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- Animals: the barn chickens now get hungry and graze at a new feed trough behind the barn. Click or tap a chicken to see its hunger bar in the Status panel (#585).
 - Security: minimatch is at least 11.0.25 (GHSA-p9q2-3w37-w9wr, a lint-time dependency).
 - Performance: the terrain tiles no longer re-render on every game tick, only when the tiles or cursor change (#552).
 - CI: every journey run uploads videos, screenshots and an HTML report (#520).

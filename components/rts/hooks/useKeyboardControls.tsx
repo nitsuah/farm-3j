@@ -11,6 +11,8 @@ import type { useRTSHandlers } from './useRTSHandlers';
 
 type Handlers = ReturnType<typeof useRTSHandlers>;
 
+import { type AnimalNeeds, stepChoices } from '../game/animals';
+
 type ChickenState = { id: number; x: number; y: number; facing: 1 | -1 };
 
 const WANDER_DIRS = [
@@ -53,6 +55,7 @@ export interface KeyboardControlsParams {
     React.SetStateAction<Record<number, number[]>>
   >;
   setChickens: React.Dispatch<React.SetStateAction<ChickenState[]>>;
+  animalNeedsRef: React.RefObject<AnimalNeeds[]>;
   /** local refs */
   idleWorkerIndexRef: React.MutableRefObject<number>;
   lastGroupKeyRef: React.MutableRefObject<{ num: number; t: number } | null>;
@@ -78,6 +81,7 @@ export function useKeyboardControls(
     setSelectedType,
     setControlGroups,
     setChickens,
+    animalNeedsRef,
     idleWorkerIndexRef,
     lastGroupKeyRef,
   } = params;
@@ -90,8 +94,12 @@ export function useKeyboardControls(
     const id = setInterval(() => {
       setChickens(cs =>
         cs.map(c => {
-          const shuffled = shuffleDirs(WANDER_DIRS);
-          for (const d of shuffled) {
+          const choices = stepChoices(
+            c,
+            animalNeedsRef.current[c.id]?.hunger ?? 0,
+            shuffleDirs(WANDER_DIRS)
+          );
+          for (const d of choices) {
             const nx = c.x + d.dx,
               ny = c.y + d.dy;
             if (nx < 0 || ny < 0 || nx >= GRID_SIZE || ny >= GRID_SIZE)
@@ -117,7 +125,7 @@ export function useKeyboardControls(
       );
     }, 2000);
     return () => clearInterval(id);
-  }, [gameOver, setChickens]);
+  }, [gameOver, setChickens, animalNeedsRef]);
 
   // ── Escape / Space / Patrol / Attack-move ────────────────────────────────────
   useEffect(() => {
